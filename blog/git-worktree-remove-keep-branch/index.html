@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Git Worktree Remove: Keep the Branch (Real Output)</title>
+    <title>Git Worktree Remove: Does It Delete the Branch? (Real Output)</title>
     <meta name="keywords" content="git worktree remove keep branch, git remove worktree but keep branch, does git worktree remove delete the branch, git worktree remove vs prune, git worktree remove force, git worktree remove all, git worktree remove locked worktree, how to delete a git worktree, claude code worktrees disk space, DiskSage">
     <meta name="description" content="git worktree remove deletes the folder, not the branch. See real output, remove vs prune, --force, locked worktrees and a safe loop to remove all.">
     <link rel="canonical" href="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/">
@@ -11,7 +11,7 @@
     <meta property="og:url" content="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/">
     <meta property="og:site_name" content="Abdelrahman Eita">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="Git Worktree Remove: Keep the Branch (Real Output)">
+    <meta property="og:title" content="Git Worktree Remove: Does It Delete the Branch? (Real Output)">
     <meta property="og:description" content="git worktree remove deletes the folder, not the branch. See real output, remove vs prune, --force, locked worktrees and a safe loop to remove all.">
     <meta property="og:image" content="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/og-image.jpg">
     <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
     <meta property="article:tag" content="AI coding agents">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:creator" content="@yoloabdo">
-    <meta name="twitter:title" content="Git Worktree Remove: Keep the Branch (Real Output)">
+    <meta name="twitter:title" content="Git Worktree Remove: Does It Delete the Branch? (Real Output)">
     <meta name="twitter:description" content="git worktree remove deletes the folder, not the branch. See real output, remove vs prune, --force, locked worktrees and a safe loop to remove all.">
     <meta name="twitter:image" content="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/og-image.jpg">
     <meta name="twitter:image:alt" content="Text: Remove a worktree. Keep the branch. The folder is struck out. The branch and the commits stay.">
@@ -61,7 +61,7 @@
     {
       "@type": "BlogPosting",
       "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#post",
-      "headline": "Git Worktree Remove: Keep the Branch (Real Output)",
+      "headline": "Git Worktree Remove: Does It Delete the Branch? (Real Output)",
       "description": "git worktree remove deletes the folder, not the branch. See real output, remove vs prune, --force, locked worktrees and a safe loop to remove all.",
       "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/",
       "mainEntityOfPage": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/",
@@ -71,7 +71,7 @@
         "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/remove-vs-prune.webp"
       ],
       "datePublished": "2026-11-21T14:00:00Z",
-      "dateModified": "2026-11-21T14:00:00Z",
+      "dateModified": "2026-11-29T10:00:00Z",
       "inLanguage": "en",
       "articleSection": "Developer tools",
       "keywords": ["git worktree remove keep branch", "git remove worktree but keep branch", "does git worktree remove delete the branch", "git worktree remove vs prune", "git worktree remove force", "git worktree remove all", "git worktree remove locked worktree"],
@@ -96,6 +96,7 @@
         { "@type": "Question", "name": "How do I delete the branch too?", "acceptedAnswer": { "@type": "Answer", "text": "After you remove the worktree, run git branch -d <name>. It refuses if the branch is not merged. Use git branch -D <name> only when you are sure you do not need the commits." } },
         { "@type": "Question", "name": "What is the difference between git worktree remove and prune?", "acceptedAnswer": { "@type": "Answer", "text": "remove deletes a worktree folder and its administrative data. prune only deletes the administrative data of worktrees whose folder is already missing. Use git worktree prune -n -v to preview." } },
         { "@type": "Question", "name": "How do I remove all git worktrees?", "acceptedAnswer": { "@type": "Answer", "text": "List them with git worktree list --porcelain, skip the first record, which is the main worktree, check each one with git status --porcelain --ignored, and run git worktree remove only on worktrees with no output. A normal remove also deletes ignored files such as .env, so the check matters. Git itself refuses dirty and locked worktrees." } },
+        { "@type": "Question", "name": "Why does Git say cannot delete branch used by worktree?", "acceptedAnswer": { "@type": "Answer", "text": "A worktree still has the branch checked out, and git branch -D gives the same error. Run git worktree remove <path>. If you deleted the folder by hand, run git worktree prune. Then run git branch -d <name>." } },
         { "@type": "Question", "name": "How do I remove a locked git worktree?", "acceptedAnswer": { "@type": "Answer", "text": "Run git worktree unlock <path> and then git worktree remove <path>. Or run git worktree remove --force --force <path>. Check that no tool uses the worktree first." } }
       ]
     },
@@ -175,6 +176,7 @@
                     <li><strong><code>is not a working tree</code>:</strong> the path is wrong. Copy it from <code>git worktree list</code>.</li>
                     <li><strong><code>contains modified or untracked files, use --force to delete it</code>:</strong> the worktree is not clean. Commit or save the work first. See <a href="#force">--force</a>.</li>
                     <li><strong><code>cannot remove a locked working tree</code>:</strong> the worktree has a lock. Run <code>git worktree unlock &lt;path&gt;</code>. See <a href="#locked">locked worktrees</a>.</li>
+                    <li><strong><code>cannot delete branch 'feature' used by worktree</code>:</strong> this error comes from <code>git branch -d</code>, not from remove. See <a href="#used-by-worktree">the fix</a>.</li>
                     <li><strong><code>failed to delete</code>:</strong> Git could not delete a file. In my test, a read-only folder inside the worktree gave <code>Permission denied</code>. Change the permissions and run the command again. If the message says <code>Directory not empty</code>, a program may still write into the folder. Stop that program and try again.</li>
                 </ul>
 
@@ -227,7 +229,18 @@ $ git branch -d tmp
 error: the branch 'tmp' is not fully merged
 $ git branch -D tmp
 Deleted branch tmp (was b081546).</code></pre>
-                <p>Git does not let you delete a branch that is checked out in a worktree. Remove the worktree first.</p>
+
+                <h2 id="used-by-worktree">error: cannot delete branch used by worktree</h2>
+                <p>Git does not delete a branch that a worktree has checked out. In my test, <code>-D</code> gave the same error. If you deleted the folder with <code>rm -rf</code>, the error stays, because Git still has the admin files:</p>
+<pre><code>$ git branch -D feature
+error: cannot delete branch 'feature' used by worktree at '/Users/me/src/wt-feature'
+$ rm -rf ../wt-feature
+$ git branch -D feature
+error: cannot delete branch 'feature' used by worktree at '/Users/me/src/wt-feature'
+$ git worktree prune
+$ git branch -d feature
+Deleted branch feature (was 9bdc954).</code></pre>
+                <p>To fix it, run <code>git worktree remove &lt;path&gt;</code> first. If the folder is already gone, run <code>git worktree prune</code>. Then delete the branch.</p>
 
                 <h2 id="agents">AI coding agents fill your disk with worktrees</h2>
                 <p>Agents use worktrees to work in parallel. Claude Code creates them under <code>.claude/worktrees/&lt;name&gt;/</code> on a branch named <code>worktree-&lt;name&gt;</code>, <a href="https://code.claude.com/docs/en/worktrees.md" target="_blank" rel="noopener">its docs say</a>. The Codex app creates them in <code>$CODEX_HOME/worktrees</code> and, by default, <a href="https://learn.chatgpt.com/docs/environments/git-worktrees" target="_blank" rel="noopener">keeps your 15 most recent ones</a>. Each one is a full checkout, often with its own <code>node_modules</code> or build folder.</p>
@@ -256,6 +269,7 @@ while IFS= read -r wt; do du -sh "$wt"; done</code></pre>
                 <p><strong>How do I delete the branch too?</strong> Remove the worktree, then run <code>git branch -d &lt;name&gt;</code>. Use <code>-D</code> only for work you do not need.</p>
                 <p><strong>What is the difference between remove and prune?</strong> <code>remove</code> deletes a worktree. <code>prune</code> only cleans admin data of worktrees whose folder is already gone.</p>
                 <p><strong>How do I remove all worktrees?</strong> Use the loop above. It skips the main worktree and every worktree with changed, untracked or ignored files, and it does not force anything.</p>
+                <p><strong>Why does Git say cannot delete branch used by worktree?</strong> A worktree still has the branch checked out. Remove that worktree, or run <code>git worktree prune</code> if you deleted its folder by hand. Then run <code>git branch -d</code>.</p>
                 <p><strong>How do I remove a locked worktree?</strong> Unlock it, then remove it. Or use <code>--force</code> twice, if you know that no tool uses it.</p>
             </div>
 
