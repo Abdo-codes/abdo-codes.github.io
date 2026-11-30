@@ -49,3 +49,6 @@
         margin-top: 8px;
     }
 }
+
+/* English page font: DM Sans, as in the app */
+[dir="ltr"] { --font: 'DM Sans', -apple-system, sans-serif; }
