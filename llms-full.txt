@@ -273,7 +273,7 @@
 - **Widgets, Lock Screen, Control Center (iOS 18+) and Siri Shortcuts**
 - **Family Sharing through iCloud** with view or edit roles
 - **Hijri and Gregorian dates**, and three app colors: Strawberry Milk, Lavender and Blue Sky
-- **Privacy** — no account; optional anonymous analytics (with consent) and crash reports; analytics, crash and purchase services never receive vaccine records
+- **Privacy** — no account; anonymous analytics and crash reports only with consent; analytics, crash and purchase services never receive vaccine records
 
 ## Pricing
 
