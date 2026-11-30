@@ -252,7 +252,7 @@
 
 # تطعيمي (Tateemi, English name: VaxPage) - Vaccination Tracker
 
-> Tateemi (VaxPage on the English App Store) is an iPhone vaccination tracker in Arabic and English. It builds a child's immunization timeline from the birth date with 11 national schedules: the United States (CDC), the United Kingdom (NHS/UKHSA), Canada (PHAC), Australia (NIP), the Netherlands (RIVM), Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman. Version 2.0 uses the Strawberry Milk design. Records stay on the iPhone and sync through the user's own iCloud account, with no Tateemi account.
+> Tateemi (VaxPage on the English App Store) is an iPhone vaccination tracker in Arabic and English. It builds a child's immunization timeline from the birth date with 11 national schedules: the United States (CDC), the United Kingdom (NHS/UKHSA), Canada (PHAC), Australia (NIP), the Netherlands (RIVM), Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman. Version 2.0 uses the Strawberry Milk design. Records are saved on the iPhone and, when iCloud sync is on, also sync through the user's own iCloud account. There is no Tateemi account.
 
 ## Links
 
