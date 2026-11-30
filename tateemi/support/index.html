@@ -33,7 +33,7 @@
     <link rel="icon" type="image/png" sizes="32x32" href="/tateemi/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/tateemi/apple-touch-icon.png">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#FFFBF5">
+    <meta name="theme-color" content="#FFF6F1">
     <script type="application/ld+json">
     { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
         { "@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://yoloabdo.com/" },
@@ -47,11 +47,11 @@
         "@type": "FAQPage",
         "mainEntity": [
             { "@type": "Question", "name": "كيف أضيف طفلي؟", "acceptedAnswer": { "@type": "Answer", "text": "من الشاشة الرئيسية، اضغط على إضافة طفل جديد وأدخل اسمه وتاريخ ميلاده. التطبيق يحسب جدول التطعيمات تلقائياً." } },
-            { "@type": "Question", "name": "هل بياناتي آمنة؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم. جميع بياناتك مخزنة محلياً على جهازك فقط ولا تُرسل لأي خادم خارجي. لا نطلب حساب ولا تسجيل دخول." } },
+            { "@type": "Question", "name": "هل بياناتي آمنة؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم. تُحفظ بياناتك في مساحة التطبيق المحمية على جهازك، ولا نرسلها إلى خوادمنا. إذا كانت مزامنة iCloud شغالة مع تطعيمي برو، تتزامن سجلاتك مع حسابك على iCloud، وتتزامن سجلات العائلة التي انضممت إليها عبر حساب صاحب العائلة على iCloud. لا نطلب حسابًا ولا تسجيل دخول ولا بريدًا إلكترونيًا." } },
             { "@type": "Question", "name": "كيف أسجل التطعيمات السابقة؟", "acceptedAnswer": { "@type": "Answer", "text": "عند إضافة طفل عمره أكثر من شهرين، التطبيق يعرض لك قائمة بالتطعيمات السابقة لتحددها بسرعة." } },
             { "@type": "Question", "name": "هل يدعم تطعيمي أكثر من دولة؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم. تطعيمي يدعم جداول تطعيمات متعددة حسب الدولة، ويحسب مواعيد الجرعات تلقائياً بناءً على جدول البلد المختار." } },
-            { "@type": "Question", "name": "كيف أحذف بياناتي؟", "acceptedAnswer": { "@type": "Answer", "text": "احذف التطبيق من جهازك وستُحذف جميع البيانات نهائياً. لا توجد نسخ على أي خادم." } },
-            { "@type": "Question", "name": "التطبيق مجاني؟", "acceptedAnswer": { "@type": "Answer", "text": "نعم. متابعة جدول التطعيمات وتسجيل الجرعات والمعلومات الطبية — كلها مجانية بالكامل." } }
+            { "@type": "Question", "name": "كيف أحذف بياناتي؟", "acceptedAnswer": { "@type": "Answer", "text": "لحذف طفل وسجلاته، احذف الطفل من التطبيق. حذف تطعيمي يزيل بياناته من هذا الآيفون. السجلات التي تمت مزامنتها مع iCloud تبقى فيه حتى تحذفها هناك: افتح إعدادات الآيفون، ثم اضغط على اسمك، ثم iCloud، ثم تطعيمي. للاحتفاظ بنسخة قبل الحذف، شارك تقرير التطعيمات من جدول الطفل." } },
+            { "@type": "Question", "name": "هل التطبيق مجاني؟", "acceptedAnswer": { "@type": "Answer", "text": "تطعيمي مجاني للتحميل وبدون إعلانات. يمكنك معاينة جدول التطعيمات مجانًا، ويفتح شراء تطعيمي برو لمرة واحدة جميع مزايا التطبيق مدى الحياة. يمكنك مشاركة الشراء عبر المشاركة العائلية من Apple." } }
         ]
     }
     </script>
@@ -62,8 +62,8 @@
         * { margin: 0; padding: 0; box-sizing: border-box; }
         body {
             font-family: 'Tajawal', -apple-system, sans-serif;
-            background: #FFFBF5;
-            color: #2D2D2D;
+            background: #FFF6F1;
+            color: #542C38;
             line-height: 1.9;
         }
         .container {
@@ -75,7 +75,7 @@
             text-align: center;
             margin-bottom: 48px;
             padding-bottom: 32px;
-            border-bottom: 2px solid #E8F5E9;
+            border-bottom: 2px solid #F7DADD;
         }
         .app-icon {
             display: inline-flex;
@@ -83,19 +83,19 @@
             justify-content: center;
             width: 72px;
             height: 72px;
-            background: #E8F5E9;
+            background: #F7DADD;
             border-radius: 18px;
             margin-bottom: 16px;
         }
         .app-icon svg {
             width: 32px;
             height: 32px;
-            fill: #2E7D32;
+            fill: #9B3856;
         }
         .header h1 {
             font-size: 32px;
             font-weight: 700;
-            color: #2E7D32;
+            color: #9B3856;
             margin-bottom: 4px;
         }
         .header .subtitle {
@@ -108,12 +108,12 @@
         .section h2 {
             font-size: 20px;
             font-weight: 700;
-            color: #2E7D32;
+            color: #9B3856;
             margin-bottom: 16px;
         }
         .faq-item {
             background: #fff;
-            border: 1px solid #E8F5E9;
+            border: 1px solid #F7DADD;
             border-radius: 12px;
             padding: 20px;
             margin-bottom: 12px;
@@ -121,7 +121,7 @@
         .faq-item h3 {
             font-size: 17px;
             font-weight: 700;
-            color: #2D2D2D;
+            color: #542C38;
             margin-bottom: 8px;
         }
         .faq-item p {
@@ -130,7 +130,7 @@
             margin: 0;
         }
         .contact-card {
-            background: #E8F5E9;
+            background: #F7DADD;
             border-radius: 14px;
             padding: 32px;
             text-align: center;
@@ -138,7 +138,7 @@
         }
         .contact-card h3 {
             font-size: 22px;
-            color: #2E7D32;
+            color: #9B3856;
             margin-bottom: 8px;
         }
         .contact-card p {
@@ -147,7 +147,7 @@
         }
         .contact-card a {
             display: inline-block;
-            background: #2E7D32;
+            background: #9B3856;
             color: #fff;
             font-weight: 700;
             font-size: 18px;
@@ -156,18 +156,18 @@
             border-radius: 12px;
         }
         .contact-card a:hover {
-            background: #256d29;
+            background: #6E3147;
         }
         .footer {
             text-align: center;
             margin-top: 48px;
             padding-top: 24px;
-            border-top: 2px solid #E8F5E9;
+            border-top: 2px solid #F7DADD;
             color: #999;
             font-size: 14px;
         }
         .footer a {
-            color: #2E7D32;
+            color: #9B3856;
             text-decoration: none;
         }
     </style>
@@ -186,7 +186,7 @@
         <p class="subtitle">Tateemi Support</p>
     </div>
 
-    <p style="text-align: center; margin-bottom: 32px;"><a href="/tateemi/" style="color: #2E7D32; font-weight: 500; font-size: 15px;">← الرجوع لصفحة التطبيق</a> &middot; <a href="/tateemi/en/" hreflang="en" lang="en" style="color: #2E7D32; font-weight: 500; font-size: 15px;">English app page</a></p>
+    <p style="text-align: center; margin-bottom: 32px;"><a href="/tateemi/" style="color: #9B3856; font-weight: 500; font-size: 15px;">← الرجوع لصفحة التطبيق</a> &middot; <a href="/tateemi/en/" hreflang="en" lang="en" style="color: #9B3856; font-weight: 500; font-size: 15px;">English app page</a></p>
 
     <div class="section">
         <h2>الأسئلة الشائعة</h2>
@@ -198,7 +198,7 @@
 
         <div class="faq-item">
             <h3>هل بياناتي آمنة؟</h3>
-            <p>نعم. جميع بياناتك مخزنة محلياً على جهازك فقط في مساحة التطبيق المحمية بنظام iOS ولا تُرسل لأي خادم خارجي. لا نطلب حساب ولا تسجيل دخول ولا بريد إلكتروني.</p>
+            <p>نعم. تُحفظ بياناتك في مساحة التطبيق المحمية على جهازك، ولا نرسلها إلى خوادمنا. إذا كانت مزامنة iCloud شغالة مع تطعيمي برو، تتزامن سجلاتك مع حسابك على iCloud، وتتزامن سجلات العائلة التي انضممت إليها عبر حساب صاحب العائلة على iCloud. لا نطلب حسابًا ولا تسجيل دخول ولا بريدًا إلكترونيًا.</p>
         </div>
 
         <div class="faq-item">
@@ -213,12 +213,12 @@
 
         <div class="faq-item">
             <h3>كيف أحذف بياناتي؟</h3>
-            <p>احذف التطبيق من جهازك وستُحذف جميع البيانات المخزنة نهائياً بدون إمكانية استرجاعها. لا توجد نسخ احتياطية على أي خادم لأن كل شي محلي.</p>
+            <p>لحذف طفل وسجلاته، احذف الطفل من التطبيق. حذف تطعيمي يزيل بياناته من هذا الآيفون. السجلات التي تمت مزامنتها مع iCloud تبقى فيه حتى تحذفها هناك: افتح إعدادات الآيفون، ثم اضغط على اسمك، ثم iCloud، ثم تطعيمي. للاحتفاظ بنسخة قبل الحذف، شارك تقرير التطعيمات من جدول الطفل.</p>
         </div>
 
         <div class="faq-item">
-            <h3>التطبيق مجاني؟</h3>
-            <p>نعم، مجاني بالكامل. متابعة جدول التطعيمات وتسجيل الجرعات والمعلومات الطبية عن كل تطعيم وتنبيهات المواعيد — كل هذه الميزات متاحة مجاناً بدون اشتراك ولا إعلانات.</p>
+            <h3>هل التطبيق مجاني؟</h3>
+            <p>تطعيمي مجاني للتحميل وبدون إعلانات. يمكنك معاينة جدول التطعيمات مجانًا، ويفتح شراء تطعيمي برو لمرة واحدة جميع مزايا التطبيق مدى الحياة. يمكنك مشاركة الشراء عبر المشاركة العائلية من Apple.</p>
         </div>
 
         <div class="faq-item">
@@ -228,7 +228,7 @@
 
         <div class="faq-item">
             <h3>هل يمكنني نقل بياناتي لجهاز جديد؟</h3>
-            <p>حالياً البيانات مخزنة محلياً فقط. عند نقل جهازك عبر نسخة احتياطية كاملة من iCloud أو iTunes، تُنقل بيانات التطبيق تلقائياً مع بقية بياناتك.</p>
+            <p>إذا كانت مزامنة iCloud شغالة مع تطعيمي برو، تظهر سجلاتك على الآيفون الجديد بعد تسجيل الدخول إلى حساب iCloud نفسه. وبدون المزامنة، تُنقل بيانات التطبيق مع النسخة الاحتياطية الكاملة لجهازك عبر iCloud أو iTunes.</p>
         </div>
     </div>
 

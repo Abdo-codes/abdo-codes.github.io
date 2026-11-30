@@ -250,9 +250,9 @@
 
 ---
 
-# تطعيمي (Tateemi) - Vaccination Tracker
+# تطعيمي (Tateemi, English name: VaxPage) - Vaccination Tracker
 
-> Tateemi is a free-to-download Arabic vaccination tracker for iPhone with country-based child immunization schedules. Parents choose the supported country schedule, add a child with their birth date, and the app calculates upcoming doses, tracks vaccination progress, sends smart reminders, provides medical information for each vaccine, supports multiple children, and stores all data locally on-device only.
+> Tateemi (VaxPage on the English App Store) is an iPhone vaccination tracker in Arabic and English. It builds a child's immunization timeline from the birth date with 11 national schedules: the United States (CDC), the United Kingdom (NHS/UKHSA), Canada (PHAC), Australia (NIP), the Netherlands (RIVM), Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman. Version 2.0 uses the Strawberry Milk design. Records are saved on the iPhone and, when iCloud sync is on, also sync through the user's own iCloud account. There is no Tateemi account.
 
 ## Links
 
@@ -264,16 +264,20 @@
 
 ## Key Features
 
-- **Country-Based Schedules** with dose timelines calculated from the child's birth date
-- **Vaccination Progress Tracking** with visual completion percentage for each child
-- **Smart Reminders** — notifications 1 week, 3 days, and on the day of each upcoming dose
-- **Medical Information** for each vaccine: what it is, why it matters, and possible side effects
-- **Multiple Children Support** — track all your children's vaccinations in one place
-- **Offline / Local Data Only** — the child's records stay on the device and no account is needed; optional anonymous analytics (with consent) and crash reports
+- **11 National Schedules** with every due, upcoming and overdue dose dated from the birth date
+- **Vaccination Report PDF** to print or share
+- **48-Hour Comfort Log** after each vaccine: temperature, symptoms, care, check-in reminders and a Lock Screen Live Activity
+- **Booklet Scanner** on the device, plus optional and custom vaccines
+- **WHO Growth Charts** for weight, length and head circumference, in metric or imperial units
+- **Vitamin D and Iron Streaks** with reminders, and low-UV daylight windows for any city
+- **Widgets, Lock Screen, Control Center (iOS 18+) and Siri Shortcuts**
+- **Family Sharing through iCloud** with view or edit roles
+- **Hijri and Gregorian dates**, and three app colors: Strawberry Milk, Lavender and Blue Sky
+- **Privacy** — no account; anonymous analytics and crash reports only with consent; analytics, crash and purchase services never receive vaccine records
 
 ## Pricing
 
-- Free to download, with no ads; the first child is free, and Tateemi Pro (a subscription or a one-time lifetime purchase) adds more children
+- Free to download, with no ads; preview a vaccination schedule for free, and a one-time Tateemi Pro purchase unlocks the full app for life (shareable with Apple Family Sharing)
 
 ## Platform
 

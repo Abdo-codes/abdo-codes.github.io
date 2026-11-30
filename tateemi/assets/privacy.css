@@ -2,8 +2,8 @@
 
 body {
     font-family: 'Tajawal', -apple-system, 'SF Pro Text', sans-serif;
-    background: #FFFBF5;
-    color: #2D2D2D;
+    background: #FFF6F1;
+    color: #542C38;
     line-height: 1.9;
 }
 
@@ -18,7 +18,7 @@ body {
     text-align: center;
     margin-bottom: 48px;
     padding-bottom: 32px;
-    border-bottom: 2px solid #E8F5E9;
+    border-bottom: 2px solid #F7DADD;
 }
 
 .app-icon {
@@ -27,7 +27,7 @@ body {
     justify-content: center;
     width: 72px;
     height: 72px;
-    background: #E8F5E9;
+    background: #F7DADD;
     border-radius: 18px;
     margin-bottom: 16px;
 }
@@ -35,13 +35,13 @@ body {
 .app-icon svg {
     width: 32px;
     height: 32px;
-    fill: #2E7D32;
+    fill: #9B3856;
 }
 
 .header h1 {
     font-size: 32px;
     font-weight: 700;
-    color: #2E7D32;
+    color: #9B3856;
     margin-bottom: 4px;
 }
 
@@ -52,8 +52,8 @@ body {
 
 .effective-date {
     display: inline-block;
-    background: #E8F5E9;
-    color: #2E7D32;
+    background: #F7DADD;
+    color: #9B3856;
     font-size: 14px;
     font-weight: 500;
     padding: 6px 16px;
@@ -74,7 +74,7 @@ body {
     font-size: 14px;
     font-weight: 500;
     padding: 8px 20px;
-    border: 2px solid #E8F5E9;
+    border: 2px solid #F7DADD;
     border-radius: 24px;
     cursor: pointer;
     transition: all 0.2s ease;
@@ -83,14 +83,14 @@ body {
 }
 
 .lang-toggle button.active {
-    background: #2E7D32;
-    border-color: #2E7D32;
+    background: #9B3856;
+    border-color: #9B3856;
     color: #fff;
 }
 
 .lang-toggle button:hover:not(.active) {
-    border-color: #2E7D32;
-    color: #2E7D32;
+    border-color: #9B3856;
+    color: #9B3856;
 }
 
 /* Sections */
@@ -101,7 +101,7 @@ body {
 .section h2 {
     font-size: 20px;
     font-weight: 700;
-    color: #2E7D32;
+    color: #9B3856;
     margin-bottom: 12px;
     display: flex;
     align-items: center;
@@ -114,7 +114,7 @@ body {
     justify-content: center;
     width: 32px;
     height: 32px;
-    background: #E8F5E9;
+    background: #F7DADD;
     border-radius: 8px;
     flex-shrink: 0;
 }
@@ -122,7 +122,7 @@ body {
 .section h2 .icon svg {
     width: 16px;
     height: 16px;
-    fill: #2E7D32;
+    fill: #9B3856;
 }
 
 p, li {
@@ -146,25 +146,25 @@ li {
 }
 
 strong {
-    color: #2D2D2D;
+    color: #542C38;
 }
 
 /* Highlight box */
 .highlight {
-    background: #E8F5E9;
+    background: #F7DADD;
     border-radius: 12px;
     padding: 16px 20px;
     margin: 16px 0;
-    border-right: 4px solid #2E7D32;
+    border-right: 4px solid #9B3856;
 }
 
 [dir="ltr"] .highlight {
     border-right: none;
-    border-left: 4px solid #2E7D32;
+    border-left: 4px solid #9B3856;
 }
 
 .highlight p {
-    color: #2E7D32;
+    color: #9B3856;
     font-weight: 500;
     margin-bottom: 0;
 }
@@ -185,14 +185,14 @@ strong {
 
 .data-box {
     background: #fff;
-    border: 1px solid #E8F5E9;
+    border: 1px solid #F7DADD;
     border-radius: 10px;
     padding: 14px 16px;
 }
 
 .data-box.green {
-    background: #E8F5E9;
-    border-color: #C8E6C9;
+    background: #F7DADD;
+    border-color: #F6D2D8;
 }
 
 .data-box.red {
@@ -210,7 +210,7 @@ strong {
 }
 
 .data-box.green h4 {
-    color: #2E7D32;
+    color: #9B3856;
 }
 
 .data-box.red h4 {
@@ -235,7 +235,7 @@ strong {
 }
 
 .data-box.green li::before {
-    color: #2E7D32;
+    color: #9B3856;
 }
 
 .data-box.red li::before {
@@ -246,7 +246,7 @@ strong {
 /* Contact card */
 .contact-card {
     background: #fff;
-    border: 2px solid #E8F5E9;
+    border: 2px solid #F7DADD;
     border-radius: 14px;
     padding: 24px;
     text-align: center;
@@ -255,12 +255,12 @@ strong {
 
 .contact-card h3 {
     font-size: 18px;
-    color: #2E7D32;
+    color: #9B3856;
     margin-bottom: 8px;
 }
 
 .contact-card a {
-    color: #2E7D32;
+    color: #9B3856;
     font-weight: 700;
     text-decoration: none;
     font-size: 18px;
@@ -273,7 +273,7 @@ strong {
 /* Divider */
 .divider {
     height: 2px;
-    background: #E8F5E9;
+    background: #F7DADD;
     border: none;
     margin: 32px 0;
 }
@@ -289,7 +289,7 @@ strong {
     text-align: center;
     margin-top: 48px;
     padding-top: 24px;
-    border-top: 2px solid #E8F5E9;
+    border-top: 2px solid #F7DADD;
     color: #999;
     font-size: 14px;
 }

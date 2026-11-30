@@ -1,0 +1,193 @@
+/* ============================================
+   TATEEMI 2.0 LAYOUT (Strawberry Milk release)
+   Hero split, screenshots, icons, family, pricing
+   ============================================ */
+body { font-family: var(--font); }
+
+.hero { min-height: auto; padding-top: 128px; padding-bottom: 72px; }
+.hero::before {
+    background: radial-gradient(circle, rgba(246, 210, 216, 0.7) 0%, transparent 65%);
+}
+.hero-split {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 48px;
+}
+.hero-split .hero-content { text-align: start; margin: 0; max-width: 560px; }
+.hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px 14px 6px 6px;
+    margin-bottom: 24px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 999px;
+    color: var(--text-dim);
+    font-size: 15px;
+    font-weight: 600;
+    line-height: 1.4;
+}
+[dir="rtl"] .hero-eyebrow { padding: 6px 6px 6px 14px; }
+.hero-eyebrow img { width: 30px; height: 30px; border-radius: 8px; }
+.hero-split .hero-title {
+    font-size: clamp(42px, 6.4vw, 68px);
+    font-weight: 700;
+    color: var(--text);
+    line-height: 1.12;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+}
+[dir="rtl"] .hero-split .hero-title { letter-spacing: 0; line-height: 1.35; }
+.hero-mark {
+    color: var(--berry);
+    background: linear-gradient(transparent 62%, var(--selected) 62%, var(--selected) 92%, transparent 92%);
+    padding: 0 4px;
+}
+.hero-split .hero-tagline { margin: 0 0 32px; max-width: 500px; color: var(--text-dim); }
+.hero-split .hero-cta { justify-content: flex-start; }
+.hero-art {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+.hero-art::before {
+    content: '';
+    position: absolute;
+    inset: 8% 4% 2%;
+    background: var(--rose);
+    border-radius: 48% 52% 44% 56% / 52% 46% 54% 48%;
+}
+.hero-art img { position: relative; width: min(100%, 400px); }
+
+/* Stats */
+.stat-number { color: var(--berry); }
+.stat-label { color: var(--text-dim); }
+
+/* Screenshots */
+.shots-section { background: var(--surface); border-top: 1px solid var(--divider); border-bottom: 1px solid var(--divider); }
+.shots-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+.shot { text-align: center; }
+.shot-frame {
+    padding: 8px;
+    background: var(--text);
+    border-radius: 34px;
+    box-shadow: var(--shadow-lg);
+}
+.shot-frame img { width: 100%; border-radius: 27px; aspect-ratio: 1170 / 2532; object-fit: cover; }
+.shot figcaption { margin-top: 16px; color: var(--text-dim); font-size: 15px; font-weight: 600; line-height: 1.5; }
+
+/* Feature icons */
+.feature-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 18px;
+    background: var(--rose);
+    border-radius: 16px;
+    color: var(--berry);
+}
+.feature-icon svg { width: 26px; height: 26px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.feature-card { background: var(--surface); }
+
+/* Family band */
+.family-section { background: var(--bg); }
+.family-split {
+    display: grid;
+    grid-template-columns: 0.95fr 1.05fr;
+    align-items: center;
+    gap: 56px;
+}
+.family-split img { width: 100%; border-radius: 28px; background: var(--rose); padding: 24px 16px 0; }
+.family-split .section-header { margin-bottom: 20px; }
+.family-list { list-style: none; display: grid; gap: 14px; }
+.family-list li {
+    position: relative;
+    padding-inline-start: 30px;
+    color: var(--text-dim);
+    font-size: 17px;
+    line-height: 1.7;
+}
+.family-list li::before {
+    content: '';
+    position: absolute;
+    inset-inline-start: 0;
+    top: 0.62em;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: var(--berry);
+    box-shadow: 0 0 0 4px var(--selected);
+}
+
+/* Pricing */
+.price-section { background: var(--surface); border-top: 1px solid var(--divider); }
+.price-card {
+    max-width: 720px;
+    margin: 0 auto;
+    padding: 48px 40px;
+    text-align: center;
+    background: linear-gradient(160deg, var(--rose), var(--peach));
+    border-radius: 32px;
+}
+.price-card .section-title { margin-bottom: 12px; }
+.price-card .section-subtitle { margin: 0 auto 28px; color: var(--text); }
+.price-steps { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; list-style: none; margin-bottom: 28px; }
+.price-steps li {
+    padding: 8px 16px;
+    background: rgba(255, 249, 241, 0.8);
+    border-radius: 999px;
+    color: var(--action);
+    font-size: 15px;
+    font-weight: 700;
+}
+
+/* Schedule note, suggest a feature, disclaimer */
+.prose-section { background: var(--bg); border-top: 1px solid var(--divider); }
+.prose { max-width: 700px; margin: 0 auto; color: var(--text-dim); font-size: 17px; line-height: 1.9; }
+.prose p + p { margin-top: 20px; }
+.suggest { text-align: center; padding: 64px 0; border-top: 1px solid var(--divider); }
+.suggest h2 { font-size: 26px; font-weight: 700; margin-bottom: 8px; }
+.suggest p { color: var(--text-dim); font-size: 16px; margin-bottom: 24px; }
+.btn-soft {
+    display: inline-flex;
+    align-items: center;
+    min-height: 48px;
+    padding: 0 28px;
+    background: var(--action);
+    border-radius: 999px;
+    color: var(--surface);
+    font-size: 16px;
+    font-weight: 700;
+}
+.btn-soft:hover { opacity: 0.9; }
+.disclaimer { max-width: 700px; margin: 32px auto 0; color: var(--text-muted); font-size: 14px; line-height: 1.7; text-align: center; }
+
+/* Footer, nav */
+footer { background: var(--surface); }
+.nav-brand span { color: var(--text); }
+
+@media (max-width: 900px) {
+    .hero-split, .family-split { grid-template-columns: 1fr; gap: 32px; }
+    .hero-split .hero-content { text-align: center; margin: 0 auto; }
+    .hero-split .hero-tagline { margin-left: auto; margin-right: auto; }
+    .hero-split .hero-cta { justify-content: center; }
+    .hero-art img { width: min(80%, 340px); }
+    .shots-grid { grid-template-columns: repeat(2, 1fr); gap: 28px 20px; }
+    .family-split img { max-width: 520px; margin: 0 auto; }
+}
+
+@media (max-width: 600px) {
+    .hero { padding-top: 104px; padding-bottom: 48px; }
+    .price-card { padding: 36px 22px; border-radius: 26px; }
+    .shot-frame { border-radius: 26px; padding: 6px; }
+    .shot-frame img { border-radius: 21px; }
+}
+.hero-mark { white-space: nowrap; }

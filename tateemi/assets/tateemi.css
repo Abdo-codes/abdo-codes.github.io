@@ -1,25 +1,27 @@
 /* ============================================
-   TOKENS
+   TOKENS: Tateemi 2.0 "Strawberry Milk" palette
+   (Tateemi/Shared/DesignSystem/Tokens/AppPalette.swift)
    ============================================ */
 :root {
-    --bg: #FFFBF5;
-    --surface: #FFFFFF;
-    --surface-warm: #FFF8F0;
-    --green: #2E7D32;
-    --green-light: #E8F5E9;
-    --green-dark: #1B5E20;
-    --green-muted: rgba(46, 125, 50, 0.08);
-    --terracotta: #C67B5C;
-    --terracotta-light: rgba(198, 123, 92, 0.1);
-    --text: #2D2D2D;
-    --text-dim: #5A5A5A;
-    --text-muted: #8A8A8A;
-    --border: #E8E2D9;
-    --border-green: #E8F5E9;
-    --divider: #F0EBE3;
-    --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.04);
-    --shadow-md: 0 8px 32px rgba(0, 0, 0, 0.06);
-    --shadow-lg: 0 20px 60px rgba(0, 0, 0, 0.08);
+    --bg: #FFF6F1;          /* canvas */
+    --surface: #FFF9F1;     /* surface */
+    --surface-warm: #F0E6D6;/* oat */
+    --berry: #9B3856;       /* berry */
+    --action: #6E3147;      /* action */
+    --rose: #F7DADD;        /* rose */
+    --selected: #F6D2D8;    /* selected */
+    --peach: #FADABF;       /* peach */
+    --custard: #FFF1CB;     /* custard */
+    --berry-muted: rgba(155, 56, 86, 0.08);
+    --text: #542C38;        /* ink */
+    --text-dim: #73505A;    /* secondary */
+    --text-muted: #7E5D66;
+    --border: #E6C8BC;      /* divider */
+    --divider: #F0DCD3;
+    --shadow-sm: 0 2px 8px rgba(84, 44, 56, 0.05);
+    --shadow-md: 0 8px 32px rgba(84, 44, 56, 0.08);
+    --shadow-lg: 0 20px 60px rgba(84, 44, 56, 0.12);
+    --font: 'Noto Sans Arabic', 'DM Sans', -apple-system, sans-serif;
 }
 
 /* ============================================
@@ -39,7 +41,7 @@ html {
 body {
     background: var(--bg);
     color: var(--text);
-    font-family: 'Tajawal', -apple-system, sans-serif;
+    font-family: var(--font);
     font-size: 18px;
     line-height: 1.8;
     -webkit-font-smoothing: antialiased;
@@ -54,7 +56,7 @@ img {
 }
 
 a {
-    color: var(--green);
+    color: var(--berry);
     text-decoration: none;
     transition: opacity 0.2s;
 }
@@ -130,7 +132,7 @@ nav {
     right: 0;
     z-index: 100;
     padding: 16px 0;
-    background: rgba(255, 251, 245, 0.85);
+    background: rgba(255, 246, 241, 0.86);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     border-bottom: 1px solid transparent;
@@ -139,7 +141,7 @@ nav {
 
 nav.scrolled {
     border-bottom-color: var(--divider);
-    box-shadow: 0 1px 12px rgba(0, 0, 0, 0.04);
+    box-shadow: 0 1px 12px rgba(84, 44, 56, 0.05);
 }
 
 nav .container {
@@ -163,7 +165,7 @@ nav .container {
     align-items: center;
     justify-content: center;
     overflow: hidden;
-    box-shadow: 0 8px 18px rgba(46, 125, 50, 0.14);
+    box-shadow: 0 8px 18px rgba(155, 56, 86, 0.14);
 }
 
 .nav-brand-icon img {
@@ -177,7 +179,7 @@ nav .container {
     font-weight: 800;
     font-size: 20px;
     letter-spacing: -0.02em;
-    color: var(--green);
+    color: var(--berry);
 }
 
 .nav-links {
@@ -194,7 +196,7 @@ nav .container {
 }
 
 .nav-links a:hover {
-    color: var(--green);
+    color: var(--berry);
     opacity: 1;
 }
 
@@ -220,7 +222,7 @@ nav .container {
     transform: translateX(-50%);
     width: 900px;
     height: 900px;
-    background: radial-gradient(circle, rgba(46, 125, 50, 0.06) 0%, transparent 70%);
+    background: radial-gradient(circle, rgba(155, 56, 86, 0.06) 0%, transparent 70%);
     pointer-events: none;
 }
 
@@ -240,7 +242,7 @@ nav .container {
     justify-content: center;
     margin: 0 auto 40px;
     overflow: hidden;
-    box-shadow: 0 16px 48px rgba(46, 125, 50, 0.18);
+    box-shadow: 0 16px 48px rgba(155, 56, 86, 0.18);
     animation: heroFloat 4s ease-in-out infinite;
 }
 
@@ -252,10 +254,10 @@ nav .container {
 }
 
 .hero-title {
-    font-family: 'Tajawal', sans-serif;
+    font-family: var(--font);
     font-size: clamp(56px, 10vw, 88px);
     font-weight: 700;
-    color: var(--green);
+    color: var(--berry);
     line-height: 1;
     margin-bottom: 20px;
 }
@@ -323,7 +325,7 @@ nav .container {
 .stat-number {
     font-size: clamp(40px, 6vw, 56px);
     font-weight: 800;
-    color: var(--green);
+    color: var(--berry);
     line-height: 1;
     margin-bottom: 8px;
 }

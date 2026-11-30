@@ -5,7 +5,7 @@
     font-size: 14px;
     font-weight: 700;
     letter-spacing: 0.1em;
-    color: var(--terracotta);
+    color: var(--berry);
     margin-bottom: 12px;
 }
 
@@ -60,7 +60,7 @@
 }
 
 .feature-card:hover {
-    border-color: var(--green);
+    border-color: var(--berry);
     transform: translateY(-4px);
     box-shadow: var(--shadow-md);
 }
@@ -73,7 +73,7 @@
     justify-content: center;
     width: 56px;
     height: 56px;
-    background: var(--green-light);
+    background: var(--rose);
     border-radius: 16px;
 }
 
@@ -113,8 +113,8 @@
 .step-number {
     width: 56px;
     height: 56px;
-    background: var(--green);
-    color: #fff;
+    background: var(--berry);
+    color: var(--surface);
     font-size: 24px;
     font-weight: 800;
     border-radius: 50%;
@@ -122,7 +122,7 @@
     align-items: center;
     justify-content: center;
     margin: 0 auto 24px;
-    box-shadow: 0 8px 24px rgba(46, 125, 50, 0.2);
+    box-shadow: 0 8px 24px rgba(155, 56, 86, 0.2);
 }
 
 .step-card h3 {
@@ -146,7 +146,7 @@
     left: -16px;
     width: calc(100% - 56px - 32px + 32px);
     height: 2px;
-    background: linear-gradient(to left, var(--green-light), var(--green), var(--green-light));
+    background: linear-gradient(to left, var(--rose), var(--berry), var(--rose));
     opacity: 0.4;
     transform: translateX(-50%);
 }
@@ -186,7 +186,7 @@
 }
 
 .faq-item summary:hover {
-    color: var(--green);
+    color: var(--berry);
 }
 
 .faq-item summary::-webkit-details-marker {
@@ -243,7 +243,7 @@
 }
 
 .app-card:hover {
-    border-color: var(--green);
+    border-color: var(--berry);
     transform: translateY(-4px);
     box-shadow: var(--shadow-md);
     opacity: 1;
@@ -254,7 +254,7 @@
     height: 56px;
     border-radius: 14px;
     object-fit: cover;
-    box-shadow: 0 10px 24px rgba(0,0,0,0.12);
+    box-shadow: 0 10px 24px rgba(84,44,56,0.14);
     margin-bottom: 16px;
 }
 
@@ -266,7 +266,7 @@
 
 .app-card .app-card-platform {
     font-size: 13px;
-    color: var(--terracotta);
+    color: var(--berry);
     font-weight: 500;
     margin-bottom: 10px;
 }
@@ -311,5 +311,5 @@ footer {
 }
 
 .footer-links a:hover {
-    color: var(--green);
+    color: var(--berry);
 }
