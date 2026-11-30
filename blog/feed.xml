@@ -100,7 +100,7 @@
         <published>2026-11-21T14:00:00Z</published>
         <updated>2026-11-21T14:00:00Z</updated>
         <category term="Developer"/>
-        <summary>git worktree remove deletes the folder, not the branch. See real output, remove vs prune, --force, locked worktrees and a safe loop to remove all.</summary>
+        <summary>No: git worktree remove deletes the folder and keeps the branch. Real output, remove vs prune, and how to fix: cannot delete branch used by worktree.</summary>
     </entry>
 
     <entry>
@@ -140,7 +140,7 @@
         <published>2026-11-21T10:00:00Z</published>
         <updated>2026-11-21T10:00:00Z</updated>
         <category term="Guide"/>
-        <summary>Share a Wi-Fi password from iPhone to Android with a QR code: iOS 18 Passwords app steps, no-app and no-QR options, Bluetooth, and printable codes.</summary>
+        <summary>Yes: on iOS 18+, open Passwords, tap Wi-Fi and the network, then Show Network QR Code. The Android camera scans it. No app needed, plus no-QR options.</summary>
     </entry>
 
     <entry>
