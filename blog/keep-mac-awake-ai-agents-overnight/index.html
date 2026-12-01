@@ -5,20 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Keep Your Mac Awake While Claude Code or Codex Runs Overnight</title>
     <meta name="keywords" content="keep mac awake for claude code, keep mac awake ai agents overnight, keep mac awake codex, caffeinate claude code, caffeinate command mac, prevent mac from sleeping terminal, keep mac awake lid closed, keep mac awake terminal command, Nightcap Awake">
-    <meta name="description" content="Stop macOS sleep from pausing AI agents like Claude Code or Codex overnight: the caffeinate command, Nightcap Awake, and what works with the lid closed.">
+    <meta name="description" content="Run caffeinate -i claude (or caffeinate -i codex) to block Mac idle sleep overnight. Plus Nightcap Awake for desktop apps and what works with a closed lid.">
     <link rel="canonical" href="https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/">
     <meta property="og:site_name" content="Abdelrahman Eita">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="Keep Your Mac Awake While Claude Code or Codex Runs Overnight">
-    <meta property="og:description" content="Stop macOS sleep from pausing AI agents like Claude Code or Codex overnight: the caffeinate command, Nightcap Awake, and what works with the lid closed.">
+    <meta property="og:description" content="Run caffeinate -i claude (or caffeinate -i codex) to block Mac idle sleep overnight. Plus Nightcap Awake for desktop apps and what works with a closed lid.">
     <meta property="og:image" content="https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:alt" content="Keep your Mac awake while AI agents run overnight: caffeinate -i claude, next to the Nightcap Awake cup icon.">
     <meta property="article:published_time" content="2026-11-27T15:00:00Z">
+    <meta property="article:modified_time" content="2026-12-01T12:00:00Z">
     <meta property="article:author" content="https://yoloabdo.com/">
     <meta property="article:section" content="Developer tools">
     <meta property="article:tag" content="macOS">
@@ -26,7 +27,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:creator" content="@yoloabdo">
     <meta name="twitter:title" content="Keep Your Mac Awake While Claude Code or Codex Runs Overnight">
-    <meta name="twitter:description" content="Stop macOS sleep from pausing AI agents like Claude Code or Codex overnight: the caffeinate command, Nightcap Awake, and what works with the lid closed.">
+    <meta name="twitter:description" content="Run caffeinate -i claude (or caffeinate -i codex) to block Mac idle sleep overnight. Plus Nightcap Awake for desktop apps and what works with a closed lid.">
     <meta name="twitter:image" content="https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/og-image.jpg">
     <meta name="twitter:image:alt" content="Keep your Mac awake while AI agents run overnight: caffeinate -i claude, next to the Nightcap Awake cup icon.">
     <meta name="author" content="Abdelrahman Eita">
@@ -53,7 +54,7 @@
     </style>
     <script type="application/ld+json">
 {"@context": "https://schema.org", "@graph": [
-{"@type": "BlogPosting", "@id": "https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/#post", "headline": "Keep Your Mac Awake While Claude Code or Codex Runs Overnight", "description": "Stop macOS sleep from pausing AI agents like Claude Code or Codex overnight: the caffeinate command, Nightcap Awake, and what works with the lid closed.", "url": "https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/", "mainEntityOfPage": "https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/", "image": ["https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/og-image.jpg", "https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/sleep-timeline.webp", "https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/terminal-assertions.webp"], "datePublished": "2026-11-27T15:00:00Z", "dateModified": "2026-11-27T15:00:00Z", "inLanguage": "en", "articleSection": "Developer tools", "keywords": ["keep mac awake for claude code", "keep mac awake ai agents overnight", "caffeinate claude code", "prevent mac from sleeping terminal", "keep mac awake lid closed"], "author": {"@type": "Person", "@id": "https://yoloabdo.com/#person", "name": "Abdelrahman Eita", "url": "https://yoloabdo.com/"}, "publisher": {"@id": "https://yoloabdo.com/#person"}, "about": {"@id": "https://yoloabdo.com/nightcap-awake/#app"}, "isPartOf": {"@id": "https://yoloabdo.com/blog/#blog"}},
+{"@type": "BlogPosting", "@id": "https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/#post", "headline": "Keep Your Mac Awake While Claude Code or Codex Runs Overnight", "description": "Run caffeinate -i claude (or caffeinate -i codex) to block Mac idle sleep overnight. Plus Nightcap Awake for desktop apps and what works with a closed lid.", "url": "https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/", "mainEntityOfPage": "https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/", "image": ["https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/og-image.jpg", "https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/sleep-timeline.webp", "https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/terminal-assertions.webp"], "datePublished": "2026-11-27T15:00:00Z", "dateModified": "2026-12-01T12:00:00Z", "inLanguage": "en", "articleSection": "Developer tools", "keywords": ["keep mac awake for claude code", "keep mac awake ai agents overnight", "caffeinate claude code", "prevent mac from sleeping terminal", "keep mac awake lid closed"], "author": {"@type": "Person", "@id": "https://yoloabdo.com/#person", "name": "Abdelrahman Eita", "url": "https://yoloabdo.com/"}, "publisher": {"@id": "https://yoloabdo.com/#person"}, "about": {"@id": "https://yoloabdo.com/nightcap-awake/#app"}, "isPartOf": {"@id": "https://yoloabdo.com/blog/#blog"}},
 {"@type": "HowTo", "@id": "https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/#howto", "name": "Keep a Mac awake while Claude Code runs overnight with caffeinate", "tool": [{"@type": "HowToTool", "name": "Terminal"}], "step": [{"@type": "HowToStep", "name": "Connect power", "text": "Connect the Mac to power. A long agent run on battery can empty it."}, {"@type": "HowToStep", "name": "Start the agent under caffeinate", "text": "Run caffeinate -i claude, or caffeinate -i codex. caffeinate holds the sleep assertion until the agent exits."}, {"@type": "HowToStep", "name": "Check the assertion", "text": "In a new tab, run pmset -g assertions | grep -E \"Nightcap|caffeinate\". A PreventUserIdleSystemSleep line shows that idle sleep is blocked."}, {"@type": "HowToStep", "name": "Leave the lid open", "text": "Leave a MacBook lid open, or use closed-display mode with power, an external display and an external keyboard or mouse."}]},
 {"@type": "FAQPage", "@id": "https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/#faq", "mainEntity": [
 {"@type": "Question", "name": "Does Claude Code keep running when my Mac sleeps?", "acceptedAnswer": {"@type": "Answer", "text": "No. System sleep pauses every process, and the network connection goes down. The agent continues only after the Mac wakes, and a request that was open at that time can fail."}},
