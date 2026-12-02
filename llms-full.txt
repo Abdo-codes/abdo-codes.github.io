@@ -57,7 +57,7 @@
 
 # Sajdah (Sajda) - Quran, Prayer Times & Athan for Apple TV
 
-> Sajdah (App Store name "Sajdah: Quran & Athan TV", also spelled Sajda) is a native Quran, prayer times, Athan, and Ramadan app built specifically for Apple TV (tvOS 17 or later — runs directly on Apple TV with no iPhone or AirPlay needed). It is free to download, with 200+ reciters, verse-by-verse and word-by-word tracking, Quran fonts, free daily prayer times, 13 athan voices, Qibla direction, the Prayer Screen (full-screen prayer times in eleven styles with dynamic living-sky Horizon and a Liquid Glass Quick Control Dock, formerly Prayer Room), a Ramadan Living Room Mode (Iftar and Suhoor countdowns, the Iftar dua, a 30-day Khatmah and Live Makkah Taraweeh), Family Hifz, Playlists, Quick Tafsir (Al-Muyassar), morning and evening adhkar, the verse and hadith of the day, Quran radio, live Islamic TV including Makkah, and Top Shelf cards on the Apple TV Home Screen.
+> Sajdah (App Store name "Sajdah: Quran & Athan TV", also spelled Sajda) is a native Quran, prayer times, Athan, and Ramadan app built specifically for Apple TV (tvOS 17 or later — runs directly on Apple TV with no iPhone or AirPlay needed). It is free to download, with 200+ reciters, verse-by-verse and word-by-word tracking, Quran fonts, free daily prayer times, 13 athan voices, Qibla direction, the Prayer Screen (full-screen prayer times in eleven styles with dynamic living-sky Horizon and a Liquid Glass Quick Control Dock, formerly Prayer Room), a Ramadan Living Room Mode (Iftar and Suhoor countdowns, the Iftar dua, a 30-day Khatmah and Live Makkah Taraweeh), Family Hifz (Al-Ikhlas Ayah 1 free preview; full 114 surahs in Premium), Playlists, Quick Tafsir (Al-Muyassar), morning and evening adhkar, the verse and hadith of the day, Quran radio, live Islamic TV including Makkah, and Top Shelf cards on the Apple TV Home Screen.
 
 ## Links
 
@@ -85,7 +85,7 @@
 - **Today** (free): the verse of the day at the center, the next prayer in a one-line prayer bar, and short cards for continue listening, Adhkar and the hadith of the day in the app language
 - **Morning and Evening Adhkar** with a Siri Remote counter, or hands-free with Auto-Pace (new in 2.0)
 - **Ramadan Living Room Mode** (new in 2.0, free): Iftar and Suhoor countdowns on Today, Top Shelf and the Horizon Prayer Screen, the authentic Iftar dua in the last 10 minutes before Maghrib, a one-press 30-day Ramadan Khatmah (one Juz a day), Live Makkah Taraweeh pinned on Ramadan evenings, and a Hijri date adjustment of -2 to +2 days for local moon sighting
-- **Family Hifz** (new in 2.0, free): listen-and-repeat memorization for the whole family across all 114 surahs, started from Today
+- **Family Hifz** (new in 2.0): listen-and-repeat memorization for the whole family; free listeners can try Ayah 1 of Surah Al-Ikhlas and browse the 114-surah chooser, and Sajdah Premium unlocks full Family Hifz across all 114 surahs
 - **Playlists, Juz jump and Quick Tafsir** (new in 2.0): play curated starter playlists (Friday Al-Kahf, Before Sleep, Ruqyah) and saved playlists read-only for free (creating, adding to, and editing custom playlists requires Sajdah Premium); Juz 1-30 filter in surah selection and Tafsir Al-Muyassar / English explanation in the player (Hafs recordings) are free
 - **Prayer Times** for Fajr, Dhuhr, Asr, Maghrib and Isha in the location's time zone (free since 2.0), **13 Athan voices** plus a Fajr Athan, and **Qibla Direction** (premium)
 - **Prayer time settings** (premium, new in 1.7.0): search any city or keep Automatic, 15 calculation methods with a preview of today's times, Standard or Hanafi Asr, a short-night rule for cities above 48° latitude, and an adjustment of up to 30 minutes for each prayer. The Athan, the Prayer Screen and Top Shelf follow these settings
@@ -96,8 +96,8 @@
 
 ## Pricing
 
-- Free: Quran recitation with every reciter, verse-by-verse reading with synchronized Arabic text, one translation, surah repeat, sleep timer, the Today screen, all five daily prayer times (default calculation) with the Hijri date adjustment, the dynamic living-sky Horizon Prayer Screen with Quick Control Dock, Ramadan Living Room Mode, Family Hifz, playing starter and saved playlists (read-only), Juz 1-30 jump, Quick Tafsir, Khatmah, morning and evening Adhkar with Auto-Pace, and a 60-second daily preview of Quran Radio and Live TV
-- Sajdah Premium (optional in-app subscription or one-time lifetime purchase): creating, saving and editing custom playlists, unlimited Quran radio and live TV, the Athan in 13 voices, the prayer time settings (city, calculation method, Hanafi Asr, short-night rule, minute adjustments, Iqamah offsets), Qibla direction, the Prayer Screen in all eleven styles with Iqamah countdowns, ambient mode, all translations and transliteration, word-by-word highlighting, memorization tools, playback speed, extra Quran fonts
+- Free: Quran recitation with every reciter, verse-by-verse reading with synchronized Arabic text, one translation, surah repeat, sleep timer, the Today screen, all five daily prayer times (default calculation) with the Hijri date adjustment, the dynamic living-sky Horizon Prayer Screen with Quick Control Dock, Ramadan Living Room Mode, Family Hifz preview (Ayah 1 of Surah Al-Ikhlas), playing starter and saved playlists (read-only), Juz 1-30 jump, Quick Tafsir, Khatmah, morning and evening Adhkar with Auto-Pace, and a 60-second daily preview of Quran Radio and Live TV
+- Sajdah Premium (optional in-app subscription or one-time lifetime purchase): full Family Hifz across all 114 surahs, creating, saving and editing custom playlists, unlimited Quran radio and live TV, the Athan in 13 voices, the prayer time settings (city, calculation method, Hanafi Asr, short-night rule, minute adjustments, Iqamah offsets), Qibla direction, the Prayer Screen in all eleven styles with Iqamah countdowns, ambient mode, all translations and transliteration, word-by-word highlighting, memorization tools, playback speed, extra Quran fonts
 - No ads
 
 ## Platform
@@ -205,6 +205,7 @@
 
 - [App Store](https://apps.apple.com/app/id6776169783)
 - [Landing Page](https://yoloabdo.com/wifi-qr/)
+- [Landing Page (Arabic)](https://yoloabdo.com/wifi-qr/ar/)
 - [Free Browser Wi-Fi QR Code & Printable Sign Generator](https://yoloabdo.com/wifi-qr/generator/): 100% client-side, zero-signup Wi-Fi QR and printable card generator with PNG, SVG, and print export (passwords never leave the browser)
 - [Airbnb WiFi sign guide](https://yoloabdo.com/wifi-qr/airbnb-wifi-sign/): what to put on an Airbnb WiFi sign or card, where to put it, which size to print, how guests scan the QR code, and how to make one with Wi-Fi QR
 - [Wi-Fi QR vs Canva & Etsy templates (2026)](https://yoloabdo.com/wifi-qr/vs-canva-etsy/): pricing math and workflow comparison against Canva Pro, Etsy digital/acrylic signs, and Apple's iOS 18 Passwords app
@@ -253,7 +254,7 @@
 
 # تطعيمي (Tateemi, English name: VaxPage) - Vaccination Tracker
 
-> Tateemi (VaxPage on the English App Store) is an iPhone vaccination tracker in Arabic and English. It builds a child's immunization timeline from the birth date with 11 national schedules: the United States (CDC), the United Kingdom (NHS/UKHSA), Canada (PHAC), Australia (NIP), the Netherlands (RIVM), Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman. Version 2.0 uses the Strawberry Milk design. Records are saved on the iPhone and, when iCloud sync is on, also sync through the user's own iCloud account. There is no Tateemi account.
+> Tateemi (VaxPage on the English App Store) is an iPhone and iPad vaccination tracker in Arabic and English. It builds a child's immunization timeline from the birth date with 11 national schedules: the United States (CDC), the United Kingdom (NHS/UKHSA), Canada (PHAC), Australia (NIP), the Netherlands (RIVM), Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman. Version 2.1.0 uses the Strawberry Milk design. Records are saved on the device and, when iCloud sync is on, also sync through the user's own iCloud account. There is no Tateemi account.
 
 ## Links
 
@@ -278,11 +279,11 @@
 
 ## Pricing
 
-- Free to download, with no ads; preview a vaccination schedule for free, and a one-time Tateemi Pro purchase unlocks the full app for life (shareable with Apple Family Sharing)
+- Free to download, with no ads; preview a vaccination schedule for free, and unlock the full app via Monthly (3-day free trial) or Yearly (7-day free trial) subscription, or a one-time Lifetime purchase (all shareable with Apple Family Sharing)
 
 ## Platform
 
-- iOS (iPhone), requires iOS 17+
+- iOS / iPadOS (iPhone and iPad), requires iOS 17+
 - Works fully offline — no internet required
 
 ## Developer
@@ -381,13 +382,14 @@
 
 ---
 
-# ColorTalk: ABC & 123 Coloring - Letters and Numbers for Kids on iPad
+# ColorTalk: ABC & 123 Coloring - Letters and Numbers for Kids on iPhone and iPad
 
-> ColorTalk is an ABC and 123 coloring app for iPad that teaches children 5 and under the English alphabet, numbers 1 to 10, Arabic letters, and 20 dinosaurs. Home is a bookshelf with four tactile open picture books: Letters, Numbers, Arabic Letters and Dinosaurs. In version 1.2.1 (November 2026), all four books open as real two-page spreads showing the child's own colored artwork, every finished dinosaur comes alive in its prehistoric habitat with a discovery fact and gentle storybook adventure, and parents can print colored or blank pages from all four books via AirPrint. It works offline. No ads, no accounts, no tracking. ColorTalk sends only anonymous usage counts (since version 1.1) and no crash reports. It has no in-app purchases and no external links in the child flow. It is free on the App Store.
+> ColorTalk is an ABC and 123 coloring app for iPhone and iPad that teaches children 5 and under the English alphabet, numbers 1 to 10, Arabic letters, and 20 dinosaurs. Home is a bookshelf with four tactile open picture books: Letters, Numbers, Arabic Letters and Dinosaurs. In version 1.3.1 (November 2026), ColorTalk runs natively on iPhone and iPad, all four books open as real two-page spreads showing the child's own colored artwork, every finished dinosaur comes alive in its prehistoric habitat with a discovery fact and gentle storybook adventure, and parents can print colored or blank pages from all four books via AirPrint. It works offline. No ads, no accounts, no tracking. ColorTalk sends only anonymous usage counts (since version 1.1) and no crash reports. It has no in-app purchases and no external links in the child flow. It is free on the App Store.
 
 ## Links
 
 - [Landing Page](https://yoloabdo.com/colortalk/)
+- [Landing Page (Arabic)](https://yoloabdo.com/colortalk/ar/)
 - [App Store](https://apps.apple.com/us/app/colortalk-abc-123-coloring/id6768992579)
 - [Support](https://yoloabdo.com/colortalk/support/)
 - [Privacy Policy](https://yoloabdo.com/colortalk/privacy/)
@@ -416,7 +418,7 @@
 
 ## Platform
 
-- iPadOS (iPad), landscape orientation
+- iOS / iPadOS (iPhone portrait and landscape; iPad landscape)
 - App screens in English, Dutch, Arabic, German and French; the ABC book and Lumo's voice are in English; includes an Arabic letters book (28 letters) and Dinosaurs book (20 dinosaurs) since version 1.2
 
 ## Developer
@@ -433,6 +435,7 @@
 ## Links
 
 - [Landing Page](https://yoloabdo.com/swingcoach/)
+- [Landing Page (Arabic)](https://yoloabdo.com/swingcoach/ar/)
 - [vs Kettlebell Apps (Comparison)](https://yoloabdo.com/swingcoach/vs-kettlebell-apps/): honest comparison of SwingCoach (camera pose & Apple Watch) vs pocket accelerometer apps (OmniSwing), Watch-only apps (BELLr), and interval timers
 - [App Store](https://apps.apple.com/us/app/swingcoach-kettlebell-workout/id6806616079)
 - [Support](https://yoloabdo.com/swingcoach/support/)

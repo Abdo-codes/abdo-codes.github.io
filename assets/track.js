@@ -14,7 +14,9 @@
         '6806616079': 'SwingCoach',
         '6769450957': 'Nightcap Awake',
         '6821673461': 'Baba Abdo',
-        '6831580861': 'Hona Elqahra'
+        '6831580861': 'Hona Elqahra',
+        '6804648233': 'AutoTheorie NL',
+        '6763900018': 'Stampt'
     };
     // Mac App Store apps use media type 12; the iPhone, iPad and Apple TV apps use 8
     var MAC_APPS = { '6769450957': true };

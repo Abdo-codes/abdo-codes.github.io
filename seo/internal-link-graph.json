@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T15:30:52.016Z",
-  "totalPages": 115,
-  "moneyPagesCount": 27,
+  "generatedAt": "2026-12-02T15:46:46.900Z",
+  "totalPages": 118,
+  "moneyPagesCount": 30,
   "orphanMoneyPages": [],
   "lateOrMissingBlogLinksCount": 0,
   "lateOrMissingBlogLinks": [],
@@ -76,20 +76,6 @@
       ]
     },
     {
-      "route": "/sajda/ar/",
-      "file": "sajda/ar/index.html",
-      "money": true,
-      "contextualInbound": 4,
-      "blogInbound": 2,
-      "distinctAnchors": 8,
-      "linkedFrom": [
-        "/blog/gulf-vaccination-schedules-2026/",
-        "/blog/quran-apps-apple-tv-compared/ar/",
-        "/hona-elqahra/ar/",
-        "/hona-elqahra/ar/stations/"
-      ]
-    },
-    {
       "route": "/surfing/",
       "file": "surfing/index.html",
       "money": true,
@@ -104,17 +90,32 @@
       ]
     },
     {
-      "route": "/swingcoach/vs-kettlebell-apps/",
-      "file": "swingcoach/vs-kettlebell-apps/index.html",
+      "route": "/swingcoach/ar/",
+      "file": "swingcoach/ar/index.html",
       "money": true,
       "contextualInbound": 4,
-      "blogInbound": 3,
+      "blogInbound": 0,
       "distinctAnchors": 4,
       "linkedFrom": [
-        "/blog/100-kettlebell-swings-a-day/",
-        "/blog/kettlebell-workout-app-hands-free/",
-        "/blog/swingcoach-1-2-1-release-notes/",
-        "/swingcoach/"
+        "/apps/",
+        "/colortalk/ar/",
+        "/swingcoach/",
+        "/wifi-qr/ar/"
+      ]
+    },
+    {
+      "route": "/colortalk/ar/",
+      "file": "colortalk/ar/index.html",
+      "money": true,
+      "contextualInbound": 5,
+      "blogInbound": 0,
+      "distinctAnchors": 4,
+      "linkedFrom": [
+        "/apps/",
+        "/colortalk/",
+        "/swingcoach/ar/",
+        "/tateemi/",
+        "/wifi-qr/ar/"
       ]
     },
     {
@@ -145,6 +146,21 @@
         "/blog/hona-elqahra-1-2-release-notes/",
         "/blog/quran-radio-app-iphone-hona-elqahra/",
         "/hona-elqahra/"
+      ]
+    },
+    {
+      "route": "/swingcoach/vs-kettlebell-apps/",
+      "file": "swingcoach/vs-kettlebell-apps/index.html",
+      "money": true,
+      "contextualInbound": 5,
+      "blogInbound": 3,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/blog/100-kettlebell-swings-a-day/",
+        "/blog/kettlebell-workout-app-hands-free/",
+        "/blog/swingcoach-1-2-1-release-notes/",
+        "/swingcoach/",
+        "/swingcoach/ar/"
       ]
     },
     {
@@ -259,6 +275,38 @@
       ]
     },
     {
+      "route": "/sajda/ar/",
+      "file": "sajda/ar/index.html",
+      "money": true,
+      "contextualInbound": 6,
+      "blogInbound": 2,
+      "distinctAnchors": 9,
+      "linkedFrom": [
+        "/blog/gulf-vaccination-schedules-2026/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
+        "/hona-elqahra/ar/",
+        "/hona-elqahra/ar/stations/",
+        "/swingcoach/ar/",
+        "/wifi-qr/ar/"
+      ]
+    },
+    {
+      "route": "/wifi-qr/ar/",
+      "file": "wifi-qr/ar/index.html",
+      "money": true,
+      "contextualInbound": 6,
+      "blogInbound": 1,
+      "distinctAnchors": 6,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
+        "/colortalk/ar/",
+        "/swingcoach/ar/",
+        "/wifi-qr/",
+        "/wifi-qr/generator/"
+      ]
+    },
+    {
       "route": "/hona-elqahra/ar/",
       "file": "hona-elqahra/ar/index.html",
       "money": true,
@@ -317,9 +365,9 @@
       "route": "/wifi-qr/generator/",
       "file": "wifi-qr/generator/index.html",
       "money": true,
-      "contextualInbound": 9,
+      "contextualInbound": 10,
       "blogInbound": 6,
-      "distinctAnchors": 24,
+      "distinctAnchors": 25,
       "linkedFrom": [
         "/blog/compartir-wifi-qr-iphone/",
         "/blog/share-wifi-password-iphone-to-android/",
@@ -329,6 +377,7 @@
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/wifi-qr/",
         "/wifi-qr/airbnb-wifi-sign/",
+        "/wifi-qr/ar/",
         "/wifi-qr/vs-canva-etsy/"
       ]
     },
@@ -359,7 +408,7 @@
       "money": true,
       "contextualInbound": 17,
       "blogInbound": 9,
-      "distinctAnchors": 12,
+      "distinctAnchors": 13,
       "linkedFrom": [
         "/",
         "/apps/",
@@ -378,34 +427,6 @@
         "/wifi-qr/privacy/",
         "/wifi-qr/support/",
         "/wifi-qr/vs-canva-etsy/"
-      ]
-    },
-    {
-      "route": "/tateemi/",
-      "file": "tateemi/index.html",
-      "money": true,
-      "contextualInbound": 18,
-      "blogInbound": 2,
-      "distinctAnchors": 13,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/blog/gulf-vaccination-schedules-2026/",
-        "/blog/saudi-vaccination-schedule-2026/",
-        "/colortalk/",
-        "/sajda/",
-        "/sajda/ar/",
-        "/sajda/bn/",
-        "/sajda/es/",
-        "/sajda/fr/",
-        "/sajda/id/",
-        "/sajda/ru/",
-        "/sajda/sv/",
-        "/sajda/tr/",
-        "/sajda/ur/",
-        "/sajda/zh/",
-        "/tally/",
-        "/tateemi/support/"
       ]
     },
     {
@@ -465,6 +486,36 @@
         "/stampt/privacy/",
         "/stampt/support/",
         "/surfing/"
+      ]
+    },
+    {
+      "route": "/tateemi/",
+      "file": "tateemi/index.html",
+      "money": true,
+      "contextualInbound": 20,
+      "blogInbound": 2,
+      "distinctAnchors": 16,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/gulf-vaccination-schedules-2026/",
+        "/blog/saudi-vaccination-schedule-2026/",
+        "/colortalk/",
+        "/colortalk/ar/",
+        "/sajda/",
+        "/sajda/ar/",
+        "/sajda/bn/",
+        "/sajda/es/",
+        "/sajda/fr/",
+        "/sajda/id/",
+        "/sajda/ru/",
+        "/sajda/sv/",
+        "/sajda/tr/",
+        "/sajda/ur/",
+        "/sajda/zh/",
+        "/tally/",
+        "/tateemi/support/",
+        "/wifi-qr/ar/"
       ]
     },
     {
@@ -684,6 +735,18 @@
       ]
     },
     {
+      "route": "/blog/quran-apps-apple-tv-compared/ar/",
+      "file": "blog/quran-apps-apple-tv-compared/ar/index.html",
+      "money": false,
+      "contextualInbound": 2,
+      "blogInbound": 1,
+      "distinctAnchors": 3,
+      "linkedFrom": [
+        "/blog/",
+        "/blog/quran-apps-apple-tv-compared/"
+      ]
+    },
+    {
       "route": "/blog/swiftui-open-app-store-page/",
       "file": "blog/swiftui-open-app-store-page/index.html",
       "money": false,
@@ -781,19 +844,6 @@
         "/",
         "/blog/",
         "/nightcap-awake/"
-      ]
-    },
-    {
-      "route": "/blog/quran-apps-apple-tv-compared/ar/",
-      "file": "blog/quran-apps-apple-tv-compared/ar/index.html",
-      "money": false,
-      "contextualInbound": 3,
-      "blogInbound": 1,
-      "distinctAnchors": 4,
-      "linkedFrom": [
-        "/blog/",
-        "/blog/quran-apps-apple-tv-compared/",
-        "/sajda/ar/"
       ]
     },
     {
@@ -1084,20 +1134,6 @@
       ]
     },
     {
-      "route": "/sajda/ar/",
-      "file": "sajda/ar/index.html",
-      "money": true,
-      "contextualInbound": 4,
-      "blogInbound": 2,
-      "distinctAnchors": 8,
-      "linkedFrom": [
-        "/blog/gulf-vaccination-schedules-2026/",
-        "/blog/quran-apps-apple-tv-compared/ar/",
-        "/hona-elqahra/ar/",
-        "/hona-elqahra/ar/stations/"
-      ]
-    },
-    {
       "route": "/surfing/",
       "file": "surfing/index.html",
       "money": true,
@@ -1112,17 +1148,17 @@
       ]
     },
     {
-      "route": "/swingcoach/vs-kettlebell-apps/",
-      "file": "swingcoach/vs-kettlebell-apps/index.html",
+      "route": "/swingcoach/ar/",
+      "file": "swingcoach/ar/index.html",
       "money": true,
       "contextualInbound": 4,
-      "blogInbound": 3,
+      "blogInbound": 0,
       "distinctAnchors": 4,
       "linkedFrom": [
-        "/blog/100-kettlebell-swings-a-day/",
-        "/blog/kettlebell-workout-app-hands-free/",
-        "/blog/swingcoach-1-2-1-release-notes/",
-        "/swingcoach/"
+        "/apps/",
+        "/colortalk/ar/",
+        "/swingcoach/",
+        "/wifi-qr/ar/"
       ]
     },
     {
@@ -1318,18 +1354,18 @@
       ]
     },
     {
-      "route": "/blog/share-wifi-qr-code-iphone/ar/",
-      "file": "blog/share-wifi-qr-code-iphone/ar/index.html",
-      "money": false,
+      "route": "/colortalk/ar/",
+      "file": "colortalk/ar/index.html",
+      "money": true,
       "contextualInbound": 5,
-      "blogInbound": 4,
+      "blogInbound": 0,
       "distinctAnchors": 4,
       "linkedFrom": [
-        "/blog/",
-        "/blog/compartir-wifi-qr-iphone/",
-        "/blog/quran-apps-apple-tv-compared/ar/",
-        "/blog/share-wifi-qr-code-iphone/",
-        "/blog/wlan-passwort-teilen-qr-code-iphone/"
+        "/apps/",
+        "/colortalk/",
+        "/swingcoach/ar/",
+        "/tateemi/",
+        "/wifi-qr/ar/"
       ]
     },
     {
@@ -1360,6 +1396,21 @@
         "/blog/hona-elqahra-1-2-release-notes/",
         "/blog/quran-radio-app-iphone-hona-elqahra/",
         "/hona-elqahra/"
+      ]
+    },
+    {
+      "route": "/swingcoach/vs-kettlebell-apps/",
+      "file": "swingcoach/vs-kettlebell-apps/index.html",
+      "money": true,
+      "contextualInbound": 5,
+      "blogInbound": 3,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/blog/100-kettlebell-swings-a-day/",
+        "/blog/kettlebell-workout-app-hands-free/",
+        "/blog/swingcoach-1-2-1-release-notes/",
+        "/swingcoach/",
+        "/swingcoach/ar/"
       ]
     },
     {
@@ -1536,6 +1587,22 @@
       ]
     },
     {
+      "route": "/blog/share-wifi-qr-code-iphone/ar/",
+      "file": "blog/share-wifi-qr-code-iphone/ar/index.html",
+      "money": false,
+      "contextualInbound": 6,
+      "blogInbound": 4,
+      "distinctAnchors": 6,
+      "linkedFrom": [
+        "/blog/",
+        "/blog/compartir-wifi-qr-iphone/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
+        "/blog/share-wifi-qr-code-iphone/",
+        "/blog/wlan-passwort-teilen-qr-code-iphone/",
+        "/wifi-qr/ar/"
+      ]
+    },
+    {
       "route": "/blog/wifi-qr-1-7-release-notes/",
       "file": "blog/wifi-qr-1-7-release-notes/index.html",
       "money": false,
@@ -1584,22 +1651,6 @@
       ]
     },
     {
-      "route": "/colortalk/support/",
-      "file": "colortalk/support/index.html",
-      "money": false,
-      "contextualInbound": 6,
-      "blogInbound": 4,
-      "distinctAnchors": 3,
-      "linkedFrom": [
-        "/apps/",
-        "/blog/colortalk-1-1-release-notes/",
-        "/blog/colortalk-1-2-1-release-notes/",
-        "/blog/colortalk-1-2-release-notes/",
-        "/blog/colortalk-abc-coloring-launch/",
-        "/colortalk/"
-      ]
-    },
-    {
       "route": "/hona-elqahra/",
       "file": "hona-elqahra/index.html",
       "money": true,
@@ -1632,19 +1683,35 @@
       ]
     },
     {
-      "route": "/swingcoach/support/",
-      "file": "swingcoach/support/index.html",
-      "money": false,
+      "route": "/sajda/ar/",
+      "file": "sajda/ar/index.html",
+      "money": true,
       "contextualInbound": 6,
-      "blogInbound": 4,
-      "distinctAnchors": 3,
+      "blogInbound": 2,
+      "distinctAnchors": 9,
+      "linkedFrom": [
+        "/blog/gulf-vaccination-schedules-2026/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
+        "/hona-elqahra/ar/",
+        "/hona-elqahra/ar/stations/",
+        "/swingcoach/ar/",
+        "/wifi-qr/ar/"
+      ]
+    },
+    {
+      "route": "/wifi-qr/ar/",
+      "file": "wifi-qr/ar/index.html",
+      "money": true,
+      "contextualInbound": 6,
+      "blogInbound": 1,
+      "distinctAnchors": 6,
       "linkedFrom": [
         "/apps/",
-        "/blog/kettlebell-workout-app-hands-free/",
-        "/blog/swingcoach-1-1-release-notes/",
-        "/blog/swingcoach-1-2-1-release-notes/",
-        "/blog/swingcoach-kettlebell-swing-counter-launch/",
-        "/swingcoach/"
+        "/blog/share-wifi-qr-code-iphone/ar/",
+        "/colortalk/ar/",
+        "/swingcoach/ar/",
+        "/wifi-qr/",
+        "/wifi-qr/generator/"
       ]
     },
     {
@@ -1733,8 +1800,8 @@
       ]
     },
     {
-      "route": "/colortalk/privacy/",
-      "file": "colortalk/privacy/index.html",
+      "route": "/colortalk/support/",
+      "file": "colortalk/support/index.html",
       "money": false,
       "contextualInbound": 7,
       "blogInbound": 4,
@@ -1746,7 +1813,24 @@
         "/blog/colortalk-1-2-release-notes/",
         "/blog/colortalk-abc-coloring-launch/",
         "/colortalk/",
-        "/colortalk/support/"
+        "/colortalk/ar/"
+      ]
+    },
+    {
+      "route": "/swingcoach/support/",
+      "file": "swingcoach/support/index.html",
+      "money": false,
+      "contextualInbound": 7,
+      "blogInbound": 4,
+      "distinctAnchors": 4,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/kettlebell-workout-app-hands-free/",
+        "/blog/swingcoach-1-1-release-notes/",
+        "/blog/swingcoach-1-2-1-release-notes/",
+        "/blog/swingcoach-kettlebell-swing-counter-launch/",
+        "/swingcoach/",
+        "/swingcoach/ar/"
       ]
     },
     {
@@ -1765,6 +1849,24 @@
         "/blog/angry-nona-1-8-release-notes/",
         "/blog/angry-nona-night-shift-launch/",
         "/blog/colortalk-1-1-release-notes/"
+      ]
+    },
+    {
+      "route": "/colortalk/privacy/",
+      "file": "colortalk/privacy/index.html",
+      "money": false,
+      "contextualInbound": 8,
+      "blogInbound": 4,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/colortalk-1-1-release-notes/",
+        "/blog/colortalk-1-2-1-release-notes/",
+        "/blog/colortalk-1-2-release-notes/",
+        "/blog/colortalk-abc-coloring-launch/",
+        "/colortalk/",
+        "/colortalk/ar/",
+        "/colortalk/support/"
       ]
     },
     {
@@ -1804,24 +1906,6 @@
       ]
     },
     {
-      "route": "/swingcoach/privacy/",
-      "file": "swingcoach/privacy/index.html",
-      "money": false,
-      "contextualInbound": 8,
-      "blogInbound": 4,
-      "distinctAnchors": 4,
-      "linkedFrom": [
-        "/apps/",
-        "/blog/kettlebell-workout-app-hands-free/",
-        "/blog/swingcoach-1-1-release-notes/",
-        "/blog/swingcoach-1-2-1-release-notes/",
-        "/blog/swingcoach-kettlebell-swing-counter-launch/",
-        "/swingcoach/",
-        "/swingcoach/support/",
-        "/swingcoach/vs-kettlebell-apps/"
-      ]
-    },
-    {
       "route": "/angry-nona/",
       "file": "angry-nona/index.html",
       "money": true,
@@ -1841,22 +1925,22 @@
       ]
     },
     {
-      "route": "/wifi-qr/generator/",
-      "file": "wifi-qr/generator/index.html",
-      "money": true,
+      "route": "/swingcoach/privacy/",
+      "file": "swingcoach/privacy/index.html",
+      "money": false,
       "contextualInbound": 9,
-      "blogInbound": 6,
-      "distinctAnchors": 24,
+      "blogInbound": 4,
+      "distinctAnchors": 5,
       "linkedFrom": [
-        "/blog/compartir-wifi-qr-iphone/",
-        "/blog/share-wifi-password-iphone-to-android/",
-        "/blog/share-wifi-qr-code-iphone/",
-        "/blog/share-wifi-qr-code-iphone/ar/",
-        "/blog/wifi-qr-1-9-release-notes/",
-        "/blog/wlan-passwort-teilen-qr-code-iphone/",
-        "/wifi-qr/",
-        "/wifi-qr/airbnb-wifi-sign/",
-        "/wifi-qr/vs-canva-etsy/"
+        "/apps/",
+        "/blog/kettlebell-workout-app-hands-free/",
+        "/blog/swingcoach-1-1-release-notes/",
+        "/blog/swingcoach-1-2-1-release-notes/",
+        "/blog/swingcoach-kettlebell-swing-counter-launch/",
+        "/swingcoach/",
+        "/swingcoach/ar/",
+        "/swingcoach/support/",
+        "/swingcoach/vs-kettlebell-apps/"
       ]
     },
     {
@@ -1877,6 +1961,26 @@
         "/blog/baba-abdo-1-0-release-notes/",
         "/blog/colortalk-abc-coloring-launch/",
         "/blog/koshary-cooking-game-iphone-baba-abdo/"
+      ]
+    },
+    {
+      "route": "/wifi-qr/generator/",
+      "file": "wifi-qr/generator/index.html",
+      "money": true,
+      "contextualInbound": 10,
+      "blogInbound": 6,
+      "distinctAnchors": 25,
+      "linkedFrom": [
+        "/blog/compartir-wifi-qr-iphone/",
+        "/blog/share-wifi-password-iphone-to-android/",
+        "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
+        "/blog/wifi-qr-1-9-release-notes/",
+        "/blog/wlan-passwort-teilen-qr-code-iphone/",
+        "/wifi-qr/",
+        "/wifi-qr/airbnb-wifi-sign/",
+        "/wifi-qr/ar/",
+        "/wifi-qr/vs-canva-etsy/"
       ]
     },
     {
@@ -2074,7 +2178,7 @@
       "money": true,
       "contextualInbound": 17,
       "blogInbound": 9,
-      "distinctAnchors": 12,
+      "distinctAnchors": 13,
       "linkedFrom": [
         "/",
         "/apps/",
@@ -2121,34 +2225,6 @@
         "/sajda/tr/",
         "/sajda/ur/",
         "/sajda/zh/"
-      ]
-    },
-    {
-      "route": "/tateemi/",
-      "file": "tateemi/index.html",
-      "money": true,
-      "contextualInbound": 18,
-      "blogInbound": 2,
-      "distinctAnchors": 13,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/blog/gulf-vaccination-schedules-2026/",
-        "/blog/saudi-vaccination-schedule-2026/",
-        "/colortalk/",
-        "/sajda/",
-        "/sajda/ar/",
-        "/sajda/bn/",
-        "/sajda/es/",
-        "/sajda/fr/",
-        "/sajda/id/",
-        "/sajda/ru/",
-        "/sajda/sv/",
-        "/sajda/tr/",
-        "/sajda/ur/",
-        "/sajda/zh/",
-        "/tally/",
-        "/tateemi/support/"
       ]
     },
     {
@@ -2211,12 +2287,42 @@
       ]
     },
     {
+      "route": "/tateemi/",
+      "file": "tateemi/index.html",
+      "money": true,
+      "contextualInbound": 20,
+      "blogInbound": 2,
+      "distinctAnchors": 16,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/gulf-vaccination-schedules-2026/",
+        "/blog/saudi-vaccination-schedule-2026/",
+        "/colortalk/",
+        "/colortalk/ar/",
+        "/sajda/",
+        "/sajda/ar/",
+        "/sajda/bn/",
+        "/sajda/es/",
+        "/sajda/fr/",
+        "/sajda/id/",
+        "/sajda/ru/",
+        "/sajda/sv/",
+        "/sajda/tr/",
+        "/sajda/ur/",
+        "/sajda/zh/",
+        "/tally/",
+        "/tateemi/support/",
+        "/wifi-qr/ar/"
+      ]
+    },
+    {
       "route": "/blog/quran-apps-apple-tv-compared/",
       "file": "blog/quran-apps-apple-tv-compared/index.html",
       "money": false,
-      "contextualInbound": 20,
+      "contextualInbound": 21,
       "blogInbound": 9,
-      "distinctAnchors": 17,
+      "distinctAnchors": 18,
       "linkedFrom": [
         "/blog/",
         "/blog/building-sajdah-apple-tv-journey/",
@@ -2229,6 +2335,7 @@
         "/blog/sajdah-2-0-release-notes/",
         "/blog/sajdah-prayer-screen-apple-tv/",
         "/sajda/",
+        "/sajda/ar/",
         "/sajda/bn/",
         "/sajda/es/",
         "/sajda/fr/",
