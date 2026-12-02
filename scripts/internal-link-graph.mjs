@@ -11,6 +11,7 @@ const SKIP_DIRS = new Set(['.git', '.claude', 'node_modules', 'seo', 'scripts', 
 const MONEY_ROUTES = new Set([
   '/apps/',
   '/sajda/',
+  '/sajda/ar/',
   '/tally/',
   '/capybara-rush/',
   '/wifi-qr/',

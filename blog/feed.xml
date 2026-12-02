@@ -5,13 +5,43 @@
     <id>https://yoloabdo.com/blog/</id>
     <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/"/>
     <link rel="self" type="application/atom+xml" href="https://yoloabdo.com/blog/feed.xml"/>
-    <updated>2026-12-01T12:00:00Z</updated>
+    <updated>2026-12-02T04:30:00Z</updated>
     <author>
         <name>Abdelrahman Eita</name>
         <uri>https://yoloabdo.com/</uri>
     </author>
     <icon>https://yoloabdo.com/favicon-32.png</icon>
     <logo>https://yoloabdo.com/apple-touch-icon.png</logo>
+
+    <entry>
+        <title>مشاركة الواي فاي بباركود QR من الآيفون في 4 خطوات (2026)</title>
+        <id>https://yoloabdo.com/blog/share-wifi-qr-code-iphone/ar/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/share-wifi-qr-code-iphone/ar/"/>
+        <published>2026-12-02T04:30:00Z</published>
+        <updated>2026-12-02T04:30:00Z</updated>
+        <category term="Guide"/>
+        <summary>في iOS 18+: افتح تطبيق كلمات السر، اختر Wi-Fi ثم الشبكة، واضغط إظهار رمز QR. ويشمل عمل باركود لنقطة الاتصال الشخصية وبطاقة واي فاي للضيوف وAndroid.</summary>
+    </entry>
+
+    <entry>
+        <title>جدول التطعيمات في دول الخليج 2026: مقارنة شاملة للأطفال</title>
+        <id>https://yoloabdo.com/blog/gulf-vaccination-schedules-2026/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/gulf-vaccination-schedules-2026/"/>
+        <published>2026-12-02T04:30:00Z</published>
+        <updated>2026-12-02T04:30:00Z</updated>
+        <category term="Guide"/>
+        <summary>جدول تطعيمات الأطفال 2026 في الإمارات والكويت وقطر والبحرين وعُمان مقارنة بالسعودية، من الولادة حتى 6 سنوات، مع اللقاح السداسي والفموي وموعد السل.</summary>
+    </entry>
+
+    <entry>
+        <title>أفضل تطبيقات القرآن والأذان لأبل تي في (Apple TV) 2026</title>
+        <id>https://yoloabdo.com/blog/quran-apps-apple-tv-compared/ar/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/quran-apps-apple-tv-compared/ar/"/>
+        <published>2026-12-02T04:30:00Z</published>
+        <updated>2026-12-02T04:30:00Z</updated>
+        <category term="Comparison"/>
+        <summary>مقارنة تطبيقات القرآن والأذان على Apple TV في 2026 بدون AirPlay: سجدة 2.1 وQuran Mushaf TV وغيرها، مع مواقيت الصلاة المجانية وشاشات الصلاة ورمضان.</summary>
+    </entry>
 
     <entry>
         <title>Keep Your Mac Awake While Claude Code or Codex Runs Overnight</title>
