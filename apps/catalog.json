@@ -17,9 +17,10 @@
         "ar": "الألعاب"
       },
       "platforms": [
-        "iPhone"
+        "iPhone",
+        "iPad"
       ],
-      "iconURL": "https://yoloabdo.com/baba-abdo/media/app-icon-512.jpg"
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/fd/95/9a/fd959a69-8bda-006e-29c8-e9c5166e61b9/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6831580861,
@@ -37,9 +38,10 @@
         "ar": "الموسيقى"
       },
       "platforms": [
-        "iPhone"
+        "iPhone",
+        "iPad"
       ],
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b1/69/30/b16930b1-eda2-3c6a-0394-2d84a277ee67/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/55/bf/68/55bf688c-1f03-8dbd-92f7-06a7e3293e42/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6760822504,
@@ -84,6 +86,46 @@
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/51/b2/7b51b28a-4b1c-d5a8-b358-172c639d8e6a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
+      "id": 6766263673,
+      "bundleID": "com.abdoelrhman.SwipeTheCapybara",
+      "name": {
+        "en": "Capybara Rush"
+      },
+      "subtitle": {
+        "en": "Swipe-fast arcade game",
+        "ar": "لعبة أركيد سريعة بالسحب"
+      },
+      "category": {
+        "en": "Games",
+        "ar": "الألعاب"
+      },
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/06/ed/ba06eda7-5788-51b4-c506-c6d273541c31/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": 6819626561,
+      "bundleID": "com.abdoelrhman.AngryNona",
+      "name": {
+        "en": "Angry Nona"
+      },
+      "subtitle": {
+        "en": "Night-shift arcade game",
+        "ar": "لعبة أركيد للمناوبة الليلية"
+      },
+      "category": {
+        "en": "Games",
+        "ar": "الألعاب"
+      },
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/74/f4/3c74f479-1521-d213-b08c-5517d517e4b9/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": 6776169783,
       "bundleID": "com.abdoelrhman.WiFiQR",
       "name": {
@@ -102,6 +144,26 @@
         "iPad"
       ],
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ff/f2/13/fff21350-a9a0-4b63-7c57-b16e3165b7d8/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg"
+    },
+    {
+      "id": 6806616079,
+      "bundleID": "com.eaita.SwingCoach",
+      "name": {
+        "en": "SwingCoach"
+      },
+      "subtitle": {
+        "en": "Kettlebell rep counter",
+        "ar": "عدّاد تكرارات الكيتلبل"
+      },
+      "category": {
+        "en": "Health & Fitness",
+        "ar": "صحة ولياقة"
+      },
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/10/d2/1810d20c-0c6a-505f-ce9c-90971df4ff07/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6759179587,
@@ -138,70 +200,10 @@
         "ar": "رياضة"
       },
       "platforms": [
+        "iPhone",
         "appleTV"
       ],
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/a2/27/f6/a227f63a-a0df-66d8-f436-5291edcf4d0f/App_Icon-marketing.lsr/512x512bb.jpg"
-    },
-    {
-      "id": 6819626561,
-      "bundleID": "com.abdoelrhman.AngryNona",
-      "name": {
-        "en": "Angry Nona"
-      },
-      "subtitle": {
-        "en": "Night-shift arcade game",
-        "ar": "لعبة أركيد للمناوبة الليلية"
-      },
-      "category": {
-        "en": "Games",
-        "ar": "الألعاب"
-      },
-      "platforms": [
-        "iPhone",
-        "iPad"
-      ],
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3c/74/f4/3c74f479-1521-d213-b08c-5517d517e4b9/AppIcon-0-0-1x_U007ephone-0-1-sRGB-85-220.png/512x512bb.jpg"
-    },
-    {
-      "id": 6766263673,
-      "bundleID": "com.abdoelrhman.SwipeTheCapybara",
-      "name": {
-        "en": "Capybara Rush"
-      },
-      "subtitle": {
-        "en": "Swipe-fast arcade game",
-        "ar": "لعبة أركيد سريعة بالسحب"
-      },
-      "category": {
-        "en": "Games",
-        "ar": "الألعاب"
-      },
-      "platforms": [
-        "iPhone",
-        "iPad"
-      ],
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/06/ed/ba06eda7-5788-51b4-c506-c6d273541c31/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
-      "id": 6806616079,
-      "bundleID": "com.eaita.SwingCoach",
-      "name": {
-        "en": "SwingCoach"
-      },
-      "subtitle": {
-        "en": "Kettlebell rep counter",
-        "ar": "عدّاد تكرارات الكيتلبل"
-      },
-      "category": {
-        "en": "Health & Fitness",
-        "ar": "صحة ولياقة"
-      },
-      "platforms": [
-        "iPhone",
-        "iPad",
-        "Apple Watch"
-      ],
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/10/d2/1810d20c-0c6a-505f-ce9c-90971df4ff07/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
       "id": 6769450957,
