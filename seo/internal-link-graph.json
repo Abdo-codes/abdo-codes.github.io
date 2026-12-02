@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T03:27:20.499Z",
-  "totalPages": 114,
+  "generatedAt": "2026-12-02T15:30:52.016Z",
+  "totalPages": 115,
   "moneyPagesCount": 27,
   "orphanMoneyPages": [],
   "lateOrMissingBlogLinksCount": 0,
@@ -118,21 +118,6 @@
       ]
     },
     {
-      "route": "/angry-nona/ar/",
-      "file": "angry-nona/ar/index.html",
-      "money": true,
-      "contextualInbound": 5,
-      "blogInbound": 3,
-      "distinctAnchors": 5,
-      "linkedFrom": [
-        "/angry-nona/",
-        "/apps/",
-        "/blog/angry-nona-1-6-release-notes/",
-        "/blog/angry-nona-1-7-release-notes/",
-        "/blog/angry-nona-night-shift-launch/"
-      ]
-    },
-    {
       "route": "/hona-elqahra/ar/stations/",
       "file": "hona-elqahra/ar/stations/index.html",
       "money": true,
@@ -175,6 +160,22 @@
         "/blog/saudi-vaccination-schedule-2026/",
         "/tateemi/",
         "/tateemi/support/"
+      ]
+    },
+    {
+      "route": "/angry-nona/ar/",
+      "file": "angry-nona/ar/index.html",
+      "money": true,
+      "contextualInbound": 6,
+      "blogInbound": 4,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/angry-nona/",
+        "/apps/",
+        "/blog/angry-nona-1-6-release-notes/",
+        "/blog/angry-nona-1-7-release-notes/",
+        "/blog/angry-nona-1-8-release-notes/",
+        "/blog/angry-nona-night-shift-launch/"
       ]
     },
     {
@@ -258,24 +259,6 @@
       ]
     },
     {
-      "route": "/angry-nona/",
-      "file": "angry-nona/index.html",
-      "money": true,
-      "contextualInbound": 8,
-      "blogInbound": 4,
-      "distinctAnchors": 6,
-      "linkedFrom": [
-        "/",
-        "/angry-nona/privacy/",
-        "/angry-nona/support/",
-        "/apps/",
-        "/blog/angry-nona-1-5-release-notes/",
-        "/blog/angry-nona-1-6-release-notes/",
-        "/blog/angry-nona-1-7-release-notes/",
-        "/blog/angry-nona-night-shift-launch/"
-      ]
-    },
-    {
       "route": "/hona-elqahra/ar/",
       "file": "hona-elqahra/ar/index.html",
       "money": true,
@@ -309,6 +292,25 @@
         "/blog/swingcoach-1-2-1-release-notes/",
         "/blog/swingcoach-kettlebell-swing-counter-launch/",
         "/swingcoach/vs-kettlebell-apps/"
+      ]
+    },
+    {
+      "route": "/angry-nona/",
+      "file": "angry-nona/index.html",
+      "money": true,
+      "contextualInbound": 9,
+      "blogInbound": 5,
+      "distinctAnchors": 6,
+      "linkedFrom": [
+        "/",
+        "/angry-nona/privacy/",
+        "/angry-nona/support/",
+        "/apps/",
+        "/blog/angry-nona-1-5-release-notes/",
+        "/blog/angry-nona-1-6-release-notes/",
+        "/blog/angry-nona-1-7-release-notes/",
+        "/blog/angry-nona-1-8-release-notes/",
+        "/blog/angry-nona-night-shift-launch/"
       ]
     },
     {
@@ -730,8 +732,8 @@
       ]
     },
     {
-      "route": "/blog/angry-nona-1-7-release-notes/",
-      "file": "blog/angry-nona-1-7-release-notes/index.html",
+      "route": "/blog/angry-nona-1-8-release-notes/",
+      "file": "blog/angry-nona-1-8-release-notes/index.html",
       "money": false,
       "contextualInbound": 3,
       "blogInbound": 0,
@@ -900,17 +902,17 @@
       ]
     },
     {
-      "route": "/blog/angry-nona-1-6-release-notes/",
-      "file": "blog/angry-nona-1-6-release-notes/index.html",
+      "route": "/blog/angry-nona-1-7-release-notes/",
+      "file": "blog/angry-nona-1-7-release-notes/index.html",
       "money": false,
       "contextualInbound": 4,
       "blogInbound": 1,
-      "distinctAnchors": 5,
+      "distinctAnchors": 6,
       "linkedFrom": [
         "/angry-nona/",
         "/angry-nona/ar/",
         "/blog/",
-        "/blog/angry-nona-1-7-release-notes/"
+        "/blog/angry-nona-1-8-release-notes/"
       ]
     },
     {
@@ -1166,21 +1168,6 @@
       ]
     },
     {
-      "route": "/angry-nona/ar/",
-      "file": "angry-nona/ar/index.html",
-      "money": true,
-      "contextualInbound": 5,
-      "blogInbound": 3,
-      "distinctAnchors": 5,
-      "linkedFrom": [
-        "/angry-nona/",
-        "/apps/",
-        "/blog/angry-nona-1-6-release-notes/",
-        "/blog/angry-nona-1-7-release-notes/",
-        "/blog/angry-nona-night-shift-launch/"
-      ]
-    },
-    {
       "route": "/angry-nona/privacy/",
       "file": "angry-nona/privacy/index.html",
       "money": false,
@@ -1193,6 +1180,21 @@
         "/angry-nona/support/",
         "/apps/",
         "/blog/angry-nona-1-5-release-notes/"
+      ]
+    },
+    {
+      "route": "/blog/angry-nona-1-6-release-notes/",
+      "file": "blog/angry-nona-1-6-release-notes/index.html",
+      "money": false,
+      "contextualInbound": 5,
+      "blogInbound": 2,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/angry-nona/",
+        "/angry-nona/ar/",
+        "/blog/",
+        "/blog/angry-nona-1-7-release-notes/",
+        "/blog/angry-nona-1-8-release-notes/"
       ]
     },
     {
@@ -1306,7 +1308,7 @@
       "money": false,
       "contextualInbound": 5,
       "blogInbound": 1,
-      "distinctAnchors": 7,
+      "distinctAnchors": 8,
       "linkedFrom": [
         "/",
         "/blog/",
@@ -1406,18 +1408,18 @@
       ]
     },
     {
-      "route": "/angry-nona/support/",
-      "file": "angry-nona/support/index.html",
-      "money": false,
+      "route": "/angry-nona/ar/",
+      "file": "angry-nona/ar/index.html",
+      "money": true,
       "contextualInbound": 6,
       "blogInbound": 4,
-      "distinctAnchors": 2,
+      "distinctAnchors": 5,
       "linkedFrom": [
-        "/angry-nona/privacy/",
+        "/angry-nona/",
         "/apps/",
-        "/blog/angry-nona-1-5-release-notes/",
         "/blog/angry-nona-1-6-release-notes/",
         "/blog/angry-nona-1-7-release-notes/",
+        "/blog/angry-nona-1-8-release-notes/",
         "/blog/angry-nona-night-shift-launch/"
       ]
     },
@@ -1646,20 +1648,20 @@
       ]
     },
     {
-      "route": "/blog/angry-nona-1-5-release-notes/",
-      "file": "blog/angry-nona-1-5-release-notes/index.html",
+      "route": "/angry-nona/support/",
+      "file": "angry-nona/support/index.html",
       "money": false,
       "contextualInbound": 7,
-      "blogInbound": 4,
-      "distinctAnchors": 7,
+      "blogInbound": 5,
+      "distinctAnchors": 2,
       "linkedFrom": [
-        "/angry-nona/",
-        "/angry-nona/ar/",
-        "/blog/",
+        "/angry-nona/privacy/",
+        "/apps/",
+        "/blog/angry-nona-1-5-release-notes/",
         "/blog/angry-nona-1-6-release-notes/",
         "/blog/angry-nona-1-7-release-notes/",
-        "/blog/angry-nona-night-shift-launch/",
-        "/blog/colortalk-1-1-release-notes/"
+        "/blog/angry-nona-1-8-release-notes/",
+        "/blog/angry-nona-night-shift-launch/"
       ]
     },
     {
@@ -1748,21 +1750,21 @@
       ]
     },
     {
-      "route": "/angry-nona/",
-      "file": "angry-nona/index.html",
-      "money": true,
+      "route": "/blog/angry-nona-1-5-release-notes/",
+      "file": "blog/angry-nona-1-5-release-notes/index.html",
+      "money": false,
       "contextualInbound": 8,
-      "blogInbound": 4,
-      "distinctAnchors": 6,
+      "blogInbound": 5,
+      "distinctAnchors": 7,
       "linkedFrom": [
-        "/",
-        "/angry-nona/privacy/",
-        "/angry-nona/support/",
-        "/apps/",
-        "/blog/angry-nona-1-5-release-notes/",
+        "/angry-nona/",
+        "/angry-nona/ar/",
+        "/blog/",
         "/blog/angry-nona-1-6-release-notes/",
         "/blog/angry-nona-1-7-release-notes/",
-        "/blog/angry-nona-night-shift-launch/"
+        "/blog/angry-nona-1-8-release-notes/",
+        "/blog/angry-nona-night-shift-launch/",
+        "/blog/colortalk-1-1-release-notes/"
       ]
     },
     {
@@ -1820,22 +1822,22 @@
       ]
     },
     {
-      "route": "/blog/angry-nona-night-shift-launch/",
-      "file": "blog/angry-nona-night-shift-launch/index.html",
-      "money": false,
+      "route": "/angry-nona/",
+      "file": "angry-nona/index.html",
+      "money": true,
       "contextualInbound": 9,
-      "blogInbound": 6,
-      "distinctAnchors": 7,
+      "blogInbound": 5,
+      "distinctAnchors": 6,
       "linkedFrom": [
-        "/angry-nona/",
-        "/angry-nona/ar/",
-        "/blog/",
+        "/",
+        "/angry-nona/privacy/",
+        "/angry-nona/support/",
+        "/apps/",
         "/blog/angry-nona-1-5-release-notes/",
         "/blog/angry-nona-1-6-release-notes/",
         "/blog/angry-nona-1-7-release-notes/",
-        "/blog/baba-abdo-1-0-release-notes/",
-        "/blog/colortalk-abc-coloring-launch/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/"
+        "/blog/angry-nona-1-8-release-notes/",
+        "/blog/angry-nona-night-shift-launch/"
       ]
     },
     {
@@ -1855,6 +1857,26 @@
         "/wifi-qr/",
         "/wifi-qr/airbnb-wifi-sign/",
         "/wifi-qr/vs-canva-etsy/"
+      ]
+    },
+    {
+      "route": "/blog/angry-nona-night-shift-launch/",
+      "file": "blog/angry-nona-night-shift-launch/index.html",
+      "money": false,
+      "contextualInbound": 10,
+      "blogInbound": 7,
+      "distinctAnchors": 8,
+      "linkedFrom": [
+        "/angry-nona/",
+        "/angry-nona/ar/",
+        "/blog/",
+        "/blog/angry-nona-1-5-release-notes/",
+        "/blog/angry-nona-1-6-release-notes/",
+        "/blog/angry-nona-1-7-release-notes/",
+        "/blog/angry-nona-1-8-release-notes/",
+        "/blog/baba-abdo-1-0-release-notes/",
+        "/blog/colortalk-abc-coloring-launch/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/"
       ]
     },
     {
@@ -2290,8 +2312,8 @@
       "route": "/",
       "file": "index.html",
       "money": false,
-      "contextualInbound": 62,
-      "blogInbound": 51,
+      "contextualInbound": 63,
+      "blogInbound": 52,
       "distinctAnchors": 8,
       "linkedFrom": [
         "/apps/",
@@ -2300,6 +2322,7 @@
         "/blog/angry-nona-1-5-release-notes/",
         "/blog/angry-nona-1-6-release-notes/",
         "/blog/angry-nona-1-7-release-notes/",
+        "/blog/angry-nona-1-8-release-notes/",
         "/blog/angry-nona-night-shift-launch/",
         "/blog/baba-abdo-1-0-release-notes/",
         "/blog/baba-abdo-1-0-release-notes/ar/",
