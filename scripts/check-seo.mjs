@@ -43,6 +43,7 @@ for (const block of smXml.matchAll(/<url>([\s\S]*?)<\/url>/g)) {
 
 const files = walk(ROOT).sort()
 const routes = new Set(files.map(routeOf))
+const htmlHreflangs = new Map()
 const errors = []
 const warnings = []
 
@@ -85,9 +86,12 @@ for (const file of files) {
 
   // Hreflang HTML vs sitemap sync
   const htmlHl = new Set()
+  const hlMap = new Map()
   for (const m of raw.matchAll(/<link[^>]*rel=["']alternate["'][^>]*hreflang=["']([^"']+)["'][^>]*href=["']([^"']+)["']/gi)) {
     htmlHl.add(`${m[1]}|${m[2]}`)
+    hlMap.set(m[1], m[2])
   }
+  if (hlMap.size > 0) htmlHreflangs.set(route, hlMap)
   if (htmlHl.size > 0 && sitemap.has(route)) {
     const smHl = sitemap.get(route)
     if (htmlHl.size !== smHl.size || [...htmlHl].some((x) => !smHl.has(x))) {
@@ -108,6 +112,31 @@ for (const file of files) {
 
 for (const smRoute of sitemap.keys()) {
   if (!routes.has(smRoute)) errors.push(`Sitemap URL missing on disk: ${smRoute}`)
+}
+
+// 1b. Reciprocal & self-referencing hreflang validation
+for (const [route, hlMap] of htmlHreflangs.entries()) {
+  const selfUrl = SITE + route
+  const targets = [...hlMap.values()]
+  if (!targets.includes(selfUrl)) {
+    errors.push(`Missing self-referencing hreflang on ${route}`)
+  }
+  if (!hlMap.has('x-default')) {
+    errors.push(`Missing x-default hreflang on ${route}`)
+  }
+  for (const [lang, targetUrl] of hlMap.entries()) {
+    const targetRoute = targetUrl.replace(SITE, '') || '/'
+    if (!routes.has(targetRoute)) {
+      errors.push(`Broken hreflang (${lang}) on ${route} -> ${targetUrl}`)
+      continue
+    }
+    if (targetRoute !== route) {
+      const targetMap = htmlHreflangs.get(targetRoute)
+      if (!targetMap || ![...targetMap.values()].includes(selfUrl)) {
+        errors.push(`Non-reciprocal hreflang on ${route} (${lang} -> ${targetRoute}): target lacks back-link`)
+      }
+    }
+  }
 }
 
 // 2. Run internal link graph checks

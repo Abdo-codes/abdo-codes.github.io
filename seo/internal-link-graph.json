@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-27T15:16:59.905Z",
-  "totalPages": 111,
-  "moneyPagesCount": 26,
+  "generatedAt": "2026-12-02T03:27:20.499Z",
+  "totalPages": 114,
+  "moneyPagesCount": 27,
   "orphanMoneyPages": [],
   "lateOrMissingBlogLinksCount": 0,
   "lateOrMissingBlogLinks": [],
@@ -76,6 +76,20 @@
       ]
     },
     {
+      "route": "/sajda/ar/",
+      "file": "sajda/ar/index.html",
+      "money": true,
+      "contextualInbound": 4,
+      "blogInbound": 2,
+      "distinctAnchors": 8,
+      "linkedFrom": [
+        "/blog/gulf-vaccination-schedules-2026/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
+        "/hona-elqahra/ar/",
+        "/hona-elqahra/ar/stations/"
+      ]
+    },
+    {
       "route": "/surfing/",
       "file": "surfing/index.html",
       "money": true,
@@ -101,20 +115,6 @@
         "/blog/kettlebell-workout-app-hands-free/",
         "/blog/swingcoach-1-2-1-release-notes/",
         "/swingcoach/"
-      ]
-    },
-    {
-      "route": "/tateemi/en/",
-      "file": "tateemi/en/index.html",
-      "money": true,
-      "contextualInbound": 4,
-      "blogInbound": 1,
-      "distinctAnchors": 4,
-      "linkedFrom": [
-        "/apps/",
-        "/blog/saudi-vaccination-schedule-2026/",
-        "/tateemi/",
-        "/tateemi/support/"
       ]
     },
     {
@@ -160,6 +160,21 @@
         "/blog/hona-elqahra-1-2-release-notes/",
         "/blog/quran-radio-app-iphone-hona-elqahra/",
         "/hona-elqahra/"
+      ]
+    },
+    {
+      "route": "/tateemi/en/",
+      "file": "tateemi/en/index.html",
+      "money": true,
+      "contextualInbound": 5,
+      "blogInbound": 2,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/gulf-vaccination-schedules-2026/",
+        "/blog/saudi-vaccination-schedule-2026/",
+        "/tateemi/",
+        "/tateemi/support/"
       ]
     },
     {
@@ -243,23 +258,6 @@
       ]
     },
     {
-      "route": "/hona-elqahra/ar/",
-      "file": "hona-elqahra/ar/index.html",
-      "money": true,
-      "contextualInbound": 7,
-      "blogInbound": 5,
-      "distinctAnchors": 7,
-      "linkedFrom": [
-        "/apps/",
-        "/blog/hona-elqahra-1-1-release-notes/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/blog/saudi-vaccination-schedule-2026/",
-        "/hona-elqahra/ar/stations/"
-      ]
-    },
-    {
       "route": "/angry-nona/",
       "file": "angry-nona/index.html",
       "money": true,
@@ -275,6 +273,24 @@
         "/blog/angry-nona-1-6-release-notes/",
         "/blog/angry-nona-1-7-release-notes/",
         "/blog/angry-nona-night-shift-launch/"
+      ]
+    },
+    {
+      "route": "/hona-elqahra/ar/",
+      "file": "hona-elqahra/ar/index.html",
+      "money": true,
+      "contextualInbound": 8,
+      "blogInbound": 6,
+      "distinctAnchors": 8,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
+        "/blog/quran-radio-app-iphone-hona-elqahra/",
+        "/blog/saudi-vaccination-schedule-2026/",
+        "/hona-elqahra/ar/stations/"
       ]
     },
     {
@@ -299,13 +315,14 @@
       "route": "/wifi-qr/generator/",
       "file": "wifi-qr/generator/index.html",
       "money": true,
-      "contextualInbound": 8,
-      "blogInbound": 5,
-      "distinctAnchors": 16,
+      "contextualInbound": 9,
+      "blogInbound": 6,
+      "distinctAnchors": 24,
       "linkedFrom": [
         "/blog/compartir-wifi-qr-iphone/",
         "/blog/share-wifi-password-iphone-to-android/",
         "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
         "/blog/wifi-qr-1-9-release-notes/",
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/wifi-qr/",
@@ -317,14 +334,15 @@
       "route": "/wifi-qr/airbnb-wifi-sign/",
       "file": "wifi-qr/airbnb-wifi-sign/index.html",
       "money": true,
-      "contextualInbound": 10,
-      "blogInbound": 8,
-      "distinctAnchors": 14,
+      "contextualInbound": 11,
+      "blogInbound": 9,
+      "distinctAnchors": 15,
       "linkedFrom": [
         "/blog/compartir-wifi-qr-iphone/",
         "/blog/print-wifi-qr-code-sign-iphone/",
         "/blog/share-wifi-password-iphone-to-android/",
         "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
         "/blog/wifi-qr-1-7-release-notes/",
         "/blog/wifi-qr-1-9-release-notes/",
         "/blog/wifi-qr-story/",
@@ -337,9 +355,9 @@
       "route": "/wifi-qr/",
       "file": "wifi-qr/index.html",
       "money": true,
-      "contextualInbound": 16,
-      "blogInbound": 8,
-      "distinctAnchors": 10,
+      "contextualInbound": 17,
+      "blogInbound": 9,
+      "distinctAnchors": 12,
       "linkedFrom": [
         "/",
         "/apps/",
@@ -347,6 +365,7 @@
         "/blog/print-wifi-qr-code-sign-iphone/",
         "/blog/share-wifi-password-iphone-to-android/",
         "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
         "/blog/wifi-qr-1-7-release-notes/",
         "/blog/wifi-qr-1-9-release-notes/",
         "/blog/wifi-qr-story/",
@@ -363,12 +382,13 @@
       "route": "/tateemi/",
       "file": "tateemi/index.html",
       "money": true,
-      "contextualInbound": 17,
-      "blogInbound": 1,
-      "distinctAnchors": 10,
+      "contextualInbound": 18,
+      "blogInbound": 2,
+      "distinctAnchors": 13,
       "linkedFrom": [
         "/",
         "/apps/",
+        "/blog/gulf-vaccination-schedules-2026/",
         "/blog/saudi-vaccination-schedule-2026/",
         "/colortalk/",
         "/sajda/",
@@ -650,15 +670,15 @@
       ]
     },
     {
-      "route": "/blog/compartir-wifi-qr-iphone/",
-      "file": "blog/compartir-wifi-qr-iphone/index.html",
+      "route": "/blog/gulf-vaccination-schedules-2026/",
+      "file": "blog/gulf-vaccination-schedules-2026/index.html",
       "money": false,
       "contextualInbound": 2,
-      "blogInbound": 2,
-      "distinctAnchors": 1,
+      "blogInbound": 1,
+      "distinctAnchors": 4,
       "linkedFrom": [
-        "/blog/share-wifi-qr-code-iphone/",
-        "/blog/wlan-passwort-teilen-qr-code-iphone/"
+        "/blog/",
+        "/blog/saudi-vaccination-schedule-2026/"
       ]
     },
     {
@@ -671,18 +691,6 @@
       "linkedFrom": [
         "/",
         "/blog/"
-      ]
-    },
-    {
-      "route": "/blog/wlan-passwort-teilen-qr-code-iphone/",
-      "file": "blog/wlan-passwort-teilen-qr-code-iphone/index.html",
-      "money": false,
-      "contextualInbound": 2,
-      "blogInbound": 2,
-      "distinctAnchors": 1,
-      "linkedFrom": [
-        "/blog/compartir-wifi-qr-iphone/",
-        "/blog/share-wifi-qr-code-iphone/"
       ]
     },
     {
@@ -710,18 +718,6 @@
       ]
     },
     {
-      "route": "/sajda/ar/",
-      "file": "sajda/ar/index.html",
-      "money": false,
-      "contextualInbound": 2,
-      "blogInbound": 0,
-      "distinctAnchors": 3,
-      "linkedFrom": [
-        "/hona-elqahra/ar/",
-        "/hona-elqahra/ar/stations/"
-      ]
-    },
-    {
       "route": "/sajda/privacy/",
       "file": "sajda/privacy/index.html",
       "money": false,
@@ -731,18 +727,6 @@
       "linkedFrom": [
         "/apps/",
         "/sajda/privacy/ar/"
-      ]
-    },
-    {
-      "route": "/tateemi/privacy/",
-      "file": "tateemi/privacy/index.html",
-      "money": false,
-      "contextualInbound": 2,
-      "blogInbound": 0,
-      "distinctAnchors": 2,
-      "linkedFrom": [
-        "/apps/",
-        "/tateemi/support/"
       ]
     },
     {
@@ -795,6 +779,19 @@
         "/",
         "/blog/",
         "/nightcap-awake/"
+      ]
+    },
+    {
+      "route": "/blog/quran-apps-apple-tv-compared/ar/",
+      "file": "blog/quran-apps-apple-tv-compared/ar/index.html",
+      "money": false,
+      "contextualInbound": 3,
+      "blogInbound": 1,
+      "distinctAnchors": 4,
+      "linkedFrom": [
+        "/blog/",
+        "/blog/quran-apps-apple-tv-compared/",
+        "/sajda/ar/"
       ]
     },
     {
@@ -931,17 +928,17 @@
       ]
     },
     {
-      "route": "/blog/saudi-vaccination-schedule-2026/",
-      "file": "blog/saudi-vaccination-schedule-2026/index.html",
+      "route": "/blog/compartir-wifi-qr-iphone/",
+      "file": "blog/compartir-wifi-qr-iphone/index.html",
       "money": false,
       "contextualInbound": 4,
-      "blogInbound": 0,
-      "distinctAnchors": 4,
+      "blogInbound": 3,
+      "distinctAnchors": 2,
       "linkedFrom": [
-        "/",
         "/blog/",
-        "/tateemi/",
-        "/tateemi/en/"
+        "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
+        "/blog/wlan-passwort-teilen-qr-code-iphone/"
       ]
     },
     {
@@ -1015,6 +1012,20 @@
       ]
     },
     {
+      "route": "/blog/wlan-passwort-teilen-qr-code-iphone/",
+      "file": "blog/wlan-passwort-teilen-qr-code-iphone/index.html",
+      "money": false,
+      "contextualInbound": 4,
+      "blogInbound": 3,
+      "distinctAnchors": 2,
+      "linkedFrom": [
+        "/blog/",
+        "/blog/compartir-wifi-qr-iphone/",
+        "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/"
+      ]
+    },
+    {
       "route": "/capybara-rush/",
       "file": "capybara-rush/index.html",
       "money": true,
@@ -1068,6 +1079,20 @@
         "/blog/keep-mac-awake-ai-agents-overnight/",
         "/blog/xcode-deriveddata-safe-to-delete/",
         "/nightcap-awake/"
+      ]
+    },
+    {
+      "route": "/sajda/ar/",
+      "file": "sajda/ar/index.html",
+      "money": true,
+      "contextualInbound": 4,
+      "blogInbound": 2,
+      "distinctAnchors": 8,
+      "linkedFrom": [
+        "/blog/gulf-vaccination-schedules-2026/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
+        "/hona-elqahra/ar/",
+        "/hona-elqahra/ar/stations/"
       ]
     },
     {
@@ -1127,16 +1152,16 @@
       ]
     },
     {
-      "route": "/tateemi/en/",
-      "file": "tateemi/en/index.html",
-      "money": true,
+      "route": "/tateemi/privacy/",
+      "file": "tateemi/privacy/index.html",
+      "money": false,
       "contextualInbound": 4,
-      "blogInbound": 1,
-      "distinctAnchors": 4,
+      "blogInbound": 0,
+      "distinctAnchors": 3,
       "linkedFrom": [
         "/apps/",
-        "/blog/saudi-vaccination-schedule-2026/",
         "/tateemi/",
+        "/tateemi/en/",
         "/tateemi/support/"
       ]
     },
@@ -1276,6 +1301,36 @@
       ]
     },
     {
+      "route": "/blog/saudi-vaccination-schedule-2026/",
+      "file": "blog/saudi-vaccination-schedule-2026/index.html",
+      "money": false,
+      "contextualInbound": 5,
+      "blogInbound": 1,
+      "distinctAnchors": 7,
+      "linkedFrom": [
+        "/",
+        "/blog/",
+        "/blog/gulf-vaccination-schedules-2026/",
+        "/tateemi/",
+        "/tateemi/en/"
+      ]
+    },
+    {
+      "route": "/blog/share-wifi-qr-code-iphone/ar/",
+      "file": "blog/share-wifi-qr-code-iphone/ar/index.html",
+      "money": false,
+      "contextualInbound": 5,
+      "blogInbound": 4,
+      "distinctAnchors": 4,
+      "linkedFrom": [
+        "/blog/",
+        "/blog/compartir-wifi-qr-iphone/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
+        "/blog/share-wifi-qr-code-iphone/",
+        "/blog/wlan-passwort-teilen-qr-code-iphone/"
+      ]
+    },
+    {
       "route": "/hona-elqahra/ar/stations/",
       "file": "hona-elqahra/ar/stations/index.html",
       "money": true,
@@ -1303,6 +1358,21 @@
         "/blog/hona-elqahra-1-2-release-notes/",
         "/blog/quran-radio-app-iphone-hona-elqahra/",
         "/hona-elqahra/"
+      ]
+    },
+    {
+      "route": "/tateemi/en/",
+      "file": "tateemi/en/index.html",
+      "money": true,
+      "contextualInbound": 5,
+      "blogInbound": 2,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/gulf-vaccination-schedules-2026/",
+        "/blog/saudi-vaccination-schedule-2026/",
+        "/tateemi/",
+        "/tateemi/support/"
       ]
     },
     {
@@ -1461,22 +1531,6 @@
         "/blog/wifi-qr-1-9-release-notes/",
         "/wifi-qr/",
         "/wifi-qr/airbnb-wifi-sign/"
-      ]
-    },
-    {
-      "route": "/blog/share-wifi-password-iphone-to-android/",
-      "file": "blog/share-wifi-password-iphone-to-android/index.html",
-      "money": false,
-      "contextualInbound": 6,
-      "blogInbound": 1,
-      "distinctAnchors": 5,
-      "linkedFrom": [
-        "/blog/",
-        "/blog/share-wifi-qr-code-iphone/",
-        "/wifi-qr/",
-        "/wifi-qr/airbnb-wifi-sign/",
-        "/wifi-qr/generator/",
-        "/wifi-qr/vs-canva-etsy/"
       ]
     },
     {
@@ -1660,6 +1714,23 @@
       ]
     },
     {
+      "route": "/blog/share-wifi-password-iphone-to-android/",
+      "file": "blog/share-wifi-password-iphone-to-android/index.html",
+      "money": false,
+      "contextualInbound": 7,
+      "blogInbound": 2,
+      "distinctAnchors": 7,
+      "linkedFrom": [
+        "/blog/",
+        "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
+        "/wifi-qr/",
+        "/wifi-qr/airbnb-wifi-sign/",
+        "/wifi-qr/generator/",
+        "/wifi-qr/vs-canva-etsy/"
+      ]
+    },
+    {
       "route": "/colortalk/privacy/",
       "file": "colortalk/privacy/index.html",
       "money": false,
@@ -1674,23 +1745,6 @@
         "/blog/colortalk-abc-coloring-launch/",
         "/colortalk/",
         "/colortalk/support/"
-      ]
-    },
-    {
-      "route": "/hona-elqahra/ar/",
-      "file": "hona-elqahra/ar/index.html",
-      "money": true,
-      "contextualInbound": 7,
-      "blogInbound": 5,
-      "distinctAnchors": 7,
-      "linkedFrom": [
-        "/apps/",
-        "/blog/hona-elqahra-1-1-release-notes/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/blog/saudi-vaccination-schedule-2026/",
-        "/hona-elqahra/ar/stations/"
       ]
     },
     {
@@ -1709,6 +1763,24 @@
         "/blog/angry-nona-1-6-release-notes/",
         "/blog/angry-nona-1-7-release-notes/",
         "/blog/angry-nona-night-shift-launch/"
+      ]
+    },
+    {
+      "route": "/hona-elqahra/ar/",
+      "file": "hona-elqahra/ar/index.html",
+      "money": true,
+      "contextualInbound": 8,
+      "blogInbound": 6,
+      "distinctAnchors": 8,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
+        "/blog/quran-radio-app-iphone-hona-elqahra/",
+        "/blog/saudi-vaccination-schedule-2026/",
+        "/hona-elqahra/ar/stations/"
       ]
     },
     {
@@ -1748,24 +1820,6 @@
       ]
     },
     {
-      "route": "/wifi-qr/generator/",
-      "file": "wifi-qr/generator/index.html",
-      "money": true,
-      "contextualInbound": 8,
-      "blogInbound": 5,
-      "distinctAnchors": 16,
-      "linkedFrom": [
-        "/blog/compartir-wifi-qr-iphone/",
-        "/blog/share-wifi-password-iphone-to-android/",
-        "/blog/share-wifi-qr-code-iphone/",
-        "/blog/wifi-qr-1-9-release-notes/",
-        "/blog/wlan-passwort-teilen-qr-code-iphone/",
-        "/wifi-qr/",
-        "/wifi-qr/airbnb-wifi-sign/",
-        "/wifi-qr/vs-canva-etsy/"
-      ]
-    },
-    {
       "route": "/blog/angry-nona-night-shift-launch/",
       "file": "blog/angry-nona-night-shift-launch/index.html",
       "money": false,
@@ -1785,37 +1839,37 @@
       ]
     },
     {
-      "route": "/blog/share-wifi-qr-code-iphone/",
-      "file": "blog/share-wifi-qr-code-iphone/index.html",
-      "money": false,
-      "contextualInbound": 10,
-      "blogInbound": 7,
-      "distinctAnchors": 11,
+      "route": "/wifi-qr/generator/",
+      "file": "wifi-qr/generator/index.html",
+      "money": true,
+      "contextualInbound": 9,
+      "blogInbound": 6,
+      "distinctAnchors": 24,
       "linkedFrom": [
-        "/blog/",
         "/blog/compartir-wifi-qr-iphone/",
-        "/blog/print-wifi-qr-code-sign-iphone/",
         "/blog/share-wifi-password-iphone-to-android/",
-        "/blog/wifi-qr-1-7-release-notes/",
+        "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
         "/blog/wifi-qr-1-9-release-notes/",
-        "/blog/wifi-qr-story/",
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/wifi-qr/",
-        "/wifi-qr/airbnb-wifi-sign/"
+        "/wifi-qr/airbnb-wifi-sign/",
+        "/wifi-qr/vs-canva-etsy/"
       ]
     },
     {
       "route": "/wifi-qr/airbnb-wifi-sign/",
       "file": "wifi-qr/airbnb-wifi-sign/index.html",
       "money": true,
-      "contextualInbound": 10,
-      "blogInbound": 8,
-      "distinctAnchors": 14,
+      "contextualInbound": 11,
+      "blogInbound": 9,
+      "distinctAnchors": 15,
       "linkedFrom": [
         "/blog/compartir-wifi-qr-iphone/",
         "/blog/print-wifi-qr-code-sign-iphone/",
         "/blog/share-wifi-password-iphone-to-android/",
         "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
         "/blog/wifi-qr-1-7-release-notes/",
         "/blog/wifi-qr-1-9-release-notes/",
         "/blog/wifi-qr-story/",
@@ -1825,26 +1879,25 @@
       ]
     },
     {
-      "route": "/blog/sajdah-2-0-release-notes/",
-      "file": "blog/sajdah-2-0-release-notes/index.html",
+      "route": "/blog/share-wifi-qr-code-iphone/",
+      "file": "blog/share-wifi-qr-code-iphone/index.html",
       "money": false,
-      "contextualInbound": 13,
-      "blogInbound": 0,
-      "distinctAnchors": 25,
+      "contextualInbound": 12,
+      "blogInbound": 8,
+      "distinctAnchors": 12,
       "linkedFrom": [
-        "/",
         "/blog/",
-        "/sajda/",
-        "/sajda/ar/",
-        "/sajda/bn/",
-        "/sajda/es/",
-        "/sajda/fr/",
-        "/sajda/id/",
-        "/sajda/ru/",
-        "/sajda/sv/",
-        "/sajda/tr/",
-        "/sajda/ur/",
-        "/sajda/zh/"
+        "/blog/compartir-wifi-qr-iphone/",
+        "/blog/print-wifi-qr-code-sign-iphone/",
+        "/blog/share-wifi-password-iphone-to-android/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
+        "/blog/wifi-qr-1-7-release-notes/",
+        "/blog/wifi-qr-1-9-release-notes/",
+        "/blog/wifi-qr-story/",
+        "/blog/wlan-passwort-teilen-qr-code-iphone/",
+        "/wifi-qr/",
+        "/wifi-qr/airbnb-wifi-sign/",
+        "/wifi-qr/generator/"
       ]
     },
     {
@@ -1882,6 +1935,30 @@
         "/blog/",
         "/blog/quran-apps-apple-tv-compared/",
         "/blog/sajdah-2-0-release-notes/",
+        "/sajda/",
+        "/sajda/ar/",
+        "/sajda/bn/",
+        "/sajda/es/",
+        "/sajda/fr/",
+        "/sajda/id/",
+        "/sajda/ru/",
+        "/sajda/sv/",
+        "/sajda/tr/",
+        "/sajda/ur/",
+        "/sajda/zh/"
+      ]
+    },
+    {
+      "route": "/blog/sajdah-2-0-release-notes/",
+      "file": "blog/sajdah-2-0-release-notes/index.html",
+      "money": false,
+      "contextualInbound": 14,
+      "blogInbound": 1,
+      "distinctAnchors": 26,
+      "linkedFrom": [
+        "/",
+        "/blog/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
         "/sajda/",
         "/sajda/ar/",
         "/sajda/bn/",
@@ -1973,9 +2050,9 @@
       "route": "/wifi-qr/",
       "file": "wifi-qr/index.html",
       "money": true,
-      "contextualInbound": 16,
-      "blogInbound": 8,
-      "distinctAnchors": 10,
+      "contextualInbound": 17,
+      "blogInbound": 9,
+      "distinctAnchors": 12,
       "linkedFrom": [
         "/",
         "/apps/",
@@ -1983,6 +2060,7 @@
         "/blog/print-wifi-qr-code-sign-iphone/",
         "/blog/share-wifi-password-iphone-to-android/",
         "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
         "/blog/wifi-qr-1-7-release-notes/",
         "/blog/wifi-qr-1-9-release-notes/",
         "/blog/wifi-qr-story/",
@@ -1993,33 +2071,6 @@
         "/wifi-qr/privacy/",
         "/wifi-qr/support/",
         "/wifi-qr/vs-canva-etsy/"
-      ]
-    },
-    {
-      "route": "/tateemi/",
-      "file": "tateemi/index.html",
-      "money": true,
-      "contextualInbound": 17,
-      "blogInbound": 1,
-      "distinctAnchors": 10,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/blog/saudi-vaccination-schedule-2026/",
-        "/colortalk/",
-        "/sajda/",
-        "/sajda/ar/",
-        "/sajda/bn/",
-        "/sajda/es/",
-        "/sajda/fr/",
-        "/sajda/id/",
-        "/sajda/ru/",
-        "/sajda/sv/",
-        "/sajda/tr/",
-        "/sajda/ur/",
-        "/sajda/zh/",
-        "/tally/",
-        "/tateemi/support/"
       ]
     },
     {
@@ -2048,6 +2099,34 @@
         "/sajda/tr/",
         "/sajda/ur/",
         "/sajda/zh/"
+      ]
+    },
+    {
+      "route": "/tateemi/",
+      "file": "tateemi/index.html",
+      "money": true,
+      "contextualInbound": 18,
+      "blogInbound": 2,
+      "distinctAnchors": 13,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/gulf-vaccination-schedules-2026/",
+        "/blog/saudi-vaccination-schedule-2026/",
+        "/colortalk/",
+        "/sajda/",
+        "/sajda/ar/",
+        "/sajda/bn/",
+        "/sajda/es/",
+        "/sajda/fr/",
+        "/sajda/id/",
+        "/sajda/ru/",
+        "/sajda/sv/",
+        "/sajda/tr/",
+        "/sajda/ur/",
+        "/sajda/zh/",
+        "/tally/",
+        "/tateemi/support/"
       ]
     },
     {
@@ -2114,12 +2193,13 @@
       "file": "blog/quran-apps-apple-tv-compared/index.html",
       "money": false,
       "contextualInbound": 20,
-      "blogInbound": 8,
+      "blogInbound": 9,
       "distinctAnchors": 17,
       "linkedFrom": [
         "/blog/",
         "/blog/building-sajdah-apple-tv-journey/",
         "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
         "/blog/quran-radio-app-iphone-hona-elqahra/",
         "/blog/sajdah-1-5-0-release-notes/",
         "/blog/sajdah-1-6-0-release-notes/",
@@ -2127,7 +2207,6 @@
         "/blog/sajdah-2-0-release-notes/",
         "/blog/sajdah-prayer-screen-apple-tv/",
         "/sajda/",
-        "/sajda/ar/",
         "/sajda/bn/",
         "/sajda/es/",
         "/sajda/fr/",
@@ -2211,8 +2290,8 @@
       "route": "/",
       "file": "index.html",
       "money": false,
-      "contextualInbound": 59,
-      "blogInbound": 48,
+      "contextualInbound": 62,
+      "blogInbound": 51,
       "distinctAnchors": 8,
       "linkedFrom": [
         "/apps/",
@@ -2232,6 +2311,7 @@
         "/blog/colortalk-abc-coloring-launch/",
         "/blog/compartir-wifi-qr-iphone/",
         "/blog/git-worktree-remove-keep-branch/",
+        "/blog/gulf-vaccination-schedules-2026/",
         "/blog/hona-elqahra-1-1-release-notes/",
         "/blog/hona-elqahra-1-2-release-notes/",
         "/blog/keep-mac-awake-ai-agents-overnight/",
@@ -2242,6 +2322,7 @@
         "/blog/koshary-recipe/ar/",
         "/blog/print-wifi-qr-code-sign-iphone/",
         "/blog/quran-apps-apple-tv-compared/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
         "/blog/quran-radio-app-iphone-hona-elqahra/",
         "/blog/sajdah-1-5-0-release-notes/",
         "/blog/sajdah-1-6-0-release-notes/",
@@ -2255,6 +2336,7 @@
         "/blog/score-keeper-app-iphone-apple-tv/",
         "/blog/share-wifi-password-iphone-to-android/",
         "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
         "/blog/swiftui-open-app-store-page/",
         "/blog/swingcoach-1-1-release-notes/",
         "/blog/swingcoach-1-2-1-release-notes/",
