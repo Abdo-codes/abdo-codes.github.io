@@ -5,13 +5,23 @@
     <id>https://yoloabdo.com/blog/</id>
     <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/"/>
     <link rel="self" type="application/atom+xml" href="https://yoloabdo.com/blog/feed.xml"/>
-    <updated>2026-12-02T04:30:00Z</updated>
+    <updated>2026-12-02T15:30:00Z</updated>
     <author>
         <name>Abdelrahman Eita</name>
         <uri>https://yoloabdo.com/</uri>
     </author>
     <icon>https://yoloabdo.com/favicon-32.png</icon>
     <logo>https://yoloabdo.com/apple-touch-icon.png</logo>
+
+    <entry>
+        <title>Angry Nona 1.8: Nights 5–8 free, one-tap mute &amp; iPhone Duo</title>
+        <id>https://yoloabdo.com/blog/angry-nona-1-8-release-notes/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/angry-nona-1-8-release-notes/"/>
+        <published>2026-12-02T15:30:00Z</published>
+        <updated>2026-12-02T15:30:00Z</updated>
+        <category term="Release notes"/>
+        <summary>Angry Nona: Night Shift 1.8 doubles the free campaign to Nights 1–8, adds one-tap shift mute, 1.5-second background resume grace, instant intro skip, balanced early item requests, 4 new App Store locales, and iPhone Duo &amp; iPad ergonomics.</summary>
+    </entry>
 
     <entry>
         <title>مشاركة الواي فاي بباركود QR من الآيفون في 4 خطوات (2026)</title>

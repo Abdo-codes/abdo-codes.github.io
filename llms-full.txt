@@ -12,6 +12,7 @@
 
 ## Recent Writing
 
+- [Angry Nona 1.8: Nights 5–8 free, one-tap mute & iPhone Duo](https://yoloabdo.com/blog/angry-nona-1-8-release-notes/) (2 Dec 2026)
 - [Keep Your Mac Awake While Claude Code or Codex Runs Overnight](https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/) (27 Nov 2026)
 - [Egyptian Koshary Recipe: Like the Cairo Shops, Step by Step](https://yoloabdo.com/blog/koshary-recipe/) (27 Nov 2026)
 - [Hona Elqahra 1.2: Quran Radio Live Activity & Dynamic Island](https://yoloabdo.com/blog/hona-elqahra-1-2-release-notes/) (26 Nov 2026)
@@ -333,7 +334,7 @@
 
 # Angry Nona: Night Shift - Cozy iPhone Nanny Game
 
-> Angry Nona: Night Shift is a cozy iPhone game (version 1.7, November 2026). Six toddlers. One nanny. The player keeps a nursery asleep from 9 PM until dawn: shh kids who stir, fetch the bottle, teddy, or story they ask for, queue several taps in a row, do chores in quiet moments, and keep Princess Nona from waking the room. Version 1.7 makes Night 1 a 60-second shh-only first shift, trims Nights 2 and 3 to 75 seconds each, adds title-screen Nanny shop hints, and polishes audio, haptics, VoiceOver, and Dynamic Type. It has 25 nights plus Endless (Nights 1-4 free; one Full Shift purchase unlocks Nights 5-25, Endless, and the Dawn medal), a Nanny shop that runs on points earned in play, and nanny outfits. No ads and no tracking. It is free on the App Store.
+> Angry Nona: Night Shift is a cozy iPhone game (version 1.8, December 2026). Six toddlers. One nanny. The player keeps a nursery asleep from 9 PM until dawn: shh kids who stir, fetch the bottle, teddy, or story they ask for, queue several taps in a row, do chores in quiet moments, and keep Princess Nona from waking the room. Version 1.8 makes Nights 5 to 8 free (doubling the free campaign to 8 nights), adds one-tap HUD quick-mute, a 1.5-second background resume grace hold, jitter-tolerant instant intro skip, balanced first three item needs, four new App Store storefronts (UK, Australia, Canada, Spain), and safe-area-aware 3D framing, centered HUD controls, and a 3-column Nanny shop for iPhone Duo, iPad, and wide screens. It has 25 nights plus Endless (Nights 1-8, Daily Night after Night 2, and the unscored Bell Tower trial are free; one Full Shift purchase unlocks Nights 9-25, Endless, and the Dawn medal), a Nanny shop that runs on points earned in play, and nanny outfits. No ads and no tracking. It is free on the App Store.
 
 ## Links
 
@@ -346,6 +347,7 @@
 - [1.5 release notes](https://yoloabdo.com/blog/angry-nona-1-5-release-notes/): what is in Topsy-Turvy Week (Nights 20 to 25), the Daily Night share grid and sound on silent
 - [1.6 release notes](https://yoloabdo.com/blog/angry-nona-1-6-release-notes/): streak rewards for the Daily Night, friends today, a new text from Mom each day and Arabic Game Center achievements
 - [1.7 release notes](https://yoloabdo.com/blog/angry-nona-1-7-release-notes/): 60-second shh-only Night 1, 75-second Nights 2 and 3, title-screen Nanny shop hints, and audio, haptics, VoiceOver and Dynamic Type polish
+- [1.8 release notes](https://yoloabdo.com/blog/angry-nona-1-8-release-notes/): Nights 5 to 8 free, one-tap HUD mute, 1.5-second background resume grace, instant intro skip, and iPhone Duo and iPad ergonomics
 
 ## Key Features
 
@@ -356,7 +358,7 @@
 - **Coffee** - keeps the nanny going on long nights
 - **Mom's Calls** - decline fast, or the phone rings in the nursery
 - **Princess Nona** - the ringleader with a crown; if she wakes, the room can follow
-- **25 Nights + Endless** - nights add kids and twists, then Endless for high scores. Nights 1-4 free; Full Shift unlocks the rest
+- **25 Nights + Endless** - nights add kids and twists, then Endless for high scores. Nights 1-8 and Daily Night free; Full Shift unlocks Nights 9-25 and Endless
 - **Nanny Shop** - spend points earned in play on helps and new looks
 - **Outfits** - dress the nanny in new looks
 - **Accessibility** - VoiceOver and Reduce Motion support
@@ -365,7 +367,7 @@
 ## Availability
 
 - App Store: https://apps.apple.com/us/app/angry-nona-night-shift/id6819626561
-- Free download; Nights 1-4 are free, and one Full Shift in-app purchase unlocks the rest
+- Free download; Nights 1-8, Daily Night (after Night 2), and the Bell Tower trial are free, and one Full Shift in-app purchase unlocks Nights 9-25 and Endless
 
 ## Platform
 
@@ -611,6 +613,16 @@ Recipe · from the game Baba Abdo
 # Egyptian Koshary Recipe: Like the Cairo Shops, Step by Step
 
 Egyptian koshary (also spelled koshari) at home: rice and brown lentils, small elbow macaroni, chickpeas, spiced red tomato sauce, crispy fried onions, garlic vinegar daqqa, and chili shatta. Serves 6 in about 1 hour of parallel cooking, vegan when fried in vegetable oil (gluten-free variation: gluten-free pasta, omit vermicelli, coat onions in cornstarch or fry plain). Parboil 1 cup brown lentils 10 minutes and keep the dark lentil water to cook 2 cups short-grain rice (plus optional 1/2 cup vermicelli) in 3 tbsp onion oil. Fry 3 sliced onions in 1 cup neutral oil over medium heat, reuse the onion oil across rice, sauce, macaroni, and shatta, then layer rice and lentils, macaroni, chickpeas, hot red sauce, and crispy onions, serving daqqa and shatta at the table. Includes a one-pot method, storage notes, and how the bowl appears in Baba Abdo (https://yoloabdo.com/baba-abdo/en/).
+
+---
+
+Source: https://yoloabdo.com/blog/angry-nona-1-8-release-notes/
+
+Release notes · Angry Nona: Night Shift for iPhone
+
+# Angry Nona 1.8: Nights 5–8 free, one-tap mute & iPhone Duo
+
+Version 1.8 is live on the App Store for iPhone (iOS 18+, English and Egyptian Arabic). It doubles the free campaign to Nights 1 through 8 (adding Back Row, Coffee Break, Toy Bricks, and Full House with all six cribs for free, with a one-time optional soft offer after Night 4 and the Full Shift gate moved to Night 9). Shifts gain a one-tap HUD quick-mute button beside Pause synced with Settings, a 1.5-second resume grace hold after automatic background pauses (broken immediately on the player's first tap), and jitter-tolerant full-screen tap-to-skip on the bedtime opening scene. It adds safe-area-aware 3D nursery camera framing and shadows for iPhone Duo and wide screens, centers shift HUD controls within a 640 pt playfield band on iPad, widens the Nanny shop from 360 pt to 540 pt with 3-column outfit and rug grids on screens >= 560 pt, balances the first three item requests to cover bottle, teddy, and storybook once each early on, and expands App Store metadata to 13 locales (adding UK, Australia, Canada, and Spain). Nights 1 to 8, Daily Night (after Night 2), and the unscored Bell Tower trial are free; Full Shift is a single one-time Family Shareable purchase (no subscription, no ads, no tracking) unlocking Nights 9 to 25, Endless mode, and the Dawn medal.
 
 ---
 
