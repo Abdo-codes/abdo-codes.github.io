@@ -104,7 +104,7 @@ for (const file of files) {
     const href = m[1]
     if (href.startsWith('//')) continue
     const fsPath = join(ROOT, href.slice(1))
-    if (!routes.has(href) && !routes.has(href + '/') && !existsSync(fsPath)) {
+    if (!routes.has(href) && !routes.has(href + '/') && (!existsSync(fsPath) || !statSync(fsPath).isFile())) {
       errors.push(`Broken internal link on ${route} -> ${href}`)
     }
   }
