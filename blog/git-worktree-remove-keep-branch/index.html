@@ -3,30 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Git Worktree Remove: Does It Delete the Branch? (Real Output)</title>
+    <title>git worktree remove: Keep the Branch (.env Warning &amp; Fixes)</title>
     <meta name="keywords" content="git worktree remove keep branch, git remove worktree but keep branch, does git worktree remove delete the branch, git worktree remove vs prune, git worktree remove force, git worktree remove all, git worktree remove locked worktree, how to delete a git worktree, claude code worktrees disk space, DiskSage">
-    <meta name="description" content="No: git worktree remove deletes the folder and keeps the branch. Real output, remove vs prune, and how to fix: cannot delete branch used by worktree.">
+    <meta name="description" content="git worktree remove keeps the branch, yet silently deletes ignored .env files. Exact commands, remove vs prune, and 'cannot delete branch' error fixes.">
     <link rel="canonical" href="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/">
     <meta property="og:site_name" content="Abdelrahman Eita">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="Git Worktree Remove: Does It Delete the Branch? (Real Output)">
-    <meta property="og:description" content="No: git worktree remove deletes the folder and keeps the branch. Real output, remove vs prune, and how to fix: cannot delete branch used by worktree.">
+    <meta property="og:title" content="git worktree remove: Keep the Branch (.env Warning &amp; Fixes)">
+    <meta property="og:description" content="git worktree remove keeps the branch, yet silently deletes ignored .env files. Exact commands, remove vs prune, and 'cannot delete branch' error fixes.">
     <meta property="og:image" content="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:alt" content="Text: Remove a worktree. Keep the branch. The folder is struck out. The branch and the commits stay.">
     <meta property="article:published_time" content="2026-11-21T14:00:00Z">
+    <meta property="article:modified_time" content="2026-12-03T06:00:00Z">
     <meta property="article:author" content="https://yoloabdo.com/">
     <meta property="article:section" content="Developer tools">
     <meta property="article:tag" content="Git">
     <meta property="article:tag" content="AI coding agents">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:creator" content="@yoloabdo">
-    <meta name="twitter:title" content="Git Worktree Remove: Does It Delete the Branch? (Real Output)">
-    <meta name="twitter:description" content="No: git worktree remove deletes the folder and keeps the branch. Real output, remove vs prune, and how to fix: cannot delete branch used by worktree.">
+    <meta name="twitter:title" content="git worktree remove: Keep the Branch (.env Warning &amp; Fixes)">
+    <meta name="twitter:description" content="git worktree remove keeps the branch, yet silently deletes ignored .env files. Exact commands, remove vs prune, and 'cannot delete branch' error fixes.">
     <meta name="twitter:image" content="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/og-image.jpg">
     <meta name="twitter:image:alt" content="Text: Remove a worktree. Keep the branch. The folder is struck out. The branch and the commits stay.">
     <meta name="author" content="Abdelrahman Eita">
@@ -61,8 +62,8 @@
     {
       "@type": "BlogPosting",
       "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#post",
-      "headline": "Git Worktree Remove: Does It Delete the Branch? (Real Output)",
-      "description": "No: git worktree remove deletes the folder and keeps the branch. Real output, remove vs prune, and how to fix: cannot delete branch used by worktree.",
+      "headline": "git worktree remove: Keep the Branch (.env Warning & Fixes)",
+      "description": "git worktree remove keeps the branch, yet silently deletes ignored .env files. Exact commands, remove vs prune, and 'cannot delete branch' error fixes.",
       "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/",
       "mainEntityOfPage": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/",
       "image": [
@@ -71,7 +72,7 @@
         "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/remove-vs-prune.webp"
       ],
       "datePublished": "2026-11-21T14:00:00Z",
-      "dateModified": "2026-11-29T10:00:00Z",
+      "dateModified": "2026-12-03T06:00:00Z",
       "inLanguage": "en",
       "articleSection": "Developer tools",
       "keywords": ["git worktree remove keep branch", "git remove worktree but keep branch", "does git worktree remove delete the branch", "git worktree remove vs prune", "git worktree remove force", "git worktree remove all", "git worktree remove locked worktree"],
@@ -133,10 +134,10 @@
             <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Git worktree remove</nav>
             <p class="eyebrow mono">Developer tools · Git</p>
             <h1 class="post-title">Git worktree remove: delete the folder, keep the branch</h1>
-            <p class="dek">Real output from a test repo. Remove vs prune, --force, locked worktrees, a safe loop for all of them, and the worktrees that AI agents leave on your disk.</p>
+            <p class="dek">Removing a worktree keeps the branch and commits—but silently deletes ignored files like .env without --force. Exact commands, remove vs prune, error fixes, and a safe batch loop.</p>
             <div class="byline">
                 <img src="/images/optimized/profile.webp" alt="" width="36" height="36">
-                <span><a href="/">Abdelrahman Eita</a> · <time datetime="2026-11-21">21 November 2026</time></span>
+                <span><a href="/">Abdelrahman Eita</a> · Updated <time datetime="2026-12-03">3 December 2026</time></span>
             </div>
 
             <figure class="hero-figure">
@@ -262,7 +263,7 @@ while IFS= read -r wt; do du -sh "$wt"; done</code></pre>
                     <li><strong>You confirm:</strong> nothing is preselected. A confirmation lists the paths and the branches that stay.</li>
                 </ul>
                 <p>Be clear about the limits. Removal is permanent. It deletes the checkout files, and DiskSage cannot undo it. Keeping a commit is not a backup of ignored or untracked files. The review is local and does not fetch, so remote facts can be stale. Worktrees are never part of automatic, scheduled or low-risk cleanup. Separately, the app's low-disk automatic cleanup is on by default at 15 GiB, and it deletes low-risk cache files permanently. See the <a href="/blog/xcode-deriveddata-safe-to-delete/">Xcode cleanup guide</a> for the review-only launch option.</p>
-                <p>There is no notarized installer. Build it from source with Xcode 27: <code>git clone https://github.com/Abdo-codes/DiskSage.git</code>, then <code>./Scripts/build-app.sh release</code>, then <code>open .build/release/DiskSage.app</code>. Open <strong>Cleanup Review, Git Worktrees</strong> and add a repository or a projects folder.</p>
+                <p>Install with Homebrew (<code>brew install --cask Abdo-codes/tap/disksage</code>), or build from source with Xcode 27: <code>git clone https://github.com/Abdo-codes/DiskSage.git</code>, then <code>./Scripts/build-app.sh release</code>, then <code>open .build/release/DiskSage.app</code> (local builds are ad-hoc signed). Open <strong>Cleanup Review, Git Worktrees</strong> and add a repository or a projects folder.</p>
 
                 <h2 id="faq">Questions</h2>
                 <p><strong>Does git worktree remove delete the branch?</strong> No. It deletes the folder and the admin files. The branch and the commits stay.</p>
