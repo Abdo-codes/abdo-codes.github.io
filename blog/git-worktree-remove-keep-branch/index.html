@@ -216,8 +216,8 @@
                 <section class="summary" aria-labelledby="quick-cmd-title">
                     <h2 id="quick-cmd-title">Copy-paste commands</h2>
                     <ul>
-                        <li><strong>Remove worktree, keep branch (check <code>.env</code> first):</strong> <code>git -C ../wt status --short --ignored &amp;&amp; git worktree remove ../wt</code></li>
-                        <li><strong>Fix <code>cannot delete branch used by worktree</code>:</strong> <code>git worktree remove ../wt</code> (or <code>git worktree prune</code> if folder is gone) <code>&amp;&amp; git branch -d &lt;branch&gt;</code></li>
+                        <li><strong>Remove worktree, keep branch:</strong> first check ignored files like <code>.env</code> with <code>git -C ../wt status --short --ignored</code>; only if the output is empty (or after copying what you need), run <code>git worktree remove ../wt</code>.</li>
+                        <li><strong>Fix <code>cannot delete branch used by worktree</code>:</strong> after checking ignored files, run <code>git worktree remove ../wt</code> (or <code>git worktree prune</code> if the folder is already deleted), then <code>git branch -d &lt;branch&gt;</code>.</li>
                         <li><strong>Review worktrees visually on macOS before deleting:</strong> <code>brew install --cask Abdo-codes/tap/disksage</code></li>
                     </ul>
                 </section>
