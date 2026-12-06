@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support — DiskSage</title>
+    <meta name="description" content="Get help with DiskSage for macOS. Folder permissions, Mac App Store vs Homebrew editions, Trash recovery, Keep rules, and Apple on-device advisor FAQ.">
+    <link rel="canonical" href="https://yoloabdo.com/disksage/support/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yoloabdo.com/disksage/support/">
+    <meta property="og:site_name" content="DiskSage">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Support — DiskSage">
+    <meta property="og:description" content="Help and frequently asked questions for DiskSage on macOS.">
+    <meta property="og:image" content="https://yoloabdo.com/disksage/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Support — DiskSage">
+    <meta name="twitter:description" content="Help and frequently asked questions for DiskSage on macOS.">
+    <meta name="twitter:image" content="https://yoloabdo.com/disksage/og-image.jpg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/disksage/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/disksage/apple-touch-icon.png">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#071410">
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://yoloabdo.com/" },
+        { "@type": "ListItem", "position": 2, "name": "DiskSage", "item": "https://yoloabdo.com/disksage/" },
+        { "@type": "ListItem", "position": 3, "name": "Support", "item": "https://yoloabdo.com/disksage/support/" }
+    ]}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/disksage/assets/page.css">
+    <script>/* No Google Analytics on local hosts or on a device opted out with ?notrack (undo with ?track) */(function(){var q=location.search,off=/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)||/[?&]notrack\b/.test(q);try{if(/[?&]notrack\b/.test(q))localStorage.setItem("notrack","1");if(/[?&]track\b/.test(q))localStorage.removeItem("notrack");off=off||!!localStorage.getItem("notrack")}catch(e){}if(off)window["ga-disable-G-MKWK9CX2JJ"]=true})();</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKWK9CX2JJ"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-MKWK9CX2JJ");</script>
+    <script src="/assets/track.js" defer></script>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="/disksage/" class="nav-brand">DiskSage</a>
+            <span class="nav-sep">/</span>
+            <span class="nav-page">Support</span>
+            <div class="nav-spacer">
+                <a href="/disksage/privacy/">Privacy</a>
+                <a href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container">
+            <div class="hero-header">
+                <img src="/disksage/app-icon-256.webp" alt="DiskSage app icon" class="hero-icon" width="76" height="76">
+                <div>
+                    <h1>Support</h1>
+                </div>
+            </div>
+            <p class="support-intro">Safe developer disk cleanup for macOS 14 and later. Need help with folder permissions, Trash cleanup, Keep rules, or Homebrew setup? Check the FAQ below or reach out.</p>
+
+            <div class="cta-row">
+                <a href="/disksage/" class="btn primary">DiskSage Overview</a>
+                <a href="https://github.com/Abdo-codes/DiskSage/issues" target="_blank" rel="noopener" class="btn">Report an Issue on GitHub</a>
+            </div>
+
+            <div class="contact-card">
+                <h2>Contact &amp; Bug Reports</h2>
+                <p>For bug reports, feature requests, or questions about either edition, open an issue on GitHub or email me directly. Include your macOS version and whether you use the Mac App Store or Homebrew build.</p>
+                <div class="contact-links">
+                    <a href="https://github.com/Abdo-codes/DiskSage/issues" target="_blank" rel="noopener" class="contact-email">
+                        github.com/Abdo-codes/DiskSage/issues
+                    </a>
+                    <a href="mailto:abdulrhman.eaita@gmail.com" class="contact-email">
+                        abdulrhman.eaita@gmail.com
+                    </a>
+                </div>
+            </div>
+
+            <h2 class="faq-heading">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <details class="faq-item">
+                    <summary>Why does the Mac App Store build ask me to authorize folders?</summary>
+                    <div class="faq-answer">
+                        The Mac App Store edition runs inside macOS App Sandbox with zero network entitlements and never requests Full Disk Access. On first launch (or anytime in <strong>Settings &rarr; Folders</strong>), choose folders such as <code>~/Developer</code> or <code>~/Library/Developer/Xcode/DerivedData</code> via macOS security-scoped bookmarks so DiskSage can scan only what you approve.
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>Are deleted caches moved to the Trash or deleted permanently?</summary>
+                    <div class="faq-answer">
+                        In the Mac App Store edition, every cleaned item moves safely to the macOS Trash so you can recover it if needed. In the Homebrew / Direct edition, cleanup removes files permanently after confirmation to reclaim disk space immediately.
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>How do I disable or adjust low-disk automatic cleanup?</summary>
+                    <div class="faq-answer">
+                        Open <strong>Settings &rarr; General &amp; Safety</strong> to toggle automatic cleanup or change the free-space threshold (default 15 GiB). In the Mac App Store edition, automatic cleanup starts <strong>off</strong> by default. In the Homebrew / Direct edition, it starts on by default and can also be disabled before first launch with <code>defaults write com.abdoeaita.DiskSage automaticCleanupEnabled -bool false</code>.
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>How do I exclude a folder or project cache permanently?</summary>
+                    <div class="faq-answer">
+                        Right-click any item in the <strong>Cleanup Review</strong> table and choose <strong>Keep (Exclude from Scans)</strong>, or add paths under <strong>Settings &rarr; General &amp; Safety &rarr; Keep</strong>. DiskSage never offers or cleans any kept path.
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>Why is Apple on-device advice unavailable on my Mac?</summary>
+                    <div class="faq-answer">
+                        Apple&rsquo;s on-device Foundation Models advisor requires an Apple Silicon Mac running <strong>macOS 26 or later</strong> with <strong>Apple Intelligence</strong> turned on in System Settings. On older macOS releases or Macs without Apple Intelligence enabled, scanning and manual review still work normally, and DiskSage never falls back to a remote server.
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>Where are local cleanup logs stored?</summary>
+                    <div class="faq-answer">
+                        Click the log folder icon in the bottom bar of the menu bar popover, or open <strong>Cleanup History</strong>. In the Mac App Store edition, logs live inside <code>~/Library/Containers/com.abdoeaita.DiskSage/Data/Library/Logs/DiskSage/cleanup.jsonl</code>. In the Homebrew / Direct edition, they live at <code>~/Library/Logs/DiskSage/cleanup.jsonl</code>.
+                    </div>
+                </details>
+                <details class="faq-item">
+                    <summary>How do I install the Homebrew edition with CLI, MCP, and Git Worktrees?</summary>
+                    <div class="faq-answer">
+                        Run <code>brew install --cask Abdo-codes/tap/disksage</code> in Terminal, or download the notarized release archive from <a href="https://github.com/Abdo-codes/DiskSage/releases" target="_blank" rel="noopener">GitHub Releases</a>. See the <a href="/disksage/privacy/">Privacy Policy</a> for details on what stays local.
+                    </div>
+                </details>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Abdelrahman Eita</p>
+                <div class="footer-links">
+                    <a href="/disksage/">DiskSage</a>
+                    <a href="/disksage/privacy/">DiskSage Privacy Policy</a>
+                    <a href="/apps/">All apps</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

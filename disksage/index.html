@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DiskSage: Safe Developer Disk Cleanup for Mac — Free &amp; Open Source</title>
+    <meta name="description" content="Free, open-source macOS menu bar app that inspects Xcode DerivedData, Swift, npm, Cargo, and Gradle caches with risk labels and Keep rules. Zero tracking.">
+    <meta name="author" content="Abdelrahman Eita">
+    <link rel="canonical" href="https://yoloabdo.com/disksage/">
+    <meta name="theme-color" content="#071410">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <link rel="help" href="/llms.txt" type="text/plain" title="LLM context">
+    <link rel="icon" type="image/png" sizes="32x32" href="/disksage/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/disksage/apple-touch-icon.png">
+    <link rel="preload" as="image" href="/disksage/shot-01.webp" imagesrcset="/disksage/shot-01-720.webp 720w, /disksage/shot-01.webp 1440w" imagesizes="(max-width: 900px) calc(100vw - 32px), 600px" fetchpriority="high">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yoloabdo.com/disksage/">
+    <meta property="og:site_name" content="DiskSage">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="DiskSage: Safe Developer Disk Cleanup for Mac — Free &amp; Open Source">
+    <meta property="og:description" content="Free, open-source macOS menu bar app that inspects Xcode DerivedData, Swift, npm, Cargo, and Gradle caches with risk labels and Keep rules. Zero tracking.">
+    <meta property="og:image" content="https://yoloabdo.com/disksage/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="DiskSage review window showing developer cache sizes, risk labels, and Trash-safe cleanup">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@yoloabdo">
+    <meta name="twitter:title" content="DiskSage: Safe Developer Disk Cleanup for Mac — Free &amp; Open Source">
+    <meta name="twitter:description" content="Free, open-source macOS menu bar app that inspects Xcode DerivedData, Swift, npm, Cargo, and Gradle caches with risk labels and Keep rules. Zero tracking.">
+    <meta name="twitter:image" content="https://yoloabdo.com/disksage/og-image.jpg">
+    <meta name="twitter:image:alt" content="DiskSage review window showing developer cache sizes, risk labels, and Trash-safe cleanup">
+
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@graph": [
+        {"@type": "SoftwareApplication", "@id": "https://yoloabdo.com/disksage/#app", "name": "DiskSage", "description": "Free, open-source macOS 14+ menu bar utility that inspects Xcode DerivedData, SwiftPM, npm, Cargo, Gradle, and project caches with risk labels, explanations, and Keep rules. Available notarized via Homebrew, with a sandboxed Mac App Store 1.0.0 edition prepared.", "applicationCategory": "DeveloperApplication", "operatingSystem": "macOS 14 or later", "url": "https://yoloabdo.com/disksage/", "downloadUrl": "https://github.com/Abdo-codes/DiskSage/releases", "image": "https://yoloabdo.com/disksage/app-icon.png", "screenshot": [{"@id": "https://yoloabdo.com/disksage/#img-01"}, {"@id": "https://yoloabdo.com/disksage/#img-02"}, {"@id": "https://yoloabdo.com/disksage/#img-03"}, {"@id": "https://yoloabdo.com/disksage/#img-04"}], "softwareVersion": "1.0.0", "dateModified": "2026-12-06", "license": "https://opensource.org/licenses/MIT", "featureList": ["Menu bar disk usage ring and reclaimable cache breakdown", "Scans Xcode DerivedData, Archives, SwiftPM, npm, Cargo, Gradle, and CocoaPods caches", "Low and Review risk labels with per-item explanations and Keep rules", "Mac App Store edition runs 100% offline in App Sandbox and moves cleaned items to Trash", "Homebrew edition adds Git Worktrees review, Simulators, read-only CLI, and local MCP server", "Optional on-device review with Apple Foundation Models on macOS 26+"], "sameAs": ["https://github.com/Abdo-codes/DiskSage"], "author": {"@type": "Person", "@id": "https://yoloabdo.com/#person", "name": "Abdelrahman Eita", "url": "https://yoloabdo.com/"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}},
+        {"@type": "ImageObject", "@id": "https://yoloabdo.com/disksage/#img-01", "url": "https://yoloabdo.com/disksage/shot-01.webp", "contentUrl": "https://yoloabdo.com/disksage/shot-01.webp", "width": 1440, "height": 900, "name": "DiskSage Cleanup Review window", "caption": "DiskSage Cleanup Review showing developer caches, risk labels, per-item reasons, and Trash recovery scope."},
+        {"@type": "ImageObject", "@id": "https://yoloabdo.com/disksage/#img-02", "url": "https://yoloabdo.com/disksage/shot-02.webp", "contentUrl": "https://yoloabdo.com/disksage/shot-02.webp", "width": 1440, "height": 900, "name": "DiskSage menu bar dashboard", "caption": "DiskSage menu bar dashboard showing available SSD space, reclaimable category breakdown, and recent cleanup runs."},
+        {"@type": "ImageObject", "@id": "https://yoloabdo.com/disksage/#img-03", "url": "https://yoloabdo.com/disksage/shot-03.webp", "contentUrl": "https://yoloabdo.com/disksage/shot-03.webp", "width": 1440, "height": 900, "name": "DiskSage Setup folder authorization", "caption": "DiskSage App Sandbox setup letting you authorize specific developer folders using security-scoped bookmarks."},
+        {"@type": "ImageObject", "@id": "https://yoloabdo.com/disksage/#img-04", "url": "https://yoloabdo.com/disksage/shot-04.webp", "contentUrl": "https://yoloabdo.com/disksage/shot-04.webp", "width": 1440, "height": 900, "name": "DiskSage General and Safety settings", "caption": "DiskSage Safety and General settings showing offline operation, Trash-only cleanup in the Mac App Store build, and Keep rules."},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://yoloabdo.com/"}, {"@type": "ListItem", "position": 2, "name": "Apps", "item": "https://yoloabdo.com/apps/"}, {"@type": "ListItem", "position": 3, "name": "DiskSage", "item": "https://yoloabdo.com/disksage/"}]},
+        {"@type": "FAQPage", "@id": "https://yoloabdo.com/disksage/#faq", "mainEntity": [
+            {"@type": "Question", "name": "What is the difference between the Mac App Store and Homebrew editions?", "acceptedAnswer": {"@type": "Answer", "text": "The Mac App Store edition (1.0.0) runs strictly inside macOS App Sandbox with zero network entitlements, inspects only folders you explicitly authorize, moves every cleaned item to the Trash, and starts low-disk automatic cleanup off by default. The notarized Homebrew cask edition adds Git Worktrees review, Simulator devices and runtimes, a read-only CLI, local MCP server integration, and optional CLI/Ollama advisors, and deletes items permanently."}},
+            {"@type": "Question", "name": "Does DiskSage require Full Disk Access?", "acceptedAnswer": {"@type": "Answer", "text": "No. In the Mac App Store edition, DiskSage never asks for Full Disk Access; you pick exact folders such as ~/Developer or Xcode DerivedData through standard macOS security-scoped bookmarks."}},
+            {"@type": "Question", "name": "Can I recover items cleaned by DiskSage?", "acceptedAnswer": {"@type": "Answer", "text": "In the Mac App Store edition, every cleaned item moves to the macOS Trash so you can restore it anytime. In the Direct and Homebrew edition, deletions are permanent to reclaim space immediately after confirmation."}},
+            {"@type": "Question", "name": "Does DiskSage collect telemetry or upload file paths?", "acceptedAnswer": {"@type": "Answer", "text": "No. DiskSage has no analytics, no telemetry, no user accounts, and no remote servers. On macOS 26+ Macs with Apple Intelligence enabled, optional on-device advice uses Apple Foundation Models locally."}},
+            {"@type": "Question", "name": "Is DiskSage free and open source?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. DiskSage is completely free, open source under the MIT license, and has no ads or in-app purchases."}}
+        ]}
+    ] }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/disksage/assets/disksage.css">
+    <script>/* No Google Analytics on local hosts or on a device opted out with ?notrack (undo with ?track) */(function(){var q=location.search,off=/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)||/[?&]notrack\b/.test(q);try{if(/[?&]notrack\b/.test(q))localStorage.setItem("notrack","1");if(/[?&]track\b/.test(q))localStorage.removeItem("notrack");off=off||!!localStorage.getItem("notrack")}catch(e){}if(off)window["ga-disable-G-MKWK9CX2JJ"]=true})();</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKWK9CX2JJ"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-MKWK9CX2JJ");</script>
+    <script src="/assets/track.js" defer></script>
+</head>
+<body>
+    <nav class="site-nav">
+        <div class="wrap">
+            <a class="brand" href="/disksage/">
+                <img src="/disksage/app-icon-256.webp" alt="" width="36" height="36">
+                <span>DiskSage</span>
+            </a>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#install">Editions</a>
+                <a href="/disksage/privacy/">Privacy</a>
+                <a href="/disksage/support/">Support</a>
+                <a class="hide-sm" href="https://github.com/Abdo-codes/DiskSage" rel="noopener">GitHub</a>
+                <a href="/apps/">Apps</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap hero-grid">
+            <div>
+                <span class="kicker">Menu bar app for Mac</span>
+                <h1>Clean developer caches. <em>Keep your projects safe.</em></h1>
+                <p class="lead">DiskSage scans Xcode DerivedData, SwiftPM <code>.build</code> folders, npm, Cargo, Gradle, and CocoaPods caches from your menu bar, labels the risk of every item, and waits for your confirmation before anything moves.</p>
+                <div class="actions">
+                    <a class="button primary" href="#install" data-cta="disksage-hero">Install with Homebrew</a>
+                    <a class="button" href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">View on GitHub</a>
+                </div>
+                <ul class="notes" aria-label="App highlights">
+                    <li>Free &amp; open source (MIT)</li>
+                    <li>macOS 14+ &middot; Brew live &middot; MAS 1.0.0 prepared</li>
+                    <li>Zero tracking</li>
+                </ul>
+            </div>
+            <div class="frame">
+                <img src="/disksage/shot-01.webp" srcset="/disksage/shot-01-720.webp 720w, /disksage/shot-01.webp 1440w" sizes="(max-width: 900px) calc(100vw - 32px), 600px" alt="DiskSage Cleanup Review showing developer caches, sizes, risk labels, and Trash-safe removal" width="1440" height="900" fetchpriority="high">
+            </div>
+        </div>
+    </header>
+
+    <div class="stats">
+        <div class="wrap">
+            <div class="stat"><strong>Free</strong><span>MIT open source, no ads or subscriptions</span></div>
+            <div class="stat"><strong>Private</strong><span>No analytics, no accounts, runs locally</span></div>
+            <div class="stat"><strong>macOS 14+</strong><span>Native Swift &amp; SwiftUI menu bar app</span></div>
+        </div>
+    </div>
+
+    <main>
+        <section id="features">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="kicker">What it inspects</span>
+                    <h2>Every build cache, <em>explained before it goes.</em></h2>
+                    <p>Build directories fill an SSD faster than media files, yet blind <code>rm -rf</code> scripts break active builds or wipe ignored files. DiskSage checks build activity, explains why each folder is safe or risky, and lets you protect paths with Keep rules.</p>
+                </div>
+                <div class="features">
+                    <article class="feature">
+                        <span class="num">01</span>
+                        <h3>Clear risk labels</h3>
+                        <p>Every scanned cache, build artifact, and archive shows an estimated size, a <strong>Low risk</strong> or <strong>Review</strong> badge, and the exact reason it matched.</p>
+                    </article>
+                    <article class="feature">
+                        <span class="num">02</span>
+                        <h3>Multi-ecosystem coverage</h3>
+                        <p>Finds Xcode DerivedData, Archives, older DeviceSupport, SwiftPM <code>.build</code>, <code>node_modules</code>, Cargo, Gradle, CocoaPods, and npm caches.</p>
+                    </article>
+                    <article class="feature">
+                        <span class="num">03</span>
+                        <h3>Explicit folder access</h3>
+                        <p>The Mac App Store edition runs inside App Sandbox without asking for Full Disk Access. You pick only the folders you want DiskSage to inspect.</p>
+                    </article>
+                    <article class="feature">
+                        <span class="num">04</span>
+                        <h3>Trash recovery &amp; Keep rules</h3>
+                        <p>Add paths to your Keep list so active workspaces stay untouched. In the Mac App Store edition, cleaned items move safely to the Trash.</p>
+                    </article>
+                    <article class="feature">
+                        <span class="num">05</span>
+                        <h3>Apple on-device advice</h3>
+                        <p>On macOS 26+ Macs with Apple Intelligence enabled, ask Apple&rsquo;s on-device Foundation Models to review candidate metadata locally.</p>
+                    </article>
+                    <article class="feature">
+                        <span class="num">06</span>
+                        <h3>Power tools in Homebrew</h3>
+                        <p>Install via Homebrew for Git Worktrees review, Xcode Simulator cleanup, a read-only <code>disksage</code> CLI, and a local MCP server for coding agents.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section" aria-label="Screenshots">
+            <div class="wrap">
+                <div class="gallery">
+                    <div class="frame"><img src="/disksage/shot-01.webp" srcset="/disksage/shot-01-720.webp 720w, /disksage/shot-01.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 1120px) calc(50vw - 36px), 536px" alt="DiskSage Cleanup Review showing risk labels, sizes, and item explanations" width="720" height="450" loading="lazy" decoding="async"></div>
+                    <div class="frame"><img src="/disksage/shot-02.webp" srcset="/disksage/shot-02-720.webp 720w, /disksage/shot-02.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 1120px) calc(50vw - 36px), 536px" alt="DiskSage menu bar dashboard showing available disk capacity and cache breakdown" width="720" height="450" loading="lazy" decoding="async"></div>
+                    <div class="frame"><img src="/disksage/shot-03.webp" srcset="/disksage/shot-03-720.webp 720w, /disksage/shot-03.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 1120px) calc(50vw - 36px), 536px" alt="DiskSage folder authorization using macOS App Sandbox security-scoped bookmarks" width="720" height="450" loading="lazy" decoding="async"></div>
+                    <div class="frame"><img src="/disksage/shot-04.webp" srcset="/disksage/shot-04-720.webp 720w, /disksage/shot-04.webp 1440w" sizes="(max-width: 600px) calc(100vw - 32px), (max-width: 1120px) calc(50vw - 36px), 536px" alt="DiskSage Safety and General settings showing offline sandbox guarantees and Keep rules" width="720" height="450" loading="lazy" decoding="async"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="install">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="kicker">Choose your build</span>
+                    <h2>Two editions, <em>one codebase.</em></h2>
+                    <p>Pick the strict Mac App Store sandbox edition or the full developer workflow edition distributed via Homebrew and GitHub Releases.</p>
+                </div>
+                <div class="editions-grid">
+                    <article class="edition-card featured">
+                        <div class="edition-head">
+                            <h3>Homebrew / Direct</h3>
+                            <span class="edition-badge live">Live now</span>
+                        </div>
+                        <p>Developer ID signed &amp; notarized universal macOS binary for full developer machine maintenance.</p>
+                        <div class="install-box">brew install --cask Abdo-codes/tap/disksage</div>
+                        <ul class="edition-list">
+                            <li>Git Worktrees review (keeps branches, checks uncommitted &amp; ignored files)</li>
+                            <li>Xcode Simulators, runtimes &amp; read-only <code>disksage</code> CLI</li>
+                            <li>Local MCP server (<code>--mcp</code>) plus optional Ollama, Codex &amp; Claude advisors</li>
+                            <li>Permanent deletion &amp; low-disk automatic cleanup on by default (opt out via <code>defaults write</code>)</li>
+                        </ul>
+                        <p class="edition-note">Also available as a notarized ZIP on <a href="https://github.com/Abdo-codes/DiskSage/releases" target="_blank" rel="noopener">GitHub Releases</a>.</p>
+                    </article>
+
+                    <article class="edition-card">
+                        <div class="edition-head">
+                            <h3>Mac App Store (1.0.0)</h3>
+                            <span class="edition-badge soon">Prepared for review</span>
+                        </div>
+                        <p>100% offline App Sandbox build tailored for Mac App Store safety with zero network entitlements.</p>
+                        <ul class="edition-list">
+                            <li>Zero Full Disk Access: scans only folders you explicitly authorize</li>
+                            <li>Every cleaned build cache or artifact moves to the macOS Trash</li>
+                            <li>Low-disk automatic cleanup starts <strong>off</strong> by default</li>
+                            <li>Optional Apple Foundation Models on-device advice on macOS 26+</li>
+                        </ul>
+                        <p class="edition-note">No CLI, MCP server, external subprocesses, or Git worktree deletion inside the sandbox.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="kicker">How it works</span>
+                    <h2>Scan. <em>Review.</em> Reclaim space.</h2>
+                </div>
+                <ol class="steps">
+                    <li>
+                        <h3>Scan or authorize folders</h3>
+                        <p>Open DiskSage from the menu bar. In the sandboxed build, authorize <code>~/Developer</code>, DerivedData, or any project cache folder once.</p>
+                    </li>
+                    <li>
+                        <h3>Inspect sizes and risk</h3>
+                        <p>Filter by category or risk, read why an item is safe to regenerate, and exclude anything important with Keep rules.</p>
+                    </li>
+                    <li>
+                        <h3>Confirm cleanup</h3>
+                        <p>Approve your selection in one confirmation dialog. Every run is recorded in your local cleanup history and JSONL logs.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="privacy">
+            <div class="wrap">
+                <div class="privacy-card">
+                    <div>
+                        <span class="kicker">Private by design</span>
+                        <h2>Zero tracking. <em>Built in public.</em></h2>
+                        <p>The Mac App Store edition runs 100% offline in App Sandbox with zero network entitlements. Your folder bookmarks, schedules, and cleanup history never leave your Mac. Read the full source code or privacy policy anytime.</p>
+                        <div class="links">
+                            <a href="/disksage/privacy/">Read the Privacy Policy</a>
+                            <a href="/disksage/support/">Get Support</a>
+                            <a href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">Source on GitHub</a>
+                        </div>
+                    </div>
+                    <ul>
+                        <li>Mac App Store edition collects zero data</li>
+                        <li>No analytics, accounts, or telemetry</li>
+                        <li>Trash-only recovery in App Sandbox</li>
+                        <li>Open source under the MIT license</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="guides">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="kicker">Related guides &amp; tools</span>
+                    <h2>Go deeper on Mac developer hygiene</h2>
+                    <p>Before deleting anything by hand, check our step-by-step developer guides or pair DiskSage with Nightcap Awake for overnight builds and AI coding agents.</p>
+                </div>
+                <div class="features">
+                    <article class="feature">
+                        <span class="num">Guide</span>
+                        <h3><a href="/blog/xcode-deriveddata-safe-to-delete/">Xcode DerivedData Safe to Delete?</a></h3>
+                        <p>Exact <code>~/Library/Developer</code> breakdown: what regenerates safely, what breaks crash symbolication, and command-line cleanup steps.</p>
+                    </article>
+                    <article class="feature">
+                        <span class="num">Guide</span>
+                        <h3><a href="/blog/git-worktree-remove-keep-branch/">git worktree remove: Keep Branch</a></h3>
+                        <p>How to remove leftover agent worktrees cleanly without losing branches or silently wiping ignored <code>.env</code> files.</p>
+                    </article>
+                    <article class="feature">
+                        <span class="num">Mac App</span>
+                        <h3><a href="/nightcap-awake/">Nightcap Awake for Mac</a></h3>
+                        <p>Free menu bar utility that keeps your Mac awake only while Xcode, Codex, or Ghostty run, then lets it sleep.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="kicker">Questions</span>
+                    <h2>Good to know</h2>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>What is the difference between the Mac App Store and Homebrew editions?</summary>
+                        <div class="faq-answer">The Mac App Store edition (<code>1.0.0</code>) runs strictly inside macOS App Sandbox with zero network entitlements, inspects only folders you authorize, moves cleaned items to the Trash, and starts low-disk automatic cleanup off by default. The notarized Homebrew cask edition adds Git Worktrees review, Simulators, a read-only CLI, local MCP server integration, and optional local Ollama/CLI advisors, and deletes items permanently.</div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Does DiskSage ask for Full Disk Access?</summary>
+                        <div class="faq-answer">No. In the Mac App Store edition, DiskSage only reads and cleans folders you explicitly choose through macOS security-scoped bookmarks in <strong>Setup</strong> or <strong>Settings &rarr; Folders</strong>.</div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Are cleaned items moved to Trash or deleted permanently?</summary>
+                        <div class="faq-answer">In the Mac App Store edition, every cleaned item moves to the macOS Trash so you can restore it if needed. In the Homebrew / Direct edition, deletions remove files directly to reclaim SSD space right away after your confirmation.</div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Is low-disk automatic cleanup on by default?</summary>
+                        <div class="faq-answer">In the Mac App Store edition, automatic low-disk cleanup starts <strong>off</strong> by default and can be toggled in <strong>Settings &rarr; General &amp; Safety</strong>. In the Homebrew / Direct edition, it starts on at a 15 GiB threshold and can be turned off anytime in Settings or via <code>defaults write com.abdoeaita.DiskSage automaticCleanupEnabled -bool false</code>.</div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>How does Apple on-device advice work?</summary>
+                        <div class="faq-answer">On Macs running macOS 26 or later with Apple Intelligence enabled, you can trigger on-device review from the menu bar or Review window. Only candidate metadata (category, size, risk level, and reason) is evaluated locally via Apple&rsquo;s Foundation Models framework.</div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Is DiskSage free?</summary>
+                        <div class="faq-answer">Yes. Both editions of DiskSage are free and open source under the MIT license on <a href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">GitHub</a>, with no ads, accounts, or in-app purchases.</div>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="wrap">
+                <img class="icon" src="/disksage/app-icon-256.webp" alt="DiskSage app icon" width="96" height="96" loading="lazy">
+                <h2>Reclaim your SSD <em>with confidence.</em></h2>
+                <p>Install DiskSage today via Homebrew or inspect the source on GitHub. Questions or feedback? <a href="/disksage/support/">Visit support</a>, <a href="https://github.com/Abdo-codes/DiskSage/issues" target="_blank" rel="noopener">open an issue</a>, or <a href="mailto:abdulrhman.eaita@gmail.com">email me</a>.</p>
+                <div class="actions">
+                    <a class="button primary" href="#install" data-cta="disksage-footer">Install with Homebrew</a>
+                    <a class="button" href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">GitHub Repository</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <span>&copy; 2026 Abdelrahman Eita</span>
+            <div class="footer-links">
+                <a href="/disksage/privacy/">Privacy</a>
+                <a href="/disksage/support/">Support</a>
+                <a href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">Source code</a>
+                <a href="/nightcap-awake/">Nightcap Awake</a>
+                <a href="/apps/">All apps</a>
+                <a href="/">yoloabdo.com</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

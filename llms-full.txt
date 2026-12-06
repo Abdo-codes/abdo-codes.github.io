@@ -1,6 +1,6 @@
 # yoloabdo.com — Abdelrahman Eita
 
-> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has published eleven apps on the App Store: Sajdah (also spelled Sajda; Quran for Apple TV), Tally (scoreboard and score keeper for Apple TV and iPhone), Capybara Rush (iPhone reflex game), Wi-Fi QR (guest Wi-Fi QR code maker and printable sign app), Tateemi (Arabic vaccination tracker), Nightcap Awake (Mac menu bar app that keeps the Mac awake while chosen apps run), Angry Nona: Night Shift (iPhone nanny game), ColorTalk (iPad ABC coloring app for children 5 and under), SwingCoach (kettlebell rep counter and form coach for iPhone, iPad, and Apple Watch), Baba Abdo (كشري بابا عبده, an Egyptian koshary cooking game for iPhone in Arabic and English: https://yoloabdo.com/baba-abdo/en/), and Hona Elqahra (هنا القاهرة, Quran radio for iPhone on a vintage receiver with one tuning knob: https://yoloabdo.com/hona-elqahra/). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
+> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has published eleven apps on the App Store: Sajdah (also spelled Sajda; Quran for Apple TV), Tally (scoreboard and score keeper for Apple TV and iPhone), Capybara Rush (iPhone reflex game), Wi-Fi QR (guest Wi-Fi QR code maker and printable sign app), Tateemi (Arabic vaccination tracker), Nightcap Awake (Mac menu bar app that keeps the Mac awake while chosen apps run), Angry Nona: Night Shift (iPhone nanny game), ColorTalk (iPad ABC coloring app for children 5 and under), SwingCoach (kettlebell rep counter and form coach for iPhone, iPad, and Apple Watch), Baba Abdo (كشري بابا عبده, an Egyptian koshary cooking game for iPhone in Arabic and English: https://yoloabdo.com/baba-abdo/en/), and Hona Elqahra (هنا القاهرة, Quran radio for iPhone on a vintage receiver with one tuning knob: https://yoloabdo.com/hona-elqahra/), plus the open-source Mac developer utility DiskSage (live via Homebrew; Mac App Store 1.0.0 prepared). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
 
 ## About Abdelrahman Eita
 
@@ -330,6 +330,34 @@
 
 - Built by Abdelrahman Eita
 - Contact: abdulrhman.eaita@gmail.com
+
+---
+
+# DiskSage - Safe Developer Disk Cleanup for Mac
+
+> DiskSage is a free, open-source (MIT) macOS 14+ menu bar utility that inspects Xcode DerivedData, Archives, older DeviceSupport, SwiftPM `.build`, `node_modules`, Cargo, Gradle, and CocoaPods caches with risk labels, per-item explanations, and Keep rules. Available notarized via Homebrew (`brew install --cask Abdo-codes/tap/disksage`) and GitHub Releases, with a strictly sandboxed Mac App Store `1.0.0` edition prepared that runs 100% offline with zero network entitlements, explicit security-scoped folder access, Trash-only cleanup, and optional Apple Foundation Models on-device advice on macOS 26+.
+
+## Links
+
+- [Landing Page](https://yoloabdo.com/disksage/)
+- [Privacy Policy](https://yoloabdo.com/disksage/privacy/)
+- [Support](https://yoloabdo.com/disksage/support/)
+- [Source code on GitHub](https://github.com/Abdo-codes/DiskSage)
+- [GitHub Releases](https://github.com/Abdo-codes/DiskSage/releases)
+- [Issues](https://github.com/Abdo-codes/DiskSage/issues)
+
+## Key Features
+
+- **Risk Labels & Reasons** - Low risk and Review badges with exact path and rule explanations before anything moves
+- **Multi-Ecosystem Coverage** - Xcode DerivedData, Archives, older DeviceSupport, SwiftPM `.build`, `node_modules`, Cargo, Gradle, CocoaPods, and npm caches
+- **Two Editions** - Mac App Store (`1.0.0`, App Sandbox, explicit folder bookmarks, Trash recovery, automatic cleanup off by default); Homebrew / Direct (adds Git Worktrees review, Simulators, read-only `disksage` CLI, local MCP server, optional local Ollama/Codex/Claude advisors)
+- **Apple On-Device Advice** - optional Foundation Models candidate review on macOS 26+ Macs with Apple Intelligence enabled
+- **Keep Rules & History** - protect important paths permanently and inspect local cleanup history and JSONL logs
+
+## Pricing
+
+- Free & open source (MIT)
+- No ads, no accounts, no tracking
 
 ---
 
