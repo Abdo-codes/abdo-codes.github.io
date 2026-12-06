@@ -3,31 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>git worktree remove: Keep the Branch (.env Warning &amp; Fixes)</title>
-    <meta name="keywords" content="git worktree remove keep branch, git remove worktree but keep branch, does git worktree remove delete the branch, git worktree remove vs prune, git worktree remove force, git worktree remove all, git worktree remove locked worktree, how to delete a git worktree, claude code worktrees disk space, DiskSage">
-    <meta name="description" content="git worktree remove keeps the branch, yet silently deletes ignored .env files. Exact commands, remove vs prune, and 'cannot delete branch' error fixes.">
+    <title>git worktree remove: Keep Branch &amp; Fix 'Cannot Delete Branch'</title>
+    <meta name="keywords" content="git worktree remove keep branch, cannot delete branch used by worktree, git remove worktree but keep branch, does git worktree remove delete the branch, git worktree remove vs prune, git worktree remove force, git worktree remove all, git worktree remove locked worktree, how to delete a git worktree, claude code worktrees disk space, DiskSage">
+    <meta name="description" content="Copy-paste commands to remove a git worktree and keep its branch, fix 'cannot delete branch used by worktree', avoid silent .env loss, and batch-clean.">
     <link rel="canonical" href="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/">
     <meta property="og:site_name" content="Abdelrahman Eita">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="git worktree remove: Keep the Branch (.env Warning &amp; Fixes)">
-    <meta property="og:description" content="git worktree remove keeps the branch, yet silently deletes ignored .env files. Exact commands, remove vs prune, and 'cannot delete branch' error fixes.">
+    <meta property="og:title" content="git worktree remove: Keep Branch &amp; Fix 'Cannot Delete Branch'">
+    <meta property="og:description" content="Copy-paste commands to remove a git worktree and keep its branch, fix 'cannot delete branch used by worktree', avoid silent .env loss, and batch-clean.">
     <meta property="og:image" content="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:alt" content="Text: Remove a worktree. Keep the branch. The folder is struck out. The branch and the commits stay.">
     <meta property="article:published_time" content="2026-11-21T14:00:00Z">
-    <meta property="article:modified_time" content="2026-12-03T06:00:00Z">
+    <meta property="article:modified_time" content="2026-12-06T12:00:00Z">
     <meta property="article:author" content="https://yoloabdo.com/">
     <meta property="article:section" content="Developer tools">
     <meta property="article:tag" content="Git">
     <meta property="article:tag" content="AI coding agents">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:creator" content="@yoloabdo">
-    <meta name="twitter:title" content="git worktree remove: Keep the Branch (.env Warning &amp; Fixes)">
-    <meta name="twitter:description" content="git worktree remove keeps the branch, yet silently deletes ignored .env files. Exact commands, remove vs prune, and 'cannot delete branch' error fixes.">
+    <meta name="twitter:title" content="git worktree remove: Keep Branch &amp; Fix 'Cannot Delete Branch'">
+    <meta name="twitter:description" content="Copy-paste commands to remove a git worktree and keep its branch, fix 'cannot delete branch used by worktree', avoid silent .env loss, and batch-clean.">
     <meta name="twitter:image" content="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/og-image.jpg">
     <meta name="twitter:image:alt" content="Text: Remove a worktree. Keep the branch. The folder is struck out. The branch and the commits stay.">
     <meta name="author" content="Abdelrahman Eita">
@@ -62,20 +62,24 @@
     {
       "@type": "BlogPosting",
       "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#post",
-      "headline": "git worktree remove: Keep the Branch (.env Warning & Fixes)",
-      "description": "git worktree remove keeps the branch, yet silently deletes ignored .env files. Exact commands, remove vs prune, and 'cannot delete branch' error fixes.",
+      "headline": "git worktree remove: Keep Branch & Fix 'Cannot Delete Branch'",
+      "description": "Copy-paste commands to remove a git worktree and keep its branch, fix 'cannot delete branch used by worktree', avoid silent .env loss, and batch-clean.",
       "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/",
       "mainEntityOfPage": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/",
       "image": [
         "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/og-image.jpg",
-        "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/diagram.webp",
-        "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/remove-vs-prune.webp"
+        { "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#img-diagram" },
+        { "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#img-demo" },
+        { "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#img-errors" },
+        { "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#img-prune" },
+        { "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#img-checklist" },
+        { "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#img-disksage" }
       ],
       "datePublished": "2026-11-21T14:00:00Z",
-      "dateModified": "2026-12-03T06:00:00Z",
+      "dateModified": "2026-12-06T12:00:00Z",
       "inLanguage": "en",
       "articleSection": "Developer tools",
-      "keywords": ["git worktree remove keep branch", "git remove worktree but keep branch", "does git worktree remove delete the branch", "git worktree remove vs prune", "git worktree remove force", "git worktree remove all", "git worktree remove locked worktree"],
+      "keywords": ["git worktree remove keep branch", "cannot delete branch used by worktree", "git remove worktree but keep branch", "does git worktree remove delete the branch", "git worktree remove vs prune", "git worktree remove force", "git worktree remove all", "git worktree remove locked worktree"],
       "author": { "@type": "Person", "@id": "https://yoloabdo.com/#person", "name": "Abdelrahman Eita", "url": "https://yoloabdo.com/" },
       "publisher": { "@id": "https://yoloabdo.com/#person" },
       "about": {
@@ -88,6 +92,67 @@
         "runtimePlatform": "macOS 14 or later"
       },
       "isPartOf": { "@id": "https://yoloabdo.com/blog/#blog" }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#img-diagram",
+      "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/diagram.webp",
+      "contentUrl": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/diagram.webp",
+      "width": 1400,
+      "height": 520,
+      "name": "Diagram of git worktree remove: what is deleted vs what stays",
+      "caption": "git worktree remove deletes the worktree folder and admin entry while keeping the branch and commits.",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#img-demo",
+      "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/terminal-demo.webp",
+      "contentUrl": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/terminal-demo.webp",
+      "width": 1300,
+      "height": 500,
+      "name": "Terminal output of git worktree remove keeping the branch",
+      "caption": "Real Git 2.54.0 terminal output showing git worktree remove removing the folder while git branch still lists feature."
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#img-errors",
+      "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/terminal-errors.webp",
+      "contentUrl": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/terminal-errors.webp",
+      "width": 1300,
+      "height": 480,
+      "name": "Four git worktree remove errors and messages in Terminal",
+      "caption": "Four real git worktree remove errors: main working tree, not a working tree, modified or untracked files, and locked working tree."
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#img-prune",
+      "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/remove-vs-prune.webp",
+      "contentUrl": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/remove-vs-prune.webp",
+      "width": 1400,
+      "height": 570,
+      "name": "git worktree remove vs git worktree prune vs rm -rf compared",
+      "caption": "Comparison of git worktree remove, git worktree prune, and rm -rf across the checkout folder, admin data, and branch."
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#img-checklist",
+      "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/checklist.webp",
+      "contentUrl": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/checklist.webp",
+      "width": 1200,
+      "height": 700,
+      "name": "Five checks before removing a git worktree",
+      "caption": "Checklist before git worktree remove: check main worktree, clean status, commits on branch, locks, and ignored files like .env."
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#img-disksage",
+      "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/disksage-worktrees.webp",
+      "contentUrl": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/disksage-worktrees.webp",
+      "width": 1400,
+      "height": 600,
+      "name": "DiskSage Git Worktrees review interface illustration",
+      "caption": "DiskSage Git Worktrees review showing clean checkouts, local-only commits, uncommitted changes, and Remove Selected confirmation."
     },
     {
       "@type": "FAQPage",
@@ -137,7 +202,7 @@
             <p class="dek">Removing a worktree keeps the branch and commits—but silently deletes ignored files like .env without --force. Exact commands, remove vs prune, error fixes, and a safe batch loop.</p>
             <div class="byline">
                 <img src="/images/optimized/profile.webp" alt="" width="36" height="36">
-                <span><a href="/">Abdelrahman Eita</a> · Updated <time datetime="2026-12-03">3 December 2026</time></span>
+                <span><a href="/">Abdelrahman Eita</a> · Updated <time datetime="2026-12-06">6 December 2026</time></span>
             </div>
 
             <figure class="hero-figure">
@@ -148,6 +213,14 @@
             <div class="prose">
                 <p><strong>No. <code>git worktree remove</code> does not delete the branch.</strong> It deletes the worktree folder and the administrative files that Git keeps for it. The branch and its commits stay in the repository. The <a href="https://git-scm.com/docs/git-worktree" target="_blank" rel="noopener">official git-worktree docs</a> do not say that remove deletes a branch, and my test below confirms it.</p>
                 <p><strong>Warning:</strong> a normal <code>git worktree remove</code> also deletes ignored files, such as <code>.env</code> or local notes. Git counts a worktree as clean when it has no untracked files and no changes to tracked files (<a href="https://git-scm.com/docs/git-worktree#Documentation/git-worktree.txt-remove" rel="noopener">git docs</a>). Ignored files do not count, so Git does not stop you. Run <code>git -C &lt;path&gt; status --short --ignored</code> before every removal. Only clean worktrees can be removed. The main worktree cannot be removed. This guide covers the errors you will see, prune, <code>--force</code>, locks, and a loop to remove many worktrees. If you run long AI coding agent sessions across worktrees on macOS, <a href="/nightcap-awake/">Nightcap Awake keeps your Mac awake while agents run</a> (see <a href="/nightcap-awake/vs-amphetamine/">how Nightcap Awake compares to Amphetamine and caffeinate</a>), and <a href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">DiskSage</a> (my open source Mac app) lets you review leftover worktrees before removing them.</p>
+                <section class="summary" aria-labelledby="quick-cmd-title">
+                    <h2 id="quick-cmd-title">Copy-paste commands</h2>
+                    <ul>
+                        <li><strong>Remove worktree, keep branch:</strong> first check ignored files like <code>.env</code> with <code>git -C ../wt status --short --ignored</code>; only if the output is empty (or after copying what you need), run <code>git worktree remove ../wt</code>.</li>
+                        <li><strong>Fix <code>cannot delete branch used by worktree</code>:</strong> after checking ignored files, run <code>git worktree remove ../wt</code> (or <code>git worktree prune</code> if the folder is already deleted), then <code>git branch -d &lt;branch&gt;</code>.</li>
+                        <li><strong>Review worktrees visually on macOS before deleting:</strong> <code>brew install --cask Abdo-codes/tap/disksage</code></li>
+                    </ul>
+                </section>
                 <nav class="toc" aria-label="In this guide">
                     <ul>
                         <li><a href="#demo">Does git worktree remove delete the branch?</a></li>
@@ -278,7 +351,7 @@ while IFS= read -r wt; do du -sh "$wt"; done</code></pre>
                 <img class="icon" src="disksage-icon.webp" alt="" width="72" height="72">
                 <div>
                     <h2 id="cta-title">DiskSage: developer disk cleanup for macOS</h2>
-                    <p>Reviews Git worktrees and build caches, explains the risk of each item and asks before it deletes. Open source, MIT. macOS 14 or later.</p>
+                    <p>Reviews Git worktrees and build caches, explains the risk of each item and asks before it deletes. Install with <code>brew install --cask Abdo-codes/tap/disksage</code> (open source, MIT, macOS 14+).</p>
                 </div>
                 <div class="actions">
                     <a class="gh" href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener" data-cta="disksage-worktrees">View DiskSage on GitHub</a>

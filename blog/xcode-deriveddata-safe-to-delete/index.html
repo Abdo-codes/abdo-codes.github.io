@@ -3,30 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Xcode DerivedData: Safe to Delete? How to Clear It (2026)</title>
+    <title>Xcode DerivedData Safe to Delete? Commands &amp; Every Folder</title>
     <meta name="keywords" content="is xcode deriveddata safe to delete, xcode deriveddata location, xcode clean deriveddata command line, delete old xcode simulators, xcode simulator runtime delete, xcode delete unavailable simulators, clear xcode cache, xcode clear spm cache, xcode device support delete, DiskSage">
-    <meta name="description" content="Yes, DerivedData is safe to delete. See every Xcode folder in ~/Library/Developer: what it holds, the risk, the size check and the exact command.">
+    <meta name="description" content="Copy-paste commands to safely clear Xcode DerivedData, old simulators &amp; SPM caches—plus which ~/Library/Developer folders break crash logs if rm'd.">
     <link rel="canonical" href="https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/">
     <meta property="og:site_name" content="Abdelrahman Eita">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="Xcode DerivedData: Safe to Delete? How to Clear It (2026)">
-    <meta property="og:description" content="Yes, DerivedData is safe to delete. See every Xcode folder in ~/Library/Developer: what it holds, the risk, the size check and the exact command.">
+    <meta property="og:title" content="Xcode DerivedData Safe to Delete? Commands &amp; Every Folder">
+    <meta property="og:description" content="Copy-paste commands to safely clear Xcode DerivedData, old simulators &amp; SPM caches—plus which ~/Library/Developer folders break crash logs if rm'd.">
     <meta property="og:image" content="https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:alt" content="A traffic-light chart of Xcode folders: DerivedData green, Archives amber, simulator runtimes red.">
     <meta property="article:published_time" content="2026-11-21T13:00:00Z">
+    <meta property="article:modified_time" content="2026-12-06T12:00:00Z">
     <meta property="article:author" content="https://yoloabdo.com/">
     <meta property="article:section" content="Developer tools">
     <meta property="article:tag" content="Xcode">
     <meta property="article:tag" content="macOS">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:creator" content="@yoloabdo">
-    <meta name="twitter:title" content="Xcode DerivedData: Safe to Delete? How to Clear It (2026)">
-    <meta name="twitter:description" content="Yes, DerivedData is safe to delete. See every Xcode folder in ~/Library/Developer: what it holds, the risk, the size check and the exact command.">
+    <meta name="twitter:title" content="Xcode DerivedData Safe to Delete? Commands &amp; Every Folder">
+    <meta name="twitter:description" content="Copy-paste commands to safely clear Xcode DerivedData, old simulators &amp; SPM caches—plus which ~/Library/Developer folders break crash logs if rm'd.">
     <meta name="twitter:image" content="https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/og-image.jpg">
     <meta name="twitter:image:alt" content="A traffic-light chart of Xcode folders: DerivedData green, Archives amber, simulator runtimes red.">
     <meta name="author" content="Abdelrahman Eita">
@@ -61,17 +62,20 @@
     {
       "@type": "BlogPosting",
       "@id": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/#post",
-      "headline": "Xcode DerivedData: Safe to Delete? How to Clear It (2026)",
-      "description": "Yes, DerivedData is safe to delete. See every Xcode folder in ~/Library/Developer: what it holds, the risk, the size check and the exact command.",
+      "headline": "Xcode DerivedData Safe to Delete? Commands & Every Folder",
+      "description": "Copy-paste commands to safely clear Xcode DerivedData, old simulators & SPM caches—plus which ~/Library/Developer folders break crash logs if rm'd.",
       "url": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/",
       "mainEntityOfPage": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/",
       "image": [
         "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/og-image.jpg",
-        "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/folder-map.webp",
-        "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/traffic-light.webp"
+        { "@id": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/#img-folder-map" },
+        { "@id": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/#img-measure" },
+        { "@id": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/#img-traffic-light" },
+        { "@id": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/#img-simctl" },
+        { "@id": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/#img-disksage" }
       ],
       "datePublished": "2026-11-21T13:00:00Z",
-      "dateModified": "2026-11-21T13:00:00Z",
+      "dateModified": "2026-12-06T12:00:00Z",
       "inLanguage": "en",
       "articleSection": "Developer tools",
       "keywords": ["is xcode deriveddata safe to delete", "xcode deriveddata location", "delete xcode simulators", "xcode simulator runtime delete", "clear xcode cache", "xcode clear spm cache", "xcode device support delete"],
@@ -87,6 +91,57 @@
         "runtimePlatform": "macOS 14 or later"
       },
       "isPartOf": { "@id": "https://yoloabdo.com/blog/#blog" }
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/#img-folder-map",
+      "url": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/folder-map.webp",
+      "contentUrl": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/folder-map.webp",
+      "width": 1400,
+      "height": 540,
+      "name": "Map of ~/Library/Developer Xcode folders and sizes",
+      "caption": "Visual map of DerivedData, Archives, iOS DeviceSupport, simulator devices, SwiftPM cache, CocoaPods cache, and simulator runtimes.",
+      "representativeOfPage": true
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/#img-measure",
+      "url": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/terminal-measure.webp",
+      "contentUrl": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/terminal-measure.webp",
+      "width": 1300,
+      "height": 640,
+      "name": "Terminal du -sh and xcrun simctl runtime list output",
+      "caption": "Measuring Xcode DerivedData, Archives, DeviceSupport, CoreSimulator Devices, SwiftPM cache, and simulator runtimes."
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/#img-traffic-light",
+      "url": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/traffic-light.webp",
+      "contentUrl": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/traffic-light.webp",
+      "width": 1200,
+      "height": 765,
+      "name": "Traffic-light safety chart for deleting Xcode folders",
+      "caption": "Safety verdict for Xcode folders: DerivedData and package caches green, Archives and simulator devices amber, simulator runtimes red."
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/#img-simctl",
+      "url": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/terminal-simctl.webp",
+      "contentUrl": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/terminal-simctl.webp",
+      "width": 1300,
+      "height": 700,
+      "name": "xcrun simctl commands to delete unavailable simulators and outdated runtimes",
+      "caption": "Terminal examples of xcrun simctl delete unavailable and xcrun simctl runtime delete with --outdated and --dry-run."
+    },
+    {
+      "@type": "ImageObject",
+      "@id": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/#img-disksage",
+      "url": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/disksage-review.webp",
+      "contentUrl": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/disksage-review.webp",
+      "width": 1400,
+      "height": 620,
+      "name": "DiskSage Review window for Xcode DerivedData and caches",
+      "caption": "DiskSage Review window showing risk labels for Xcode DerivedData, DeviceSupport, and simulator devices."
     },
     {
       "@type": "FAQPage",
@@ -136,7 +191,7 @@
             <p class="dek">Yes, for DerivedData. Other Xcode folders are not as safe. Here is each folder, what you lose, and the exact command.</p>
             <div class="byline">
                 <img src="/images/optimized/profile.webp" alt="" width="36" height="36">
-                <span><a href="/">Abdelrahman Eita</a> · <time datetime="2026-11-21">21 November 2026</time></span>
+                <span><a href="/">Abdelrahman Eita</a> · Updated <time datetime="2026-12-06">6 December 2026</time></span>
             </div>
 
             <figure class="hero-figure">
@@ -147,6 +202,14 @@
             <div class="prose">
                 <p><strong>Yes, Xcode DerivedData is safe to delete.</strong> It holds build products, indexes and caches. Xcode makes them again when you build. You lose only time, because the next build is slower (if you step away during long clean builds, <a href="/nightcap-awake/">Nightcap Awake keeps your Mac awake while Xcode builds</a>, or compare <a href="/nightcap-awake/vs-amphetamine/">Nightcap Awake vs Amphetamine and KeepingYouAwake</a>). Quit Xcode first.</p>
                 <p>Developers say the same in the accepted answer on the <a href="https://developer.apple.com/forums/thread/812408" target="_blank" rel="noopener">Apple Developer Forums</a>. Some other folders are different. Archives hold crash symbols. Simulator runtimes can come back after you delete them. This guide covers each one. It also has one tool that does the review for you: <a href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">DiskSage</a>, my open source Mac app.</p>
+                <section class="summary" aria-labelledby="quick-cmd-title">
+                    <h2 id="quick-cmd-title">Copy-paste safe cleanup commands</h2>
+                    <ul>
+                        <li><strong>Clear all DerivedData (quit Xcode first):</strong> <code>rm -rf ~/Library/Developer/Xcode/DerivedData/*</code></li>
+                        <li><strong>Remove unsupported simulators &amp; preview outdated runtimes:</strong> <code>xcrun simctl delete unavailable &amp;&amp; xcrun simctl runtime delete --outdated --dry-run</code></li>
+                        <li><strong>Review caches with risk labels in DiskSage (notarized Homebrew cask):</strong> <code>brew install --cask Abdo-codes/tap/disksage</code></li>
+                    </ul>
+                </section>
                 <nav class="toc" aria-label="In this guide">
                     <ul>
                         <li><a href="#measure">Measure first</a></li>
@@ -246,12 +309,14 @@
                 <p>You choose the items. DiskSage asks you to confirm each manual deletion. It keeps a history and a local log at <code>~/Library/Logs/DiskSage/cleanup.jsonl</code>. In Settings you can add keep rules for paths and for simulator names.</p>
                 <p><strong>Read this before you install.</strong> Deletion is permanent. Items do not go to the Trash. Low-disk automatic cleanup is on by default, at 15 GiB of free space. It removes low-risk targets without a prompt. To start in review-only mode, run this before the first launch:</p>
                 <pre><code>defaults write com.abdoeaita.DiskSage automaticCleanupEnabled -bool false</code></pre>
-                <p>There is no notarized installer. You build it from source with Xcode 27, which is the tested toolchain:</p>
+                <p>Install the Developer ID signed and notarized universal app with Homebrew (which also links the read-only <code>disksage</code> CLI):</p>
+                <pre><code>brew install --cask Abdo-codes/tap/disksage</code></pre>
+                <p>Or build from source with Xcode 27 (local builds are ad-hoc signed):</p>
                 <pre><code>git clone https://github.com/Abdo-codes/DiskSage.git
 cd DiskSage
 ./Scripts/build-app.sh release
 open .build/release/DiskSage.app</code></pre>
-                <p>Local builds are ad-hoc signed. Click the menu-bar drive icon, scan, and choose <strong>Review items</strong>. DiskSage can also review <a href="/blog/git-worktree-remove-keep-branch/">Git worktrees</a> and has an MCP server for Claude Code and Codex.</p>
+                <p>Click the menu-bar drive icon, scan, and choose <strong>Review items</strong>. DiskSage can also review <a href="/blog/git-worktree-remove-keep-branch/">Git worktrees</a> and has an MCP server for Claude Code and Codex.</p>
 
                 <h2 id="compare">Terminal, Xcode, DevCleaner or DiskSage</h2>
                 <p>Each way fits a different person. The table shows what each one does well.</p>
@@ -263,7 +328,7 @@ open .build/release/DiskSage.app</code></pre>
                             <tr><th scope="row">Terminal by hand</th><td>Full control. Reaches runtimes and every cache with <code>simctl</code> and the tool commands.</td><td>No risk label. One wrong path deletes the wrong thing. No history.</td><td>Free. Built in.</td></tr>
                             <tr><th scope="row">Xcode settings</th><td>The safe way to remove runtimes (Components). Apple supports it.</td><td>Only runtimes and simulators. You still clear DerivedData and caches yourself. Reports of leftovers.</td><td>Free. Built in.</td></tr>
                             <tr><th scope="row"><a href="https://github.com/vashpan/xcode-dev-cleaner" target="_blank" rel="noopener">DevCleaner for Xcode</a></th><td>Archives, DeviceSupport, DerivedData, documentation cache and old logs, in one window.</td><td>Its README lists no simulators or runtimes. It uses internal Xcode folder structures. It was tested on Xcode 15.</td><td>Free, GPL-3.0. On the Mac App Store.</td></tr>
-                            <tr><th scope="row"><a href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">DiskSage</a></th><td>One review with a risk label and a reason for each item, a confirmation, history and keep rules. Also npm, Go, Homebrew and more.</td><td>No Archives or runtimes. Permanent deletion. Automatic cleanup is on by default. Build from source.</td><td>Free, MIT. Not notarized.</td></tr>
+                            <tr><th scope="row"><a href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">DiskSage</a></th><td>One review with a risk label and a reason for each item, a confirmation, history and keep rules. Also npm, Go, Homebrew and more.</td><td>No Archives or runtimes. Permanent deletion. Automatic cleanup is on by default (opt out with <code>defaults write</code>).</td><td>Free, MIT. Notarized Homebrew cask or build from source.</td></tr>
                         </tbody>
                     </table>
                 </div>
