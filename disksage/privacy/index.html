@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — DiskSage</title>
+    <meta name="description" content="DiskSage privacy policy. The Mac App Store edition runs 100% offline in App Sandbox, collects zero data, and keeps all folder authorizations and logs locally on your Mac.">
+    <link rel="canonical" href="https://yoloabdo.com/disksage/privacy/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yoloabdo.com/disksage/privacy/">
+    <meta property="og:site_name" content="DiskSage">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Privacy Policy — DiskSage">
+    <meta property="og:description" content="DiskSage collects nothing. The Mac App Store edition runs 100% offline inside macOS App Sandbox.">
+    <meta property="og:image" content="https://yoloabdo.com/disksage/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Privacy Policy — DiskSage">
+    <meta name="twitter:description" content="DiskSage collects nothing. The Mac App Store edition runs 100% offline inside macOS App Sandbox.">
+    <meta name="twitter:image" content="https://yoloabdo.com/disksage/og-image.jpg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/disksage/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/disksage/apple-touch-icon.png">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#071410">
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://yoloabdo.com/" },
+        { "@type": "ListItem", "position": 2, "name": "DiskSage", "item": "https://yoloabdo.com/disksage/" },
+        { "@type": "ListItem", "position": 3, "name": "Privacy Policy", "item": "https://yoloabdo.com/disksage/privacy/" }
+    ]}
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/disksage/assets/page.css">
+    <script>/* No Google Analytics on local hosts or on a device opted out with ?notrack (undo with ?track) */(function(){var q=location.search,off=/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)||/[?&]notrack\b/.test(q);try{if(/[?&]notrack\b/.test(q))localStorage.setItem("notrack","1");if(/[?&]track\b/.test(q))localStorage.removeItem("notrack");off=off||!!localStorage.getItem("notrack")}catch(e){}if(off)window["ga-disable-G-MKWK9CX2JJ"]=true})();</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKWK9CX2JJ"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-MKWK9CX2JJ");</script>
+    <script src="/assets/track.js" defer></script>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="/disksage/" class="nav-brand">DiskSage</a>
+            <span class="nav-sep">/</span>
+            <span class="nav-page">Privacy Policy</span>
+            <div class="nav-spacer">
+                <a href="/disksage/support/">Support</a>
+                <a href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container policy">
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Last updated: December 6, 2026</p>
+
+            <h2>Overview</h2>
+            <p><strong>DiskSage collects nothing.</strong> The Mac App Store edition runs 100% offline inside the macOS App Sandbox with zero network entitlements. It does not collect, transmit, log, sell, or share any user data. There are no analytics, no telemetry, no crash reporting, no advertising identifiers, no user accounts, and no external servers.</p>
+
+            <h2>What Is Stored Locally (Mac App Store Edition)</h2>
+            <p>All preferences, folder bookmarks, cleanup schedules, and local logs remain strictly inside the app&rsquo;s macOS App Sandbox container at <code>~/Library/Containers/com.abdoeaita.DiskSage/Data/</code>:</p>
+            <ul>
+                <li><code>Library/Application Support/DiskSage/authorized-folders.json</code> &mdash; security-scoped bookmarks and paths for folders you explicitly authorize DiskSage to scan and clean.</li>
+                <li><code>Library/Application Support/DiskSage/schedules.json</code> &mdash; user-configured cleanup schedules and folder bookmarks.</li>
+                <li><code>Library/Application Support/DiskSage/rules.json</code> &mdash; optional custom project cache rules you configure.</li>
+                <li><code>Library/Logs/DiskSage/cleanup.jsonl</code> and <code>cleanup.previous.jsonl</code> &mdash; local cleanup activity and history logs.</li>
+                <li><code>Library/Preferences/com.abdoeaita.DiskSage.plist</code> &mdash; standard <code>UserDefaults</code> preferences, window placement, and keep rules.</li>
+            </ul>
+            <p>Cleaned items in the Mac App Store edition are moved to the macOS Trash rather than permanently deleted, and none of their contents are uploaded anywhere.</p>
+
+            <h2>On-Device Apple Intelligence Advice</h2>
+            <p>On macOS 26 or later Macs with Apple Intelligence enabled, you can optionally ask Apple&rsquo;s on-device Foundation Models to review scanned cleanup candidates. Only item metadata (category, size, risk level, and reason) is processed strictly on your Mac; no data leaves your device.</p>
+
+            <h2>Direct / Homebrew Edition Note</h2>
+            <p>DiskSage also offers a separate open-source Direct / Homebrew edition distributed outside the Mac App Store via <code>brew install --cask Abdo-codes/tap/disksage</code> and GitHub Releases. That non-sandboxed developer build includes optional, user-configured local integrations (read-only CLI, local MCP server, and optional local Ollama or opt-in external Codex/Claude CLI advisors), all of which are compiled out of the Mac App Store edition.</p>
+
+            <h2>Third-Party Open-Source Swift Packages</h2>
+            <p>DiskSage statically links open-source Swift packages declared in <a href="https://github.com/Abdo-codes/DiskSage/blob/main/Package.resolved" target="_blank" rel="noopener"><code>Package.resolved</code></a>: Point-Free&rsquo;s Composable Architecture suite (<code>swift-composable-architecture</code>, <code>swift-dependencies</code>, <code>swift-sharing</code>, <code>swift-case-paths</code>, <code>swift-concurrency-extras</code>, <code>swift-perception</code>, <code>swift-custom-dump</code>, <code>swift-identified-collections</code>, <code>swift-issue-reporting</code>, <code>swift-navigation</code>, <code>swift-clocks</code>, and <code>combine-schedulers</code>), Apple&rsquo;s <code>swift-collections</code>, and compile-time <code>swift-syntax</code>. None of these packages perform analytics, telemetry, networking, or data collection.</p>
+
+            <h2>Children&rsquo;s Privacy</h2>
+            <p>DiskSage is a developer utility and is not directed at children. It contains no advertising and collects no personal data of any kind.</p>
+
+            <h2>Changes &amp; Source Verification</h2>
+            <p>If DiskSage&rsquo;s privacy practices ever change, this policy and the repository&rsquo;s <a href="https://github.com/Abdo-codes/DiskSage/blob/main/PRIVACY.md" target="_blank" rel="noopener"><code>PRIVACY.md</code></a> will be updated alongside any new release. Full source code is publicly auditable on <a href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">GitHub</a>.</p>
+
+            <h2>Contact</h2>
+            <p>Questions about DiskSage privacy? Open an issue at <a href="https://github.com/Abdo-codes/DiskSage/issues" target="_blank" rel="noopener">github.com/Abdo-codes/DiskSage/issues</a> or email <a href="mailto:abdulrhman.eaita@gmail.com">abdulrhman.eaita@gmail.com</a>.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Abdelrahman Eita</p>
+                <div class="footer-links">
+                    <a href="/disksage/">DiskSage</a>
+                    <a href="/disksage/support/">Support</a>
+                    <a href="https://github.com/Abdo-codes/DiskSage/blob/main/PRIVACY.md" target="_blank" rel="noopener">PRIVACY.md on GitHub</a>
+                    <a href="/apps/">All apps</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

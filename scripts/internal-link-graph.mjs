@@ -36,6 +36,7 @@ const MONEY_ROUTES = new Set([
   '/swingcoach/vs-kettlebell-apps/',
   '/nightcap-awake/',
   '/nightcap-awake/vs-amphetamine/',
+  '/disksage/',
   '/surfing/',
   '/drive-town/',
   '/drive-town/guide/',

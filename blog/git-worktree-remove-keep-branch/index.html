@@ -212,7 +212,7 @@
 
             <div class="prose">
                 <p><strong>No. <code>git worktree remove</code> does not delete the branch.</strong> It deletes the worktree folder and the administrative files that Git keeps for it. The branch and its commits stay in the repository. The <a href="https://git-scm.com/docs/git-worktree" target="_blank" rel="noopener">official git-worktree docs</a> do not say that remove deletes a branch, and my test below confirms it.</p>
-                <p><strong>Warning:</strong> a normal <code>git worktree remove</code> also deletes ignored files, such as <code>.env</code> or local notes. Git counts a worktree as clean when it has no untracked files and no changes to tracked files (<a href="https://git-scm.com/docs/git-worktree#Documentation/git-worktree.txt-remove" rel="noopener">git docs</a>). Ignored files do not count, so Git does not stop you. Run <code>git -C &lt;path&gt; status --short --ignored</code> before every removal. Only clean worktrees can be removed. The main worktree cannot be removed. This guide covers the errors you will see, prune, <code>--force</code>, locks, and a loop to remove many worktrees. If you run long AI coding agent sessions across worktrees on macOS, <a href="/nightcap-awake/">Nightcap Awake keeps your Mac awake while agents run</a> (see <a href="/nightcap-awake/vs-amphetamine/">how Nightcap Awake compares to Amphetamine and caffeinate</a>), and <a href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">DiskSage</a> (my open source Mac app) lets you review leftover worktrees before removing them.</p>
+                <p><strong>Warning:</strong> a normal <code>git worktree remove</code> also deletes ignored files, such as <code>.env</code> or local notes. Git counts a worktree as clean when it has no untracked files and no changes to tracked files (<a href="https://git-scm.com/docs/git-worktree#Documentation/git-worktree.txt-remove" rel="noopener">git docs</a>). Ignored files do not count, so Git does not stop you. Run <code>git -C &lt;path&gt; status --short --ignored</code> before every removal. Only clean worktrees can be removed. The main worktree cannot be removed. This guide covers the errors you will see, prune, <code>--force</code>, locks, and a loop to remove many worktrees. If you run long AI coding agent sessions across worktrees on macOS, <a href="/nightcap-awake/">Nightcap Awake keeps your Mac awake while agents run</a> (see <a href="/nightcap-awake/vs-amphetamine/">how Nightcap Awake compares to Amphetamine and caffeinate</a>), and <a href="/disksage/">DiskSage</a> (my open source Mac app) lets you review leftover worktrees before removing them.</p>
                 <section class="summary" aria-labelledby="quick-cmd-title">
                     <h2 id="quick-cmd-title">Copy-paste commands</h2>
                     <ul>
@@ -370,7 +370,7 @@ while IFS= read -r wt; do du -sh "$wt"; done</code></pre>
         </main>
         <footer class="site-footer">
             <span>&copy; 2026 Abdelrahman Eita</span>
-            <span><a href="https://github.com/Abdo-codes/DiskSage">DiskSage on GitHub</a> · <a href="/apps/">Apps</a> · <a href="/blog/">Blog</a></span>
+            <span><a href="/disksage/">DiskSage</a> · <a href="https://github.com/Abdo-codes/DiskSage">GitHub</a> · <a href="/apps/">Apps</a> · <a href="/blog/">Blog</a></span>
         </footer>
     </div>
 </body>
