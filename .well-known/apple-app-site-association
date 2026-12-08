@@ -1,0 +1,8 @@
+{
+  "applinks": {
+    "details": [{
+      "appIDs": ["85R85ZNGEX.com.abdoelrhman.AutobeesComplete"],
+      "components": [{ "/": "/autobees-complete/daily/" }]
+    }]
+  }
+}

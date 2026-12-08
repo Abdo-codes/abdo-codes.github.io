@@ -3,3 +3,5 @@ exclude:
   - seo
   - scripts
   - .claude
+include:
+  - .well-known
