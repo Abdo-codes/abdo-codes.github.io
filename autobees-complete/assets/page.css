@@ -46,6 +46,14 @@ a {
 }
 a:hover { opacity: 0.85; }
 
+a:focus-visible,
+button:focus-visible,
+summary:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+}
+
 code {
     font-family: ui-monospace, 'SF Mono', Menlo, monospace;
     font-size: 0.86em;
@@ -55,6 +63,8 @@ code {
     border-radius: 6px;
     border: 1px solid var(--divider);
     overflow-wrap: anywhere;
+    direction: ltr;
+    unicode-bidi: isolate;
 }
 
 .container {
@@ -268,7 +278,8 @@ h1, .section-h1 {
     background: linear-gradient(160deg, var(--surface) 0%, var(--surface-alt) 100%);
 }
 
-.tier-card h2 {
+.tier-card h2,
+.tier-card h3 {
     font-family: var(--font-heading);
     font-size: 20px;
     font-weight: 700;
@@ -491,4 +502,9 @@ footer {
     .hero-icon { width: 64px; height: 64px; border-radius: 15px; }
     .contact-card, .notice-card, .feature-card, .tier-card { padding: 20px 18px; }
     .contact-email { padding: 12px 16px; font-size: 15px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    .faq-item summary::after { transition: none; }
 }

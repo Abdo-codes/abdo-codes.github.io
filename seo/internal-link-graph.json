@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T12:03:23.641Z",
-  "totalPages": 138,
+  "generatedAt": "2026-12-08T18:16:31.493Z",
+  "totalPages": 136,
   "moneyPagesCount": 31,
   "orphanMoneyPages": [],
   "lateOrMissingBlogLinksCount": 0,
@@ -509,6 +509,36 @@
       ]
     },
     {
+      "route": "/tally/",
+      "file": "tally/index.html",
+      "money": true,
+      "contextualInbound": 20,
+      "blogInbound": 3,
+      "distinctAnchors": 9,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/score-keeper-app-iphone-apple-tv/",
+        "/blog/tally-1-3-2-release-notes/",
+        "/blog/tally-1-7-0-release-notes/",
+        "/colortalk/",
+        "/sajda/",
+        "/sajda/ar/",
+        "/sajda/bn/",
+        "/sajda/es/",
+        "/sajda/fr/",
+        "/sajda/id/",
+        "/sajda/ru/",
+        "/sajda/sv/",
+        "/sajda/tr/",
+        "/sajda/ur/",
+        "/sajda/zh/",
+        "/surfing/",
+        "/tateemi/",
+        "/tateemi/en/"
+      ]
+    },
+    {
       "route": "/tateemi/",
       "file": "tateemi/index.html",
       "money": true,
@@ -536,37 +566,6 @@
         "/tally/",
         "/tateemi/support/",
         "/wifi-qr/ar/"
-      ]
-    },
-    {
-      "route": "/tally/",
-      "file": "tally/index.html",
-      "money": true,
-      "contextualInbound": 21,
-      "blogInbound": 3,
-      "distinctAnchors": 9,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/blog/score-keeper-app-iphone-apple-tv/",
-        "/blog/tally-1-3-2-release-notes/",
-        "/blog/tally-1-7-0-release-notes/",
-        "/colortalk/",
-        "/gametimer/",
-        "/sajda/",
-        "/sajda/ar/",
-        "/sajda/bn/",
-        "/sajda/es/",
-        "/sajda/fr/",
-        "/sajda/id/",
-        "/sajda/ru/",
-        "/sajda/sv/",
-        "/sajda/tr/",
-        "/sajda/ur/",
-        "/sajda/zh/",
-        "/surfing/",
-        "/tateemi/",
-        "/tateemi/en/"
       ]
     },
     {
@@ -607,6 +606,15 @@
     }
   ],
   "pages": [
+    {
+      "route": "/autobees-complete/daily/",
+      "file": "autobees-complete/daily/index.html",
+      "money": false,
+      "contextualInbound": 0,
+      "blogInbound": 0,
+      "distinctAnchors": 0,
+      "linkedFrom": []
+    },
     {
       "route": "/sajda/bn/",
       "file": "sajda/bn/index.html",
@@ -707,17 +715,6 @@
       "linkedFrom": []
     },
     {
-      "route": "/autobees-complete/",
-      "file": "autobees-complete/index.html",
-      "money": false,
-      "contextualInbound": 1,
-      "blogInbound": 0,
-      "distinctAnchors": 1,
-      "linkedFrom": [
-        "/apps/"
-      ]
-    },
-    {
       "route": "/autobees-complete/support/",
       "file": "autobees-complete/support/index.html",
       "money": false,
@@ -751,28 +748,6 @@
       ]
     },
     {
-      "route": "/gametimer/",
-      "file": "gametimer/index.html",
-      "money": false,
-      "contextualInbound": 1,
-      "blogInbound": 0,
-      "distinctAnchors": 1,
-      "linkedFrom": [
-        "/apps/"
-      ]
-    },
-    {
-      "route": "/gametimer/support/",
-      "file": "gametimer/support/index.html",
-      "money": false,
-      "contextualInbound": 1,
-      "blogInbound": 0,
-      "distinctAnchors": 1,
-      "linkedFrom": [
-        "/gametimer/"
-      ]
-    },
-    {
       "route": "/sajda/privacy/ar/",
       "file": "sajda/privacy/ar/index.html",
       "money": false,
@@ -784,12 +759,24 @@
       ]
     },
     {
+      "route": "/autobees-complete/",
+      "file": "autobees-complete/index.html",
+      "money": false,
+      "contextualInbound": 2,
+      "blogInbound": 0,
+      "distinctAnchors": 3,
+      "linkedFrom": [
+        "/apps/",
+        "/autobees-complete/daily/"
+      ]
+    },
+    {
       "route": "/autobees-complete/privacy/",
       "file": "autobees-complete/privacy/index.html",
       "money": false,
       "contextualInbound": 2,
       "blogInbound": 0,
-      "distinctAnchors": 1,
+      "distinctAnchors": 2,
       "linkedFrom": [
         "/autobees-complete/",
         "/autobees-complete/support/"
@@ -889,18 +876,6 @@
       "linkedFrom": [
         "/apps/",
         "/drive-town/"
-      ]
-    },
-    {
-      "route": "/gametimer/privacy/",
-      "file": "gametimer/privacy/index.html",
-      "money": false,
-      "contextualInbound": 2,
-      "blogInbound": 0,
-      "distinctAnchors": 1,
-      "linkedFrom": [
-        "/gametimer/",
-        "/gametimer/support/"
       ]
     },
     {
@@ -2622,6 +2597,36 @@
       ]
     },
     {
+      "route": "/tally/",
+      "file": "tally/index.html",
+      "money": true,
+      "contextualInbound": 20,
+      "blogInbound": 3,
+      "distinctAnchors": 9,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/score-keeper-app-iphone-apple-tv/",
+        "/blog/tally-1-3-2-release-notes/",
+        "/blog/tally-1-7-0-release-notes/",
+        "/colortalk/",
+        "/sajda/",
+        "/sajda/ar/",
+        "/sajda/bn/",
+        "/sajda/es/",
+        "/sajda/fr/",
+        "/sajda/id/",
+        "/sajda/ru/",
+        "/sajda/sv/",
+        "/sajda/tr/",
+        "/sajda/ur/",
+        "/sajda/zh/",
+        "/surfing/",
+        "/tateemi/",
+        "/tateemi/en/"
+      ]
+    },
+    {
       "route": "/tateemi/",
       "file": "tateemi/index.html",
       "money": true,
@@ -2649,37 +2654,6 @@
         "/tally/",
         "/tateemi/support/",
         "/wifi-qr/ar/"
-      ]
-    },
-    {
-      "route": "/tally/",
-      "file": "tally/index.html",
-      "money": true,
-      "contextualInbound": 21,
-      "blogInbound": 3,
-      "distinctAnchors": 9,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/blog/score-keeper-app-iphone-apple-tv/",
-        "/blog/tally-1-3-2-release-notes/",
-        "/blog/tally-1-7-0-release-notes/",
-        "/colortalk/",
-        "/gametimer/",
-        "/sajda/",
-        "/sajda/ar/",
-        "/sajda/bn/",
-        "/sajda/es/",
-        "/sajda/fr/",
-        "/sajda/id/",
-        "/sajda/ru/",
-        "/sajda/sv/",
-        "/sajda/tr/",
-        "/sajda/ur/",
-        "/sajda/zh/",
-        "/surfing/",
-        "/tateemi/",
-        "/tateemi/en/"
       ]
     },
     {
