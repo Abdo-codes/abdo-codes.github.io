@@ -5,13 +5,23 @@
     <id>https://yoloabdo.com/blog/</id>
     <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/"/>
     <link rel="self" type="application/atom+xml" href="https://yoloabdo.com/blog/feed.xml"/>
-    <updated>2026-12-08T10:00:00Z</updated>
+    <updated>2026-12-08T11:30:00Z</updated>
     <author>
         <name>Abdelrahman Eita</name>
         <uri>https://yoloabdo.com/</uri>
     </author>
     <icon>https://yoloabdo.com/favicon-32.png</icon>
     <logo>https://yoloabdo.com/apple-touch-icon.png</logo>
+
+    <entry>
+        <title>Wi-Fi QR 2.1: Live Scanner HUD, Smart Paste, Cached Signs &amp; Multi-Network Widgets</title>
+        <id>https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/"/>
+        <published>2026-12-08T11:30:00Z</published>
+        <updated>2026-12-08T11:30:00Z</updated>
+        <category term="Release notes"/>
+        <summary>Wi-Fi QR 2.1 adds 1-tap Wi-Fi auto-lookup and Precise Location recovery, smart paste with live editor QR preview, instant library quick actions, a smarter live camera scanner HUD with 0/O &amp; 1/l lookalike highlighting, cached guest print signs, configurable multi-network widgets, and app-switcher password redaction.</summary>
+    </entry>
 
     <entry>
         <title>Hona Elqahra 1.5: Dial Setup Guide, Stream Failover &amp; Control Center</title>
