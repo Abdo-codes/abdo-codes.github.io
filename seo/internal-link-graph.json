@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T11:27:53.302Z",
-  "totalPages": 135,
+  "generatedAt": "2026-12-08T11:46:19.370Z",
+  "totalPages": 137,
   "moneyPagesCount": 31,
   "orphanMoneyPages": [],
   "lateOrMissingBlogLinksCount": 0,
@@ -216,40 +216,6 @@
       ]
     },
     {
-      "route": "/baba-abdo/",
-      "file": "baba-abdo/index.html",
-      "money": true,
-      "contextualInbound": 7,
-      "blogInbound": 5,
-      "distinctAnchors": 6,
-      "linkedFrom": [
-        "/apps/",
-        "/baba-abdo/en/",
-        "/blog/baba-abdo-1-0-release-notes/ar/",
-        "/blog/best-cooking-games-iphone-offline-arabic/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
-        "/blog/koshary-recipe/ar/"
-      ]
-    },
-    {
-      "route": "/baba-abdo/en/",
-      "file": "baba-abdo/en/index.html",
-      "money": true,
-      "contextualInbound": 7,
-      "blogInbound": 4,
-      "distinctAnchors": 5,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/baba-abdo/",
-        "/blog/baba-abdo-1-0-release-notes/",
-        "/blog/best-cooking-games-iphone-offline-arabic/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/",
-        "/blog/koshary-recipe/"
-      ]
-    },
-    {
       "route": "/colortalk/",
       "file": "colortalk/index.html",
       "money": true,
@@ -264,23 +230,6 @@
         "/blog/colortalk-1-2-release-notes/",
         "/blog/colortalk-1-3-1-release-notes/",
         "/blog/colortalk-abc-coloring-launch/"
-      ]
-    },
-    {
-      "route": "/hona-elqahra/",
-      "file": "hona-elqahra/index.html",
-      "money": true,
-      "contextualInbound": 7,
-      "blogInbound": 4,
-      "distinctAnchors": 8,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/blog/hona-elqahra-1-1-release-notes/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/hona-elqahra-1-5-release-notes/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/hona-elqahra/stations/"
       ]
     },
     {
@@ -315,6 +264,24 @@
         "/hona-elqahra/ar/stations/",
         "/swingcoach/ar/",
         "/wifi-qr/ar/"
+      ]
+    },
+    {
+      "route": "/hona-elqahra/",
+      "file": "hona-elqahra/index.html",
+      "money": true,
+      "contextualInbound": 8,
+      "blogInbound": 5,
+      "distinctAnchors": 8,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/",
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
+        "/blog/quran-radio-app-iphone-hona-elqahra/",
+        "/hona-elqahra/stations/"
       ]
     },
     {
@@ -373,14 +340,53 @@
       ]
     },
     {
-      "route": "/hona-elqahra/ar/",
-      "file": "hona-elqahra/ar/index.html",
+      "route": "/baba-abdo/",
+      "file": "baba-abdo/index.html",
       "money": true,
       "contextualInbound": 9,
       "blogInbound": 7,
-      "distinctAnchors": 8,
+      "distinctAnchors": 7,
       "linkedFrom": [
         "/apps/",
+        "/baba-abdo/en/",
+        "/blog/baba-abdo-1-0-release-notes/ar/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
+        "/blog/koshary-recipe/ar/"
+      ]
+    },
+    {
+      "route": "/baba-abdo/en/",
+      "file": "baba-abdo/en/index.html",
+      "money": true,
+      "contextualInbound": 9,
+      "blogInbound": 6,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/baba-abdo/",
+        "/blog/baba-abdo-1-0-release-notes/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/",
+        "/blog/koshary-recipe/"
+      ]
+    },
+    {
+      "route": "/hona-elqahra/ar/",
+      "file": "hona-elqahra/ar/index.html",
+      "money": true,
+      "contextualInbound": 10,
+      "blogInbound": 8,
+      "distinctAnchors": 9,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/",
         "/blog/hona-elqahra-1-1-release-notes/",
         "/blog/hona-elqahra-1-2-release-notes/",
         "/blog/hona-elqahra-1-5-release-notes/",
@@ -929,6 +935,19 @@
       ]
     },
     {
+      "route": "/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/",
+      "file": "blog/baba-abdo-christmas-theme-live-cairo-radio/ar/index.html",
+      "money": false,
+      "contextualInbound": 3,
+      "blogInbound": 1,
+      "distinctAnchors": 4,
+      "linkedFrom": [
+        "/baba-abdo/",
+        "/blog/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/"
+      ]
+    },
+    {
       "route": "/blog/capybara-rush-1-6-0-release-notes/",
       "file": "blog/capybara-rush-1-6-0-release-notes/index.html",
       "money": false,
@@ -1152,17 +1171,17 @@
       ]
     },
     {
-      "route": "/blog/best-cooking-games-iphone-offline-arabic/",
-      "file": "blog/best-cooking-games-iphone-offline-arabic/index.html",
+      "route": "/blog/baba-abdo-christmas-theme-live-cairo-radio/",
+      "file": "blog/baba-abdo-christmas-theme-live-cairo-radio/index.html",
       "money": false,
       "contextualInbound": 4,
       "blogInbound": 1,
       "distinctAnchors": 5,
       "linkedFrom": [
         "/",
-        "/baba-abdo/",
+        "/baba-abdo/en/",
         "/blog/",
-        "/blog/koshary-recipe/ar/"
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/"
       ]
     },
     {
@@ -1464,6 +1483,21 @@
       ]
     },
     {
+      "route": "/blog/best-cooking-games-iphone-offline-arabic/",
+      "file": "blog/best-cooking-games-iphone-offline-arabic/index.html",
+      "money": false,
+      "contextualInbound": 5,
+      "blogInbound": 2,
+      "distinctAnchors": 6,
+      "linkedFrom": [
+        "/",
+        "/baba-abdo/",
+        "/blog/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/",
+        "/blog/koshary-recipe/ar/"
+      ]
+    },
+    {
       "route": "/blog/colortalk-abc-coloring-launch/",
       "file": "blog/colortalk-abc-coloring-launch/index.html",
       "money": false,
@@ -1476,21 +1510,6 @@
         "/blog/colortalk-1-2-1-release-notes/",
         "/blog/colortalk-1-2-release-notes/",
         "/colortalk/"
-      ]
-    },
-    {
-      "route": "/blog/koshary-cooking-game-iphone-baba-abdo/",
-      "file": "blog/koshary-cooking-game-iphone-baba-abdo/index.html",
-      "money": false,
-      "contextualInbound": 5,
-      "blogInbound": 3,
-      "distinctAnchors": 7,
-      "linkedFrom": [
-        "/baba-abdo/en/",
-        "/blog/",
-        "/blog/baba-abdo-1-0-release-notes/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
-        "/blog/koshary-recipe/"
       ]
     },
     {
@@ -1678,49 +1697,17 @@
       ]
     },
     {
-      "route": "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
-      "file": "blog/koshary-cooking-game-iphone-baba-abdo/ar/index.html",
+      "route": "/blog/koshary-cooking-game-iphone-baba-abdo/",
+      "file": "blog/koshary-cooking-game-iphone-baba-abdo/index.html",
       "money": false,
       "contextualInbound": 6,
       "blogInbound": 4,
       "distinctAnchors": 8,
       "linkedFrom": [
-        "/baba-abdo/",
-        "/blog/",
-        "/blog/baba-abdo-1-0-release-notes/ar/",
-        "/blog/best-cooking-games-iphone-offline-arabic/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/",
-        "/blog/koshary-recipe/ar/"
-      ]
-    },
-    {
-      "route": "/blog/koshary-recipe/",
-      "file": "blog/koshary-recipe/index.html",
-      "money": false,
-      "contextualInbound": 6,
-      "blogInbound": 3,
-      "distinctAnchors": 6,
-      "linkedFrom": [
-        "/",
         "/baba-abdo/en/",
         "/blog/",
         "/blog/baba-abdo-1-0-release-notes/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/",
-        "/blog/koshary-recipe/ar/"
-      ]
-    },
-    {
-      "route": "/blog/koshary-recipe/ar/",
-      "file": "blog/koshary-recipe/ar/index.html",
-      "money": false,
-      "contextualInbound": 6,
-      "blogInbound": 4,
-      "distinctAnchors": 6,
-      "linkedFrom": [
-        "/baba-abdo/",
-        "/blog/",
-        "/blog/baba-abdo-1-0-release-notes/ar/",
-        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/",
         "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
         "/blog/koshary-recipe/"
       ]
@@ -1855,40 +1842,6 @@
       ]
     },
     {
-      "route": "/baba-abdo/",
-      "file": "baba-abdo/index.html",
-      "money": true,
-      "contextualInbound": 7,
-      "blogInbound": 5,
-      "distinctAnchors": 6,
-      "linkedFrom": [
-        "/apps/",
-        "/baba-abdo/en/",
-        "/blog/baba-abdo-1-0-release-notes/ar/",
-        "/blog/best-cooking-games-iphone-offline-arabic/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
-        "/blog/koshary-recipe/ar/"
-      ]
-    },
-    {
-      "route": "/baba-abdo/en/",
-      "file": "baba-abdo/en/index.html",
-      "money": true,
-      "contextualInbound": 7,
-      "blogInbound": 4,
-      "distinctAnchors": 5,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/baba-abdo/",
-        "/blog/baba-abdo-1-0-release-notes/",
-        "/blog/best-cooking-games-iphone-offline-arabic/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/",
-        "/blog/koshary-recipe/"
-      ]
-    },
-    {
       "route": "/blog/capybara-rush-1-5-release-notes/",
       "file": "blog/capybara-rush-1-5-release-notes/index.html",
       "money": false,
@@ -1920,6 +1873,57 @@
         "/blog/swingcoach-kettlebell-swing-counter-launch/",
         "/swingcoach/",
         "/swingcoach/vs-kettlebell-apps/"
+      ]
+    },
+    {
+      "route": "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
+      "file": "blog/koshary-cooking-game-iphone-baba-abdo/ar/index.html",
+      "money": false,
+      "contextualInbound": 7,
+      "blogInbound": 5,
+      "distinctAnchors": 9,
+      "linkedFrom": [
+        "/baba-abdo/",
+        "/blog/",
+        "/blog/baba-abdo-1-0-release-notes/ar/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/",
+        "/blog/koshary-recipe/ar/"
+      ]
+    },
+    {
+      "route": "/blog/koshary-recipe/",
+      "file": "blog/koshary-recipe/index.html",
+      "money": false,
+      "contextualInbound": 7,
+      "blogInbound": 4,
+      "distinctAnchors": 7,
+      "linkedFrom": [
+        "/",
+        "/baba-abdo/en/",
+        "/blog/",
+        "/blog/baba-abdo-1-0-release-notes/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/",
+        "/blog/koshary-recipe/ar/"
+      ]
+    },
+    {
+      "route": "/blog/koshary-recipe/ar/",
+      "file": "blog/koshary-recipe/ar/index.html",
+      "money": false,
+      "contextualInbound": 7,
+      "blogInbound": 5,
+      "distinctAnchors": 7,
+      "linkedFrom": [
+        "/baba-abdo/",
+        "/blog/",
+        "/blog/baba-abdo-1-0-release-notes/ar/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
+        "/blog/koshary-recipe/"
       ]
     },
     {
@@ -2008,23 +2012,6 @@
       ]
     },
     {
-      "route": "/hona-elqahra/",
-      "file": "hona-elqahra/index.html",
-      "money": true,
-      "contextualInbound": 7,
-      "blogInbound": 4,
-      "distinctAnchors": 8,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/blog/hona-elqahra-1-1-release-notes/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/hona-elqahra-1-5-release-notes/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/hona-elqahra/stations/"
-      ]
-    },
-    {
       "route": "/nightcap-awake/",
       "file": "nightcap-awake/index.html",
       "money": true,
@@ -2094,21 +2081,21 @@
       ]
     },
     {
-      "route": "/blog/quran-radio-app-iphone-hona-elqahra/",
-      "file": "blog/quran-radio-app-iphone-hona-elqahra/index.html",
-      "money": false,
+      "route": "/hona-elqahra/",
+      "file": "hona-elqahra/index.html",
+      "money": true,
       "contextualInbound": 8,
       "blogInbound": 5,
       "distinctAnchors": 8,
       "linkedFrom": [
-        "/blog/",
+        "/",
+        "/apps/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/",
         "/blog/hona-elqahra-1-1-release-notes/",
         "/blog/hona-elqahra-1-2-release-notes/",
         "/blog/hona-elqahra-1-5-release-notes/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/",
-        "/blog/sajdah-1-7-4-release-notes/",
-        "/hona-elqahra/",
-        "/hona-elqahra/ar/"
+        "/blog/quran-radio-app-iphone-hona-elqahra/",
+        "/hona-elqahra/stations/"
       ]
     },
     {
@@ -2167,6 +2154,63 @@
       ]
     },
     {
+      "route": "/baba-abdo/",
+      "file": "baba-abdo/index.html",
+      "money": true,
+      "contextualInbound": 9,
+      "blogInbound": 7,
+      "distinctAnchors": 7,
+      "linkedFrom": [
+        "/apps/",
+        "/baba-abdo/en/",
+        "/blog/baba-abdo-1-0-release-notes/ar/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
+        "/blog/koshary-recipe/ar/"
+      ]
+    },
+    {
+      "route": "/baba-abdo/en/",
+      "file": "baba-abdo/en/index.html",
+      "money": true,
+      "contextualInbound": 9,
+      "blogInbound": 6,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/baba-abdo/",
+        "/blog/baba-abdo-1-0-release-notes/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/",
+        "/blog/koshary-recipe/"
+      ]
+    },
+    {
+      "route": "/blog/quran-radio-app-iphone-hona-elqahra/",
+      "file": "blog/quran-radio-app-iphone-hona-elqahra/index.html",
+      "money": false,
+      "contextualInbound": 9,
+      "blogInbound": 6,
+      "distinctAnchors": 9,
+      "linkedFrom": [
+        "/blog/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/",
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/",
+        "/blog/sajdah-1-7-4-release-notes/",
+        "/hona-elqahra/",
+        "/hona-elqahra/ar/"
+      ]
+    },
+    {
       "route": "/colortalk/privacy/",
       "file": "colortalk/privacy/index.html",
       "money": false,
@@ -2183,25 +2227,6 @@
         "/colortalk/",
         "/colortalk/ar/",
         "/colortalk/support/"
-      ]
-    },
-    {
-      "route": "/hona-elqahra/ar/",
-      "file": "hona-elqahra/ar/index.html",
-      "money": true,
-      "contextualInbound": 9,
-      "blogInbound": 7,
-      "distinctAnchors": 8,
-      "linkedFrom": [
-        "/apps/",
-        "/blog/hona-elqahra-1-1-release-notes/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/hona-elqahra-1-5-release-notes/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
-        "/blog/quran-apps-apple-tv-compared/ar/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/blog/saudi-vaccination-schedule-2026/",
-        "/hona-elqahra/ar/stations/"
       ]
     },
     {
@@ -2241,6 +2266,26 @@
         "/blog/baba-abdo-1-0-release-notes/",
         "/blog/colortalk-abc-coloring-launch/",
         "/blog/koshary-cooking-game-iphone-baba-abdo/"
+      ]
+    },
+    {
+      "route": "/hona-elqahra/ar/",
+      "file": "hona-elqahra/ar/index.html",
+      "money": true,
+      "contextualInbound": 10,
+      "blogInbound": 8,
+      "distinctAnchors": 9,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/",
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
+        "/blog/quran-radio-app-iphone-hona-elqahra/",
+        "/blog/saudi-vaccination-schedule-2026/",
+        "/hona-elqahra/ar/stations/"
       ]
     },
     {
@@ -2711,8 +2756,8 @@
       "route": "/",
       "file": "index.html",
       "money": false,
-      "contextualInbound": 71,
-      "blogInbound": 60,
+      "contextualInbound": 73,
+      "blogInbound": 62,
       "distinctAnchors": 8,
       "linkedFrom": [
         "/apps/",
@@ -2725,6 +2770,8 @@
         "/blog/angry-nona-night-shift-launch/",
         "/blog/baba-abdo-1-0-release-notes/",
         "/blog/baba-abdo-1-0-release-notes/ar/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/",
+        "/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/",
         "/blog/best-cooking-games-iphone-offline-arabic/",
         "/blog/building-sajdah-apple-tv-journey/",
         "/blog/capybara-rush-1-5-release-notes/",

@@ -5,13 +5,33 @@
     <id>https://yoloabdo.com/blog/</id>
     <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/"/>
     <link rel="self" type="application/atom+xml" href="https://yoloabdo.com/blog/feed.xml"/>
-    <updated>2026-12-08T12:30:00Z</updated>
+    <updated>2026-12-08T13:00:00Z</updated>
     <author>
         <name>Abdelrahman Eita</name>
         <uri>https://yoloabdo.com/</uri>
     </author>
     <icon>https://yoloabdo.com/favicon-32.png</icon>
     <logo>https://yoloabdo.com/apple-touch-icon.png</logo>
+
+    <entry>
+        <title>Building a Christmas theme and live Cairo radio inside Baba Abdo</title>
+        <id>https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/"/>
+        <published>2026-12-08T13:00:00Z</published>
+        <updated>2026-12-08T13:00:00Z</updated>
+        <category term="Engineering"/>
+        <summary>How we built Christmas at Baba Abdo's (full morning/day/dusk room pairs, a live playable StoreKit 2 storefront, festive regulars, and 7 Egyptian Arabic stickers) alongside Live Egyptian Radio (14 stations bridging AVPlayer HTTPS streams and pre-1925 offline 78 RPM shelf records).</summary>
+    </entry>
+
+    <entry>
+        <title>كيف بنينا ثيم الكريسماس وراديو مصر المباشر داخل لعبة «كشري بابا عبده»</title>
+        <id>https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/"/>
+        <published>2026-12-08T13:00:00Z</published>
+        <updated>2026-12-08T13:00:00Z</updated>
+        <category term="Engineering"/>
+        <summary>كواليس بناء ثيم «كريسماس عند بابا عبده» مع المعاينة الحيّة داخل المحل، وبناء «راديو مصر المباشر» بـ 14 محطة وتبديل صامت بين AVPlayer ومسار أسطوانات 78 لفة أوفلاين.</summary>
+    </entry>
 
     <entry>
         <title>أفضل ألعاب الطبخ للآيفون بدون نت وبالعربي (2026) — مقارنة 7 ألعاب</title>
