@@ -12,6 +12,7 @@
 
 ## Recent Writing
 
+- [أفضل ألعاب بدون إعلانات وبدون نت للآيفون (2026) — مقارنة 8 ألعاب حقيقية](https://yoloabdo.com/blog/best-offline-adfree-iphone-games/) (8 Dec 2026)
 - [Building a Christmas theme and live Cairo radio inside Baba Abdo](https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/) (8 Dec 2026)
 - [أفضل ألعاب الطبخ للآيفون بدون نت وبالعربي (2026) — مقارنة 7 ألعاب](https://yoloabdo.com/blog/best-cooking-games-iphone-offline-arabic/) (8 Dec 2026)
 - [Wi-Fi QR 2.1: Live Scanner HUD, Smart Paste, Cached Signs & Multi-Network Widgets](https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/) (8 Dec 2026)
@@ -390,6 +391,7 @@
 - [1.6 release notes](https://yoloabdo.com/blog/angry-nona-1-6-release-notes/): streak rewards for the Daily Night, friends today, a new text from Mom each day and Arabic Game Center achievements
 - [1.7 release notes](https://yoloabdo.com/blog/angry-nona-1-7-release-notes/): 60-second shh-only Night 1, 75-second Nights 2 and 3, title-screen Nanny shop hints, and audio, haptics, VoiceOver and Dynamic Type polish
 - [1.8 release notes](https://yoloabdo.com/blog/angry-nona-1-8-release-notes/): Nights 5 to 8 free, one-tap HUD mute, 1.5-second background resume grace, instant intro skip, and iPhone Duo and iPad ergonomics
+- [Best offline ad-free iPhone games (2026, Arabic)](https://yoloabdo.com/blog/best-offline-adfree-iphone-games/): verified comparison of 8 offline iPhone games with zero third-party ads (including Angry Nona, Baba Abdo, Capybara Rush, ColorTalk, DATA WING, Polytopia, Alto's Odyssey, and Stardew Valley)
 
 ## Key Features
 
@@ -566,6 +568,7 @@
 - [Privacy Policy](https://yoloabdo.com/baba-abdo/privacy/)
 - [Launch post (English)](https://yoloabdo.com/blog/koshary-cooking-game-iphone-baba-abdo/) · [Launch post (Arabic)](https://yoloabdo.com/blog/koshary-cooking-game-iphone-baba-abdo/ar/)
 - [Christmas theme &amp; live Cairo radio engineering (English)](https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/) · [Arabic](https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/)
+- [Best offline ad-free iPhone games (2026, Arabic)](https://yoloabdo.com/blog/best-offline-adfree-iphone-games/): App Store verified comparison of 8 ad-free offline iPhone games
 - [Best offline Arabic cooking games for iPhone (2026)](https://yoloabdo.com/blog/best-cooking-games-iphone-offline-arabic/): App Store comparison of 7 cooking games (Arabic support, true offline mode, ads/IAP, download size)
 - [Koshary recipe (English)](https://yoloabdo.com/blog/koshary-recipe/) · [Koshary recipe (Arabic)](https://yoloabdo.com/blog/koshary-recipe/ar/)
 - [1.0 release notes (English)](https://yoloabdo.com/blog/baba-abdo-1-0-release-notes/) · [1.0 release notes (Arabic)](https://yoloabdo.com/blog/baba-abdo-1-0-release-notes/ar/)
