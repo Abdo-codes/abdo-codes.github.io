@@ -12,6 +12,7 @@
 
 ## Recent Writing
 
+- [أفضل ألعاب الطبخ للآيفون بدون نت وبالعربي (2026) — مقارنة 7 ألعاب](https://yoloabdo.com/blog/best-cooking-games-iphone-offline-arabic/) (8 Dec 2026)
 - [Wi-Fi QR 2.1: Live Scanner HUD, Smart Paste, Cached Signs & Multi-Network Widgets](https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/) (8 Dec 2026)
 - [Hona Elqahra 1.5: Dial Setup Guide, Stream Failover & Control Center](https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/) (8 Dec 2026)
 - [Sajdah 2.1 for Apple TV: 1-Click Playlists, OLED Prayer Screen & Family Sharing](https://yoloabdo.com/blog/sajdah-2-1-release-notes/) (3 Dec 2026)
@@ -563,6 +564,7 @@
 - [Support](https://yoloabdo.com/baba-abdo/support/)
 - [Privacy Policy](https://yoloabdo.com/baba-abdo/privacy/)
 - [Launch post (English)](https://yoloabdo.com/blog/koshary-cooking-game-iphone-baba-abdo/) · [Launch post (Arabic)](https://yoloabdo.com/blog/koshary-cooking-game-iphone-baba-abdo/ar/)
+- [Best offline Arabic cooking games for iPhone (2026)](https://yoloabdo.com/blog/best-cooking-games-iphone-offline-arabic/): App Store comparison of 7 cooking games (Arabic support, true offline mode, ads/IAP, download size)
 - [Koshary recipe (English)](https://yoloabdo.com/blog/koshary-recipe/) · [Koshary recipe (Arabic)](https://yoloabdo.com/blog/koshary-recipe/ar/)
 - [1.0 release notes (English)](https://yoloabdo.com/blog/baba-abdo-1-0-release-notes/) · [1.0 release notes (Arabic)](https://yoloabdo.com/blog/baba-abdo-1-0-release-notes/ar/)
 
