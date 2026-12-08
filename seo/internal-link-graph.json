@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T10:45:31.403Z",
-  "totalPages": 134,
+  "generatedAt": "2026-12-08T11:27:53.302Z",
+  "totalPages": 135,
   "moneyPagesCount": 31,
   "orphanMoneyPages": [],
   "lateOrMissingBlogLinksCount": 0,
@@ -152,38 +152,6 @@
       ]
     },
     {
-      "route": "/baba-abdo/",
-      "file": "baba-abdo/index.html",
-      "money": true,
-      "contextualInbound": 6,
-      "blogInbound": 4,
-      "distinctAnchors": 4,
-      "linkedFrom": [
-        "/apps/",
-        "/baba-abdo/en/",
-        "/blog/baba-abdo-1-0-release-notes/ar/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
-        "/blog/koshary-recipe/ar/"
-      ]
-    },
-    {
-      "route": "/baba-abdo/en/",
-      "file": "baba-abdo/en/index.html",
-      "money": true,
-      "contextualInbound": 6,
-      "blogInbound": 3,
-      "distinctAnchors": 5,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/baba-abdo/",
-        "/blog/baba-abdo-1-0-release-notes/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/",
-        "/blog/koshary-recipe/"
-      ]
-    },
-    {
       "route": "/colortalk/ar/",
       "file": "colortalk/ar/index.html",
       "money": true,
@@ -245,6 +213,40 @@
         "/blog/hona-elqahra-1-5-release-notes/",
         "/blog/quran-radio-app-iphone-hona-elqahra/",
         "/hona-elqahra/"
+      ]
+    },
+    {
+      "route": "/baba-abdo/",
+      "file": "baba-abdo/index.html",
+      "money": true,
+      "contextualInbound": 7,
+      "blogInbound": 5,
+      "distinctAnchors": 6,
+      "linkedFrom": [
+        "/apps/",
+        "/baba-abdo/en/",
+        "/blog/baba-abdo-1-0-release-notes/ar/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
+        "/blog/koshary-recipe/ar/"
+      ]
+    },
+    {
+      "route": "/baba-abdo/en/",
+      "file": "baba-abdo/en/index.html",
+      "money": true,
+      "contextualInbound": 7,
+      "blogInbound": 4,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/baba-abdo/",
+        "/blog/baba-abdo-1-0-release-notes/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/",
+        "/blog/koshary-recipe/"
       ]
     },
     {
@@ -1150,16 +1152,16 @@
       ]
     },
     {
-      "route": "/blog/baba-abdo-1-0-release-notes/ar/",
-      "file": "blog/baba-abdo-1-0-release-notes/ar/index.html",
+      "route": "/blog/best-cooking-games-iphone-offline-arabic/",
+      "file": "blog/best-cooking-games-iphone-offline-arabic/index.html",
       "money": false,
       "contextualInbound": 4,
-      "blogInbound": 2,
-      "distinctAnchors": 4,
+      "blogInbound": 1,
+      "distinctAnchors": 5,
       "linkedFrom": [
+        "/",
         "/baba-abdo/",
         "/blog/",
-        "/blog/baba-abdo-1-0-release-notes/",
         "/blog/koshary-recipe/ar/"
       ]
     },
@@ -1447,6 +1449,21 @@
       ]
     },
     {
+      "route": "/blog/baba-abdo-1-0-release-notes/ar/",
+      "file": "blog/baba-abdo-1-0-release-notes/ar/index.html",
+      "money": false,
+      "contextualInbound": 5,
+      "blogInbound": 3,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/baba-abdo/",
+        "/blog/",
+        "/blog/baba-abdo-1-0-release-notes/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/koshary-recipe/ar/"
+      ]
+    },
+    {
       "route": "/blog/colortalk-abc-coloring-launch/",
       "file": "blog/colortalk-abc-coloring-launch/index.html",
       "money": false,
@@ -1472,36 +1489,6 @@
         "/baba-abdo/en/",
         "/blog/",
         "/blog/baba-abdo-1-0-release-notes/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
-        "/blog/koshary-recipe/"
-      ]
-    },
-    {
-      "route": "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
-      "file": "blog/koshary-cooking-game-iphone-baba-abdo/ar/index.html",
-      "money": false,
-      "contextualInbound": 5,
-      "blogInbound": 3,
-      "distinctAnchors": 7,
-      "linkedFrom": [
-        "/baba-abdo/",
-        "/blog/",
-        "/blog/baba-abdo-1-0-release-notes/ar/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/",
-        "/blog/koshary-recipe/ar/"
-      ]
-    },
-    {
-      "route": "/blog/koshary-recipe/ar/",
-      "file": "blog/koshary-recipe/ar/index.html",
-      "money": false,
-      "contextualInbound": 5,
-      "blogInbound": 3,
-      "distinctAnchors": 4,
-      "linkedFrom": [
-        "/baba-abdo/",
-        "/blog/",
-        "/blog/baba-abdo-1-0-release-notes/ar/",
         "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
         "/blog/koshary-recipe/"
       ]
@@ -1643,38 +1630,6 @@
       ]
     },
     {
-      "route": "/baba-abdo/",
-      "file": "baba-abdo/index.html",
-      "money": true,
-      "contextualInbound": 6,
-      "blogInbound": 4,
-      "distinctAnchors": 4,
-      "linkedFrom": [
-        "/apps/",
-        "/baba-abdo/en/",
-        "/blog/baba-abdo-1-0-release-notes/ar/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
-        "/blog/koshary-recipe/ar/"
-      ]
-    },
-    {
-      "route": "/baba-abdo/en/",
-      "file": "baba-abdo/en/index.html",
-      "money": true,
-      "contextualInbound": 6,
-      "blogInbound": 3,
-      "distinctAnchors": 5,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/baba-abdo/",
-        "/blog/baba-abdo-1-0-release-notes/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/",
-        "/blog/koshary-recipe/"
-      ]
-    },
-    {
       "route": "/blog/colortalk-1-1-release-notes/",
       "file": "blog/colortalk-1-1-release-notes/index.html",
       "money": false,
@@ -1723,6 +1678,22 @@
       ]
     },
     {
+      "route": "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
+      "file": "blog/koshary-cooking-game-iphone-baba-abdo/ar/index.html",
+      "money": false,
+      "contextualInbound": 6,
+      "blogInbound": 4,
+      "distinctAnchors": 8,
+      "linkedFrom": [
+        "/baba-abdo/",
+        "/blog/",
+        "/blog/baba-abdo-1-0-release-notes/ar/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/",
+        "/blog/koshary-recipe/ar/"
+      ]
+    },
+    {
       "route": "/blog/koshary-recipe/",
       "file": "blog/koshary-recipe/index.html",
       "money": false,
@@ -1736,6 +1707,22 @@
         "/blog/baba-abdo-1-0-release-notes/",
         "/blog/koshary-cooking-game-iphone-baba-abdo/",
         "/blog/koshary-recipe/ar/"
+      ]
+    },
+    {
+      "route": "/blog/koshary-recipe/ar/",
+      "file": "blog/koshary-recipe/ar/index.html",
+      "money": false,
+      "contextualInbound": 6,
+      "blogInbound": 4,
+      "distinctAnchors": 6,
+      "linkedFrom": [
+        "/baba-abdo/",
+        "/blog/",
+        "/blog/baba-abdo-1-0-release-notes/ar/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
+        "/blog/koshary-recipe/"
       ]
     },
     {
@@ -1865,6 +1852,40 @@
         "/blog/angry-nona-1-7-release-notes/",
         "/blog/angry-nona-1-8-release-notes/",
         "/blog/angry-nona-night-shift-launch/"
+      ]
+    },
+    {
+      "route": "/baba-abdo/",
+      "file": "baba-abdo/index.html",
+      "money": true,
+      "contextualInbound": 7,
+      "blogInbound": 5,
+      "distinctAnchors": 6,
+      "linkedFrom": [
+        "/apps/",
+        "/baba-abdo/en/",
+        "/blog/baba-abdo-1-0-release-notes/ar/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
+        "/blog/koshary-recipe/ar/"
+      ]
+    },
+    {
+      "route": "/baba-abdo/en/",
+      "file": "baba-abdo/en/index.html",
+      "money": true,
+      "contextualInbound": 7,
+      "blogInbound": 4,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/baba-abdo/",
+        "/blog/baba-abdo-1-0-release-notes/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/",
+        "/blog/koshary-recipe/"
       ]
     },
     {
@@ -2690,8 +2711,8 @@
       "route": "/",
       "file": "index.html",
       "money": false,
-      "contextualInbound": 70,
-      "blogInbound": 59,
+      "contextualInbound": 71,
+      "blogInbound": 60,
       "distinctAnchors": 8,
       "linkedFrom": [
         "/apps/",
@@ -2704,6 +2725,7 @@
         "/blog/angry-nona-night-shift-launch/",
         "/blog/baba-abdo-1-0-release-notes/",
         "/blog/baba-abdo-1-0-release-notes/ar/",
+        "/blog/best-cooking-games-iphone-offline-arabic/",
         "/blog/building-sajdah-apple-tv-journey/",
         "/blog/capybara-rush-1-5-release-notes/",
         "/blog/capybara-rush-1-6-0-release-notes/",
