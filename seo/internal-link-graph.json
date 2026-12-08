@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-08T09:14:45.123Z",
-  "totalPages": 133,
+  "generatedAt": "2026-12-08T10:45:31.403Z",
+  "totalPages": 134,
   "moneyPagesCount": 31,
   "orphanMoneyPages": [],
   "lateOrMissingBlogLinksCount": 0,
@@ -316,23 +316,6 @@
       ]
     },
     {
-      "route": "/wifi-qr/ar/",
-      "file": "wifi-qr/ar/index.html",
-      "money": true,
-      "contextualInbound": 7,
-      "blogInbound": 2,
-      "distinctAnchors": 7,
-      "linkedFrom": [
-        "/apps/",
-        "/blog/share-wifi-qr-code-iphone/ar/",
-        "/blog/wifi-qr-2-0-release-notes/",
-        "/colortalk/ar/",
-        "/swingcoach/ar/",
-        "/wifi-qr/",
-        "/wifi-qr/generator/"
-      ]
-    },
-    {
       "route": "/swingcoach/",
       "file": "swingcoach/index.html",
       "money": true,
@@ -348,6 +331,24 @@
         "/blog/swingcoach-1-2-1-release-notes/",
         "/blog/swingcoach-kettlebell-swing-counter-launch/",
         "/swingcoach/vs-kettlebell-apps/"
+      ]
+    },
+    {
+      "route": "/wifi-qr/ar/",
+      "file": "wifi-qr/ar/index.html",
+      "money": true,
+      "contextualInbound": 8,
+      "blogInbound": 3,
+      "distinctAnchors": 9,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
+        "/blog/wifi-qr-2-0-release-notes/",
+        "/blog/wifi-qr-2-1-release-notes/",
+        "/colortalk/ar/",
+        "/swingcoach/ar/",
+        "/wifi-qr/",
+        "/wifi-qr/generator/"
       ]
     },
     {
@@ -392,8 +393,8 @@
       "route": "/wifi-qr/generator/",
       "file": "wifi-qr/generator/index.html",
       "money": true,
-      "contextualInbound": 11,
-      "blogInbound": 7,
+      "contextualInbound": 12,
+      "blogInbound": 8,
       "distinctAnchors": 25,
       "linkedFrom": [
         "/blog/compartir-wifi-qr-iphone/",
@@ -402,6 +403,7 @@
         "/blog/share-wifi-qr-code-iphone/ar/",
         "/blog/wifi-qr-1-9-release-notes/",
         "/blog/wifi-qr-2-0-release-notes/",
+        "/blog/wifi-qr-2-1-release-notes/",
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/wifi-qr/",
         "/wifi-qr/airbnb-wifi-sign/",
@@ -413,8 +415,8 @@
       "route": "/wifi-qr/airbnb-wifi-sign/",
       "file": "wifi-qr/airbnb-wifi-sign/index.html",
       "money": true,
-      "contextualInbound": 12,
-      "blogInbound": 10,
+      "contextualInbound": 13,
+      "blogInbound": 11,
       "distinctAnchors": 17,
       "linkedFrom": [
         "/blog/compartir-wifi-qr-iphone/",
@@ -425,6 +427,7 @@
         "/blog/wifi-qr-1-7-release-notes/",
         "/blog/wifi-qr-1-9-release-notes/",
         "/blog/wifi-qr-2-0-release-notes/",
+        "/blog/wifi-qr-2-1-release-notes/",
         "/blog/wifi-qr-story/",
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/wifi-qr/",
@@ -435,8 +438,8 @@
       "route": "/wifi-qr/",
       "file": "wifi-qr/index.html",
       "money": true,
-      "contextualInbound": 18,
-      "blogInbound": 10,
+      "contextualInbound": 19,
+      "blogInbound": 11,
       "distinctAnchors": 14,
       "linkedFrom": [
         "/",
@@ -449,6 +452,7 @@
         "/blog/wifi-qr-1-7-release-notes/",
         "/blog/wifi-qr-1-9-release-notes/",
         "/blog/wifi-qr-2-0-release-notes/",
+        "/blog/wifi-qr-2-1-release-notes/",
         "/blog/wifi-qr-story/",
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/surfing/",
@@ -1079,6 +1083,19 @@
       ]
     },
     {
+      "route": "/blog/wifi-qr-2-0-release-notes/",
+      "file": "blog/wifi-qr-2-0-release-notes/index.html",
+      "money": false,
+      "contextualInbound": 3,
+      "blogInbound": 1,
+      "distinctAnchors": 4,
+      "linkedFrom": [
+        "/blog/",
+        "/blog/wifi-qr-2-1-release-notes/",
+        "/wifi-qr/"
+      ]
+    },
+    {
       "route": "/disksage/privacy/",
       "file": "disksage/privacy/index.html",
       "money": false,
@@ -1203,8 +1220,8 @@
       ]
     },
     {
-      "route": "/blog/wifi-qr-2-0-release-notes/",
-      "file": "blog/wifi-qr-2-0-release-notes/index.html",
+      "route": "/blog/wifi-qr-2-1-release-notes/",
+      "file": "blog/wifi-qr-2-1-release-notes/index.html",
       "money": false,
       "contextualInbound": 4,
       "blogInbound": 0,
@@ -2038,23 +2055,6 @@
       ]
     },
     {
-      "route": "/wifi-qr/ar/",
-      "file": "wifi-qr/ar/index.html",
-      "money": true,
-      "contextualInbound": 7,
-      "blogInbound": 2,
-      "distinctAnchors": 7,
-      "linkedFrom": [
-        "/apps/",
-        "/blog/share-wifi-qr-code-iphone/ar/",
-        "/blog/wifi-qr-2-0-release-notes/",
-        "/colortalk/ar/",
-        "/swingcoach/ar/",
-        "/wifi-qr/",
-        "/wifi-qr/generator/"
-      ]
-    },
-    {
       "route": "/blog/angry-nona-1-5-release-notes/",
       "file": "blog/angry-nona-1-5-release-notes/index.html",
       "money": false,
@@ -2106,6 +2106,24 @@
         "/blog/swingcoach-1-2-1-release-notes/",
         "/blog/swingcoach-kettlebell-swing-counter-launch/",
         "/swingcoach/vs-kettlebell-apps/"
+      ]
+    },
+    {
+      "route": "/wifi-qr/ar/",
+      "file": "wifi-qr/ar/index.html",
+      "money": true,
+      "contextualInbound": 8,
+      "blogInbound": 3,
+      "distinctAnchors": 9,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
+        "/blog/wifi-qr-2-0-release-notes/",
+        "/blog/wifi-qr-2-1-release-notes/",
+        "/colortalk/ar/",
+        "/swingcoach/ar/",
+        "/wifi-qr/",
+        "/wifi-qr/generator/"
       ]
     },
     {
@@ -2205,27 +2223,6 @@
       ]
     },
     {
-      "route": "/wifi-qr/generator/",
-      "file": "wifi-qr/generator/index.html",
-      "money": true,
-      "contextualInbound": 11,
-      "blogInbound": 7,
-      "distinctAnchors": 25,
-      "linkedFrom": [
-        "/blog/compartir-wifi-qr-iphone/",
-        "/blog/share-wifi-password-iphone-to-android/",
-        "/blog/share-wifi-qr-code-iphone/",
-        "/blog/share-wifi-qr-code-iphone/ar/",
-        "/blog/wifi-qr-1-9-release-notes/",
-        "/blog/wifi-qr-2-0-release-notes/",
-        "/blog/wlan-passwort-teilen-qr-code-iphone/",
-        "/wifi-qr/",
-        "/wifi-qr/airbnb-wifi-sign/",
-        "/wifi-qr/ar/",
-        "/wifi-qr/vs-canva-etsy/"
-      ]
-    },
-    {
       "route": "/blog/share-wifi-qr-code-iphone/",
       "file": "blog/share-wifi-qr-code-iphone/index.html",
       "money": false,
@@ -2248,25 +2245,25 @@
       ]
     },
     {
-      "route": "/wifi-qr/airbnb-wifi-sign/",
-      "file": "wifi-qr/airbnb-wifi-sign/index.html",
+      "route": "/wifi-qr/generator/",
+      "file": "wifi-qr/generator/index.html",
       "money": true,
       "contextualInbound": 12,
-      "blogInbound": 10,
-      "distinctAnchors": 17,
+      "blogInbound": 8,
+      "distinctAnchors": 25,
       "linkedFrom": [
         "/blog/compartir-wifi-qr-iphone/",
-        "/blog/print-wifi-qr-code-sign-iphone/",
         "/blog/share-wifi-password-iphone-to-android/",
         "/blog/share-wifi-qr-code-iphone/",
         "/blog/share-wifi-qr-code-iphone/ar/",
-        "/blog/wifi-qr-1-7-release-notes/",
         "/blog/wifi-qr-1-9-release-notes/",
         "/blog/wifi-qr-2-0-release-notes/",
-        "/blog/wifi-qr-story/",
+        "/blog/wifi-qr-2-1-release-notes/",
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/wifi-qr/",
-        "/wifi-qr/generator/"
+        "/wifi-qr/airbnb-wifi-sign/",
+        "/wifi-qr/ar/",
+        "/wifi-qr/vs-canva-etsy/"
       ]
     },
     {
@@ -2290,6 +2287,29 @@
         "/sajda/tr/",
         "/sajda/ur/",
         "/sajda/zh/"
+      ]
+    },
+    {
+      "route": "/wifi-qr/airbnb-wifi-sign/",
+      "file": "wifi-qr/airbnb-wifi-sign/index.html",
+      "money": true,
+      "contextualInbound": 13,
+      "blogInbound": 11,
+      "distinctAnchors": 17,
+      "linkedFrom": [
+        "/blog/compartir-wifi-qr-iphone/",
+        "/blog/print-wifi-qr-code-sign-iphone/",
+        "/blog/share-wifi-password-iphone-to-android/",
+        "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
+        "/blog/wifi-qr-1-7-release-notes/",
+        "/blog/wifi-qr-1-9-release-notes/",
+        "/blog/wifi-qr-2-0-release-notes/",
+        "/blog/wifi-qr-2-1-release-notes/",
+        "/blog/wifi-qr-story/",
+        "/blog/wlan-passwort-teilen-qr-code-iphone/",
+        "/wifi-qr/",
+        "/wifi-qr/generator/"
       ]
     },
     {
@@ -2448,8 +2468,8 @@
       "route": "/wifi-qr/",
       "file": "wifi-qr/index.html",
       "money": true,
-      "contextualInbound": 18,
-      "blogInbound": 10,
+      "contextualInbound": 19,
+      "blogInbound": 11,
       "distinctAnchors": 14,
       "linkedFrom": [
         "/",
@@ -2462,6 +2482,7 @@
         "/blog/wifi-qr-1-7-release-notes/",
         "/blog/wifi-qr-1-9-release-notes/",
         "/blog/wifi-qr-2-0-release-notes/",
+        "/blog/wifi-qr-2-1-release-notes/",
         "/blog/wifi-qr-story/",
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/surfing/",
@@ -2669,8 +2690,8 @@
       "route": "/",
       "file": "index.html",
       "money": false,
-      "contextualInbound": 69,
-      "blogInbound": 58,
+      "contextualInbound": 70,
+      "blogInbound": 59,
       "distinctAnchors": 8,
       "linkedFrom": [
         "/apps/",
@@ -2730,6 +2751,7 @@
         "/blog/wifi-qr-1-7-release-notes/",
         "/blog/wifi-qr-1-9-release-notes/",
         "/blog/wifi-qr-2-0-release-notes/",
+        "/blog/wifi-qr-2-1-release-notes/",
         "/blog/wifi-qr-story/",
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/blog/xcode-deriveddata-safe-to-delete/",

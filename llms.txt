@@ -12,6 +12,7 @@
 
 ## Recent Writing
 
+- [Wi-Fi QR 2.1: Live Scanner HUD, Smart Paste, Cached Signs & Multi-Network Widgets](https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/) (8 Dec 2026)
 - [Hona Elqahra 1.5: Dial Setup Guide, Stream Failover & Control Center](https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/) (8 Dec 2026)
 - [Sajdah 2.1 for Apple TV: 1-Click Playlists, OLED Prayer Screen & Family Sharing](https://yoloabdo.com/blog/sajdah-2-1-release-notes/) (3 Dec 2026)
 - [ColorTalk 1.3.1: iPhone, iPhone Duo, Scratch Cards & Arabic Polish](https://yoloabdo.com/blog/colortalk-1-3-1-release-notes/) (2 Dec 2026)
@@ -207,7 +208,7 @@
 
 # Wi-Fi QR - Guest Wi-Fi QR Codes and Printable Signs
 
-> Wi-Fi QR 2.0 is a complete guest Wi-Fi toolkit for iPhone, iPad, iPhone Duo, StandBy, and Apple Watch — built for hosts, Airbnbs, VRBO stays, cafes, offices, and guest rooms. Version 2.0 expands with Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tag reading (free) and NDEF tag writing (Pro), Speed Badge, Apple Watch companion app and Watch Complication, Hosting Live Activity and StandBy mode, Face ID Guest-Lock, Folders, SVG/PNG export, Property Pack PDFs, Home & Lock Screen widgets, and router-label scanning. Save 1 network free locally in Keychain (unlimited in Pro) with unlimited QR code generation and 14 printable sign templates (Classic and Code Only free; 12 designer templates in one-time Pro) across 4 paper sizes — zero ads and zero subscriptions.
+> Wi-Fi QR 2.1 is a complete guest Wi-Fi toolkit for iPhone, iPad, iPhone Duo, StandBy, and Apple Watch — built for hosts, Airbnbs, VRBO stays, cafes, offices, and guest rooms. Version 2.1 speeds up everyday flows with 1-tap current Wi-Fi auto-lookup and Precise Location recovery, smart paste and live editor QR preview with undo discard, instant library quick actions, a smarter live camera scanner HUD (lock progress, tap to focus, photo import, `0/O` & `1/l` lookalike highlighting), cached guest print signs, configurable multi-network widgets, app-switcher password redaction, intent-aware Pro previews, and nested Privacy & Diagnostics controls — built on top of 2.0's Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tags, Speed Badge, Apple Watch app & Complication, Hosting Live Activity, StandBy mode, Face ID Guest-Lock, Folders, SVG/PNG export, and Property Pack PDFs. Save 1 network free locally in Keychain (unlimited in Pro) with unlimited QR code generation and 14 printable sign templates (Classic and Code Only free; 12 designer templates in one-time Pro) across 4 paper sizes — zero ads and zero subscriptions.
 
 ## Links
 
@@ -219,6 +220,7 @@
 - [Wi-Fi QR vs Canva & Etsy templates (2026)](https://yoloabdo.com/wifi-qr/vs-canva-etsy/): pricing math and workflow comparison against Canva Pro, Etsy digital/acrylic signs, and Apple's iOS 18 Passwords app
 - [How to share your Wi-Fi with a QR code on iPhone](https://yoloabdo.com/blog/share-wifi-qr-code-iphone/): three ways to share Wi-Fi from an iPhone (the Passwords app QR code in iOS 18, Share Password for nearby Apple devices, and a printable code from Wi-Fi QR), how guests scan, and fixes for codes that do not work
 - [The story behind Wi-Fi QR](https://yoloabdo.com/blog/wifi-qr-story/): why the app exists, from a hotel Wi-Fi card in London to the App Store in four days, built with Codex
+- [Wi-Fi QR 2.1 release notes](https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/): 1-tap Wi-Fi lookup, smart paste & live preview, live camera scanner HUD (`0/O` & `1/l` checks), cached print signs, configurable multi-network widgets, and app-switcher password redaction
 - [Wi-Fi QR 2.0 release notes](https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/): Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tags, Speed Badge, Apple Watch & Complication, Hosting Live Activity, Face ID Guest-Lock, Folders, and 14 sign templates (Classic & Code Only free, 12 in Pro)
 - [Wi-Fi QR 1.9 release notes](https://yoloabdo.com/blog/wifi-qr-1-9-release-notes/): Home & Lock Screen widgets (Pro), full-screen bright QR mode, Copy Password and Send as Text, custom QR patterns, brand color and logo (Pro), and photo QR scan
 - [Wi-Fi QR 1.8 printing guide and release notes](https://yoloabdo.com/blog/print-wifi-qr-code-sign-iphone/): printing a guest sign or 8 cut-out cards from the app, the place name, and Wi-Fi QR Pro
