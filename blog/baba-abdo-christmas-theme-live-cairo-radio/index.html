@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Building a Christmas theme and live Cairo radio inside Baba Abdo</title>
+    <meta name="keywords" content="Baba Abdo Christmas Pack, Live Egyptian Radio, iOS game audio engineering, AVAudioEngine AVPlayer handoff, SpriteKit shop theme, StoreKit 2 live preview, كشري بابا عبده">
+    <meta name="description" content="How we built a live-preview Christmas theme and a streaming Egyptian shelf radio with offline 78 RPM fallback inside Baba Abdo for iPhone and iPad.">
+    <link rel="canonical" href="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/">
+    <link rel="alternate" hreflang="en" href="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/">
+    <link rel="alternate" hreflang="ar" href="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/">
+    <link rel="alternate" hreflang="x-default" href="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/">
+    <meta property="og:site_name" content="Abdelrahman Eita">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Building a Christmas theme and live Cairo radio inside Baba Abdo">
+    <meta property="og:description" content="How we built a live-preview Christmas theme and a streaming Egyptian shelf radio with offline 78 RPM fallback inside Baba Abdo for iPhone and iPad.">
+    <meta property="og:image" content="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Christmas at Baba Abdo's storefront showing the warm evening shop, festive koshary bowl, jingle bell, holiday sticker, and Classic toggle.">
+    <meta property="article:published_time" content="2026-12-08T13:00:00Z">
+    <meta property="article:author" content="https://yoloabdo.com/">
+    <meta property="article:section" content="Engineering">
+    <meta property="article:tag" content="Baba Abdo">
+    <meta property="article:tag" content="iOS audio">
+    <meta property="article:tag" content="SpriteKit">
+    <meta property="article:tag" content="StoreKit 2">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@yoloabdo">
+    <meta name="twitter:title" content="Building a Christmas theme and live Cairo radio inside Baba Abdo">
+    <meta name="twitter:description" content="How we built a live-preview Christmas theme and a streaming Egyptian shelf radio with offline 78 RPM fallback inside Baba Abdo for iPhone and iPad.">
+    <meta name="twitter:image" content="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/og-image.jpg">
+    <meta name="twitter:image:alt" content="Christmas at Baba Abdo's storefront showing the warm evening shop, festive koshary bowl, jingle bell, holiday sticker, and Classic toggle.">
+    <meta name="author" content="Abdelrahman Eita">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9f7">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0c0c0e">
+    <meta name="apple-itunes-app" content="app-id=6821673461">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="help" href="/llms.txt" type="text/plain" title="LLM context">
+    <link rel="alternate" type="application/atom+xml" href="/blog/feed.xml" title="Abdelrahman Eita's blog">
+    <link rel="stylesheet" href="/blog/assets/blog.css?v=20261128">
+    <script src="/blog/assets/theme.js"></script>
+    <script>/* No Google Analytics on local hosts or on a device opted out with ?notrack (undo with ?track) */(function(){var q=location.search,off=/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)||/[?&]notrack\b/.test(q);try{if(/[?&]notrack\b/.test(q))localStorage.setItem("notrack","1");if(/[?&]track\b/.test(q))localStorage.removeItem("notrack");off=off||!!localStorage.getItem("notrack")}catch(e){}if(off)window["ga-disable-G-MKWK9CX2JJ"]=true})();</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKWK9CX2JJ"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-MKWK9CX2JJ");</script>
+    <script src="/assets/track.js" defer></script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "@id": "https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/#post",
+      "headline": "Building a Christmas theme and live Cairo radio inside Baba Abdo",
+      "description": "How we built a live-preview Christmas theme and a streaming Egyptian shelf radio with offline 78 RPM fallback inside Baba Abdo for iPhone and iPad.",
+      "url": "https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/",
+      "mainEntityOfPage": "https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/",
+      "image": [
+        "https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/og-image.jpg",
+        "https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/01-christmas-kitchen-final.webp",
+        "https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/05-cairo-radio-shelf.webp",
+        "https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/06-cairo-radio-tuner.webp"
+      ],
+      "datePublished": "2026-12-08T13:00:00Z",
+      "dateModified": "2026-12-08T13:00:00Z",
+      "inLanguage": "en",
+      "articleSection": "Engineering",
+      "keywords": [
+        "Baba Abdo",
+        "Christmas theme",
+        "Live Egyptian Radio",
+        "AVAudioEngine",
+        "AVPlayer",
+        "SpriteKit",
+        "StoreKit 2"
+      ],
+      "author": {
+        "@type": "Person",
+        "@id": "https://yoloabdo.com/#person",
+        "name": "Abdelrahman Eita",
+        "url": "https://yoloabdo.com/"
+      },
+      "publisher": {
+        "@id": "https://yoloabdo.com/#person"
+      },
+      "about": {
+        "@id": "https://yoloabdo.com/baba-abdo/#app"
+      },
+      "isPartOf": {
+        "@id": "https://yoloabdo.com/blog/#blog"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is Baba Abdo 1.3 with the Christmas theme and live radio out yet?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The offline three-stem Cairo soundscape and pre-1925 78 RPM shelf radio are live today in Baba Abdo 1.2 on the App Store. Christmas at Baba Abdo's and Live Egyptian Radio were built for Baba Abdo 1.3, which Apple has approved and queued for rollout next."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the Christmas theme and Live Egyptian Radio required to play Baba Abdo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The core game stays free with no ads and no subscriptions. Both Christmas at Baba Abdo's and Live Egyptian Radio are optional $0.99 one-time purchases, and each includes a free interactive preview before you decide."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What happens to the shelf radio when you play offline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If a live station fails to connect within 8 seconds or stalls mid-stream for 12 seconds, the transport tries its backup HTTPS stream URL and then falls back cleanly to the bundled offline 78 RPM Cairo shelf record."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does Baba Abdo avoid playing live radio and offline music at the same time?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "AVPlayer starts at volume 0 and only ramps up over 200 ms once periodic time observation confirms stream playback is advancing. At that exact moment, the radio controller signals AVAudioEngine to silence the offline 78 RPM bed stem."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://yoloabdo.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Blog",
+          "item": "https://yoloabdo.com/blog/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Building a Christmas theme and live Cairo radio inside Baba Abdo",
+          "item": "https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/"
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="glow" aria-hidden="true"></div>
+    <div class="page">
+        <header class="topbar">
+            <a class="wordmark mono" href="/"><b>~</b>/yoloabdo</a>
+            <nav class="topnav" aria-label="Site">
+                <a href="/apps/">Apps</a>
+                <a href="/blog/">Blog</a>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+                    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </nav>
+        </header>
+
+        <main id="main">
+        <article>
+            <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Christmas theme &amp; live Cairo radio</nav>
+            <p class="eyebrow mono">Engineering · Baba Abdo · <a href="ar/" hreflang="ar" lang="ar">اقرأ بالعربية</a></p>
+            <h1 class="post-title">Building a Christmas theme and live Cairo radio inside Baba Abdo</h1>
+            <p class="dek">How we repainted a Cairo koshary shop for the holidays with a live playable storefront, and combined pre-1925 shellac records with 13 live Egyptian radio stations on the kitchen shelf.</p>
+            <div class="byline">
+                <img src="/images/optimized/profile.webp" alt="" width="36" height="36">
+                <span><a href="/">Abdelrahman Eita</a> · <time datetime="2026-12-08">8 December 2026</time></span>
+            </div>
+
+            <figure class="hero-figure">
+                <img src="01-christmas-kitchen-final.webp" width="1200" height="555" style="aspect-ratio: 1200 / 555" alt="Father Mina at the Baba Abdo Christmas kitchen counter surrounded by string lights, evergreen garlands with dried orange slices, a festive crimson-and-gold koshary bowl, and a snowy tree visible through the doorway." fetchpriority="high">
+                <figcaption>The final daylight Christmas kitchen built for Baba Abdo 1.3: repainted room layers around the whole counter, not a tree pasted over a classic wall.</figcaption>
+            </figure>
+
+            <div class="prose">
+                <p>If you walk into a neighborhood shop in Cairo on a December afternoon, two things hit you before anyone hands you a menu: the light coming through the open double doors and the small radio sitting somewhere up on a shelf. When we started adding optional upgrades to <a href="/baba-abdo/en/">Baba Abdo</a> (<a href="/baba-abdo/" lang="ar" dir="rtl">كشري بابا عبده</a>), I wanted both of those feelings to work like part of the kitchen rather than cosmetic menu toggles.</p>
+                <p>Two notes on timing before we look under the hood. The offline three-stem Cairo street and pre-1925 shelf radio ambience is already live today in version 1.2 on the App Store, while <strong>Christmas at Baba Abdo's</strong> and <strong>Live Egyptian Radio</strong> were built for Baba Abdo 1.3 (approved by Apple and queued for manual rollout next). The core game remains free with zero ads and zero subscriptions; both packs are optional one-time <code>$0.99</code> unlocks with interactive previews built straight into the shop.</p>
+
+                <aside class="summary">
+                    <h2>What we built</h2>
+                    <ul>
+                        <li><strong>Christmas at Baba Abdo's:</strong> Full morning, daylight, and dusk core+outpaint room pairs on a fixed <code>667×375</code> camera, holiday bowl, jingle serving bell, 7 Egyptian Arabic WhatsApp stickers, festive regulars, and a live playable storefront.</li>
+                        <li><strong>Offline 78 RPM radio foundation:</strong> Three prime-length <code>AVAudioEngine</code> stems (<code>127 s</code>, <code>113 s</code>, <code>149 s</code>) yielding a ~24.7-day non-repeating ambience cycle anchored by Public Domain pre-1925 Cairo records.</li>
+                        <li><strong>Live Egyptian Radio (<code>AVPlayer</code> + <code>AVAudioEngine</code>):</strong> 14 stations (13 live HTTPS broadcasts from Cairo and Quran radio + offline 78 RPM fallback), verified playback handoff, 8 s / 12 s watchdog failover, rush ducking, and a walnut-and-brass shelf tuner.</li>
+                    </ul>
+                </aside>
+
+                <nav class="toc" aria-label="In this post">
+                    <ul>
+                        <li><a href="#why-atmosphere">Why light and radio belong in the kitchen</a></li>
+                        <li><a href="#christmas-repaint">Repainting the whole room for Christmas</a></li>
+                        <li><a href="#live-storefront">Turning the storefront into a live preview</a></li>
+                        <li><a href="#offline-78rpm">Layer 1: prime-length stems and pre-1925 78 RPM radio</a></li>
+                        <li><a href="#live-radio-engine">Layer 2: live Cairo streams without double audio</a></li>
+                        <li><a href="#shelf-prop-tuner">Grounding the shelf prop and walnut tuner</a></li>
+                        <li><a href="#lessons">Four engineering lessons</a></li>
+                        <li><a href="#faq">Questions</a></li>
+                    </ul>
+                </nav>
+
+                <h2 id="why-atmosphere">Why light and radio belong in the kitchen</h2>
+                <p>A static background is fine on day one, yet by day seven you start noticing how empty a wall feels when nothing changes between opening at sunrise and closing at dusk. On the visual side, pasting a single sprite of a pine tree into a teal-tiled koshary room looks pasted-on within five seconds. On the audio side, repeating a 30-second cafe loop turns charming background noise into a metronome after two shifts.</p>
+                <p>Those two problems pointed in the same direction: treat atmosphere as real world state inside the <code>SpriteKit</code> and <code>UIKit</code> shop, instead of a sticker sheet on top of it.</p>
+
+                <h2 id="christmas-repaint">Repainting the whole room for Christmas</h2>
+                <p>Our very first Christmas kitchen attempt kept the classic room backdrop and added small seasonal sprites: string lights over the tile shelf, a potted tree in the back corner, a small wreath on the blue door. Look closely at that early build below—the decorations float over sunlit plaster that has no warm glow to meet them.</p>
+
+                <figure>
+                    <img src="02-christmas-early-tree.webp" width="1200" height="555" style="aspect-ratio: 1200 / 555" alt="Early Christmas kitchen prototype placing small garlands, a wreath, and a potted tree directly on top of the classic daylight Baba Abdo kitchen." loading="lazy">
+                    <figcaption>Early prototype: placing festive props onto the classic wall made them look floating rather than lit inside the room.</figcaption>
+                </figure>
+
+                <p>Replacing individual props worked far worse than repainting the room as a real space. Inside <code>ShopWorldRegistration</code>, every shop state renders on a fixed <code>667×375</code> point camera paired with wider outpaint bleed layers (<code>1671 px</code> / <code>1672 px</code> source width) so landscape iPhones, split-screen iPad windows, and wide foldables never show black bars at the edges. For the Christmas Pack (<code>com.abdoelrhman.KosharyFatma.christmas_pack</code>), we painted three full core-plus-outpaint pairs for morning, daytime counter service, and evening closing—garlands with dried orange slices, window boxes, warm fairy bulbs, and a lit tree tucked outside the alley door.</p>
+                <p>Keeping three high-resolution room pairs resident in memory all day would bloat footprint for players who stick to Classic mode. <code>ShopWorldArt.roomArtwork(context:appearance:)</code> resolves each pair lazily and caches only the active seasonal core and coverage pair in <code>seasonalRoomImages</code>, dropping it the instant the player switches back to Classic.</p>
+                <p>The rest of the pack extends into every corner regulars notice during a shift:</p>
+                <ul>
+                    <li><strong>Festive regulars &amp; Reduce Motion parity:</strong> <code>FestiveCounterCustomer</code> swaps Hassan (red knit scarf) and Nadia (gold shawl) into winter holiday portraits with dedicated Egyptian Arabic voice lines and four-point golden star sparkles over served bowls—collapsing smoothly into a stationary timed hold when Reduce Motion is enabled.</li>
+                    <li><strong>Kitchen tactile swaps:</strong> A crimson-and-gold starred serving bowl, a custom festive brass bell recording (<code>christmas-serve-bell.wav</code>), and holiday closing receipts.</li>
+                    <li><strong>Outside the counter:</strong> <strong>7 Egyptian Arabic WhatsApp stickers</strong> (<em>«سانتا طلب شطّة»</em>, <em>«بابا نويل وصل»</em>, <em>«الهدية كشري»</em>, <em>«دلّعني يا سانتا»</em>) exported via <code>ShopStickerPack.christmasDesigns</code>, plus an alternate holiday Home Screen icon managed by <code>ChristmasAppIcon</code>—complete with automatic rollback via <code>ChristmasPackStore.shouldResetIcon</code> if an App Store Family Sharing or refund event revokes ownership.</li>
+                </ul>
+
+                <h2 id="live-storefront">Turning the storefront into a live preview</h2>
+                <p>A modal card listing "Shop decor + bowl + 7 stickers — $0.99" hides why anyone would want the pack. So instead of building a static marketing sheet, <code>ChristmasPackView</code> wraps the actual <code>UIKit</code> kitchen world (<code>ShopWorldView</code>) inside SwiftUI via <code>ChristmasStorefrontWorld</code>.</p>
+
+                <figure>
+                    <img src="03-christmas-storefront-dusk.webp" width="1200" height="552" style="aspect-ratio: 1200 / 552" alt="Christmas at Baba Abdo's interactive storefront at dusk with Classic and Morning live toggle pills, glowing doorway lights, festive bowl, bell, sticker, and Home icon props on the wooden counter." loading="lazy">
+                    <figcaption>The interactive dusk storefront: live shop canvas behind SwiftUI controls, with Classic/Christmas and Morning/Evening toggles plus tappable props on the counter.</figcaption>
+                </figure>
+
+                <p>Everything visible in that storefront is interactive before you spend a cent. Tapping <strong>Switch to Classic</strong> or <strong>See morning</strong> swaps the live canvas behind the controls so you can compare the sunlit tiles against the warm Christmas dusk in place. Tapping the brass bell on the wooden counter rings the real festive jingle bell through <code>ChristmasStorefrontBell</code> with an animated sparkle and VoiceOver announcement.</p>
+                <p>Best of all, tapping the offer opens <code>ChristmasSampleOrderView</code>: a free, voiced tasting shift with Hassan in his red scarf where you scoop rice, lentils, and sauce into the holiday bowl and serve it yourself.</p>
+
+                <figure>
+                    <img src="04-christmas-hassan-tasting.webp" width="1200" height="552" style="aspect-ratio: 1200 / 552" alt="Free Christmas tasting bowl in Baba Abdo: Hassan in a red scarf smiling beside a half-built holiday bowl of rice, lentils, and tomato sauce after ringing the bell." loading="lazy">
+                    <figcaption>Free playable tasting: players assemble a real Christmas bowl for Hassan before buying—even when StoreKit is offline or still loading.</figcaption>
+                </figure>
+
+                <p>One bug during testing shaped how the StoreKit layer behaves: if you gate the free tasting behind a loaded <code>StoreKit.Product</code>, airplane mode or a slow App Store catalog request locks players out of the free sample too. We decoupled <code>ChristmasSampleOrderView</code> from catalog state completely, while <code>ChristmasPackStore</code> tracks <code>.checking</code> / <code>.locked</code> / <code>.owned</code> ownership alongside explicit <code>.pending</code> Ask-to-Buy approval retry alerts and a Settings restore path.</p>
+
+                <h2 id="offline-78rpm">Layer 1: prime-length stems and pre-1925 78 RPM radio</h2>
+                <p>Even without an internet connection, a Cairo koshary shop should sound alive. For version 1.2 (live on the App Store), we built a custom three-stem soundscape in <code>AVAudioEngine</code>—just like <a href="/hona-elqahra/">Hona Elqahra</a> focuses on pure radio tuning, Baba Abdo treats radio as one ambient layer inside a noisy kitchen.</p>
+                <p>Instead of baking one flat stereo loop of street traffic, cafe clatter, and music together, <code>KitchenAudio</code> streams three separate AAC stems at <code>44.1 kHz</code> with <strong>coprime prime durations</strong>:</p>
+                <ul>
+                    <li><code>bed-ahwa.m4a</code> — <strong>113 seconds</strong> of neighbor cafe dominoes, cups, and low table murmur.</li>
+                    <li><code>bed-street.m4a</code> — <strong>127 seconds</strong> of Attaba street vendors, distant Cairo traffic, and passing rickshaws.</li>
+                    <li><code>bed-radio.m4a</code> — <strong>149 seconds</strong> of crackling vintage radio coming off the shelf.</li>
+                </ul>
+                <p>Because <code>113</code>, <code>127</code>, and <code>149</code> share no common factors, their combined alignment repeats only once every <code>113 × 127 × 149 = 2,138,299 seconds</code>—roughly <strong>24.7 continuous days</strong> of play before street, cafe, and radio line up the exact same way twice. Each stem is fed by <code>KitchenBedStem</code> using four rotating 1-second PCM chunks (three seconds buffered ahead on audio threads) scheduled on the same <code>AVAudioTime</code> clock so none of the layers drift or click across loop wraps.</p>
+                <p>For the audio inside <code>bed-radio.m4a</code>, we sourced lossless Public Domain pre-1925 Cairo 78 RPM transfers from the Internet Archive: Zaki Effendi Murad's <em>Hatili Yamma</em> (c. 1915, Opera Disc Cairo) and Sheikh Yusuf al-Manyalawi's <em>Sahil Guefoun</em> (1909) and <em>Gaddidi Ya Nafs</em>. Our soundscape pipeline filters those shellac discs with a <code>220 Hz</code> high-pass and <code>3800 Hz</code> low-pass at <code>-37 LUFS</code> so they carry the thin wooden cabinet timbre of an old shelf speaker rather than fighting dialogue frequencies.</p>
+
+                <h2 id="live-radio-engine">Layer 2: live Cairo streams without double audio</h2>
+                <p>Pre-1925 records give the offline shop character, yet real Cairo shops run a live radio all shift—Quran recitations in the morning, classic Umm Kulthum at noon, talk radio in traffic. Version 1.3 adds <strong>Live Egyptian Radio</strong> (<code>com.abdoelrhman.KosharyFatma.cairo_radio</code>) as a permanent <code>$0.99</code> shop upgrade with 14 catalog stations: 13 live HTTPS streams plus the offline 78 RPM shelf station.</p>
+                <p>Mixing live HLS/MP3/AAC internet streams alongside low-latency <code>SpriteKit</code> sound effects introduces a classic iOS trap: <code>AVAudioEngine</code> excels at local buffered stems and instant scoop/bell SFX, whereas <code>AVPlayer</code> handles arbitrary compressed HTTPS radio broadcasts, redirects, and variable bitrates. Running both simultaneously risks overlapping music—especially during the 1 to 3 seconds while a stream connects or buffers.</p>
+                <p>Here is the exact handoff implemented in <code>LiveCairoRadioTransport</code> and <code>CairoRadioController</code>:</p>
+                <ol>
+                    <li><strong>Start silent, never on guess:</strong> Every stream attempt builds a fresh <code>AVPlayerItem</code> with <code>preferredForwardBufferDuration = 1</code> and initializes <code>player.volume = 0</code>. The offline <code>bed-radio.m4a</code> stem continues playing at normal mix level while connecting.</li>
+                    <li><strong>Verify real audio motion:</strong> An <code>addPeriodicTimeObserver</code> fires every quarter-second; only once <code>time.seconds &gt; previous</code> proves decoded audio frames are actually advancing does <code>LiveCairoRadioTransport</code> start an 8-step, <code>200 ms</code> fade-in (<code>25 ms</code> per step) and trigger <code>onLiveAudioActiveChanged(true)</code>.</li>
+                    <li><strong>Atomic cut of the offline stem:</strong> Only when live playback is confirmed active does <code>CairoRadioController</code> drop <code>KitchenAudio</code>'s shelf stem gain to <code>0</code>, avoiding silent gaps on slow networks and avoiding double audio on fast ones.</li>
+                    <li><strong>Two-stage watchdog failover:</strong> A lightweight <code>250 ms</code> task monitors <code>lastProgress</code>. Before the first frame arrives, a stream gets <code>8 seconds</code> to start; once playing, stalls longer than <code>1.5 seconds</code> show <em>Buffering…</em>, and stalls reaching <code>12 seconds</code> advance automatically to backup HTTPS mirrors (such as <code>qurango.net</code> → <code>backup.qurango.net</code> or <code>n02.radiojar.com</code> → <code>stream.radiojar.com</code>). If every URL fails, it publishes <code>.fallbackOffline</code> and brings the offline 78 RPM shelf bed right back up.</li>
+                    <li><strong>Kitchen mix etiquette:</strong> Live radio never drowns out orders. When rush ducking is on, volume multiplies by <code>0.25×</code> (25%) during Lunch Rush and <code>0.63×</code> (63%) whenever a customer speaks or reacts at the counter.</li>
+                </ol>
+
+                <h2 id="shelf-prop-tuner">Grounding the shelf prop and walnut tuner</h2>
+                <p>Even with clean audio, a floating button labelled "Radio" feels like an afterthought. On the kitchen wall behind the counter sits an empty span of wooden spice shelf—so we mounted a painted tabletop radio right there.</p>
+
+                <figure>
+                    <img src="05-cairo-radio-shelf.webp" width="1000" height="562" style="aspect-ratio: 1000 / 562" alt="Painted tabletop Cairo radio mounted on the angled wooden kitchen shelf beside spice jars and bowls, casting a grounded shadow along the wood." loading="lazy">
+                    <figcaption>Mounted on the angled shelf: perspective shear (0.125), radial contact shadow under its feet, and dusk multiply tint match the room lighting.</figcaption>
+                </figure>
+
+                <p>Looking closely at the shelf explains why a straight UI image looked crooked at first: the wooden plank slopes downward from left to right. In <code>ShopWorldRegistration</code>, the prop receives an affine perspective shear (<code>b: 0.125</code>) so its cabinet edge runs parallel to the plank, backed by a procedurally generated espresso-umber radial contact shadow under its carved feet (<code>ShopWorldArt.cairoRadioShelfShadowImage</code>) and an alpha-masked dusk multiply pass (<code>ShopWorldArt.eveningImage</code>) when evening falls.</p>
+                <p>Tapping the shelf radio pill opens the expanded walnut-and-champagne-brass tuner (<code>CairoRadioTunerView</code>), built to feel like an old living-room set on the counter:</p>
+
+                <figure>
+                    <img src="06-cairo-radio-tuner.webp" width="1200" height="555" style="aspect-ratio: 1200 / 555" alt="Expanded Cairo Shelf Radio tuner overlay with 31-tick glowing amber analog dial, 6 numbered preset buttons including 78 RPM offline mode, volume slider, rush ducking toggle, search bar, and station list." loading="lazy">
+                    <figcaption>The Shelf Radio · Cairo tuner: 31-tick amber analog scale, 5 customizable presets plus slot 06 for offline 78 RPM, rush ducking, and Arabic diacritic-insensitive search.</figcaption>
+                </figure>
+
+                <ul>
+                    <li><strong>Dial &amp; presets:</strong> A 31-tick analog dial highlights the active preset, giving players 5 customizable live preset slots (defaulting to Quran Radio Cairo, Radio 9090, Umm Kulthum Tarab, Radio Hits 88.2, and Cairo Radio Drama) plus slot <code>06</code> locked to the offline 78 RPM shelf station.</li>
+                    <li><strong>Diacritic-insensitive search:</strong> <code>CairoRadioStation.normalize</code> folds <code>أ / إ / آ → ا</code>, <code>ى → ي</code>, and <code>ة → ه</code> while stripping Arabic tashkeel and tatweel, so searching <code>ام كلثوم</code> matches <code>أم كلثوم</code> effortlessly.</li>
+                    <li><strong>30-second live tasting bench:</strong> Just like the Christmas tasting, the radio storefront lets anyone stream real Egyptian stations for 30 seconds live in the shop before purchasing.</li>
+                </ul>
+
+                <h2 id="lessons">Four engineering lessons</h2>
+                <ul>
+                    <li><strong>Light the room, don't sticker the wall.</strong> Swapping full morning/day/evening room pairs took more painting up front, yet eliminated every "floating sticker" seam and stays cheap in memory by caching only the active room pair.</li>
+                    <li><strong>Decouple free tastings from StoreKit catalog state.</strong> Offline devices or slow product fetches should never lock out the interactive demo you built to earn trust.</li>
+                    <li><strong>Prime-length audio stems punch above their file size.</strong> Three ~2-minute AAC stems with coprime durations (<code>113</code>, <code>127</code>, <code>149</code>) yield over three weeks of non-repeating Cairo ambience in a few megabytes.</li>
+                    <li><strong>Gate live handoffs on progressing frames, not player status.</strong> Waiting until <code>addPeriodicTimeObserver</code> sees advancing playback seconds before cutting the offline bed prevents awkward dead air while an HTTP stream negotiates.</li>
+                </ul>
+
+                <h2 id="faq">Questions</h2>
+                <p><strong>Is Baba Abdo 1.3 with the Christmas theme and live radio out yet?</strong> The offline three-stem Cairo soundscape and pre-1925 78 RPM shelf radio are live today in Baba Abdo 1.2 on the App Store. Christmas at Baba Abdo's and Live Egyptian Radio were built for Baba Abdo 1.3, which Apple has approved and queued for rollout next.</p>
+                <p><strong>Are the Christmas theme and Live Egyptian Radio required to play Baba Abdo?</strong> No. The core game stays free with no ads and no subscriptions. Both Christmas at Baba Abdo's and Live Egyptian Radio are optional $0.99 one-time purchases, and each includes a free interactive preview before you decide.</p>
+                <p><strong>What happens to the shelf radio when you play offline?</strong> If a live station fails to connect within 8 seconds or stalls mid-stream for 12 seconds, the transport tries its backup HTTPS stream URL and then falls back cleanly to the bundled offline 78 RPM Cairo shelf record.</p>
+                <p><strong>How does Baba Abdo avoid playing live radio and offline music at the same time?</strong> <code>AVPlayer</code> starts at volume 0 and only ramps up over 200 ms once periodic time observation confirms stream playback is advancing. At that exact moment, the radio controller signals <code>AVAudioEngine</code> to silence the offline 78 RPM bed stem.</p>
+
+                <h2 id="ar" lang="ar" dir="rtl">النسخة العربية</h2>
+                <p lang="ar" dir="rtl">تحب تقرأ القصة كاملة بالعربي؟ <a href="ar/" hreflang="ar">اقرأ المقال باللغة العربية هنا</a>، أو شوف <a href="/baba-abdo/">صفحة لعبة كشري بابا عبده</a>.</p>
+            </div>
+
+            <aside class="app-cta" aria-labelledby="cta-title">
+                <img class="icon" src="/images/optimized/baba-abdo-icon.webp" alt="" width="72" height="72">
+                <div>
+                    <h2 id="cta-title">Baba Abdo</h2>
+                    <p>Run a neighborhood koshary shop on iPhone and iPad. Free with zero ads and zero subscriptions; try both optional packs right inside the shop in 1.3.</p>
+                </div>
+                <div class="actions">
+                    <a href="https://apps.apple.com/app/id6821673461" target="_blank" rel="noopener" data-cta="baba-abdo-christmas-radio-en" aria-label="Download Baba Abdo on the App Store"><img src="https://toolbox.marketingtools.apple.com/api/badges/download-on-the-app-store/black/en-us" alt="Download on the App Store" width="162" height="54" loading="lazy"></a>
+                    <a class="more" href="/baba-abdo/en/">See the game page &rarr;</a>
+                </div>
+            </aside>
+        </article>
+
+        <div class="section-title" id="keep-reading"><h2>Keep reading</h2><span class="rule"></span></div>
+        <div class="post-list">
+            <a class="post-item" href="/blog/koshary-cooking-game-iphone-baba-abdo/">
+                <p class="meta mono">Launch · 20 Nov 2026</p>
+                <h3>Koshary cooking game for iPhone: Baba Abdo is out</h3>
+                <p>How the game moved from a 2D Godot spike and a 3D prototype to flat SpriteKit.</p>
+            </a>
+            <a class="post-item" href="/blog/quran-radio-app-iphone-hona-elqahra/">
+                <p class="meta mono">Launch · 18 Nov 2026</p>
+                <h3>Quran radio app for iPhone: Hona Elqahra is out</h3>
+                <p>Designing another Cairo walnut receiver with a single tuning dial and haptic detents.</p>
+            </a>
+            <a class="post-item" href="/blog/koshary-recipe/">
+                <p class="meta mono">Recipe · 27 Nov 2026</p>
+                <h3>Egyptian Koshary Recipe: Like the Cairo Shops, Step by Step</h3>
+                <p>Cook the bowl from the game at home with crispy fried onions, daqqa, and shatta in one hour.</p>
+            </a>
+        </div>
+        </main>
+        <footer class="site-footer">
+            <span>&copy; 2026 Abdelrahman Eita</span>
+            <span><a href="/baba-abdo/en/">Baba Abdo</a> · <a href="/baba-abdo/" lang="ar" hreflang="ar">كشري بابا عبده</a> · <a href="ar/" lang="ar" hreflang="ar">العربية</a> · <a href="/baba-abdo/privacy/#english">Privacy</a> · <a href="/blog/">Blog</a></span>
+        </footer>
+    </div>
+</body>
+</html>

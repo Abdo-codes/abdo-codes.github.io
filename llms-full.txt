@@ -12,6 +12,7 @@
 
 ## Recent Writing
 
+- [Building a Christmas theme and live Cairo radio inside Baba Abdo](https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/) (8 Dec 2026)
 - [أفضل ألعاب الطبخ للآيفون بدون نت وبالعربي (2026) — مقارنة 7 ألعاب](https://yoloabdo.com/blog/best-cooking-games-iphone-offline-arabic/) (8 Dec 2026)
 - [Wi-Fi QR 2.1: Live Scanner HUD, Smart Paste, Cached Signs & Multi-Network Widgets](https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/) (8 Dec 2026)
 - [Hona Elqahra 1.5: Dial Setup Guide, Stream Failover & Control Center](https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/) (8 Dec 2026)
@@ -564,6 +565,7 @@
 - [Support](https://yoloabdo.com/baba-abdo/support/)
 - [Privacy Policy](https://yoloabdo.com/baba-abdo/privacy/)
 - [Launch post (English)](https://yoloabdo.com/blog/koshary-cooking-game-iphone-baba-abdo/) · [Launch post (Arabic)](https://yoloabdo.com/blog/koshary-cooking-game-iphone-baba-abdo/ar/)
+- [Christmas theme &amp; live Cairo radio engineering (English)](https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/) · [Arabic](https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/)
 - [Best offline Arabic cooking games for iPhone (2026)](https://yoloabdo.com/blog/best-cooking-games-iphone-offline-arabic/): App Store comparison of 7 cooking games (Arabic support, true offline mode, ads/IAP, download size)
 - [Koshary recipe (English)](https://yoloabdo.com/blog/koshary-recipe/) · [Koshary recipe (Arabic)](https://yoloabdo.com/blog/koshary-recipe/ar/)
 - [1.0 release notes (English)](https://yoloabdo.com/blog/baba-abdo-1-0-release-notes/) · [1.0 release notes (Arabic)](https://yoloabdo.com/blog/baba-abdo-1-0-release-notes/ar/)
@@ -648,6 +650,21 @@
 # Full text
 
 > The sections below repeat the full text of the blog posts, the Airbnb WiFi sign guide, the SwingCoach comparison, the surfing guide and the Drive Town guide, so a model can answer without loading the HTML pages.
+
+---
+
+Source: https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/
+Arabic version: https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/
+
+Engineering · Baba Abdo
+
+# Building a Christmas theme and live Cairo radio inside Baba Abdo
+
+Baba Abdo's offline three-stem Cairo soundscape (`bed-ahwa.m4a` at 113 s, `bed-street.m4a` at 127 s, and `bed-radio.m4a` at 149 s — coprime durations repeating every ~24.7 days with pre-1925 Public Domain Cairo 78 RPM records filtered at 220-3800 Hz and -37 LUFS) is live in version 1.2. Christmas at Baba Abdo's and Live Egyptian Radio were built for Baba Abdo 1.3 (approved by Apple and queued next) as optional $0.99 one-time purchases while the core game stays free with zero ads and zero subscriptions.
+
+Christmas at Baba Abdo's repaints full morning, day, and dusk core+outpaint pairs on a fixed 667x375 camera canvas (`ShopWorldRegistration`, lazy caching a single room pair in `ShopWorldArt.seasonalRoomImages`), adds festive regulars Hassan and Nadia with Egyptian Arabic voice lines and star sparkles (`FestiveCounterCustomer`, with Reduce Motion support), a red-and-gold bowl, a jingle serving bell (`christmas-serve-bell.wav`), 7 Egyptian Arabic WhatsApp stickers (`ShopStickerPack.christmasDesigns`), and a holiday app icon (`ChristmasAppIcon`) with revocation rollback (`ChristmasPackStore.shouldResetIcon`). Its storefront wraps the live `ShopWorldView` inside SwiftUI (`ChristmasStorefrontWorld`) with interactive Classic/Christmas and Morning/Dusk toggles, counter props, and a free voiced Hassan tasting bowl (`ChristmasSampleOrderView`) decoupled from StoreKit product loading.
+
+Live Egyptian Radio offers 14 catalog stations (`CairoRadioStation`: 13 live HTTPS broadcasts including Quran Radio Cairo, Radio 9090, Umm Kulthum Tarab, Radio Hits 88.2, Cairo Radio Drama, Saudi Quran Radio, and Sheikhs Al-Husary, Abdulbasit, Al-Minshawi, and Mustafa Ismail, plus the offline 78 RPM shelf radio). `LiveCairoRadioTransport` starts `AVPlayer` at volume 0 with `preferredForwardBufferDuration = 1`, verifies advancing seconds via `addPeriodicTimeObserver` before fading in over 200 ms (8 steps of 25 ms) and signaling `CairoRadioController` to silence the offline 78 RPM `AVAudioEngine` bed stem atomically, monitors stalls on a 250 ms watchdog (8 s initial timeout, 12 s post-playback timeout, backup HTTPS URLs, silent offline 78 RPM fallback), ducks to 25% during Lunch Rush and 63% during counter dialogue, grounds the shelf prop with `0.125` perspective shear, radial espresso-umber contact shadow, and alpha-masked dusk multiply tint, and exposes a 31-tick walnut-and-brass analog tuner (`CairoRadioTunerView`) with 6 presets, Arabic diacritic-insensitive search, and a free 30-second live tasting bench before buying.
 
 ---
 
