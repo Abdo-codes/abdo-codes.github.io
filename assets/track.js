@@ -17,7 +17,6 @@
         '6831580861': 'Hona Elqahra',
         '6804648233': 'AutoTheorie NL',
         '6844300502': 'Autobees Complete',
-        '6844300602': 'Game Timer',
         '6763900018': 'Stampt'
     };
     // Mac App Store apps use media type 12; the iPhone, iPad and Apple TV apps use 8

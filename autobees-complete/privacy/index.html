@@ -4,21 +4,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy — Autobees Complete</title>
-    <meta name="description" content="Autobees Complete privacy policy. 100% offline Arabic party word game with zero ads, zero accounts, and zero tracking. Matches, streaks, and preferences stay on your device.">
+    <meta name="description" content="Autobees Complete privacy policy. Zero ads, zero tracking, offline dictionary and local UserDefaults storage, encrypted local Nearby rooms, and optional Apple Game Center 2-player duels.">
     <link rel="canonical" href="https://yoloabdo.com/autobees-complete/privacy/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://yoloabdo.com/autobees-complete/privacy/">
     <meta property="og:site_name" content="Autobees Complete">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="Privacy Policy — Autobees Complete">
-    <meta property="og:description" content="Autobees Complete collects zero personal data. Zero ads, zero analytics SDKs, and offline storage on your device.">
+    <meta property="og:description" content="Zero ads, zero analytics SDKs, offline local storage, encrypted local-network Nearby rooms, and optional Game Center duels.">
     <meta property="og:image" content="https://yoloabdo.com/autobees-complete/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Autobees Complete app icon featuring the Arabic letter Alif on warm Cairo notebook stationery">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Privacy Policy — Autobees Complete">
-    <meta name="twitter:description" content="Autobees Complete collects zero personal data. Zero ads, zero analytics SDKs, and offline storage on your device.">
+    <meta name="twitter:description" content="Zero ads, zero analytics SDKs, offline local storage, encrypted local-network Nearby rooms, and optional Game Center duels.">
     <meta name="twitter:image" content="https://yoloabdo.com/autobees-complete/og-image.jpg">
+    <meta name="twitter:image:alt" content="Autobees Complete app icon featuring the Arabic letter Alif on warm Cairo notebook stationery">
     <link rel="icon" type="image/png" sizes="32x32" href="/autobees-complete/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/autobees-complete/apple-touch-icon.png">
     <meta name="robots" content="index, follow">
@@ -62,17 +64,23 @@
             <p class="last-updated">Last updated: December 8, 2026</p>
 
             <h2>Overview</h2>
-            <p><strong>Autobees Complete collects zero personal data.</strong> The app is a 100% offline Arabic party word game for iPhone and iPad with no user accounts, no third-party advertising, and no analytics or crash-reporting SDKs. All gameplay, word validation, streaks, and settings run locally on your device.</p>
+            <p><strong>Autobees Complete collects no developer-operated personal data.</strong> Table Companion, Nearby local-network rooms, Solo Practice, and the Daily Letter all run offline without user accounts, ads, or analytics SDKs. Optional 2-player online duels use Apple&rsquo;s Game Center only when you choose to play online.</p>
 
             <h2>Data Stored on Your Device</h2>
-            <p>Autobees Complete stores only your local game state and preferences on your iPhone or iPad using Apple&rsquo;s standard <code>UserDefaults</code> storage:</p>
+            <p>Autobees Complete stores your local game state and preferences on your iPhone or iPad using Apple&rsquo;s standard <code>UserDefaults</code> storage:</p>
             <ul>
-                <li><strong>Preferences:</strong> sound effects and haptics toggles, selected stationery paper theme, default round timer duration, the Skip Hard Letters filter choice, your saved Table Companion player names, and your chosen in-app language (<code>autobees.appLanguage</code>).</li>
-                <li><strong>Table Companion &amp; custom categories:</strong> saved Table Companion match summaries and scores (<code>autobees.tableMatchHistory.v1</code>) and any custom categories you create with Pro Pack (<code>autobees.customCategories.v1</code>).</li>
-                <li><strong>Solo &amp; Daily Letter progress:</strong> completed UTC Daily Letter days, streaks, total sheets played, and best solo score (<code>autobees.dailyCompletion.v1</code>).</li>
-                <li><strong>Purchase &amp; prompt state:</strong> a local boolean cache of whether the optional Pro Pack is unlocked (<code>autobees.proOwned.cached.v1</code>) and What&rsquo;s New / App Store review prompt state.</li>
+                <li><strong>Gameplay &amp; display preferences:</strong> sound and haptic toggles, selected paper theme, default round timer, Skip Hard Letters choice, saved Table Companion player names (<code>autobees.preferences.v1</code>), in-app language choice (<code>autobees.appLanguage</code>), and onboarding completion state (<code>autobees.welcome.completed.v1</code>).</li>
+                <li><strong>Table Companion &amp; custom categories:</strong> saved paper-table match summaries and scores (<code>autobees.tableMatchHistory.v1</code>) and custom categories created with Pro Pack (<code>autobees.customCategories.v1</code>).</li>
+                <li><strong>Solo, Daily Letter &amp; My Dictionary:</strong> completed UTC Daily Letter days, streaks, total sheets played, and best solo score (<code>autobees.dailyCompletion.v1</code>), plus personal or regional Arabic words you add to My Dictionary (<code>autobees.userDictionary.v1</code>).</li>
+                <li><strong>Purchase &amp; prompt state:</strong> a local boolean cache of whether the optional Pro Pack is unlocked (<code>autobees.proOwned.cached.v1</code>) and What&rsquo;s New / App Store review prompt state (<code>autobees-whats-new-review-v1</code>).</li>
             </ul>
-            <p>The 1,937-word Arabic dictionary is bundled inside the app. Words you type in Solo or Daily Letter rounds are checked offline against that dictionary and are never uploaded.</p>
+            <p>The offline Arabic dictionary of over 7,000 words is bundled inside the app. Words you type in Solo or Daily Letter rounds are checked locally against the bundled dictionary and your My Dictionary entries, and are never uploaded to developer servers.</p>
+
+            <h2>Nearby Rooms (Local Network)</h2>
+            <p>When you host or join a paper-free Nearby Room, Autobees Complete uses Apple&rsquo;s <code>MultipeerConnectivity</code> framework (Bonjour service <code>_autobees-room._tcp</code>) over local Wi-Fi or Bluetooth, which triggers iOS&rsquo;s Local Network permission prompt. Each device uses an ephemeral random UUID peer identifier, requires encrypted sessions, and exchanges only the player display name you enter, your round answers, and score verdicts directly between nearby devices &mdash; with no internet connection or developer server involved.</p>
+
+            <h2>Online Duels (Apple Game Center)</h2>
+            <p>Playing Table Companion, Nearby Rooms, Solo Practice, or the Daily Letter does not require signing into Game Center. If you choose to start or accept an optional 2-player online duel, Autobees Complete uses Apple&rsquo;s Game Center (<code>GKLocalPlayer</code> and <code>GKMatchRequest</code>) to match players and exchange encrypted round answers and score verdicts between the two participants. Apple processes your Game Center player identifier and match session data under <a href="https://www.apple.com/legal/privacy/data/en/game-center/" target="_blank" rel="noopener">Apple&rsquo;s Game Center privacy notice</a>; we do not store your Game Center account data on developer servers.</p>
 
             <h2>No Ads, Analytics, or Cross-App Tracking</h2>
             <ul>
@@ -81,11 +89,11 @@
                 <li>The app does not access the advertising identifier (IDFA) and does not track you across other companies&rsquo; apps or websites.</li>
             </ul>
 
-            <h2>In-App Purchases &amp; External Actions</h2>
+            <h2>In-App Purchases, Sharing &amp; Catalog</h2>
             <ul>
                 <li><strong>Optional Pro Pack ($1.99 one-time):</strong> Purchases and &ldquo;Restore Purchases&rdquo; are handled by Apple through StoreKit 2 on Apple&rsquo;s App Store infrastructure. We never receive or store your payment details.</li>
-                <li><strong>Sharing Score Cards:</strong> Tapping WhatsApp, Copy, or Share on a Solo or Daily Letter result sends only the formatted emoji score text you choose to share to the app or clipboard you select.</li>
-                <li><strong>More Apps by Us:</strong> Opening the optional &ldquo;More Apps&rdquo; section in Settings may request the static public catalog file at <code>https://yoloabdo.com/apps/catalog.json</code> without any user, device, or gameplay identifiers, and falls back to a bundled offline list when offline.</li>
+                <li><strong>Score Cards &amp; Daily Challenge Invite Links:</strong> Tapping WhatsApp, Copy, or Share sends only the emoji score card or a Daily Challenge link (containing only the UTC day number, total score, and My Dictionary score &mdash; never your name or written words) to the app or clipboard you choose.</li>
+                <li><strong>More Apps by Us:</strong> Opening &ldquo;More Apps&rdquo; in Settings may fetch the static public catalog file at <code>https://yoloabdo.com/apps/catalog.json</code> without any user, device, or gameplay identifiers, falling back to a bundled offline list when offline.</li>
             </ul>
 
             <h2>Deleting Your Data &amp; Backups</h2>
@@ -102,30 +110,43 @@
                 <p class="last-updated">آخر تحديث: ٨ ديسمبر ٢٠٢٦</p>
 
                 <h2>نظرة عامة</h2>
-                <p><strong>تطبيق أتوبيس كومبليت لا يجمع أي بيانات شخصية.</strong> اللعبة تعمل أوفلاين ١٠٠٪ على الآيفون والآيباد بدون تسجيل حساب، بدون أي إعلانات، وبدون أي أدوات تحليلات أو تتبّع أو تقارير أعطال تابعة لجهات خارجية.</p>
+                <p><strong>تطبيق أتوبيس كومبليت لا يجمع أي بيانات شخصية على خوادم المطور.</strong> وضع الطاولة، والغرف القريبة عبر الشبكة المحلية، واللعب الفردي، والحرف اليومي تعمل كلها أوفلاين بدون تسجيل حساب، وبدون إعلانات، وبدون أدوات تحليلات. المباريات الثنائية أونلاين اختيارية تمامًا وتتم عبر <span dir="ltr">Apple Game Center</span> فقط عند رغبتك.</p>
 
-                <h2>البيانات المحفوظة على جهازك فقط</h2>
-                <p>يستخدم التطبيق تخزين Apple القياسي (<code>UserDefaults</code>) لحفظ تقدمك وإعداداتك محليًا على جهازك فقط:</p>
+                <h2>البيانات المحفوظة على جهازك</h2>
+                <p>يستخدم التطبيق تخزين Apple القياسي (<code dir="ltr">UserDefaults</code>) لحفظ تقدمك وإعداداتك محليًا على جهازك فقط:</p>
                 <ul>
-                    <li><strong>التفضيلات:</strong> إعدادات الصوت والاهتزاز، نمط ورق الكراسة المختار، مدة الجولة الافتراضية، خيار تخطي الحروف الصعبة، أسماء لاعبي الطاولة المحفوظة، ولغة التطبيق.</li>
-                    <li><strong>سجل الطاولة والفئات المخصصة:</strong> ملخصات ونتائج مباريات الطاولة، وأي فئات مخصصة تنشئها ضمن حزمة برو.</li>
-                    <li><strong>إحصائيات اللعب الفردي والحرف اليومي:</strong> أيام الحرف اليومي المكتملة، السلسلة المتواصلة، عدد الجولات المكتملة، وأعلى نتيجة.</li>
-                    <li><strong>حالة الترقية والإشعارات الداخلية:</strong> حفظ محلي لحالة فتح حزمة برو وحالة عرض شاشة ما الجديد.</li>
+                    <li><strong>تفضيلات اللعب والعرض:</strong> إعدادات الصوت والاهتزاز، نمط الورق، مدة الجولة الافتراضية، خيار تخطي الحروف الصعبة، أسماء لاعبي الطاولة المحفوظة (<code dir="ltr">autobees.preferences.v1</code>)، لغة التطبيق (<code dir="ltr">autobees.appLanguage</code>)، وحالة إتمام الشاشة الترحيبية (<code dir="ltr">autobees.welcome.completed.v1</code>).</li>
+                    <li><strong>سجل الطاولة والفئات المخصصة:</strong> ملخصات ونتائج مباريات الطاولة بالورق (<code dir="ltr">autobees.tableMatchHistory.v1</code>)، وأي فئات مخصصة تنشئها ضمن حزمة برو (<code dir="ltr">autobees.customCategories.v1</code>).</li>
+                    <li><strong>اللعب الفردي والحرف اليومي وقاموسي:</strong> أيام الحرف اليومي المكتملة بتوقيت <span dir="ltr">UTC</span>، السلسلة المتواصلة، عدد الجولات، وأعلى نتيجة (<code dir="ltr">autobees.dailyCompletion.v1</code>)، بالإضافة إلى الكلمات الإقليمية أو الشخصية التي تحفظها في «قاموسي» (<code dir="ltr">autobees.userDictionary.v1</code>).</li>
+                    <li><strong>حالة الترقية والإشعارات الداخلية:</strong> حفظ محلي لحالة فتح حزمة برو (<code dir="ltr">autobees.proOwned.cached.v1</code>) وحالة عرض شاشة ما الجديد والتقييم (<code dir="ltr">autobees-whats-new-review-v1</code>).</li>
                 </ul>
-                <p>القاموس العربي (١,٩٣٧ كلمة) مدمج بالكامل داخل التطبيق، ويتم التحقق من الكلمات محليًا دون إرسال أي كلمة خارج جهازك.</p>
+                <p>القاموس العربي (أكثر من ٧٬٠٠٠ كلمة) مدمج بالكامل داخل التطبيق، ويتم التحقق من الكلمات محليًا أمام القاموس المدمج وكلمات «قاموسي» دون إرسال إجاباتك إلى خوادم المطور.</p>
 
-                <h2>المشتريات والمشاركة والروابط الخارجية</h2>
+                <h2>الغرف القريبة (الشبكة المحلية)</h2>
+                <p>عند إنشاء غرفة قريبة أو الانضمام إليها بدون ورق، يستخدم التطبيق إطار <code dir="ltr">MultipeerConnectivity</code> من Apple (خدمة <code dir="ltr">_autobees-room._tcp</code>) عبر الواي فاي المحلي أو البلوتوث، مما يطلب إذن الشبكة المحلية من النظام. يستخدم كل جهاز معرّفًا عشوائيًا مؤقتًا (<span dir="ltr">UUID</span>) وجلسات مشفّرة إلزاميًا، ولا يمرّر بين الأجهزة القريبة إلا اسم العرض الذي تكتبه وإجابات الجولة ونقاطها دون إنترنت أو خادم وسيط.</p>
+
+                <h2>المباريات الثنائية أونلاين (<span dir="ltr">Game Center</span>)</h2>
+                <p>اللعب بالطاولة أو الغرف القريبة أو اللعب الفردي والحرف اليومي لا يتطلب تسجيل الدخول في <span dir="ltr">Game Center</span>. وإذا اخترت بدء مباراة ثنائية أونلاين أو قبول دعوة، يستخدم التطبيق خدمة <span dir="ltr">Apple Game Center</span> للمطابقة وتبادل الإجابات ونقاط الجولة بين اللاعبين الاثنين فقط، وتخضع بيانات معرّف <span dir="ltr">Game Center</span> والاتصال لـ <a href="https://www.apple.com/legal/privacy/data/en/game-center/" target="_blank" rel="noopener">سياسة خصوصية Game Center من Apple</a>.</p>
+
+                <h2>لا إعلانات ولا تحليلات ولا تتبّع عبر التطبيقات</h2>
                 <ul>
-                    <li><strong>حزمة برو الاختيارية ($1.99 لمرة واحدة):</strong> تتم عمليات الشراء واستعادة المشتريات عبر Apple StoreKit 2؛ ولا نطلع أبدًا على بيانات الدفع الخاصة بك.</li>
-                    <li><strong>مشاركة بطاقة النتيجة:</strong> عند ضغطك على واتساب أو نسخ أو مشاركة، يتم تمرير نص بطاقة النتيجة فقط للتطبيق الذي تختاره بإرادتك.</li>
-                    <li><strong>تطبيقاتنا الأخرى:</strong> قد يطلب قسم «المزيد من تطبيقاتنا» في الإعدادات ملف الكتالوج العام الثابت من <code>yoloabdo.com</code> دون إرسال أي معرّفات مستخدم أو جهاز، مع اعتماد قائمة مدمجة عند عدم توفر الإنترنت.</li>
+                    <li>لا يحتوي التطبيق على أي إعلانات.</li>
+                    <li>لا يتضمن التطبيق أي حزم تحليلات أو قياسات أو تقارير أعطال تابعة لجهات خارجية.</li>
+                    <li>لا يقرأ التطبيق معرّف الإعلانات (<span dir="ltr">IDFA</span>) ولا يتتبعك عبر تطبيقات أو مواقع الشركات الأخرى.</li>
+                </ul>
+
+                <h2>المشتريات والمشاركة والكتالوج</h2>
+                <ul>
+                    <li><strong>حزمة برو الاختيارية (<span dir="ltr">$1.99</span> لمرة واحدة):</strong> تتم عمليات الشراء واستعادة المشتريات عبر <span dir="ltr">Apple StoreKit 2</span> على بنية <span dir="ltr">App Store</span>؛ ولا نطلع أبدًا على بيانات الدفع الخاصة بك.</li>
+                    <li><strong>مشاركة بطاقة النتيجة وروابط تحدّي اليوم:</strong> عند ضغطك على واتساب أو نسخ أو مشاركة، يتم تمرير نص بطاقة النتيجة أو رابط التحدي اليومي (الذي يحمل رقم اليوم بتوقيت <span dir="ltr">UTC</span> والنتيجة ونقاط «قاموسي» فقط، دون اسمك أو كلماتك) للتطبيق الذي تختاره بإرادتك.</li>
+                    <li><strong>المزيد من تطبيقاتنا:</strong> قد يطلب قسم «المزيد من تطبيقاتنا» في الإعدادات ملف الكتالوج العام الثابت من <code dir="ltr">https://yoloabdo.com/apps/catalog.json</code> دون إرسال أي معرّفات مستخدم أو جهاز، مع اعتماد قائمة مدمجة عند عدم توفر الإنترنت.</li>
                 </ul>
 
                 <h2>حذف البيانات والنسخ الاحتياطي</h2>
-                <p>لحذف جميع بيانات أتوبيس كومبليت المحلية من جهازك، استخدم <strong>حذف التطبيق</strong> من إعدادات iOS/iPadOS (بينما «إلغاء تحميل التطبيق» يحتفظ بالبيانات). تخضع النسخ الاحتياطية للجهاز وتشخيصات النظام لإعداداتك وسياسات Apple.</p>
+                <p>لحذف جميع بيانات أتوبيس كومبليت المحلية من جهازك، استخدم <strong>حذف التطبيق</strong> من إعدادات <span dir="ltr">iPhone</span> أو <span dir="ltr">iPad</span> (بينما «إلغاء تحميل التطبيق» يحتفظ بالبيانات). تخضع النسخ الاحتياطية للجهاز وتشخيصات النظام لإعداداتك في <span dir="ltr">iOS/iPadOS</span> وسياسات Apple.</p>
 
                 <h2>رسائل الدعم والموقع</h2>
-                <p>عند مراسلتنا للدعم، نستقبل بريدك الإلكتروني وما تختار إرساله للرد عليك وحل المشكلة فقط. تنطبق هذه السياسة على تطبيق أتوبيس كومبليت؛ بينما يستخدم موقع <strong>yoloabdo.com</strong> خدمة Google Analytics لقياس زيارات صفحات الويب بشكل منفصل تمامًا عن التطبيق.</p>
+                <p>عند مراسلتنا للدعم، نستقبل بريدك الإلكتروني وما تختار إرساله للرد عليك وحل المشكلة فقط. تنطبق هذه السياسة على تطبيق أتوبيس كومبليت؛ بينما يستخدم موقع <strong dir="ltr">yoloabdo.com</strong> خدمة Google Analytics لقياس زيارات صفحات الويب بشكل منفصل تمامًا عن التطبيق.</p>
 
                 <h2>التواصل</h2>
                 <p>الناشر: عبد الرحمن عيطة. لأي استفسار عن الخصوصية، راسلنا على <a href="mailto:abdulrhman.eaita@gmail.com" dir="ltr">abdulrhman.eaita@gmail.com</a>.</p>
