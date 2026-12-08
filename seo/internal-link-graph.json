@@ -1,38 +1,11 @@
 {
-  "generatedAt": "2026-12-02T15:46:46.900Z",
-  "totalPages": 118,
-  "moneyPagesCount": 30,
+  "generatedAt": "2026-12-08T09:14:45.123Z",
+  "totalPages": 133,
+  "moneyPagesCount": 31,
   "orphanMoneyPages": [],
   "lateOrMissingBlogLinksCount": 0,
   "lateOrMissingBlogLinks": [],
   "moneyPages": [
-    {
-      "route": "/wifi-qr/vs-canva-etsy/",
-      "file": "wifi-qr/vs-canva-etsy/index.html",
-      "money": true,
-      "contextualInbound": 3,
-      "blogInbound": 0,
-      "distinctAnchors": 4,
-      "linkedFrom": [
-        "/wifi-qr/",
-        "/wifi-qr/airbnb-wifi-sign/",
-        "/wifi-qr/generator/"
-      ]
-    },
-    {
-      "route": "/capybara-rush/",
-      "file": "capybara-rush/index.html",
-      "money": true,
-      "contextualInbound": 4,
-      "blogInbound": 1,
-      "distinctAnchors": 4,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/blog/capybara-rush-1-5-release-notes/",
-        "/surfing/"
-      ]
-    },
     {
       "route": "/drive-town/",
       "file": "drive-town/index.html",
@@ -104,48 +77,32 @@
       ]
     },
     {
-      "route": "/colortalk/ar/",
-      "file": "colortalk/ar/index.html",
+      "route": "/wifi-qr/vs-canva-etsy/",
+      "file": "wifi-qr/vs-canva-etsy/index.html",
       "money": true,
-      "contextualInbound": 5,
-      "blogInbound": 0,
-      "distinctAnchors": 4,
+      "contextualInbound": 4,
+      "blogInbound": 1,
+      "distinctAnchors": 5,
       "linkedFrom": [
-        "/apps/",
-        "/colortalk/",
-        "/swingcoach/ar/",
-        "/tateemi/",
-        "/wifi-qr/ar/"
+        "/blog/wifi-qr-2-0-release-notes/",
+        "/wifi-qr/",
+        "/wifi-qr/airbnb-wifi-sign/",
+        "/wifi-qr/generator/"
       ]
     },
     {
-      "route": "/hona-elqahra/ar/stations/",
-      "file": "hona-elqahra/ar/stations/index.html",
+      "route": "/capybara-rush/",
+      "file": "capybara-rush/index.html",
       "money": true,
       "contextualInbound": 5,
-      "blogInbound": 3,
-      "distinctAnchors": 7,
+      "blogInbound": 2,
+      "distinctAnchors": 6,
       "linkedFrom": [
+        "/",
         "/apps/",
-        "/blog/hona-elqahra-1-1-release-notes/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/hona-elqahra/ar/"
-      ]
-    },
-    {
-      "route": "/hona-elqahra/stations/",
-      "file": "hona-elqahra/stations/index.html",
-      "money": true,
-      "contextualInbound": 5,
-      "blogInbound": 3,
-      "distinctAnchors": 8,
-      "linkedFrom": [
-        "/apps/",
-        "/blog/hona-elqahra-1-1-release-notes/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/hona-elqahra/"
+        "/blog/capybara-rush-1-5-release-notes/",
+        "/blog/capybara-rush-1-6-0-release-notes/",
+        "/surfing/"
       ]
     },
     {
@@ -227,11 +184,75 @@
       ]
     },
     {
-      "route": "/colortalk/",
-      "file": "colortalk/index.html",
+      "route": "/colortalk/ar/",
+      "file": "colortalk/ar/index.html",
+      "money": true,
+      "contextualInbound": 6,
+      "blogInbound": 1,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/colortalk-1-3-1-release-notes/",
+        "/colortalk/",
+        "/swingcoach/ar/",
+        "/tateemi/",
+        "/wifi-qr/ar/"
+      ]
+    },
+    {
+      "route": "/disksage/",
+      "file": "disksage/index.html",
+      "money": true,
+      "contextualInbound": 6,
+      "blogInbound": 2,
+      "distinctAnchors": 4,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/git-worktree-remove-keep-branch/",
+        "/blog/xcode-deriveddata-safe-to-delete/",
+        "/disksage/support/",
+        "/nightcap-awake/"
+      ]
+    },
+    {
+      "route": "/hona-elqahra/ar/stations/",
+      "file": "hona-elqahra/ar/stations/index.html",
       "money": true,
       "contextualInbound": 6,
       "blogInbound": 4,
+      "distinctAnchors": 8,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
+        "/blog/quran-radio-app-iphone-hona-elqahra/",
+        "/hona-elqahra/ar/"
+      ]
+    },
+    {
+      "route": "/hona-elqahra/stations/",
+      "file": "hona-elqahra/stations/index.html",
+      "money": true,
+      "contextualInbound": 6,
+      "blogInbound": 4,
+      "distinctAnchors": 11,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
+        "/blog/quran-radio-app-iphone-hona-elqahra/",
+        "/hona-elqahra/"
+      ]
+    },
+    {
+      "route": "/colortalk/",
+      "file": "colortalk/index.html",
+      "money": true,
+      "contextualInbound": 7,
+      "blogInbound": 5,
       "distinctAnchors": 6,
       "linkedFrom": [
         "/",
@@ -239,6 +260,7 @@
         "/blog/colortalk-1-1-release-notes/",
         "/blog/colortalk-1-2-1-release-notes/",
         "/blog/colortalk-1-2-release-notes/",
+        "/blog/colortalk-1-3-1-release-notes/",
         "/blog/colortalk-abc-coloring-launch/"
       ]
     },
@@ -246,14 +268,15 @@
       "route": "/hona-elqahra/",
       "file": "hona-elqahra/index.html",
       "money": true,
-      "contextualInbound": 6,
-      "blogInbound": 3,
+      "contextualInbound": 7,
+      "blogInbound": 4,
       "distinctAnchors": 8,
       "linkedFrom": [
         "/",
         "/apps/",
         "/blog/hona-elqahra-1-1-release-notes/",
         "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
         "/blog/quran-radio-app-iphone-hona-elqahra/",
         "/hona-elqahra/stations/"
       ]
@@ -262,15 +285,16 @@
       "route": "/nightcap-awake/",
       "file": "nightcap-awake/index.html",
       "money": true,
-      "contextualInbound": 6,
+      "contextualInbound": 7,
       "blogInbound": 3,
-      "distinctAnchors": 6,
+      "distinctAnchors": 8,
       "linkedFrom": [
         "/",
         "/apps/",
         "/blog/git-worktree-remove-keep-branch/",
         "/blog/keep-mac-awake-ai-agents-overnight/",
         "/blog/xcode-deriveddata-safe-to-delete/",
+        "/disksage/",
         "/nightcap-awake/vs-amphetamine/"
       ]
     },
@@ -278,12 +302,13 @@
       "route": "/sajda/ar/",
       "file": "sajda/ar/index.html",
       "money": true,
-      "contextualInbound": 6,
-      "blogInbound": 2,
-      "distinctAnchors": 9,
+      "contextualInbound": 7,
+      "blogInbound": 3,
+      "distinctAnchors": 10,
       "linkedFrom": [
         "/blog/gulf-vaccination-schedules-2026/",
         "/blog/quran-apps-apple-tv-compared/ar/",
+        "/blog/sajdah-2-1-release-notes/",
         "/hona-elqahra/ar/",
         "/hona-elqahra/ar/stations/",
         "/swingcoach/ar/",
@@ -294,34 +319,17 @@
       "route": "/wifi-qr/ar/",
       "file": "wifi-qr/ar/index.html",
       "money": true,
-      "contextualInbound": 6,
-      "blogInbound": 1,
-      "distinctAnchors": 6,
+      "contextualInbound": 7,
+      "blogInbound": 2,
+      "distinctAnchors": 7,
       "linkedFrom": [
         "/apps/",
         "/blog/share-wifi-qr-code-iphone/ar/",
+        "/blog/wifi-qr-2-0-release-notes/",
         "/colortalk/ar/",
         "/swingcoach/ar/",
         "/wifi-qr/",
         "/wifi-qr/generator/"
-      ]
-    },
-    {
-      "route": "/hona-elqahra/ar/",
-      "file": "hona-elqahra/ar/index.html",
-      "money": true,
-      "contextualInbound": 8,
-      "blogInbound": 6,
-      "distinctAnchors": 8,
-      "linkedFrom": [
-        "/apps/",
-        "/blog/hona-elqahra-1-1-release-notes/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
-        "/blog/quran-apps-apple-tv-compared/ar/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/blog/saudi-vaccination-schedule-2026/",
-        "/hona-elqahra/ar/stations/"
       ]
     },
     {
@@ -330,7 +338,7 @@
       "money": true,
       "contextualInbound": 8,
       "blogInbound": 5,
-      "distinctAnchors": 11,
+      "distinctAnchors": 12,
       "linkedFrom": [
         "/",
         "/apps/",
@@ -362,11 +370,30 @@
       ]
     },
     {
+      "route": "/hona-elqahra/ar/",
+      "file": "hona-elqahra/ar/index.html",
+      "money": true,
+      "contextualInbound": 9,
+      "blogInbound": 7,
+      "distinctAnchors": 8,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
+        "/blog/quran-radio-app-iphone-hona-elqahra/",
+        "/blog/saudi-vaccination-schedule-2026/",
+        "/hona-elqahra/ar/stations/"
+      ]
+    },
+    {
       "route": "/wifi-qr/generator/",
       "file": "wifi-qr/generator/index.html",
       "money": true,
-      "contextualInbound": 10,
-      "blogInbound": 6,
+      "contextualInbound": 11,
+      "blogInbound": 7,
       "distinctAnchors": 25,
       "linkedFrom": [
         "/blog/compartir-wifi-qr-iphone/",
@@ -374,6 +401,7 @@
         "/blog/share-wifi-qr-code-iphone/",
         "/blog/share-wifi-qr-code-iphone/ar/",
         "/blog/wifi-qr-1-9-release-notes/",
+        "/blog/wifi-qr-2-0-release-notes/",
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/wifi-qr/",
         "/wifi-qr/airbnb-wifi-sign/",
@@ -385,9 +413,9 @@
       "route": "/wifi-qr/airbnb-wifi-sign/",
       "file": "wifi-qr/airbnb-wifi-sign/index.html",
       "money": true,
-      "contextualInbound": 11,
-      "blogInbound": 9,
-      "distinctAnchors": 15,
+      "contextualInbound": 12,
+      "blogInbound": 10,
+      "distinctAnchors": 17,
       "linkedFrom": [
         "/blog/compartir-wifi-qr-iphone/",
         "/blog/print-wifi-qr-code-sign-iphone/",
@@ -396,6 +424,7 @@
         "/blog/share-wifi-qr-code-iphone/ar/",
         "/blog/wifi-qr-1-7-release-notes/",
         "/blog/wifi-qr-1-9-release-notes/",
+        "/blog/wifi-qr-2-0-release-notes/",
         "/blog/wifi-qr-story/",
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/wifi-qr/",
@@ -406,9 +435,9 @@
       "route": "/wifi-qr/",
       "file": "wifi-qr/index.html",
       "money": true,
-      "contextualInbound": 17,
-      "blogInbound": 9,
-      "distinctAnchors": 13,
+      "contextualInbound": 18,
+      "blogInbound": 10,
+      "distinctAnchors": 14,
       "linkedFrom": [
         "/",
         "/apps/",
@@ -419,6 +448,7 @@
         "/blog/share-wifi-qr-code-iphone/ar/",
         "/blog/wifi-qr-1-7-release-notes/",
         "/blog/wifi-qr-1-9-release-notes/",
+        "/blog/wifi-qr-2-0-release-notes/",
         "/blog/wifi-qr-story/",
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/surfing/",
@@ -427,35 +457,6 @@
         "/wifi-qr/privacy/",
         "/wifi-qr/support/",
         "/wifi-qr/vs-canva-etsy/"
-      ]
-    },
-    {
-      "route": "/tally/",
-      "file": "tally/index.html",
-      "money": true,
-      "contextualInbound": 19,
-      "blogInbound": 2,
-      "distinctAnchors": 8,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/blog/score-keeper-app-iphone-apple-tv/",
-        "/blog/tally-1-3-2-release-notes/",
-        "/colortalk/",
-        "/sajda/",
-        "/sajda/ar/",
-        "/sajda/bn/",
-        "/sajda/es/",
-        "/sajda/fr/",
-        "/sajda/id/",
-        "/sajda/ru/",
-        "/sajda/sv/",
-        "/sajda/tr/",
-        "/sajda/ur/",
-        "/sajda/zh/",
-        "/surfing/",
-        "/tateemi/",
-        "/tateemi/en/"
       ]
     },
     {
@@ -519,12 +520,43 @@
       ]
     },
     {
+      "route": "/tally/",
+      "file": "tally/index.html",
+      "money": true,
+      "contextualInbound": 21,
+      "blogInbound": 3,
+      "distinctAnchors": 9,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/score-keeper-app-iphone-apple-tv/",
+        "/blog/tally-1-3-2-release-notes/",
+        "/blog/tally-1-7-0-release-notes/",
+        "/colortalk/",
+        "/gametimer/",
+        "/sajda/",
+        "/sajda/ar/",
+        "/sajda/bn/",
+        "/sajda/es/",
+        "/sajda/fr/",
+        "/sajda/id/",
+        "/sajda/ru/",
+        "/sajda/sv/",
+        "/sajda/tr/",
+        "/sajda/ur/",
+        "/sajda/zh/",
+        "/surfing/",
+        "/tateemi/",
+        "/tateemi/en/"
+      ]
+    },
+    {
       "route": "/sajda/",
       "file": "sajda/index.html",
       "money": true,
-      "contextualInbound": 24,
-      "blogInbound": 13,
-      "distinctAnchors": 15,
+      "contextualInbound": 26,
+      "blogInbound": 15,
+      "distinctAnchors": 16,
       "linkedFrom": [
         "/",
         "/apps/",
@@ -532,6 +564,7 @@
         "/blog/building-sajdah-apple-tv-journey/",
         "/blog/hona-elqahra-1-1-release-notes/",
         "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
         "/blog/quran-apps-apple-tv-compared/",
         "/blog/quran-radio-app-iphone-hona-elqahra/",
         "/blog/sajdah-1-5-0-release-notes/",
@@ -540,6 +573,7 @@
         "/blog/sajdah-1-7-3-release-notes/",
         "/blog/sajdah-1-7-4-release-notes/",
         "/blog/sajdah-2-0-release-notes/",
+        "/blog/sajdah-2-1-release-notes/",
         "/blog/sajdah-ayah-word-tracking/",
         "/blog/sajdah-prayer-screen-apple-tv/",
         "/hona-elqahra/",
@@ -654,6 +688,28 @@
       "linkedFrom": []
     },
     {
+      "route": "/autobees-complete/",
+      "file": "autobees-complete/index.html",
+      "money": false,
+      "contextualInbound": 1,
+      "blogInbound": 0,
+      "distinctAnchors": 1,
+      "linkedFrom": [
+        "/apps/"
+      ]
+    },
+    {
+      "route": "/autobees-complete/support/",
+      "file": "autobees-complete/support/index.html",
+      "money": false,
+      "contextualInbound": 1,
+      "blogInbound": 0,
+      "distinctAnchors": 1,
+      "linkedFrom": [
+        "/autobees-complete/"
+      ]
+    },
+    {
       "route": "/autotheorie-nl/support/",
       "file": "autotheorie-nl/support/index.html",
       "money": false,
@@ -676,6 +732,28 @@
       ]
     },
     {
+      "route": "/gametimer/",
+      "file": "gametimer/index.html",
+      "money": false,
+      "contextualInbound": 1,
+      "blogInbound": 0,
+      "distinctAnchors": 1,
+      "linkedFrom": [
+        "/apps/"
+      ]
+    },
+    {
+      "route": "/gametimer/support/",
+      "file": "gametimer/support/index.html",
+      "money": false,
+      "contextualInbound": 1,
+      "blogInbound": 0,
+      "distinctAnchors": 1,
+      "linkedFrom": [
+        "/gametimer/"
+      ]
+    },
+    {
       "route": "/sajda/privacy/ar/",
       "file": "sajda/privacy/ar/index.html",
       "money": false,
@@ -687,15 +765,15 @@
       ]
     },
     {
-      "route": "/autotheorie-nl/",
-      "file": "autotheorie-nl/index.html",
+      "route": "/autobees-complete/privacy/",
+      "file": "autobees-complete/privacy/index.html",
       "money": false,
       "contextualInbound": 2,
       "blogInbound": 0,
-      "distinctAnchors": 3,
+      "distinctAnchors": 1,
       "linkedFrom": [
-        "/drive-town/",
-        "/drive-town/guide/"
+        "/autobees-complete/",
+        "/autobees-complete/support/"
       ]
     },
     {
@@ -771,6 +849,18 @@
       ]
     },
     {
+      "route": "/disksage/support/",
+      "file": "disksage/support/index.html",
+      "money": false,
+      "contextualInbound": 2,
+      "blogInbound": 0,
+      "distinctAnchors": 3,
+      "linkedFrom": [
+        "/apps/",
+        "/disksage/"
+      ]
+    },
+    {
       "route": "/drive-town/credits.html",
       "file": "drive-town/credits.html",
       "money": false,
@@ -783,6 +873,18 @@
       ]
     },
     {
+      "route": "/gametimer/privacy/",
+      "file": "gametimer/privacy/index.html",
+      "money": false,
+      "contextualInbound": 2,
+      "blogInbound": 0,
+      "distinctAnchors": 1,
+      "linkedFrom": [
+        "/gametimer/",
+        "/gametimer/support/"
+      ]
+    },
+    {
       "route": "/sajda/privacy/",
       "file": "sajda/privacy/index.html",
       "money": false,
@@ -792,6 +894,19 @@
       "linkedFrom": [
         "/apps/",
         "/sajda/privacy/ar/"
+      ]
+    },
+    {
+      "route": "/autotheorie-nl/",
+      "file": "autotheorie-nl/index.html",
+      "money": false,
+      "contextualInbound": 3,
+      "blogInbound": 0,
+      "distinctAnchors": 3,
+      "linkedFrom": [
+        "/apps/",
+        "/drive-town/",
+        "/drive-town/guide/"
       ]
     },
     {
@@ -808,15 +923,28 @@
       ]
     },
     {
+      "route": "/blog/capybara-rush-1-6-0-release-notes/",
+      "file": "blog/capybara-rush-1-6-0-release-notes/index.html",
+      "money": false,
+      "contextualInbound": 3,
+      "blogInbound": 0,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/",
+        "/blog/",
+        "/capybara-rush/"
+      ]
+    },
+    {
       "route": "/blog/colortalk-1-2-1-release-notes/",
       "file": "blog/colortalk-1-2-1-release-notes/index.html",
       "money": false,
       "contextualInbound": 3,
-      "blogInbound": 0,
+      "blogInbound": 1,
       "distinctAnchors": 4,
       "linkedFrom": [
-        "/",
         "/blog/",
+        "/blog/colortalk-1-3-1-release-notes/",
         "/colortalk/"
       ]
     },
@@ -831,6 +959,32 @@
         "/blog/",
         "/blog/colortalk-1-2-1-release-notes/",
         "/colortalk/"
+      ]
+    },
+    {
+      "route": "/blog/colortalk-1-3-1-release-notes/",
+      "file": "blog/colortalk-1-3-1-release-notes/index.html",
+      "money": false,
+      "contextualInbound": 3,
+      "blogInbound": 0,
+      "distinctAnchors": 4,
+      "linkedFrom": [
+        "/",
+        "/blog/",
+        "/colortalk/"
+      ]
+    },
+    {
+      "route": "/blog/hona-elqahra-1-2-release-notes/",
+      "file": "blog/hona-elqahra-1-2-release-notes/index.html",
+      "money": false,
+      "contextualInbound": 3,
+      "blogInbound": 2,
+      "distinctAnchors": 4,
+      "linkedFrom": [
+        "/blog/",
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/quran-radio-app-iphone-hona-elqahra/"
       ]
     },
     {
@@ -873,6 +1027,19 @@
       ]
     },
     {
+      "route": "/blog/sajdah-2-0-release-notes/",
+      "file": "blog/sajdah-2-0-release-notes/index.html",
+      "money": false,
+      "contextualInbound": 3,
+      "blogInbound": 2,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/blog/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
+        "/blog/sajdah-2-1-release-notes/"
+      ]
+    },
+    {
       "route": "/blog/swingcoach-1-2-1-release-notes/",
       "file": "blog/swingcoach-1-2-1-release-notes/index.html",
       "money": false,
@@ -886,29 +1053,42 @@
       ]
     },
     {
+      "route": "/blog/tally-1-7-0-release-notes/",
+      "file": "blog/tally-1-7-0-release-notes/index.html",
+      "money": false,
+      "contextualInbound": 3,
+      "blogInbound": 0,
+      "distinctAnchors": 6,
+      "linkedFrom": [
+        "/",
+        "/blog/",
+        "/tally/"
+      ]
+    },
+    {
       "route": "/blog/wifi-qr-1-9-release-notes/",
       "file": "blog/wifi-qr-1-9-release-notes/index.html",
       "money": false,
       "contextualInbound": 3,
-      "blogInbound": 0,
-      "distinctAnchors": 4,
+      "blogInbound": 1,
+      "distinctAnchors": 5,
       "linkedFrom": [
-        "/",
         "/blog/",
+        "/blog/wifi-qr-2-0-release-notes/",
         "/wifi-qr/"
       ]
     },
     {
-      "route": "/capybara-rush/privacy/",
-      "file": "capybara-rush/privacy/index.html",
+      "route": "/disksage/privacy/",
+      "file": "disksage/privacy/index.html",
       "money": false,
       "contextualInbound": 3,
       "blogInbound": 0,
       "distinctAnchors": 3,
       "linkedFrom": [
         "/apps/",
-        "/capybara-rush/",
-        "/capybara-rush/support/"
+        "/disksage/",
+        "/disksage/support/"
       ]
     },
     {
@@ -922,19 +1102,6 @@
         "/apps/",
         "/tateemi/",
         "/tateemi/en/"
-      ]
-    },
-    {
-      "route": "/wifi-qr/vs-canva-etsy/",
-      "file": "wifi-qr/vs-canva-etsy/index.html",
-      "money": true,
-      "contextualInbound": 3,
-      "blogInbound": 0,
-      "distinctAnchors": 4,
-      "linkedFrom": [
-        "/wifi-qr/",
-        "/wifi-qr/airbnb-wifi-sign/",
-        "/wifi-qr/generator/"
       ]
     },
     {
@@ -994,17 +1161,17 @@
       ]
     },
     {
-      "route": "/blog/score-keeper-app-iphone-apple-tv/",
-      "file": "blog/score-keeper-app-iphone-apple-tv/index.html",
+      "route": "/blog/hona-elqahra-1-5-release-notes/",
+      "file": "blog/hona-elqahra-1-5-release-notes/index.html",
       "money": false,
       "contextualInbound": 4,
-      "blogInbound": 2,
-      "distinctAnchors": 6,
+      "blogInbound": 0,
+      "distinctAnchors": 7,
       "linkedFrom": [
+        "/",
         "/blog/",
-        "/blog/swiftui-open-app-store-page/",
-        "/blog/tally-1-3-2-release-notes/",
-        "/tally/"
+        "/hona-elqahra/",
+        "/hona-elqahra/ar/"
       ]
     },
     {
@@ -1036,17 +1203,17 @@
       ]
     },
     {
-      "route": "/blog/tally-1-3-2-release-notes/",
-      "file": "blog/tally-1-3-2-release-notes/index.html",
+      "route": "/blog/wifi-qr-2-0-release-notes/",
+      "file": "blog/wifi-qr-2-0-release-notes/index.html",
       "money": false,
       "contextualInbound": 4,
-      "blogInbound": 1,
-      "distinctAnchors": 4,
+      "blogInbound": 0,
+      "distinctAnchors": 7,
       "linkedFrom": [
+        "/",
         "/blog/",
-        "/blog/score-keeper-app-iphone-apple-tv/",
-        "/tally/",
-        "/tally/support/"
+        "/wifi-qr/",
+        "/wifi-qr/ar/"
       ]
     },
     {
@@ -1078,17 +1245,17 @@
       ]
     },
     {
-      "route": "/capybara-rush/",
-      "file": "capybara-rush/index.html",
-      "money": true,
+      "route": "/capybara-rush/privacy/",
+      "file": "capybara-rush/privacy/index.html",
+      "money": false,
       "contextualInbound": 4,
       "blogInbound": 1,
-      "distinctAnchors": 4,
+      "distinctAnchors": 3,
       "linkedFrom": [
-        "/",
         "/apps/",
-        "/blog/capybara-rush-1-5-release-notes/",
-        "/surfing/"
+        "/blog/capybara-rush-1-6-0-release-notes/",
+        "/capybara-rush/",
+        "/capybara-rush/support/"
       ]
     },
     {
@@ -1204,6 +1371,20 @@
       ]
     },
     {
+      "route": "/wifi-qr/vs-canva-etsy/",
+      "file": "wifi-qr/vs-canva-etsy/index.html",
+      "money": true,
+      "contextualInbound": 4,
+      "blogInbound": 1,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/blog/wifi-qr-2-0-release-notes/",
+        "/wifi-qr/",
+        "/wifi-qr/airbnb-wifi-sign/",
+        "/wifi-qr/generator/"
+      ]
+    },
+    {
       "route": "/angry-nona/privacy/",
       "file": "angry-nona/privacy/index.html",
       "money": false,
@@ -1261,36 +1442,6 @@
         "/blog/colortalk-1-2-1-release-notes/",
         "/blog/colortalk-1-2-release-notes/",
         "/colortalk/"
-      ]
-    },
-    {
-      "route": "/blog/git-worktree-remove-keep-branch/",
-      "file": "blog/git-worktree-remove-keep-branch/index.html",
-      "money": false,
-      "contextualInbound": 5,
-      "blogInbound": 2,
-      "distinctAnchors": 4,
-      "linkedFrom": [
-        "/",
-        "/blog/",
-        "/blog/keep-mac-awake-ai-agents-overnight/",
-        "/blog/xcode-deriveddata-safe-to-delete/",
-        "/nightcap-awake/vs-amphetamine/"
-      ]
-    },
-    {
-      "route": "/blog/hona-elqahra-1-1-release-notes/",
-      "file": "blog/hona-elqahra-1-1-release-notes/index.html",
-      "money": false,
-      "contextualInbound": 5,
-      "blogInbound": 2,
-      "distinctAnchors": 8,
-      "linkedFrom": [
-        "/blog/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/hona-elqahra/",
-        "/hona-elqahra/ar/"
       ]
     },
     {
@@ -1354,48 +1505,48 @@
       ]
     },
     {
-      "route": "/colortalk/ar/",
-      "file": "colortalk/ar/index.html",
-      "money": true,
+      "route": "/blog/score-keeper-app-iphone-apple-tv/",
+      "file": "blog/score-keeper-app-iphone-apple-tv/index.html",
+      "money": false,
       "contextualInbound": 5,
-      "blogInbound": 0,
-      "distinctAnchors": 4,
+      "blogInbound": 3,
+      "distinctAnchors": 6,
       "linkedFrom": [
-        "/apps/",
-        "/colortalk/",
-        "/swingcoach/ar/",
-        "/tateemi/",
-        "/wifi-qr/ar/"
+        "/blog/",
+        "/blog/swiftui-open-app-store-page/",
+        "/blog/tally-1-3-2-release-notes/",
+        "/blog/tally-1-7-0-release-notes/",
+        "/tally/"
       ]
     },
     {
-      "route": "/hona-elqahra/ar/stations/",
-      "file": "hona-elqahra/ar/stations/index.html",
-      "money": true,
+      "route": "/blog/tally-1-3-2-release-notes/",
+      "file": "blog/tally-1-3-2-release-notes/index.html",
+      "money": false,
       "contextualInbound": 5,
-      "blogInbound": 3,
-      "distinctAnchors": 7,
+      "blogInbound": 2,
+      "distinctAnchors": 5,
       "linkedFrom": [
-        "/apps/",
-        "/blog/hona-elqahra-1-1-release-notes/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/hona-elqahra/ar/"
+        "/blog/",
+        "/blog/score-keeper-app-iphone-apple-tv/",
+        "/blog/tally-1-7-0-release-notes/",
+        "/tally/",
+        "/tally/support/"
       ]
     },
     {
-      "route": "/hona-elqahra/stations/",
-      "file": "hona-elqahra/stations/index.html",
+      "route": "/capybara-rush/",
+      "file": "capybara-rush/index.html",
       "money": true,
       "contextualInbound": 5,
-      "blogInbound": 3,
-      "distinctAnchors": 8,
+      "blogInbound": 2,
+      "distinctAnchors": 6,
       "linkedFrom": [
+        "/",
         "/apps/",
-        "/blog/hona-elqahra-1-1-release-notes/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/hona-elqahra/"
+        "/blog/capybara-rush-1-5-release-notes/",
+        "/blog/capybara-rush-1-6-0-release-notes/",
+        "/surfing/"
       ]
     },
     {
@@ -1507,22 +1658,6 @@
       ]
     },
     {
-      "route": "/blog/capybara-rush-1-5-release-notes/",
-      "file": "blog/capybara-rush-1-5-release-notes/index.html",
-      "money": false,
-      "contextualInbound": 6,
-      "blogInbound": 4,
-      "distinctAnchors": 6,
-      "linkedFrom": [
-        "/blog/",
-        "/blog/angry-nona-1-6-release-notes/",
-        "/blog/angry-nona-night-shift-launch/",
-        "/blog/tally-1-3-2-release-notes/",
-        "/blog/wifi-qr-1-7-release-notes/",
-        "/capybara-rush/"
-      ]
-    },
-    {
       "route": "/blog/colortalk-1-1-release-notes/",
       "file": "blog/colortalk-1-1-release-notes/index.html",
       "money": false,
@@ -1539,16 +1674,32 @@
       ]
     },
     {
-      "route": "/blog/hona-elqahra-1-2-release-notes/",
-      "file": "blog/hona-elqahra-1-2-release-notes/index.html",
+      "route": "/blog/git-worktree-remove-keep-branch/",
+      "file": "blog/git-worktree-remove-keep-branch/index.html",
       "money": false,
       "contextualInbound": 6,
       "blogInbound": 2,
-      "distinctAnchors": 9,
+      "distinctAnchors": 5,
       "linkedFrom": [
         "/",
         "/blog/",
-        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/keep-mac-awake-ai-agents-overnight/",
+        "/blog/xcode-deriveddata-safe-to-delete/",
+        "/disksage/",
+        "/nightcap-awake/vs-amphetamine/"
+      ]
+    },
+    {
+      "route": "/blog/hona-elqahra-1-1-release-notes/",
+      "file": "blog/hona-elqahra-1-1-release-notes/index.html",
+      "money": false,
+      "contextualInbound": 6,
+      "blogInbound": 3,
+      "distinctAnchors": 9,
+      "linkedFrom": [
+        "/blog/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
         "/blog/quran-radio-app-iphone-hona-elqahra/",
         "/hona-elqahra/",
         "/hona-elqahra/ar/"
@@ -1576,7 +1727,7 @@
       "money": false,
       "contextualInbound": 6,
       "blogInbound": 3,
-      "distinctAnchors": 10,
+      "distinctAnchors": 8,
       "linkedFrom": [
         "/blog/",
         "/blog/share-wifi-password-iphone-to-android/",
@@ -1619,99 +1770,67 @@
       ]
     },
     {
-      "route": "/blog/xcode-deriveddata-safe-to-delete/",
-      "file": "blog/xcode-deriveddata-safe-to-delete/index.html",
-      "money": false,
-      "contextualInbound": 6,
-      "blogInbound": 3,
-      "distinctAnchors": 7,
-      "linkedFrom": [
-        "/",
-        "/blog/",
-        "/blog/git-worktree-remove-keep-branch/",
-        "/blog/keep-mac-awake-ai-agents-overnight/",
-        "/blog/swiftui-open-app-store-page/",
-        "/nightcap-awake/vs-amphetamine/"
-      ]
-    },
-    {
-      "route": "/colortalk/",
-      "file": "colortalk/index.html",
+      "route": "/colortalk/ar/",
+      "file": "colortalk/ar/index.html",
       "money": true,
       "contextualInbound": 6,
-      "blogInbound": 4,
-      "distinctAnchors": 6,
+      "blogInbound": 1,
+      "distinctAnchors": 5,
       "linkedFrom": [
-        "/",
         "/apps/",
-        "/blog/colortalk-1-1-release-notes/",
-        "/blog/colortalk-1-2-1-release-notes/",
-        "/blog/colortalk-1-2-release-notes/",
-        "/blog/colortalk-abc-coloring-launch/"
-      ]
-    },
-    {
-      "route": "/hona-elqahra/",
-      "file": "hona-elqahra/index.html",
-      "money": true,
-      "contextualInbound": 6,
-      "blogInbound": 3,
-      "distinctAnchors": 8,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/blog/hona-elqahra-1-1-release-notes/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/hona-elqahra/stations/"
-      ]
-    },
-    {
-      "route": "/nightcap-awake/",
-      "file": "nightcap-awake/index.html",
-      "money": true,
-      "contextualInbound": 6,
-      "blogInbound": 3,
-      "distinctAnchors": 6,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/blog/git-worktree-remove-keep-branch/",
-        "/blog/keep-mac-awake-ai-agents-overnight/",
-        "/blog/xcode-deriveddata-safe-to-delete/",
-        "/nightcap-awake/vs-amphetamine/"
-      ]
-    },
-    {
-      "route": "/sajda/ar/",
-      "file": "sajda/ar/index.html",
-      "money": true,
-      "contextualInbound": 6,
-      "blogInbound": 2,
-      "distinctAnchors": 9,
-      "linkedFrom": [
-        "/blog/gulf-vaccination-schedules-2026/",
-        "/blog/quran-apps-apple-tv-compared/ar/",
-        "/hona-elqahra/ar/",
-        "/hona-elqahra/ar/stations/",
+        "/blog/colortalk-1-3-1-release-notes/",
+        "/colortalk/",
         "/swingcoach/ar/",
+        "/tateemi/",
         "/wifi-qr/ar/"
       ]
     },
     {
-      "route": "/wifi-qr/ar/",
-      "file": "wifi-qr/ar/index.html",
+      "route": "/disksage/",
+      "file": "disksage/index.html",
       "money": true,
       "contextualInbound": 6,
-      "blogInbound": 1,
-      "distinctAnchors": 6,
+      "blogInbound": 2,
+      "distinctAnchors": 4,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/git-worktree-remove-keep-branch/",
+        "/blog/xcode-deriveddata-safe-to-delete/",
+        "/disksage/support/",
+        "/nightcap-awake/"
+      ]
+    },
+    {
+      "route": "/hona-elqahra/ar/stations/",
+      "file": "hona-elqahra/ar/stations/index.html",
+      "money": true,
+      "contextualInbound": 6,
+      "blogInbound": 4,
+      "distinctAnchors": 8,
       "linkedFrom": [
         "/apps/",
-        "/blog/share-wifi-qr-code-iphone/ar/",
-        "/colortalk/ar/",
-        "/swingcoach/ar/",
-        "/wifi-qr/",
-        "/wifi-qr/generator/"
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
+        "/blog/quran-radio-app-iphone-hona-elqahra/",
+        "/hona-elqahra/ar/"
+      ]
+    },
+    {
+      "route": "/hona-elqahra/stations/",
+      "file": "hona-elqahra/stations/index.html",
+      "money": true,
+      "contextualInbound": 6,
+      "blogInbound": 4,
+      "distinctAnchors": 11,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
+        "/blog/quran-radio-app-iphone-hona-elqahra/",
+        "/hona-elqahra/"
       ]
     },
     {
@@ -1732,6 +1851,23 @@
       ]
     },
     {
+      "route": "/blog/capybara-rush-1-5-release-notes/",
+      "file": "blog/capybara-rush-1-5-release-notes/index.html",
+      "money": false,
+      "contextualInbound": 7,
+      "blogInbound": 5,
+      "distinctAnchors": 7,
+      "linkedFrom": [
+        "/blog/",
+        "/blog/angry-nona-1-6-release-notes/",
+        "/blog/angry-nona-night-shift-launch/",
+        "/blog/capybara-rush-1-6-0-release-notes/",
+        "/blog/tally-1-3-2-release-notes/",
+        "/blog/wifi-qr-1-7-release-notes/",
+        "/capybara-rush/"
+      ]
+    },
+    {
       "route": "/blog/kettlebell-workout-app-hands-free/",
       "file": "blog/kettlebell-workout-app-hands-free/index.html",
       "money": false,
@@ -1746,23 +1882,6 @@
         "/blog/swingcoach-kettlebell-swing-counter-launch/",
         "/swingcoach/",
         "/swingcoach/vs-kettlebell-apps/"
-      ]
-    },
-    {
-      "route": "/blog/quran-radio-app-iphone-hona-elqahra/",
-      "file": "blog/quran-radio-app-iphone-hona-elqahra/index.html",
-      "money": false,
-      "contextualInbound": 7,
-      "blogInbound": 4,
-      "distinctAnchors": 8,
-      "linkedFrom": [
-        "/blog/",
-        "/blog/hona-elqahra-1-1-release-notes/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/",
-        "/blog/sajdah-1-7-4-release-notes/",
-        "/hona-elqahra/",
-        "/hona-elqahra/ar/"
       ]
     },
     {
@@ -1800,6 +1919,40 @@
       ]
     },
     {
+      "route": "/blog/xcode-deriveddata-safe-to-delete/",
+      "file": "blog/xcode-deriveddata-safe-to-delete/index.html",
+      "money": false,
+      "contextualInbound": 7,
+      "blogInbound": 3,
+      "distinctAnchors": 8,
+      "linkedFrom": [
+        "/",
+        "/blog/",
+        "/blog/git-worktree-remove-keep-branch/",
+        "/blog/keep-mac-awake-ai-agents-overnight/",
+        "/blog/swiftui-open-app-store-page/",
+        "/disksage/",
+        "/nightcap-awake/vs-amphetamine/"
+      ]
+    },
+    {
+      "route": "/colortalk/",
+      "file": "colortalk/index.html",
+      "money": true,
+      "contextualInbound": 7,
+      "blogInbound": 5,
+      "distinctAnchors": 6,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/colortalk-1-1-release-notes/",
+        "/blog/colortalk-1-2-1-release-notes/",
+        "/blog/colortalk-1-2-release-notes/",
+        "/blog/colortalk-1-3-1-release-notes/",
+        "/blog/colortalk-abc-coloring-launch/"
+      ]
+    },
+    {
       "route": "/colortalk/support/",
       "file": "colortalk/support/index.html",
       "money": false,
@@ -1817,6 +1970,57 @@
       ]
     },
     {
+      "route": "/hona-elqahra/",
+      "file": "hona-elqahra/index.html",
+      "money": true,
+      "contextualInbound": 7,
+      "blogInbound": 4,
+      "distinctAnchors": 8,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
+        "/blog/quran-radio-app-iphone-hona-elqahra/",
+        "/hona-elqahra/stations/"
+      ]
+    },
+    {
+      "route": "/nightcap-awake/",
+      "file": "nightcap-awake/index.html",
+      "money": true,
+      "contextualInbound": 7,
+      "blogInbound": 3,
+      "distinctAnchors": 8,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/git-worktree-remove-keep-branch/",
+        "/blog/keep-mac-awake-ai-agents-overnight/",
+        "/blog/xcode-deriveddata-safe-to-delete/",
+        "/disksage/",
+        "/nightcap-awake/vs-amphetamine/"
+      ]
+    },
+    {
+      "route": "/sajda/ar/",
+      "file": "sajda/ar/index.html",
+      "money": true,
+      "contextualInbound": 7,
+      "blogInbound": 3,
+      "distinctAnchors": 10,
+      "linkedFrom": [
+        "/blog/gulf-vaccination-schedules-2026/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
+        "/blog/sajdah-2-1-release-notes/",
+        "/hona-elqahra/ar/",
+        "/hona-elqahra/ar/stations/",
+        "/swingcoach/ar/",
+        "/wifi-qr/ar/"
+      ]
+    },
+    {
       "route": "/swingcoach/support/",
       "file": "swingcoach/support/index.html",
       "money": false,
@@ -1831,6 +2035,23 @@
         "/blog/swingcoach-kettlebell-swing-counter-launch/",
         "/swingcoach/",
         "/swingcoach/ar/"
+      ]
+    },
+    {
+      "route": "/wifi-qr/ar/",
+      "file": "wifi-qr/ar/index.html",
+      "money": true,
+      "contextualInbound": 7,
+      "blogInbound": 2,
+      "distinctAnchors": 7,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
+        "/blog/wifi-qr-2-0-release-notes/",
+        "/colortalk/ar/",
+        "/swingcoach/ar/",
+        "/wifi-qr/",
+        "/wifi-qr/generator/"
       ]
     },
     {
@@ -1852,39 +2073,21 @@
       ]
     },
     {
-      "route": "/colortalk/privacy/",
-      "file": "colortalk/privacy/index.html",
+      "route": "/blog/quran-radio-app-iphone-hona-elqahra/",
+      "file": "blog/quran-radio-app-iphone-hona-elqahra/index.html",
       "money": false,
       "contextualInbound": 8,
-      "blogInbound": 4,
-      "distinctAnchors": 5,
-      "linkedFrom": [
-        "/apps/",
-        "/blog/colortalk-1-1-release-notes/",
-        "/blog/colortalk-1-2-1-release-notes/",
-        "/blog/colortalk-1-2-release-notes/",
-        "/blog/colortalk-abc-coloring-launch/",
-        "/colortalk/",
-        "/colortalk/ar/",
-        "/colortalk/support/"
-      ]
-    },
-    {
-      "route": "/hona-elqahra/ar/",
-      "file": "hona-elqahra/ar/index.html",
-      "money": true,
-      "contextualInbound": 8,
-      "blogInbound": 6,
+      "blogInbound": 5,
       "distinctAnchors": 8,
       "linkedFrom": [
-        "/apps/",
+        "/blog/",
         "/blog/hona-elqahra-1-1-release-notes/",
         "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
-        "/blog/quran-apps-apple-tv-compared/ar/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/blog/saudi-vaccination-schedule-2026/",
-        "/hona-elqahra/ar/stations/"
+        "/blog/hona-elqahra-1-5-release-notes/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/",
+        "/blog/sajdah-1-7-4-release-notes/",
+        "/hona-elqahra/",
+        "/hona-elqahra/ar/"
       ]
     },
     {
@@ -1893,7 +2096,7 @@
       "money": true,
       "contextualInbound": 8,
       "blogInbound": 5,
-      "distinctAnchors": 11,
+      "distinctAnchors": 12,
       "linkedFrom": [
         "/",
         "/apps/",
@@ -1922,6 +2125,44 @@
         "/blog/angry-nona-1-7-release-notes/",
         "/blog/angry-nona-1-8-release-notes/",
         "/blog/angry-nona-night-shift-launch/"
+      ]
+    },
+    {
+      "route": "/colortalk/privacy/",
+      "file": "colortalk/privacy/index.html",
+      "money": false,
+      "contextualInbound": 9,
+      "blogInbound": 5,
+      "distinctAnchors": 5,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/colortalk-1-1-release-notes/",
+        "/blog/colortalk-1-2-1-release-notes/",
+        "/blog/colortalk-1-2-release-notes/",
+        "/blog/colortalk-1-3-1-release-notes/",
+        "/blog/colortalk-abc-coloring-launch/",
+        "/colortalk/",
+        "/colortalk/ar/",
+        "/colortalk/support/"
+      ]
+    },
+    {
+      "route": "/hona-elqahra/ar/",
+      "file": "hona-elqahra/ar/index.html",
+      "money": true,
+      "contextualInbound": 9,
+      "blogInbound": 7,
+      "distinctAnchors": 8,
+      "linkedFrom": [
+        "/apps/",
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
+        "/blog/koshary-cooking-game-iphone-baba-abdo/ar/",
+        "/blog/quran-apps-apple-tv-compared/ar/",
+        "/blog/quran-radio-app-iphone-hona-elqahra/",
+        "/blog/saudi-vaccination-schedule-2026/",
+        "/hona-elqahra/ar/stations/"
       ]
     },
     {
@@ -1967,8 +2208,8 @@
       "route": "/wifi-qr/generator/",
       "file": "wifi-qr/generator/index.html",
       "money": true,
-      "contextualInbound": 10,
-      "blogInbound": 6,
+      "contextualInbound": 11,
+      "blogInbound": 7,
       "distinctAnchors": 25,
       "linkedFrom": [
         "/blog/compartir-wifi-qr-iphone/",
@@ -1976,32 +2217,12 @@
         "/blog/share-wifi-qr-code-iphone/",
         "/blog/share-wifi-qr-code-iphone/ar/",
         "/blog/wifi-qr-1-9-release-notes/",
+        "/blog/wifi-qr-2-0-release-notes/",
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/wifi-qr/",
         "/wifi-qr/airbnb-wifi-sign/",
         "/wifi-qr/ar/",
         "/wifi-qr/vs-canva-etsy/"
-      ]
-    },
-    {
-      "route": "/wifi-qr/airbnb-wifi-sign/",
-      "file": "wifi-qr/airbnb-wifi-sign/index.html",
-      "money": true,
-      "contextualInbound": 11,
-      "blogInbound": 9,
-      "distinctAnchors": 15,
-      "linkedFrom": [
-        "/blog/compartir-wifi-qr-iphone/",
-        "/blog/print-wifi-qr-code-sign-iphone/",
-        "/blog/share-wifi-password-iphone-to-android/",
-        "/blog/share-wifi-qr-code-iphone/",
-        "/blog/share-wifi-qr-code-iphone/ar/",
-        "/blog/wifi-qr-1-7-release-notes/",
-        "/blog/wifi-qr-1-9-release-notes/",
-        "/blog/wifi-qr-story/",
-        "/blog/wlan-passwort-teilen-qr-code-iphone/",
-        "/wifi-qr/",
-        "/wifi-qr/generator/"
       ]
     },
     {
@@ -2024,6 +2245,51 @@
         "/wifi-qr/",
         "/wifi-qr/airbnb-wifi-sign/",
         "/wifi-qr/generator/"
+      ]
+    },
+    {
+      "route": "/wifi-qr/airbnb-wifi-sign/",
+      "file": "wifi-qr/airbnb-wifi-sign/index.html",
+      "money": true,
+      "contextualInbound": 12,
+      "blogInbound": 10,
+      "distinctAnchors": 17,
+      "linkedFrom": [
+        "/blog/compartir-wifi-qr-iphone/",
+        "/blog/print-wifi-qr-code-sign-iphone/",
+        "/blog/share-wifi-password-iphone-to-android/",
+        "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
+        "/blog/wifi-qr-1-7-release-notes/",
+        "/blog/wifi-qr-1-9-release-notes/",
+        "/blog/wifi-qr-2-0-release-notes/",
+        "/blog/wifi-qr-story/",
+        "/blog/wlan-passwort-teilen-qr-code-iphone/",
+        "/wifi-qr/",
+        "/wifi-qr/generator/"
+      ]
+    },
+    {
+      "route": "/blog/sajdah-2-1-release-notes/",
+      "file": "blog/sajdah-2-1-release-notes/index.html",
+      "money": false,
+      "contextualInbound": 13,
+      "blogInbound": 0,
+      "distinctAnchors": 25,
+      "linkedFrom": [
+        "/",
+        "/blog/",
+        "/sajda/",
+        "/sajda/ar/",
+        "/sajda/bn/",
+        "/sajda/es/",
+        "/sajda/fr/",
+        "/sajda/id/",
+        "/sajda/ru/",
+        "/sajda/sv/",
+        "/sajda/tr/",
+        "/sajda/ur/",
+        "/sajda/zh/"
       ]
     },
     {
@@ -2075,54 +2341,6 @@
       ]
     },
     {
-      "route": "/blog/sajdah-2-0-release-notes/",
-      "file": "blog/sajdah-2-0-release-notes/index.html",
-      "money": false,
-      "contextualInbound": 14,
-      "blogInbound": 1,
-      "distinctAnchors": 26,
-      "linkedFrom": [
-        "/",
-        "/blog/",
-        "/blog/quran-apps-apple-tv-compared/ar/",
-        "/sajda/",
-        "/sajda/ar/",
-        "/sajda/bn/",
-        "/sajda/es/",
-        "/sajda/fr/",
-        "/sajda/id/",
-        "/sajda/ru/",
-        "/sajda/sv/",
-        "/sajda/tr/",
-        "/sajda/ur/",
-        "/sajda/zh/"
-      ]
-    },
-    {
-      "route": "/blog/sajdah-ayah-word-tracking/",
-      "file": "blog/sajdah-ayah-word-tracking/index.html",
-      "money": false,
-      "contextualInbound": 14,
-      "blogInbound": 2,
-      "distinctAnchors": 14,
-      "linkedFrom": [
-        "/blog/",
-        "/blog/quran-apps-apple-tv-compared/",
-        "/blog/sajdah-1-7-3-release-notes/",
-        "/sajda/",
-        "/sajda/ar/",
-        "/sajda/bn/",
-        "/sajda/es/",
-        "/sajda/fr/",
-        "/sajda/id/",
-        "/sajda/ru/",
-        "/sajda/sv/",
-        "/sajda/tr/",
-        "/sajda/ur/",
-        "/sajda/zh/"
-      ]
-    },
-    {
       "route": "/blog/sajdah-1-6-0-release-notes/",
       "file": "blog/sajdah-1-6-0-release-notes/index.html",
       "money": false,
@@ -2148,17 +2366,17 @@
       ]
     },
     {
-      "route": "/blog/sajdah-prayer-screen-apple-tv/",
-      "file": "blog/sajdah-prayer-screen-apple-tv/index.html",
+      "route": "/blog/sajdah-ayah-word-tracking/",
+      "file": "blog/sajdah-ayah-word-tracking/index.html",
       "money": false,
       "contextualInbound": 15,
       "blogInbound": 3,
-      "distinctAnchors": 27,
+      "distinctAnchors": 15,
       "linkedFrom": [
         "/blog/",
         "/blog/quran-apps-apple-tv-compared/",
-        "/blog/sajdah-1-7-4-release-notes/",
-        "/blog/sajdah-2-0-release-notes/",
+        "/blog/sajdah-1-7-3-release-notes/",
+        "/blog/sajdah-2-1-release-notes/",
         "/sajda/",
         "/sajda/ar/",
         "/sajda/bn/",
@@ -2173,30 +2391,29 @@
       ]
     },
     {
-      "route": "/wifi-qr/",
-      "file": "wifi-qr/index.html",
-      "money": true,
-      "contextualInbound": 17,
-      "blogInbound": 9,
-      "distinctAnchors": 13,
+      "route": "/blog/sajdah-prayer-screen-apple-tv/",
+      "file": "blog/sajdah-prayer-screen-apple-tv/index.html",
+      "money": false,
+      "contextualInbound": 16,
+      "blogInbound": 4,
+      "distinctAnchors": 28,
       "linkedFrom": [
-        "/",
-        "/apps/",
-        "/blog/compartir-wifi-qr-iphone/",
-        "/blog/print-wifi-qr-code-sign-iphone/",
-        "/blog/share-wifi-password-iphone-to-android/",
-        "/blog/share-wifi-qr-code-iphone/",
-        "/blog/share-wifi-qr-code-iphone/ar/",
-        "/blog/wifi-qr-1-7-release-notes/",
-        "/blog/wifi-qr-1-9-release-notes/",
-        "/blog/wifi-qr-story/",
-        "/blog/wlan-passwort-teilen-qr-code-iphone/",
-        "/surfing/",
-        "/wifi-qr/airbnb-wifi-sign/",
-        "/wifi-qr/generator/",
-        "/wifi-qr/privacy/",
-        "/wifi-qr/support/",
-        "/wifi-qr/vs-canva-etsy/"
+        "/blog/",
+        "/blog/quran-apps-apple-tv-compared/",
+        "/blog/sajdah-1-7-4-release-notes/",
+        "/blog/sajdah-2-0-release-notes/",
+        "/blog/sajdah-2-1-release-notes/",
+        "/sajda/",
+        "/sajda/ar/",
+        "/sajda/bn/",
+        "/sajda/es/",
+        "/sajda/fr/",
+        "/sajda/id/",
+        "/sajda/ru/",
+        "/sajda/sv/",
+        "/sajda/tr/",
+        "/sajda/ur/",
+        "/sajda/zh/"
       ]
     },
     {
@@ -2228,32 +2445,31 @@
       ]
     },
     {
-      "route": "/tally/",
-      "file": "tally/index.html",
+      "route": "/wifi-qr/",
+      "file": "wifi-qr/index.html",
       "money": true,
-      "contextualInbound": 19,
-      "blogInbound": 2,
-      "distinctAnchors": 8,
+      "contextualInbound": 18,
+      "blogInbound": 10,
+      "distinctAnchors": 14,
       "linkedFrom": [
         "/",
         "/apps/",
-        "/blog/score-keeper-app-iphone-apple-tv/",
-        "/blog/tally-1-3-2-release-notes/",
-        "/colortalk/",
-        "/sajda/",
-        "/sajda/ar/",
-        "/sajda/bn/",
-        "/sajda/es/",
-        "/sajda/fr/",
-        "/sajda/id/",
-        "/sajda/ru/",
-        "/sajda/sv/",
-        "/sajda/tr/",
-        "/sajda/ur/",
-        "/sajda/zh/",
+        "/blog/compartir-wifi-qr-iphone/",
+        "/blog/print-wifi-qr-code-sign-iphone/",
+        "/blog/share-wifi-password-iphone-to-android/",
+        "/blog/share-wifi-qr-code-iphone/",
+        "/blog/share-wifi-qr-code-iphone/ar/",
+        "/blog/wifi-qr-1-7-release-notes/",
+        "/blog/wifi-qr-1-9-release-notes/",
+        "/blog/wifi-qr-2-0-release-notes/",
+        "/blog/wifi-qr-story/",
+        "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/surfing/",
-        "/tateemi/",
-        "/tateemi/en/"
+        "/wifi-qr/airbnb-wifi-sign/",
+        "/wifi-qr/generator/",
+        "/wifi-qr/privacy/",
+        "/wifi-qr/support/",
+        "/wifi-qr/vs-canva-etsy/"
       ]
     },
     {
@@ -2317,11 +2533,42 @@
       ]
     },
     {
+      "route": "/tally/",
+      "file": "tally/index.html",
+      "money": true,
+      "contextualInbound": 21,
+      "blogInbound": 3,
+      "distinctAnchors": 9,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/score-keeper-app-iphone-apple-tv/",
+        "/blog/tally-1-3-2-release-notes/",
+        "/blog/tally-1-7-0-release-notes/",
+        "/colortalk/",
+        "/gametimer/",
+        "/sajda/",
+        "/sajda/ar/",
+        "/sajda/bn/",
+        "/sajda/es/",
+        "/sajda/fr/",
+        "/sajda/id/",
+        "/sajda/ru/",
+        "/sajda/sv/",
+        "/sajda/tr/",
+        "/sajda/ur/",
+        "/sajda/zh/",
+        "/surfing/",
+        "/tateemi/",
+        "/tateemi/en/"
+      ]
+    },
+    {
       "route": "/blog/quran-apps-apple-tv-compared/",
       "file": "blog/quran-apps-apple-tv-compared/index.html",
       "money": false,
-      "contextualInbound": 21,
-      "blogInbound": 9,
+      "contextualInbound": 22,
+      "blogInbound": 10,
       "distinctAnchors": 18,
       "linkedFrom": [
         "/blog/",
@@ -2333,6 +2580,7 @@
         "/blog/sajdah-1-6-0-release-notes/",
         "/blog/sajdah-1-7-0-release-notes/",
         "/blog/sajdah-2-0-release-notes/",
+        "/blog/sajdah-2-1-release-notes/",
         "/blog/sajdah-prayer-screen-apple-tv/",
         "/sajda/",
         "/sajda/ar/",
@@ -2345,40 +2593,6 @@
         "/sajda/tr/",
         "/sajda/ur/",
         "/sajda/zh/"
-      ]
-    },
-    {
-      "route": "/sajda/",
-      "file": "sajda/index.html",
-      "money": true,
-      "contextualInbound": 24,
-      "blogInbound": 13,
-      "distinctAnchors": 15,
-      "linkedFrom": [
-        "/",
-        "/apps/",
-        "/blog/",
-        "/blog/building-sajdah-apple-tv-journey/",
-        "/blog/hona-elqahra-1-1-release-notes/",
-        "/blog/hona-elqahra-1-2-release-notes/",
-        "/blog/quran-apps-apple-tv-compared/",
-        "/blog/quran-radio-app-iphone-hona-elqahra/",
-        "/blog/sajdah-1-5-0-release-notes/",
-        "/blog/sajdah-1-6-0-release-notes/",
-        "/blog/sajdah-1-7-0-release-notes/",
-        "/blog/sajdah-1-7-3-release-notes/",
-        "/blog/sajdah-1-7-4-release-notes/",
-        "/blog/sajdah-2-0-release-notes/",
-        "/blog/sajdah-ayah-word-tracking/",
-        "/blog/sajdah-prayer-screen-apple-tv/",
-        "/hona-elqahra/",
-        "/hona-elqahra/stations/",
-        "/sajda/privacy/",
-        "/sajda/privacy/ar/",
-        "/surfing/",
-        "/tally/",
-        "/tateemi/",
-        "/tateemi/en/"
       ]
     },
     {
@@ -2416,11 +2630,47 @@
       ]
     },
     {
+      "route": "/sajda/",
+      "file": "sajda/index.html",
+      "money": true,
+      "contextualInbound": 26,
+      "blogInbound": 15,
+      "distinctAnchors": 16,
+      "linkedFrom": [
+        "/",
+        "/apps/",
+        "/blog/",
+        "/blog/building-sajdah-apple-tv-journey/",
+        "/blog/hona-elqahra-1-1-release-notes/",
+        "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
+        "/blog/quran-apps-apple-tv-compared/",
+        "/blog/quran-radio-app-iphone-hona-elqahra/",
+        "/blog/sajdah-1-5-0-release-notes/",
+        "/blog/sajdah-1-6-0-release-notes/",
+        "/blog/sajdah-1-7-0-release-notes/",
+        "/blog/sajdah-1-7-3-release-notes/",
+        "/blog/sajdah-1-7-4-release-notes/",
+        "/blog/sajdah-2-0-release-notes/",
+        "/blog/sajdah-2-1-release-notes/",
+        "/blog/sajdah-ayah-word-tracking/",
+        "/blog/sajdah-prayer-screen-apple-tv/",
+        "/hona-elqahra/",
+        "/hona-elqahra/stations/",
+        "/sajda/privacy/",
+        "/sajda/privacy/ar/",
+        "/surfing/",
+        "/tally/",
+        "/tateemi/",
+        "/tateemi/en/"
+      ]
+    },
+    {
       "route": "/",
       "file": "index.html",
       "money": false,
-      "contextualInbound": 63,
-      "blogInbound": 52,
+      "contextualInbound": 69,
+      "blogInbound": 58,
       "distinctAnchors": 8,
       "linkedFrom": [
         "/apps/",
@@ -2435,15 +2685,18 @@
         "/blog/baba-abdo-1-0-release-notes/ar/",
         "/blog/building-sajdah-apple-tv-journey/",
         "/blog/capybara-rush-1-5-release-notes/",
+        "/blog/capybara-rush-1-6-0-release-notes/",
         "/blog/colortalk-1-1-release-notes/",
         "/blog/colortalk-1-2-1-release-notes/",
         "/blog/colortalk-1-2-release-notes/",
+        "/blog/colortalk-1-3-1-release-notes/",
         "/blog/colortalk-abc-coloring-launch/",
         "/blog/compartir-wifi-qr-iphone/",
         "/blog/git-worktree-remove-keep-branch/",
         "/blog/gulf-vaccination-schedules-2026/",
         "/blog/hona-elqahra-1-1-release-notes/",
         "/blog/hona-elqahra-1-2-release-notes/",
+        "/blog/hona-elqahra-1-5-release-notes/",
         "/blog/keep-mac-awake-ai-agents-overnight/",
         "/blog/kettlebell-workout-app-hands-free/",
         "/blog/koshary-cooking-game-iphone-baba-abdo/",
@@ -2460,6 +2713,7 @@
         "/blog/sajdah-1-7-3-release-notes/",
         "/blog/sajdah-1-7-4-release-notes/",
         "/blog/sajdah-2-0-release-notes/",
+        "/blog/sajdah-2-1-release-notes/",
         "/blog/sajdah-ayah-word-tracking/",
         "/blog/sajdah-prayer-screen-apple-tv/",
         "/blog/saudi-vaccination-schedule-2026/",
@@ -2472,8 +2726,10 @@
         "/blog/swingcoach-1-2-1-release-notes/",
         "/blog/swingcoach-kettlebell-swing-counter-launch/",
         "/blog/tally-1-3-2-release-notes/",
+        "/blog/tally-1-7-0-release-notes/",
         "/blog/wifi-qr-1-7-release-notes/",
         "/blog/wifi-qr-1-9-release-notes/",
+        "/blog/wifi-qr-2-0-release-notes/",
         "/blog/wifi-qr-story/",
         "/blog/wlan-passwort-teilen-qr-code-iphone/",
         "/blog/xcode-deriveddata-safe-to-delete/",
