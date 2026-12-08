@@ -5,13 +5,73 @@
     <id>https://yoloabdo.com/blog/</id>
     <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/"/>
     <link rel="self" type="application/atom+xml" href="https://yoloabdo.com/blog/feed.xml"/>
-    <updated>2026-12-02T15:30:00Z</updated>
+    <updated>2026-12-08T10:00:00Z</updated>
     <author>
         <name>Abdelrahman Eita</name>
         <uri>https://yoloabdo.com/</uri>
     </author>
     <icon>https://yoloabdo.com/favicon-32.png</icon>
     <logo>https://yoloabdo.com/apple-touch-icon.png</logo>
+
+    <entry>
+        <title>Hona Elqahra 1.5: Dial Setup Guide, Stream Failover &amp; Control Center</title>
+        <id>https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/"/>
+        <published>2026-12-08T10:00:00Z</published>
+        <updated>2026-12-08T10:00:00Z</updated>
+        <category term="Release notes"/>
+        <summary>Hona Elqahra 1.5 adds an interactive walnut dial welcome guide, primary/backup stream failover with instant network recovery, 176 verified stations, Control Center playback, Spotlight search, Handoff, Siri sleep timer, VoiceOver failover announcements, and proportional iPad and iPhone Duo layouts with keyboard shortcuts.</summary>
+    </entry>
+
+    <entry>
+        <title>Sajdah 2.1 for Apple TV: 1-Click Playlists, OLED Prayer Screen &amp; Family Sharing</title>
+        <id>https://yoloabdo.com/blog/sajdah-2-1-release-notes/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/sajdah-2-1-release-notes/"/>
+        <published>2026-12-03T12:00:00Z</published>
+        <updated>2026-12-03T12:00:00Z</updated>
+        <category term="Release notes"/>
+        <summary>Sajdah 2.1 ships 1-click Today playlists, in-player reciter switching, all 11 Prayer Screen styles including Liquid Glass Quick Control Dock, OLED ambient dimming, Family Sharing for Sajdah Premium, and 4 new word-by-word reciters.</summary>
+    </entry>
+
+    <entry>
+        <title>ColorTalk 1.3.1: iPhone, iPhone Duo, Scratch Cards &amp; Arabic Polish</title>
+        <id>https://yoloabdo.com/blog/colortalk-1-3-1-release-notes/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/colortalk-1-3-1-release-notes/"/>
+        <published>2026-12-02T12:10:00Z</published>
+        <updated>2026-12-02T12:10:00Z</updated>
+        <category term="Release notes"/>
+        <summary>ColorTalk 1.3 and 1.3.1 bring universal iPhone, iPad, and foldable iPhone Duo layouts, gold-foil scratch-to-reveal surprise cards in all 4 books, Arabic RTL typography improvements, and VoiceOver polish.</summary>
+    </entry>
+
+    <entry>
+        <title>Wi-Fi QR 2.0: Scan-to-Join Hub, NFC Tags, Apple Watch &amp; 14 Sign Styles</title>
+        <id>https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/"/>
+        <published>2026-12-02T12:00:00Z</published>
+        <updated>2026-12-02T12:00:00Z</updated>
+        <category term="Release notes"/>
+        <summary>Wi-Fi QR 2.0 expands into a complete guest Wi-Fi toolkit with Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tags, Speed Badge, Apple Watch and Watch Complication, Hosting Live Activity, Face ID Guest-Lock, Folders, and 14 sign templates (Classic and Code Only free, 12 in Pro).</summary>
+    </entry>
+
+    <entry>
+        <title>Capybara Rush 1.6.0: 1-Tap Retry, Next-Skin Progress &amp; iPhone Duo Landscape</title>
+        <id>https://yoloabdo.com/blog/capybara-rush-1-6-0-release-notes/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/capybara-rush-1-6-0-release-notes/"/>
+        <published>2026-12-02T12:00:00Z</published>
+        <updated>2026-12-02T12:00:00Z</updated>
+        <category term="Release notes"/>
+        <summary>Capybara Rush 1.6.0 adds 1-tap instant retry, next-skin progress and Daily Challenge jump on Results, adaptive iPhone Duo and landscape layouts, and VoiceOver refinements.</summary>
+    </entry>
+
+    <entry>
+        <title>Tally 1.7.0: 11 New Game Night Presets, Quick Rematch &amp; 5 Languages</title>
+        <id>https://yoloabdo.com/blog/tally-1-7-0-release-notes/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/tally-1-7-0-release-notes/"/>
+        <published>2026-11-28T12:00:00Z</published>
+        <updated>2026-11-28T12:00:00Z</updated>
+        <category term="Release notes"/>
+        <summary>Tally 1.7.0 adds 11 new Game Night presets (18 total), Most Played on Home, quick undo and instant rematch, and 5 app languages including full RTL Arabic.</summary>
+    </entry>
 
     <entry>
         <title>Angry Nona 1.8: Nights 5–8 free, one-tap mute &amp; iPhone Duo</title>

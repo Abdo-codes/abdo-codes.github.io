@@ -12,10 +12,15 @@
 
 ## Recent Writing
 
+- [Hona Elqahra 1.5: Dial Setup Guide, Stream Failover & Control Center](https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/) (8 Dec 2026)
+- [Sajdah 2.1 for Apple TV: 1-Click Playlists, OLED Prayer Screen & Family Sharing](https://yoloabdo.com/blog/sajdah-2-1-release-notes/) (3 Dec 2026)
+- [ColorTalk 1.3.1: iPhone, iPhone Duo, Scratch Cards & Arabic Polish](https://yoloabdo.com/blog/colortalk-1-3-1-release-notes/) (2 Dec 2026)
+- [Wi-Fi QR 2.0: Scan-to-Join Hub, NFC Tags, Apple Watch & 14 Sign Styles](https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/) (2 Dec 2026)
+- [Capybara Rush 1.6.0: 1-Tap Retry, Next-Skin Progress & iPhone Duo Landscape](https://yoloabdo.com/blog/capybara-rush-1-6-0-release-notes/) (2 Dec 2026)
+- [Tally 1.7.0: 11 New Game Night Presets, Quick Rematch & 5 Languages](https://yoloabdo.com/blog/tally-1-7-0-release-notes/) (28 Nov 2026)
 - [Angry Nona 1.8: Nights 5–8 free, one-tap mute & iPhone Duo](https://yoloabdo.com/blog/angry-nona-1-8-release-notes/) (2 Dec 2026)
 - [Keep Your Mac Awake While Claude Code or Codex Runs Overnight](https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/) (27 Nov 2026)
 - [Egyptian Koshary Recipe: Like the Cairo Shops, Step by Step](https://yoloabdo.com/blog/koshary-recipe/) (27 Nov 2026)
-- [Hona Elqahra 1.2: Quran Radio Live Activity & Dynamic Island](https://yoloabdo.com/blog/hona-elqahra-1-2-release-notes/) (26 Nov 2026)
 - [Sajdah 2.0 for Apple TV: Ramadan Living Room Mode, Free Prayer Times & Family Hifz](https://yoloabdo.com/blog/sajdah-2-0-release-notes/) (24 Nov 2026)
 - [ColorTalk 1.2.1: Four Open Picture Books, Living Dinosaurs & Four-Book Printing](https://yoloabdo.com/blog/colortalk-1-2-1-release-notes/) (24 Nov 2026)
 - [Wi-Fi QR 1.9: Home & Lock Screen Widgets, Bright Mode & Custom Branding](https://yoloabdo.com/blog/wifi-qr-1-9-release-notes/) (24 Nov 2026)
@@ -66,7 +71,8 @@
 - [App Store](https://apps.apple.com/app/id6759179587)
 - [The Prayer Screen on Apple TV](https://yoloabdo.com/blog/sajdah-prayer-screen-apple-tv/): all eleven full-screen Prayer Screen styles (Classic, Focus, Horizon, Timetable, Rosette, Board, Masjid, Sanctuary, Mihrab, Chronograph, Ayat), the Liquid Glass Quick Control Dock, dynamic living-sky Horizon (free), Arabic layout, and OLED burn-in protection
 - [Tracing every ayah and word](https://yoloabdo.com/blog/sajdah-ayah-word-tracking/): how verse-by-verse and word-by-word tracking works, seven problems (edition mismatch, one reciter's timing for all, repeats, rejected data, a CDN move, late answers), coverage today (six recordings with word timing) and next steps (forced alignment, a listening test)
-- [Sajdah 2.0 release notes](https://yoloabdo.com/blog/sajdah-2-0-release-notes/): Ramadan 1448 Living Room Mode, free five daily prayers and Horizon Prayer Screen (6 styles total in the submitted 2.0 build; 5 extra styles and Quick Control Dock planned for a follow-up update), Family Hifz, Playlists, Juz 1-30 jump, Quick Tafsir, Adhkar Auto-Pace, and 60-second daily Radio and Live TV previews
+- [Sajdah 2.1 release notes](https://yoloabdo.com/blog/sajdah-2-1-release-notes/): 1-click Today playlists, in-player reciter switching, all 11 Prayer Screen styles including Liquid Glass Quick Control Dock, OLED Living-Room ambient dimming, Family Sharing for Sajdah Premium, and 4 new word-by-word reciters
+- [Sajdah 2.0 release notes](https://yoloabdo.com/blog/sajdah-2-0-release-notes/): Ramadan 1448 Living Room Mode, free five daily prayers and Horizon Prayer Screen, Family Hifz, Playlists, Juz 1-30 jump, Quick Tafsir, Adhkar Auto-Pace, and 60-second daily Radio and Live TV previews
 - [Sajdah 1.7.0 release notes](https://yoloabdo.com/blog/sajdah-1-7-0-release-notes/): choose your city, 15 calculation methods with a preview of today's times, Standard or Hanafi Asr, a short-night rule above 48°, and each prayer adjusted up to 30 minutes (all Premium)
 - [Sajdah 1.7.4 release notes](https://yoloabdo.com/blog/sajdah-1-7-4-release-notes/): a preview of the Premium feature you pick, scenic backgrounds, Khatmah, surah search, and Quran Radio and prayer-time fixes
 - [Sajdah 1.7.3 release notes](https://yoloabdo.com/blog/sajdah-1-7-3-release-notes/): lifetime Premium as a one-time purchase, and the radio, Athan and prayer-time fixes in 1.7.1 to 1.7.3
@@ -114,7 +120,7 @@
 
 # Tally - iPhone Score Keeper and Apple TV Scoreboard
 
-> Tally is a free score keeper app for iPhone and scoreboard app for Apple TV built for game nights and sports. On Apple TV it supports 6 sports plus Game Night mode for 2-8 players, with giant room-readable scores, timers, live score tracking, turn markers, undo, and a big-screen winner reveal. On iPhone (added in version 1.6), Tally offers Game Night, a two-team Scoreboard, a chess clock, game types for Card Game 500, Word Game, Rummy 500, Hearts, Darts 501 and Cornhole, and a house leaderboard synced with iCloud. Sports on Apple TV include basketball, soccer, tennis, ping pong, volleyball, and a generic custom mode. Game Night mode supports Running Total, Rounds Won, and Lives. Since version 1.3.2 (28 August 2026), every feature is free, with no subscriptions, in-app purchases, or ads. Version 1.3.2 sends no analytics. From version 1.3.3, the app sends usage analytics and crash reports to Google Firebase.
+> Tally is a free score keeper app for iPhone and scoreboard app for Apple TV built for game nights and sports. On Apple TV it supports 6 sports plus Game Night mode for 2-8 players, with giant room-readable scores, timers, live score tracking, turn markers, undo, and a big-screen winner reveal. On iPhone, Tally 1.7.0 offers 18 Game Night presets (including 11 new presets plus Most Played on Home), a two-team Scoreboard, a chess clock, quick undo, instant rematch, iCloud house leaderboard sync, and 5 languages including full RTL Arabic. Sports on Apple TV include basketball, soccer, tennis, ping pong, volleyball, and a generic custom mode. Game Night mode supports Running Total, Rounds Won, and Lives. Since version 1.3.2 (28 August 2026), every feature is free, with no subscriptions, in-app purchases, or ads. Version 1.3.2 sends no analytics. From version 1.3.3, the app sends usage analytics and crash reports to Google Firebase.
 
 ## Links
 
@@ -123,6 +129,7 @@
 - [App Store](https://apps.apple.com/us/app/tally-game-night-scoreboard/id6760623633)
 - [Support](https://yoloabdo.com/tally/support/)
 - [Privacy Policy](https://yoloabdo.com/tally/privacy/)
+- [Tally 1.7.0 release notes](https://yoloabdo.com/blog/tally-1-7-0-release-notes/): 11 new Game Night presets (18 total), Most Played home access, quick undo and instant rematch, and 5 languages including full RTL Arabic
 - [Tally 1.6 release notes](https://yoloabdo.com/blog/score-keeper-app-iphone-apple-tv/): iPhone app with iCloud sync, a house leaderboard, a chess clock, and game types for Rummy 500, Hearts, Darts 501 and Cornhole
 - [Tally 1.3.2 release notes](https://yoloabdo.com/blog/tally-1-3-2-release-notes/): Tally is now fully free; every sport and Game Night unlocked; no analytics
 
@@ -159,12 +166,13 @@
 
 # Capybara Rush: Swipe Fast - Cozy iPhone Reflex Game
 
-> Capybara Rush: Swipe Fast is a cozy iPhone reflex game built for quick 30-second rounds. Players read prompts, swipe in the correct direction, keep combos alive, trigger Fever Rush, grab golden bonuses, earn coins, unlock capybara skins, and compare high scores with Game Center. It works offline and includes no ads, no tracking, and no account requirement.
+> Capybara Rush: Swipe Fast (v1.6.0) is a cozy iPhone reflex game built for quick 30-second rounds with 1-tap instant retry, next-skin progress and Daily Challenge jump on the Results screen, adaptive iPhone Duo and landscape layouts, VoiceOver polish, and Game Center leaderboards. It works offline and includes no ads, no tracking, and no account requirement.
 
 ## Links
 
 - [Landing Page](https://yoloabdo.com/capybara-rush/)
 - [App Store](https://apps.apple.com/us/app/capybara-rush-swipe-fast/id6766263673)
+- [Capybara Rush 1.6.0 release notes](https://yoloabdo.com/blog/capybara-rush-1-6-0-release-notes/): 1-tap instant retry, next-skin progress & Daily Challenge jump on Results, adaptive iPhone Duo & landscape layouts, and VoiceOver polish
 - [Capybara Rush 1.5 release notes](https://yoloabdo.com/blog/capybara-rush-1-5-release-notes/): daily Game Center run from 21 October 2026, the Capybara Cup from 11 November to 8 December 2026, share poster, six achievements
 - [Support](https://yoloabdo.com/capybara-rush/support/)
 - [Privacy Policy](https://yoloabdo.com/capybara-rush/privacy/)
@@ -199,7 +207,7 @@
 
 # Wi-Fi QR - Guest Wi-Fi QR Codes and Printable Signs
 
-> Wi-Fi QR is a private iPhone and iPad utility for creating guest Wi-Fi QR codes, Home & Lock Screen widgets, Airbnb WiFi signs, and printable guest Wi-Fi signs. It is built for hosts, homes, cafes, offices, guest rooms, short-term rentals, VRBO stays, vacation rentals, and Airbnb-style stays. It helps people who are searching for an Airbnb WiFi sign template, WiFi QR code template, WiFi password sign, editable Canva WiFi template, Etsy WiFi QR sign, house manual WiFi instructions, welcome binder WiFi page, or guest network QR code. Version 1.9 (November 2026) adds Home & Lock Screen widgets (Pro), full-screen bright QR mode, one-tap Copy Password (2-minute auto-expiry) and Send as Text, custom QR dot patterns, auto-contrasted brand color and venue logo (Pro), and reading QR codes from router sticker photos or saved screenshots. Up to 2 saved networks are free, with 10 printable sign templates (3 free, 7 in one-time Pro) across four paper sizes, no account, no ads, and no subscription; anonymous usage events through Firebase Analytics never include Wi-Fi names, passwords or QR contents.
+> Wi-Fi QR 2.0 is a complete guest Wi-Fi toolkit for iPhone, iPad, iPhone Duo, StandBy, and Apple Watch — built for hosts, Airbnbs, VRBO stays, cafes, offices, and guest rooms. Version 2.0 expands with Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tag reading (free) and NDEF tag writing (Pro), Speed Badge, Apple Watch companion app and Watch Complication, Hosting Live Activity and StandBy mode, Face ID Guest-Lock, Folders, SVG/PNG export, Property Pack PDFs, Home & Lock Screen widgets, and router-label scanning. Save 1 network free locally in Keychain (unlimited in Pro) with unlimited QR code generation and 14 printable sign templates (Classic and Code Only free; 12 designer templates in one-time Pro) across 4 paper sizes — zero ads and zero subscriptions.
 
 ## Links
 
@@ -211,6 +219,7 @@
 - [Wi-Fi QR vs Canva & Etsy templates (2026)](https://yoloabdo.com/wifi-qr/vs-canva-etsy/): pricing math and workflow comparison against Canva Pro, Etsy digital/acrylic signs, and Apple's iOS 18 Passwords app
 - [How to share your Wi-Fi with a QR code on iPhone](https://yoloabdo.com/blog/share-wifi-qr-code-iphone/): three ways to share Wi-Fi from an iPhone (the Passwords app QR code in iOS 18, Share Password for nearby Apple devices, and a printable code from Wi-Fi QR), how guests scan, and fixes for codes that do not work
 - [The story behind Wi-Fi QR](https://yoloabdo.com/blog/wifi-qr-story/): why the app exists, from a hotel Wi-Fi card in London to the App Store in four days, built with Codex
+- [Wi-Fi QR 2.0 release notes](https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/): Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tags, Speed Badge, Apple Watch & Complication, Hosting Live Activity, Face ID Guest-Lock, Folders, and 14 sign templates (Classic & Code Only free, 12 in Pro)
 - [Wi-Fi QR 1.9 release notes](https://yoloabdo.com/blog/wifi-qr-1-9-release-notes/): Home & Lock Screen widgets (Pro), full-screen bright QR mode, Copy Password and Send as Text, custom QR patterns, brand color and logo (Pro), and photo QR scan
 - [Wi-Fi QR 1.8 printing guide and release notes](https://yoloabdo.com/blog/print-wifi-qr-code-sign-iphone/): printing a guest sign or 8 cut-out cards from the app, the place name, and Wi-Fi QR Pro
 - [Wi-Fi QR 1.7 release notes](https://yoloabdo.com/blog/wifi-qr-1-7-release-notes/): WPA or WEP with clear checks, guest signs that fit long passwords, better router-sticker scanning
@@ -224,21 +233,21 @@
 - **Full-Screen Bright QR Mode** - expand any QR pass to 100% display brightness and keep the screen awake while guests scan
 - **Copy Password & Send as Text** - local-only password copy with 2-minute auto-expiry, plus plain-text Wi-Fi details for laptops and TVs
 - **Custom QR Branding (Pro)** - choose from Squircle (free), Dots, Connected, and Classic Square patterns, pick an auto-contrasted (>= 6.5:1) brand color, and embed a custom venue logo
-- **Printable Guest Wi-Fi Signs** - ten templates (Classic, Code Only, 8-per-page Cut-out Cards free; Gallery Placard, Concierge Ledger, Signal Grid, Ink-Safe Editorial, Keycard, Olive Branch, Arrival Folio in Pro) in 4 x 6 in, 5 x 7 in, A4 and US Letter; direct printing from the app
+- **Printable Guest Wi-Fi Signs & Exports** - 14 sign templates (Classic and Code Only free; 12 designer styles including Cut-out Cards in Pro) across 4 x 6 in, 5 x 7 in, A4, and US Letter, plus Venue QR Studio, SVG/PNG export, Property Pack PDFs, and Speed Badge
 - **Airbnb and VRBO Host Use Cases** - create WiFi password signs for welcome binders, house manuals, check-in instructions, fridges, TV stands, desks, and router shelves
 - **Template Search Replacement** - useful for people searching Etsy, Canva, or Pinterest for WiFi QR code templates and printable Airbnb WiFi signs
 - **Router Sticker & Photo Scanning** - scan router-sticker text or read Wi-Fi QR codes from sticker photos and saved screenshots, including English, German, French and Arabic labels, and review before saving
 - **Use Current Network Name** - with permission, reads the current Wi-Fi SSID to reduce typing
 - **Manual and Hidden Networks** - supports manual SSID entry, open guest networks, and hidden-network QR codes
-- **Saved Networks & Search** - save up to 2 networks free locally in Keychain (unlimited with Pro) and search saved networks quickly
+- **Saved Networks, Folders, NFC & Apple Watch** - save 1 network free locally in Keychain (unlimited with Pro), organize networks into Folders, read NFC Wi-Fi tags free (write NDEF tags in Pro), show QR codes on Apple Watch & Watch Complication, lock details behind Face ID Guest-Lock, and run a Hosting Live Activity / StandBy pass
 - **Share QR Images and Sign PDFs** - exports QR images and printable guest signs through the iOS share sheet
 - **Privacy** - no accounts, ads or cross-app tracking; saved networks stay on the device; anonymous usage events (Firebase Analytics) never include Wi-Fi names, passwords, QR contents, scanned text or sign text
 
 ## Pricing
 
-- Free (up to 2 saved networks, unlimited QR generation, bright full-screen mode, Copy Password, Send as Text, direct printing, 3 templates)
+- Free: 1 saved network, unlimited QR generation, Classic & Code Only templates, bright full-screen mode, Copy Password, Send as Text, NFC reading, and direct printing
 - No ads and no subscription
-- Wi-Fi QR Pro: optional one-time unlock for widgets, unlimited saved networks, custom QR dot patterns/brand color/logo, 7 extra templates, 3 extra themes, and removing the app link from Classic signs
+- Wi-Fi QR Pro: optional one-time unlock for unlimited saved networks & Folders, all 12 extra templates (14 total), widgets, custom QR dot patterns/brand color/logo, NFC NDEF writing, Apple Watch sync, Hosting Live Activity, Face ID Guest-Lock, SVG/Property Pack PDFs, and removing the app link from Classic signs
 
 ## Platform
 
@@ -422,6 +431,7 @@
 - [Support](https://yoloabdo.com/colortalk/support/)
 - [Privacy Policy](https://yoloabdo.com/colortalk/privacy/)
 - [Launch post](https://yoloabdo.com/blog/colortalk-abc-coloring-launch/): how a letter page works, who it is for, and the privacy promise
+- [1.3.1 release notes](https://yoloabdo.com/blog/colortalk-1-3-1-release-notes/): universal iPhone, iPad & iPhone Duo support, gold-foil scratch-to-reveal surprise cards in all 4 books, Arabic RTL typography polish & larger tap targets
 - [1.2.1 release notes](https://yoloabdo.com/blog/colortalk-1-2-1-release-notes/): tactile open picture books across all four books, 20 living dinosaurs in prehistoric habitats with storybook adventures, Lumo canvas cheering, and 4-book AirPrint printing
 - [1.2 release notes](https://yoloabdo.com/blog/colortalk-1-2-release-notes/): the Dinosaurs book, the Arabic letters book, color by number for 3 to 5, Glow, My Art frames and screens in Arabic, German and French
 - [1.1 release notes](https://yoloabdo.com/blog/colortalk-1-1-release-notes/): the Numbers book (1 to 10), the sparkle tool, letter sounds, printing and Dutch screens
@@ -498,27 +508,27 @@
 
 ---
 
-# Hona Elqahra (هنا القاهرة) - Quran Radio App for iPhone (v1.2)
+# Hona Elqahra (هنا القاهرة) - Quran Radio App for iPhone & iPad (v1.5)
 
-> Hona Elqahra (هنا القاهرة, meaning "This is Cairo") is a free, ad-free Quran radio app for iPhone (iOS 18+) designed as a warm walnut and champagne-brass receiver with one tuning knob. Tap the knob to play or pause, and turn it across six saved station presets: Cairo Quran Radio (إذاعة القرآن الكريم من القاهرة), Saudi Quran Radio, Mishary Alafasy, Mahmoud Al-Husary, Abdulbasit Abdulsamad, and Mohamed Al-Minshawi. The bundled catalog contains 178 live stations (2 national broadcasts, 137 reciter and Surah Al-Baqarah streams, 4 tafsir streams, 3 adhkar and Sharia ruqyah streams, 10 Islamic programs, and 22 Quran translation streams across 18 languages) with diacritic-insensitive Arabic and phonetic English search across 10 recitation styles (Warsh, Mujawwad, Qalun, Khalaf, As-Susi, Ad-Duri, etc.). Version 1.2 adds Lock Screen, StandBy, and Dynamic Island Live Activities alongside small and wide Home Screen widgets, Siri and Shortcuts, a 15-90 minute sleep timer, AirPlay, stream failover, and opt-in only analytics. Free with no ads, no subscriptions, and no account.
+> Hona Elqahra (هنا القاهرة, meaning "This is Cairo") is a free, ad-free Quran radio app for iPhone and iPad (iOS 18+) designed as a warm walnut and champagne-brass receiver with one tuning knob. Tap the knob to play or pause, and turn it across six saved station presets: Cairo Quran Radio (إذاعة القرآن الكريم من القاهرة), Saudi Quran Radio, Mishary Alafasy, Mahmoud Al-Husary, Abdulbasit Abdulsamad, and Mohamed Al-Minshawi. The bundled catalog contains 176 verified live stations (2 national broadcasts, 135 reciter and Surah Al-Baqarah streams, 4 tafsir streams, 3 adhkar and Sharia ruqyah streams, 10 Islamic programs, and 22 Quran translation streams across 18 languages) with diacritic-insensitive Arabic and phonetic English search across 10 recitation styles (Warsh, Mujawwad, Qalun, Khalaf, As-Susi, Ad-Duri, etc.). Version 1.5 adds an interactive walnut dial welcome guide, instant primary/backup stream failover and network recovery, Control Center playback toggle, Spotlight station search, Handoff between devices, Siri sleep timers, VoiceOver station and failover announcements, and proportional iPad and foldable iPhone Duo layouts with keyboard shortcuts (removing Live Activities in favor of system Lock Screen Now Playing). Free with no ads, no subscriptions, and no account.
 
 ## Links
 
 - [Landing Page (English)](https://yoloabdo.com/hona-elqahra/)
 - [Landing Page (Arabic — هنا القاهرة)](https://yoloabdo.com/hona-elqahra/ar/)
-- [All 178 Stations Directory (English)](https://yoloabdo.com/hona-elqahra/stations/)
-- [All 178 Stations Directory (Arabic)](https://yoloabdo.com/hona-elqahra/ar/stations/)
+- [All 176 Stations Directory (English)](https://yoloabdo.com/hona-elqahra/stations/)
+- [All 176 Stations Directory (Arabic)](https://yoloabdo.com/hona-elqahra/ar/stations/)
 - [App Store](https://apps.apple.com/us/app/hona-elqahra-quran-radio/id6831580861)
-- [1.2 release notes](https://yoloabdo.com/blog/hona-elqahra-1-2-release-notes/): Lock Screen and Dynamic Island Live Activities, 6-preset switching, and stream failover
+- [1.5 release notes](https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/): interactive walnut dial welcome guide, stream failover & network recovery, Control Center, Spotlight search, Handoff, and iPad layouts
 - [1.1 release notes](https://yoloabdo.com/blog/hona-elqahra-1-1-release-notes/): Home Screen widgets with six presets, Siri and Shortcuts, station search and sleep timer
 - [Launch post](https://yoloabdo.com/blog/quran-radio-app-iphone-hona-elqahra/): how the vintage receiver and one-knob dial were designed
 - [Privacy Policy](https://hona-elqahra.web.app/privacy)
 
 ## Key Features
 
-- **Vintage One-Knob Dial** - tap to play or pause, turn to switch across six customizable station presets with haptic detents and soft tuning hiss
-- **178 Live Quran Stations** - Cairo Quran Radio, Saudi Quran Radio, 135+ reciters, 10 searchable riwayat, 4 tafsir, 3 adhkar/ruqyah, 10 Islamic programs, and 22 translations in 18 languages
-- **Live Activities (1.2)** - Lock Screen, StandBy, and Dynamic Island Live Activity with ON AIR/TUNING/BUFFERING status, round play/pause button, and 6 preset buttons
+- **Vintage One-Knob Dial & Welcome Guide (1.5)** - interactive walnut dial onboarding, tap to play or pause, turn across six customizable presets with haptic detents and soft tuning hiss
+- **176 Verified Live Quran Stations** - Cairo Quran Radio, Saudi Quran Radio, 135 reciter streams, 10 searchable riwayat, 4 tafsir, 3 adhkar/ruqyah, 10 Islamic programs, and 22 translations in 18 languages, with primary/backup failover and automatic network recovery
+- **Control Center, Spotlight, Handoff & System Now Playing (1.5)** - Lock Screen Now Playing controls, Control Center toggle, Spotlight search across all 176 stations, Handoff across Apple devices, and VoiceOver failover announcements
 - **Home Screen Widgets, Siri & Shortcuts (1.1)** - small pinned-station widget and wide 6-preset receiver widget plus Siri voice commands and Shortcuts actions
 - **Sleep Timer, AirPlay & Stream Failover** - 15, 30, 45, 60, and 90 minute sleep timer, AirPlay, lock-screen controls, and primary/backup stream failover
 - **Bilingual & Private** - full Arabic and English layouts, no account required, favorites and presets stored on-device, optional analytics and crash reports off by default
@@ -529,7 +539,7 @@
 
 ## Platform
 
-- iOS (iPhone only, portrait), requires iOS 18 or later (for Apple TV Quran radio, see Sajdah)
+- iOS & iPadOS (iPhone, iPad, and iPhone Duo with keyboard shortcuts), requires iOS 18 or later (for Apple TV Quran radio, see Sajdah)
 - Station list works offline for browsing; live audio streaming requires an internet connection
 
 ## Developer
@@ -636,6 +646,64 @@
 > The sections below repeat the full text of the blog posts, the Airbnb WiFi sign guide, the SwingCoach comparison, the surfing guide and the Drive Town guide, so a model can answer without loading the HTML pages.
 
 ---
+
+Source: https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/
+
+Release notes · Hona Elqahra
+
+# Hona Elqahra 1.5: Dial Setup Guide, Stream Failover & Control Center
+
+Version 1.5 is live free on iPhone and iPad (iOS 18+). It adds an interactive walnut dial welcome guide, primary/backup stream failover with automatic network recovery, Control Center playback toggle, Spotlight search across 176 verified live Quran stations (pruning 2 broken streams), Handoff between Apple devices, Siri sleep timers, VoiceOver station and failover announcements, and proportional iPad and foldable iPhone Duo layouts with hardware keyboard shortcuts. Live Activities were removed in favor of system Lock Screen Now Playing integration. Free with zero ads and no account.
+
+---
+
+Source: https://yoloabdo.com/blog/sajdah-2-1-release-notes/
+
+Release notes · Sajdah for Apple TV
+
+# Sajdah 2.1 for Apple TV: 1-Click Playlists, OLED Prayer Screen & Family Sharing
+
+Sajdah 2.1 is live on Apple TV (tvOS 17+). It adds 1-click Today playlists, in-player reciter switching without leaving playback, all 11 full-screen Prayer Screen styles with the auto-hiding Liquid Glass Quick Control Dock, OLED Living-Room ambient dimming, Family Sharing across Sajdah Premium subscriptions and lifetime unlocks, and 4 additional word-by-word tracked Hafs reciters. Free daily prayer times, dynamic Horizon Prayer Screen, Ramadan Mode, Family Hifz preview, Juz 1-30 jump, Quick Tafsir, Adhkar Auto-Pace, and 60-second daily Radio & Live TV previews with zero ads.
+
+---
+
+Source: https://yoloabdo.com/blog/colortalk-1-3-1-release-notes/
+
+Release notes · ColorTalk
+
+# ColorTalk 1.3.1: iPhone, iPhone Duo, Scratch Cards & Arabic Polish
+
+ColorTalk 1.3 and 1.3.1 expand ColorTalk from iPad-only to universal iPhone, iPad, and foldable iPhone Duo support, add gold-foil scratch-to-reveal surprise cards across all 4 books (ABC, Numbers, Arabic Letters, Dinosaurs), refine Arabic RTL typography and numerals, and improve VoiceOver and tap-target polish. Works 100% offline with zero ads, zero accounts, and zero in-app purchases.
+
+---
+
+Source: https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/
+
+Release notes · Wi-Fi QR
+
+# Wi-Fi QR 2.0: Scan-to-Join Hub, NFC Tags, Apple Watch & 14 Sign Styles
+
+Wi-Fi QR 2.0 expands into a full guest Wi-Fi toolkit across iPhone, iPad, iPhone Duo, StandBy, and Apple Watch: Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tag reading (free) and NDEF writing (Pro), Speed Badge, Apple Watch companion app and Watch Complication, Hosting Live Activity, Face ID Guest-Lock, Folders, SVG/PNG export, and Property Pack PDFs. Free includes 1 saved network, unlimited QR generation, Classic & Code Only printable signs, bright QR mode, Copy Password, Send as Text, and NFC reading; one-time Wi-Fi QR Pro unlocks all 14 sign templates (12 Pro designer styles), unlimited saved networks & Folders, widgets, custom QR patterns/brand logo, NFC NDEF writing, Apple Watch sync, Hosting Live Activity, and Face ID Guest-Lock.
+
+---
+
+Source: https://yoloabdo.com/blog/capybara-rush-1-6-0-release-notes/
+
+Release notes · Capybara Rush: Swipe Fast
+
+# Capybara Rush 1.6.0: 1-Tap Retry, Next-Skin Progress & iPhone Duo Landscape
+
+Capybara Rush 1.6.0 is live free on iPhone with 1-tap instant retry, next-skin progress and Daily Challenge jump directly from the Results screen, adaptive iPhone Duo and landscape layouts, and VoiceOver polish. Plays 100% offline with zero ads, zero accounts, and zero tracking.
+
+---
+
+Source: https://yoloabdo.com/blog/tally-1-7-0-release-notes/
+
+Release notes · Tally
+
+# Tally 1.7.0: 11 New Game Night Presets, Quick Rematch & 5 Languages
+
+Tally 1.7.0 is live free on iPhone and Apple TV with 11 new Game Night presets (18 total), Most Played quick access on Home, quick undo, instant rematch, and 5 UI languages including full RTL Arabic. 100% free with zero ads, zero subscriptions, and iCloud house leaderboard sync.
 
 Source: https://yoloabdo.com/blog/koshary-recipe/
 
