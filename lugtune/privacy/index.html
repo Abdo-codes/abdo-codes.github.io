@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — LugTune</title>
+    <meta name="description" content="LugTune privacy policy. Acoustic microphone pitch detection runs strictly in memory on your device. Learn how local settings, StoreKit purchases, and Firebase diagnostics work.">
+    <link rel="canonical" href="https://yoloabdo.com/lugtune/privacy/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yoloabdo.com/lugtune/privacy/">
+    <meta property="og:site_name" content="LugTune">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Privacy Policy — LugTune">
+    <meta property="og:description" content="LugTune privacy policy. Acoustic pitch analysis stays on your iPhone or iPad with zero audio recordings or uploads.">
+    <meta property="og:image" content="https://yoloabdo.com/lugtune/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Privacy Policy — LugTune">
+    <meta name="twitter:description" content="LugTune privacy policy. Acoustic pitch analysis stays on your iPhone or iPad.">
+    <meta name="twitter:image" content="https://yoloabdo.com/lugtune/og-image.jpg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/lugtune/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/lugtune/apple-touch-icon.png">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0B0D11">
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://yoloabdo.com/" },
+        { "@type": "ListItem", "position": 2, "name": "LugTune", "item": "https://yoloabdo.com/lugtune/" },
+        { "@type": "ListItem", "position": 3, "name": "LugTune Privacy Policy", "item": "https://yoloabdo.com/lugtune/privacy/" }
+    ]}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/lugtune/assets/page.css?v=20261209">
+    <script>/* No Google Analytics on local hosts or on a device opted out with ?notrack (undo with ?track) */(function(){var q=location.search,off=/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)||/[?&]notrack\b/.test(q);try{if(/[?&]notrack\b/.test(q))localStorage.setItem("notrack","1");if(/[?&]track\b/.test(q))localStorage.removeItem("notrack");off=off||!!localStorage.getItem("notrack")}catch(e){}if(off)window["ga-disable-G-MKWK9CX2JJ"]=true})();</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKWK9CX2JJ"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-MKWK9CX2JJ");</script>
+    <script src="/assets/track.js" defer></script>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="/lugtune/" class="nav-brand">LugTune</a>
+            <span class="nav-sep">/</span>
+            <span class="nav-page">Privacy Policy</span>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container policy">
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Last updated: December 9, 2026</p>
+
+            <h2>Overview</h2>
+            <p><a href="/lugtune/">LugTune</a> tunes acoustic drums on your iPhone and iPad using real-time on-device signal processing. The app requires no account or login, never records or uploads microphone audio, displays zero advertisements, and does not track you across other companies&rsquo; apps or websites.</p>
+
+            <h2>Microphone &amp; Audio Processing</h2>
+            <p>LugTune asks for microphone permission solely to detect drum strikes and measure lug frequencies in real time via Apple&rsquo;s <code>AVAudioEngine</code> and on-device FFT processing.</p>
+            <ul>
+                <li>Raw PCM audio frames are analyzed transiently in memory and immediately discarded.</li>
+                <li>Audio is never written to files, stored in history, or sent to any server.</li>
+                <li>You can test onboarding or explore tuning controls using built-in Demo Mode without enabling the microphone.</li>
+            </ul>
+
+            <h2>Data Stored on Your Device</h2>
+            <p>LugTune saves your preferences and custom drum kits locally on your device using Apple&rsquo;s standard <code>UserDefaults</code> storage:</p>
+            <ul>
+                <li>Tuning preferences: A4 reference calibration (432–445 Hz), tolerance window, sensitivity threshold, lug ordering mode, haptics, and screen-awake settings.</li>
+                <li>Custom saved kits you create and your onboarding calibration selection.</li>
+                <li>Local entitlement cache and prompt cooldown flags (<code>lugtune.proUnlockedCache.v1</code>).</li>
+            </ul>
+
+            <h2>Firebase Analytics &amp; Crashlytics</h2>
+            <p>Release builds of LugTune on iPhone and iPad use two Google Firebase services (<code>FirebaseAnalyticsCore</code> and <code>FirebaseCrashlytics</code>) configured without advertising identifiers (IDFA / AdSupport). The following categories describe how data is handled for Apple&rsquo;s App Privacy disclosures:</p>
+            <ul>
+                <li><strong>Analytics (Usage Data):</strong> Records product interaction events (screens viewed, tuning actions started, onboarding progress, and Launch Unlock purchase lifecycle events), app/OS version, device model, and coarse country/region derived from a masked IP address.</li>
+                <li><strong>Diagnostics (Crash Data &amp; Other Diagnostic Data):</strong> Crashlytics collects crash stack traces, app state at crash time, OS version, and random installation identifiers for 90 days to diagnose stability issues.</li>
+            </ul>
+            <p>LugTune never sends microphone audio, detected lug frequencies, custom kit names, your name, or your email address to Firebase. <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Read how Google Firebase handles data</a>.</p>
+
+            <h2>Purchases (Apple StoreKit 2)</h2>
+            <p>LugTune&rsquo;s one-time $2.99 Launch Unlock purchase and Family Sharing entitlement checks are processed exclusively by Apple through StoreKit 2 and the App Store. We never receive your payment card or Apple Account details.</p>
+
+            <h2>No Ads or Cross-App Tracking</h2>
+            <p>LugTune links no ad SDKs, does not include the App Tracking Transparency prompt because no cross-app tracking occurs, and does not sell user data.</p>
+
+            <h2>Deleting Your Data &amp; This Website</h2>
+            <p>Delete custom kits inside the Kits tab or uninstall LugTune to clear all locally stored settings and installation identifiers. The <code>yoloabdo.com</code> marketing website separately uses Google Analytics for page visits, which respects local opt-out controls.</p>
+
+            <h2>Children&rsquo;s Privacy</h2>
+            <p>LugTune is not directed toward children under 13 and does not knowingly collect personal data from children.</p>
+
+            <h2>Contact</h2>
+            <p>Questions about privacy? Email <a href="mailto:me@yoloabdo.com?subject=LugTune%20Privacy">me@yoloabdo.com</a>.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Abdelrahman Eita</p>
+                <a href="/lugtune/support/">LugTune Support</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

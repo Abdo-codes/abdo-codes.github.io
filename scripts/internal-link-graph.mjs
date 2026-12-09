@@ -40,6 +40,7 @@ const MONEY_ROUTES = new Set([
   '/surfing/',
   '/drive-town/',
   '/drive-town/guide/',
+  '/lugtune/',
 ])
 
 function walk(dir, out = []) {
