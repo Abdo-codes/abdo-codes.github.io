@@ -18,7 +18,8 @@
         '6804648233': 'AutoTheorie NL',
         '6844300502': 'Autobees Complete',
         '6763900018': 'Stampt',
-        '6844323353': 'LugTune'
+        '6844323353': 'LugTune',
+        '6844788638': 'Hourglass'
     };
     // Mac App Store apps use media type 12; the iPhone, iPad and Apple TV apps use 8
     var MAC_APPS = { '6769450957': true };

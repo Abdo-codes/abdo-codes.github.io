@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy — Hourglass</title>
+    <meta name="description" content="Privacy policy for Hourglass: Simple Sand Timer on iPhone and iPad. No account, no ads, local preferences on device, and anonymous usage events only.">
+    <link rel="canonical" href="https://yoloabdo.com/hourglass/privacy/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yoloabdo.com/hourglass/privacy/">
+    <meta property="og:site_name" content="Hourglass">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Privacy Policy — Hourglass">
+    <meta property="og:description" content="Privacy policy for Hourglass on iPhone and iPad. Zero accounts, zero ads, and anonymous usage metrics not linked to your identity.">
+    <meta property="og:image" content="https://yoloabdo.com/hourglass/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Privacy Policy — Hourglass">
+    <meta name="twitter:description" content="Hourglass privacy policy. Your timers stay on your device, with no account and no ads.">
+    <meta name="twitter:image" content="https://yoloabdo.com/hourglass/og-image.jpg">
+    <link rel="icon" type="image/png" sizes="32x32" href="/hourglass/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/hourglass/apple-touch-icon.png">
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#0B0D11">
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://yoloabdo.com/" },
+        { "@type": "ListItem", "position": 2, "name": "Hourglass", "item": "https://yoloabdo.com/hourglass/" },
+        { "@type": "ListItem", "position": 3, "name": "Hourglass Privacy Policy", "item": "https://yoloabdo.com/hourglass/privacy/" }
+    ]}
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="/hourglass/assets/page.css?v=20261210">
+    <script>/* No Google Analytics on local hosts or on a device opted out with ?notrack (undo with ?track) */(function(){var q=location.search,off=/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)||/[?&]notrack\b/.test(q);try{if(/[?&]notrack\b/.test(q))localStorage.setItem("notrack","1");if(/[?&]track\b/.test(q))localStorage.removeItem("notrack");off=off||!!localStorage.getItem("notrack")}catch(e){}if(off)window["ga-disable-G-MKWK9CX2JJ"]=true})();</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKWK9CX2JJ"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-MKWK9CX2JJ");</script>
+    <script src="/assets/track.js" defer></script>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="/hourglass/" class="nav-brand">Hourglass</a>
+            <span class="nav-sep">/</span>
+            <span class="nav-page">Privacy Policy</span>
+        </div>
+    </nav>
+
+    <main>
+        <div class="container policy">
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Last updated: December 10, 2026</p>
+
+            <h2>Overview</h2>
+            <p><a href="/hourglass/">Hourglass: Simple Sand Timer</a> is a tactile Pomodoro and countdown timer for iPhone and iPad. The app requires no account or sign-up, runs timers and physics locally on your device, displays zero advertisements, and never tracks you across other companies&rsquo; apps or websites.</p>
+
+            <h2>Data Stored on Your Device</h2>
+            <p>Hourglass saves your app preferences and active timer state locally on your device using Apple&rsquo;s <code>UserDefaults</code> (<code>com.abdoelrhman.HourglassPomo.preferences</code>):</p>
+            <ul>
+                <li>Selected preset or custom duration (1&ndash;180 minutes), Pomodoro phase progress, and custom color theme.</li>
+                <li>Audio chime, CoreHaptics, Keep Screen Awake, and Home Bar visibility preferences.</li>
+                <li>Onboarding completion status and in-app What&rsquo;s New display history.</li>
+            </ul>
+            <p>This state stays on your device and is not synced to any developer server.</p>
+
+            <h2>Motion Sensors &amp; Notifications</h2>
+            <ul>
+                <li><strong>CoreMotion:</strong> Live accelerometer gravity readings are processed transiently in memory at 60Hz solely to tilt sand grains and detect physical 180-degree flips. Motion data is never recorded, stored, or sent off your device.</li>
+                <li><strong>Notifications:</strong> If you enable completion alerts, Hourglass schedules local notifications on your device through Apple&rsquo;s <code>UNUserNotificationCenter</code> when a timer runs in the background. Push notifications and remote servers are not used.</li>
+                <li><strong>No sensitive hardware access:</strong> Hourglass does not request access to your camera, microphone, contacts, photos, or GPS location.</li>
+            </ul>
+
+            <h2>Anonymous Usage Statistics (Google Analytics for Firebase)</h2>
+            <p>Release builds of Hourglass running on iPhone and iPad use <code>FirebaseCore</code> and <code>FirebaseAnalyticsCore</code> without any advertising SDK or identifier (IDFA). In code and <code>Info.plist</code>, ad personalization signals, ad-network registration, IDFV collection, and automatic screen reporting are disabled.</p>
+            <p>Consistent with Apple&rsquo;s App Privacy label (<strong>Data Not Linked to You</strong>), Firebase Analytics may collect:</p>
+            <ul>
+                <li><strong>Usage Data (Product Interaction):</strong> Coarse interaction events such as onboarding completion, timer started/completed, hourglass flipped, preset or custom duration selected, color theme chosen, paywall/purchase/restore outcomes, Focus Filter applied, and Shortcut started, along with distribution channel and Pro status properties.</li>
+                <li><strong>Identifiers (Device ID):</strong> A random Firebase app-instance identifier generated per installation so sessions are counted accurately; it resets if you uninstall the app and is never linked to your name, email, or Apple Account.</li>
+                <li><strong>Coarse Location:</strong> Approximate city, region, and country derived by Google from your IP address during network requests; the raw IP address is not stored.</li>
+            </ul>
+            <p>Events never contain personal schedules, notes, names, or email addresses. <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Read Google&rsquo;s Privacy Policy</a>.</p>
+
+            <h2>App Catalog Link &amp; In-App Purchases</h2>
+            <ul>
+                <li><strong>Purchases (Apple StoreKit 2):</strong> Optional one-time Hourglass Pro unlocks and Family Sharing entitlements are processed exclusively by Apple. We never receive your payment details.</li>
+                <li><strong>More Apps Catalog:</strong> Opening Settings may optionally refresh metadata for other apps by the same developer from <code>yoloabdo.com</code> (at most once per hour), with a bundled offline fallback and no personal tracking payload.</li>
+            </ul>
+
+            <h2>Children&rsquo;s Privacy</h2>
+            <p>Hourglass does not knowingly collect personal information from children or anyone else, and requires no personal account data.</p>
+
+            <h2>Contact</h2>
+            <p>Questions about privacy in Hourglass? Email <a href="mailto:abdulrhman.eaita@gmail.com?subject=Hourglass%20Privacy">abdulrhman.eaita@gmail.com</a>.</p>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 Abdelrahman Eita</p>
+                <a href="/hourglass/support/">Hourglass Support</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
