@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hourglass: Simple Sand Timer (iPhone &amp; iPad)</title>
+    <meta name="description" content="Turn your iPhone and iPad into an optical Liquid Glass hourglass with 60Hz gravity sand physics, physical flip detection, free Pomodoro presets, and optional one-time Pro.">
+    <meta name="author" content="Abdelrahman Eita">
+    <link rel="canonical" href="https://yoloabdo.com/hourglass/">
+    <meta name="apple-itunes-app" content="app-id=6844788638">
+    <meta name="theme-color" content="#0B0D11">
+    <meta name="robots" content="index, follow">
+    <link rel="help" href="/llms.txt" type="text/plain" title="LLM context">
+    <link rel="icon" type="image/png" sizes="32x32" href="/hourglass/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/hourglass/apple-touch-icon.png">
+    <link rel="preload" as="image" href="/hourglass/shot-01.webp" imagesrcset="/hourglass/shot-01-330.webp 330w, /hourglass/shot-01.webp 660w" imagesizes="250px" fetchpriority="high">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://yoloabdo.com/hourglass/">
+    <meta property="og:site_name" content="Hourglass">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Hourglass: Simple Sand Timer">
+    <meta property="og:description" content="Optical Liquid Glass hourglass for iPhone and iPad with 60Hz sand physics, physical flip detection, free Pomodoro presets, Focus Filters, and optional one-time Pro.">
+    <meta property="og:image" content="https://yoloabdo.com/hourglass/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@yoloabdo">
+    <meta name="twitter:title" content="Hourglass: Simple Sand Timer">
+    <meta name="twitter:description" content="Optical Liquid Glass hourglass for iPhone and iPad with 60Hz sand physics, physical flip detection, free Pomodoro presets, and optional one-time Pro.">
+    <meta name="twitter:image" content="https://yoloabdo.com/hourglass/og-image.jpg">
+
+    <script type="application/ld+json">
+    { "@context": "https://schema.org", "@graph": [
+        {"@type": "MobileApplication", "@id": "https://yoloabdo.com/hourglass/#app", "name": "Hourglass: Simple Sand Timer", "alternateName": ["Hourglass", "HourglassPomo", "Visual Pomodoro Sand Timer"], "description": "Tactile optical Liquid Glass hourglass timer for iPhone and iPad. Features custom Metal refraction, 60Hz gravity sand physics with drag swirl, physical 180-degree flip detection, CoreHaptics and silent desk mode, free 25m/5m/15m Pomodoro presets with an automatic 4-block cycle, iOS Focus Filters and Siri Shortcuts, plus optional one-time Hourglass Pro unlock for 7 curated palettes, native ColorPicker, and 1–180 minute custom timers.", "applicationCategory": "ProductivityApplication", "operatingSystem": "iOS 17 or later, iPadOS 17 or later", "url": "https://yoloabdo.com/hourglass/", "installUrl": "https://apps.apple.com/app/id6844788638", "image": "https://yoloabdo.com/hourglass/app-icon.png", "screenshot": ["https://yoloabdo.com/hourglass/shot-01.webp", "https://yoloabdo.com/hourglass/shot-02.webp", "https://yoloabdo.com/hourglass/shot-03.webp", "https://yoloabdo.com/hourglass/shot-04.webp", "https://yoloabdo.com/hourglass/shot-05.webp"], "softwareVersion": "1.0", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "featureList": ["Optical Metal Liquid Glass refraction synced with device motion", "60Hz falling sand physics with tilt slosh and finger drag swirl", "Physical 180-degree device flip detection and manual Flip button", "Free 25m Focus, 5m Short Break, and 15m Long Break Pomodoro presets with 4-block cycle", "iOS Focus Filters, Siri Shortcuts, and optional background notifications", "Optional one-time Hourglass Pro unlock with Family Sharing for 7 curated palettes, custom ColorPicker, and 1–180 minute timers"], "author": {"@type": "Person", "@id": "https://yoloabdo.com/#person", "name": "Abdelrahman Eita", "url": "https://yoloabdo.com/"}},
+        {"@type": "WebPage", "@id": "https://yoloabdo.com/hourglass/#webpage", "url": "https://yoloabdo.com/hourglass/", "name": "Hourglass: Simple Sand Timer", "inLanguage": "en", "dateModified": "2026-12-10", "about": {"@id": "https://yoloabdo.com/hourglass/#app"}, "primaryImageOfPage": "https://yoloabdo.com/hourglass/og-image.jpg"},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://yoloabdo.com/"}, {"@type": "ListItem", "position": 2, "name": "Hourglass", "item": "https://yoloabdo.com/hourglass/"}]},
+        {"@type": "FAQPage", "mainEntity": [
+            {"@type": "Question", "name": "What is free and what requires Hourglass Pro?", "acceptedAnswer": {"@type": "Answer", "text": "25m Focus, 5m Short Break, and 15m Long Break Pomodoro presets, the 4-block automatic cycle, phase-adaptive colors, 60Hz sand physics, physical flip detection, haptics, Focus Filters, and Shortcuts are free. An optional one-time Hourglass Pro purchase unlocks custom 1–180 minute timers and the App & Sand Color picker (7 curated swatches plus the native iOS ColorPicker)."}},
+            {"@type": "Question", "name": "Does Hourglass require an account or subscription?", "acceptedAnswer": {"@type": "Answer", "text": "No. Hourglass needs no account, shows no ads, and has no recurring subscription. Hourglass Pro is a one-time non-consumable purchase with Family Sharing included."}},
+            {"@type": "Question", "name": "How does physical flipping work?", "acceptedAnswer": {"@type": "Answer", "text": "Turn your iPhone or iPad upside down to smoothly invert the hourglass, swap remaining and fallen sand mid-session, or start the next block when a timer finishes. You can also tap Flip at any time."}},
+            {"@type": "Question", "name": "Does Hourglass work offline and without tracking?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Every timer, shader, haptic pulse, preset, and Shortcut works offline on-device. Release builds log only anonymous product usage events without advertising identifiers or personal data."}}
+        ]}
+    ] }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/hourglass/assets/home.css?v=20261210">
+    <script>/* No Google Analytics on local hosts or on a device opted out with ?notrack (undo with ?track) */(function(){var q=location.search,off=/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)||/[?&]notrack\b/.test(q);try{if(/[?&]notrack\b/.test(q))localStorage.setItem("notrack","1");if(/[?&]track\b/.test(q))localStorage.removeItem("notrack");off=off||!!localStorage.getItem("notrack")}catch(e){}if(off)window["ga-disable-G-MKWK9CX2JJ"]=true})();</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKWK9CX2JJ"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-MKWK9CX2JJ");</script>
+    <script src="/assets/track.js" defer></script>
+</head>
+<body>
+    <nav class="site-nav">
+        <div class="wrap">
+            <a class="brand" href="/hourglass/">
+                <img src="/hourglass/app-icon-256.webp" alt="" width="36" height="36">
+                <span>Hourglass</span>
+            </a>
+            <div class="nav-links">
+                <a href="/hourglass/privacy/">Privacy</a>
+                <a href="/hourglass/support/">Support</a>
+                <a href="/apps/">Apps</a>
+                <a class="home-link" href="/">Abdo</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="wrap hero-grid">
+            <div>
+                <span class="kicker">Visual Pomodoro timer for iPhone &amp; iPad</span>
+                <h1>Focus shaped by <em>gravity.</em></h1>
+                <p class="lead">Optical borosilicate crystal glass, 60Hz falling sand that sloshes with motion, and physical 180&deg; flip detection &mdash; with zero dashboards, streaks, ads, or subscriptions.</p>
+                <div class="actions">
+                    <a class="button primary" href="https://apps.apple.com/app/id6844788638" target="_blank" rel="noopener" data-cta="hourglass-hero">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-2.99-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.39-.92-2.4-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.67 1.37-.58.67-1.09 1.76-.96 2.8 1.02.08 2.05-.52 2.69-1.28z"/></svg>
+                        Download on the App Store
+                    </a>
+                    <a class="button" href="#how-it-works">How it works</a>
+                </div>
+                <ul class="notes" aria-label="App highlights">
+                    <li>Free 25 / 5 / 15 Pomodoro presets</li>
+                    <li>Optional one-time Pro</li>
+                    <li>No account &middot; no ads</li>
+                </ul>
+            </div>
+            <div class="showcase" aria-label="Hourglass screenshots">
+                <div class="shot">
+                    <img src="/hourglass/shot-01.webp" srcset="/hourglass/shot-01-330.webp 330w, /hourglass/shot-01.webp 660w" sizes="250px" alt="Hourglass rotating upside down with 180-degree gravity flip detection" width="660" height="1430" fetchpriority="high">
+                </div>
+                <div class="shot">
+                    <img src="/hourglass/shot-02.webp" srcset="/hourglass/shot-02-330.webp 330w, /hourglass/shot-02.webp 660w" sizes="250px" alt="Hourglass glowing amber focus session showing 21:43 remaining" width="660" height="1430" decoding="async">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="stats">
+        <div class="wrap">
+            <div class="stat"><strong>60 Hz</strong><span>live gravity sand physics</span></div>
+            <div class="stat"><strong>1&ndash;180m</strong><span>custom timers in Pro</span></div>
+            <div class="stat"><strong>No sub</strong><span>free presets &middot; one-time Pro</span></div>
+        </div>
+    </div>
+
+    <main>
+        <section id="features">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="kicker">Tactile by design</span>
+                    <h2>Built to feel like real <em>sand and crystal.</em></h2>
+                    <p>Every shader highlight, sand grain, and CoreHaptics tap responds continuously to how you hold, tilt, or rest your device on your desk.</p>
+                </div>
+                <div class="features">
+                    <article class="feature">
+                        <span class="num">01</span>
+                        <h3>Optical Liquid Glass</h3>
+                        <p>Custom Metal refraction, Fresnel glass walls, and specular highlights shift subtly with motion and ambient phase glow.</p>
+                    </article>
+                    <article class="feature">
+                        <span class="num">02</span>
+                        <h3>60Hz living sand</h3>
+                        <p>Tilt or drag across the vessel to slosh and swirl mineral grains while the falling stream curves naturally with gravity across every free preset:</p>
+                        <ul class="cues">
+                            <li>25m Focus (Amber)</li>
+                            <li>5m Short Break (Mint)</li>
+                            <li>15m Long Break (Cobalt)</li>
+                        </ul>
+                    </article>
+                    <article class="feature">
+                        <span class="num">03</span>
+                        <h3>Physical 180&deg; flip</h3>
+                        <p>Turn your device upside down to invert remaining and fallen sand mid-session or launch the next Pomodoro block, or tap Flip manually.</p>
+                    </article>
+                    <article class="feature">
+                        <span class="num">04</span>
+                        <h3>Focus Filters &amp; Shortcuts</h3>
+                        <p>Apply a default Focus preset or silence chimes automatically when iOS Focus activates, and start timers hands-free via Apple Shortcuts.</p>
+                    </article>
+                    <article class="feature">
+                        <span class="num">05</span>
+                        <h3>Custom sand colors (Pro)</h3>
+                        <p>Auto phase-adaptive themes are free. Optional one-time Hourglass Pro unlocks 7 curated palettes plus the full native iOS ColorPicker.</p>
+                    </article>
+                    <article class="feature">
+                        <span class="num">06</span>
+                        <h3>1&ndash;180m timers (Pro)</h3>
+                        <p>Dial any custom countdown from 1 to 180 minutes in Hourglass Pro for deep study blocks, tea steeping, speeches, or board game turns.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="gallery-section" aria-label="Screenshots">
+            <div class="wrap">
+                <div class="gallery">
+                    <div class="shot"><img src="/hourglass/shot-01-330.webp" srcset="/hourglass/shot-01-330.webp 330w, /hourglass/shot-01.webp 660w" sizes="236px" alt="Physical 180-degree gravity flip detection starting a Short Break" width="330" height="715" loading="lazy"></div>
+                    <div class="shot"><img src="/hourglass/shot-02-330.webp" srcset="/hourglass/shot-02-330.webp 330w, /hourglass/shot-02.webp 660w" sizes="236px" alt="Liquid Glass hourglass running a 25-minute Focus block" width="330" height="715" loading="lazy"></div>
+                    <div class="shot"><img src="/hourglass/shot-03-330.webp" srcset="/hourglass/shot-03-330.webp 330w, /hourglass/shot-03.webp 660w" sizes="236px" alt="Hourglass Pro curated palettes and live preview rail" width="330" height="715" loading="lazy"></div>
+                    <div class="shot"><img src="/hourglass/shot-04-330.webp" srcset="/hourglass/shot-04-330.webp 330w, /hourglass/shot-04.webp 660w" sizes="236px" alt="Custom 1 to 180 minute duration picker unlocked with Hourglass Pro" width="330" height="715" loading="lazy"></div>
+                    <div class="shot"><img src="/hourglass/shot-05-330.webp" srcset="/hourglass/shot-05-330.webp 330w, /hourglass/shot-05.webp 660w" sizes="236px" alt="Automatic 4-block Pomodoro rhythm transitioning through Focus, Short Break, and Long Break" width="330" height="715" loading="lazy"></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="how-it-works">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="kicker">How it works</span>
+                    <h2>Set your desk. <em>Turn to begin.</em></h2>
+                </div>
+                <ol class="steps">
+                    <li>
+                        <h3>Pick a Pomodoro block</h3>
+                        <p>Choose free 25m Focus, 5m Short Break, or 15m Long Break presets &mdash; or unlock Pro to set any custom duration from 1 to 180 minutes.</p>
+                    </li>
+                    <li>
+                        <h3>Watch gravity guide time</h3>
+                        <p>Rest your iPhone or iPad vertically in portrait, landscape studio mode, or split-screen while grains trickle at 60Hz with gentle silent-desk awareness.</p>
+                    </li>
+                    <li>
+                        <h3>Flip into the next phase</h3>
+                        <p>When a block finishes, turn your phone upside down or tap Flip to flow straight into Short Break, and into Long Break every four focus blocks.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <section id="privacy">
+            <div class="wrap">
+                <div class="privacy-card">
+                    <div>
+                        <span class="kicker">Calm privacy</span>
+                        <h2>No accounts. No ads. No tracking.</h2>
+                        <p>Your timers, preferences, and color themes stay on your device. Hourglass uses no ad SDKs, never links usage events to your identity, and works offline whenever you need deep focus.</p>
+                        <a href="/hourglass/privacy/">Read the Privacy Policy</a>
+                    </div>
+                    <ul>
+                        <li>Works offline without an account</li>
+                        <li>Zero ads and zero IDFA tracking</li>
+                        <li>CoreHaptics silent on a flat desk</li>
+                        <li>One-time Pro with Family Sharing</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="faq">
+            <div class="wrap">
+                <div class="section-head">
+                    <span class="kicker">Questions</span>
+                    <h2>Good to know</h2>
+                </div>
+                <div class="faq-list">
+                    <details class="faq-item">
+                        <summary>What is free vs. what does Hourglass Pro unlock?</summary>
+                        <div class="faq-answer">25m Focus, 5m Short Break, and 15m Long Break Pomodoro presets, the automatic 4-block cycle, phase-adaptive colors, 60Hz sand physics, physical flip detection, Focus Filters, and Shortcuts are free. One-time Hourglass Pro unlocks 7 curated palettes, the native iOS ColorPicker, and 1&ndash;180 minute custom timers.</div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Is Hourglass a subscription?</summary>
+                        <div class="faq-answer">No. Hourglass Pro is an optional one-time non-consumable purchase with Apple Family Sharing included &mdash; zero recurring fees and zero ads.</div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Can I silence chimes automatically during Focus?</summary>
+                        <div class="faq-answer">Yes. Turn on Silent Desk or mute chimes inside Settings, or attach an Hourglass Focus Filter to any iOS Focus (like Work or Study) to silence audio automatically while Focus is active.</div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Which devices are supported?</summary>
+                        <div class="faq-answer">Hourglass runs on iPhone and iPad (iOS 17 / iPadOS 17 or later) with adaptive portrait, landscape studio, and foldable tabletop layouts across 12 App Store locales.</div>
+                    </details>
+                </div>
+                <p class="faq-more">Need setup tips or purchase help? Visit the <a href="/hourglass/support/">Hourglass Support page</a>.</p>
+            </div>
+        </section>
+
+        <section class="cta">
+            <div class="wrap">
+                <img src="/hourglass/app-icon-256.webp" alt="Hourglass app icon" width="96" height="96" loading="lazy">
+                <h2>Feel every minute <em>fall.</em></h2>
+                <p>Turn your iPhone and iPad into a calm Liquid Glass hourglass for deep focus, study, and distraction-free work.</p>
+                <div class="actions">
+                    <a class="button primary" href="https://apps.apple.com/app/id6844788638" target="_blank" rel="noopener" data-cta="hourglass-footer">Download on the App Store</a>
+                </div>
+                <p class="safety">Free to download with 25m/5m/15m Pomodoro presets. Optional one-time Hourglass Pro unlock with Family Sharing available inside the app via Apple StoreKit.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="wrap">
+            <span>&copy; 2026 Abdelrahman Eita</span>
+            <div class="footer-links">
+                <a href="/hourglass/privacy/">Privacy</a>
+                <a href="/hourglass/support/">Support</a>
+                <a href="/apps/">All apps</a>
+                <a href="/">yoloabdo.com</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
