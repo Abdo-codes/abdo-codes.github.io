@@ -223,26 +223,6 @@
         "mac"
       ],
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6b/b5/b3/6bb5b3e5-096b-d611-d3c2-fc36d86ec72b/AppIcon-0-0-85-220-0-5-0-2x.png/512x512bb.png"
-    },
-    {
-      "id": 6844323353,
-      "bundleID": "com.abdoelrhman.DrumTuner",
-      "name": {
-        "en": "LugTune"
-      },
-      "subtitle": {
-        "en": "Drum pitch & lug tuner",
-        "ar": "موالف طبول لكل برغي"
-      },
-      "category": {
-        "en": "Music",
-        "ar": "الموسيقى"
-      },
-      "platforms": [
-        "iPhone",
-        "iPad"
-      ],
-      "iconURL": "https://yoloabdo.com/lugtune/app-icon.png"
     }
   ]
 }
