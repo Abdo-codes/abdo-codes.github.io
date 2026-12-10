@@ -954,7 +954,195 @@ body.is-scrolled .scroll-cue {
 }
 
 /* ==========================================================================
-   CHAPTER 4: DESK BENTO + REAL SCREENSHOTS
+   CHAPTER 4: IPHONE DUO READY (COVER, UNFOLDED & TABLETOP POSTURES)
+   ========================================================================== */
+.duo-section {
+    position: relative;
+    padding: 112px 0;
+    background: radial-gradient(circle at 26% 50%, rgba(232, 128, 51, 0.08), transparent 58%), #040508;
+    border-top: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.duo-grid {
+    display: grid;
+    grid-template-columns: 0.96fr 1.04fr;
+    gap: 56px;
+    align-items: center;
+}
+
+.duo-stage-col {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+
+.duo-stage-glow {
+    position: absolute;
+    width: 380px;
+    height: 380px;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -52%);
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(232, 128, 51, 0.22) 0%, rgba(245, 166, 35, 0.06) 52%, transparent 74%);
+    filter: blur(34px);
+    pointer-events: none;
+}
+
+.duo-device-shell {
+    position: relative;
+    z-index: 1;
+    width: min(100%, 368px);
+    transition: width 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.duo-device-shell[data-posture="cover"] {
+    width: min(100%, 304px);
+}
+
+.duo-bezel {
+    border-radius: 34px;
+    padding: 10px;
+    background: linear-gradient(145deg, #2b303c 0%, #101217 55%, #20242d 100%);
+    border: 1.5px solid rgba(255, 255, 255, 0.22);
+    box-shadow:
+        0 34px 90px rgba(0, 0, 0, 0.85),
+        0 0 60px rgba(232, 128, 51, 0.16),
+        inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    transition: border-radius 0.32s ease;
+}
+
+.duo-device-shell[data-posture="cover"] .duo-bezel {
+    border-radius: 40px;
+}
+
+.duo-screen-wrap {
+    position: relative;
+    border-radius: 25px;
+    overflow: hidden;
+    background: #07080c;
+    transition: border-radius 0.32s ease;
+}
+
+.duo-device-shell[data-posture="cover"] .duo-screen-wrap {
+    border-radius: 31px;
+}
+
+.duo-screen-video {
+    display: block;
+    width: 100%;
+    aspect-ratio: 560 / 796;
+    object-fit: cover;
+    background: #07080c;
+    transition: opacity 0.22s ease;
+}
+
+.duo-device-shell[data-posture="cover"] .duo-screen-video {
+    aspect-ratio: 466 / 678;
+}
+
+.duo-screen-video.is-switching {
+    opacity: 0.32;
+}
+
+.duo-crease-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 50%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.22) 20%, rgba(245, 166, 35, 0.38) 50%, rgba(255, 255, 255, 0.22) 80%, transparent 100%);
+    opacity: 0.55;
+    pointer-events: none;
+    transition: opacity 0.28s ease;
+}
+
+.duo-device-shell[data-posture="cover"] .duo-crease-line {
+    opacity: 0;
+}
+
+.duo-copy-col .chapter-lead {
+    margin-bottom: 24px;
+}
+
+.duo-posture-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 16px;
+}
+
+.duo-posture-btn {
+    padding: 10px 15px;
+    border-radius: 999px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    background: rgba(255, 255, 255, 0.04);
+    color: var(--text-dim);
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: border-color 0.25s ease, background 0.25s ease, color 0.25s ease;
+}
+
+.duo-posture-btn:hover {
+    border-color: rgba(255, 255, 255, 0.3);
+    color: var(--text);
+}
+
+.duo-posture-btn.is-active {
+    background: rgba(232, 128, 51, 0.16);
+    border-color: rgba(232, 128, 51, 0.72);
+    color: var(--text);
+}
+
+.duo-posture-detail {
+    padding-top: 14px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.duo-posture-detail strong {
+    display: block;
+    font-size: 15px;
+    color: var(--text);
+    margin-bottom: 4px;
+}
+
+.duo-posture-detail p {
+    font-size: 14px;
+    color: var(--text-dim);
+    line-height: 1.5;
+}
+
+.duo-specs {
+    list-style: none;
+    display: grid;
+    gap: 12px;
+}
+
+.duo-specs li {
+    padding: 14px 16px;
+    border-radius: 16px;
+    background: rgba(255, 255, 255, 0.035);
+    border: 1px solid rgba(255, 255, 255, 0.09);
+}
+
+.duo-specs strong {
+    display: block;
+    font-size: 15px;
+    color: var(--text);
+    margin-bottom: 2px;
+}
+
+.duo-specs span {
+    font-size: 14px;
+    color: var(--text-dim);
+}
+
+/* ==========================================================================
+   CHAPTER 5: DESK BENTO + REAL SCREENSHOTS
    ========================================================================== */
 .desk-section {
     padding: 112px 0;
@@ -1420,11 +1608,15 @@ footer .wrap {
     .glass-grid,
     .sand-grid,
     .flip-grid,
+    .duo-grid,
     .pricing-grid,
     .privacy-card {
         grid-template-columns: 1fr;
         gap: 36px;
     }
+
+    .duo-device-shell { width: min(92%, 336px); margin: 0 auto; }
+    .duo-device-shell[data-posture="cover"] { width: min(78%, 268px); }
 
     .glass-depth-stage { min-height: 440px; flex-direction: column; }
     .callout-chip { opacity: 1; transform: none; position: static; max-width: none; margin-top: 10px; }
@@ -1457,7 +1649,7 @@ footer .wrap {
     .actions .button { width: 100%; }
     .privacy-card { padding: 30px 22px; }
     .price-card { padding: 28px 22px; }
-    .sand-studio, .desk-section, .pricing-section { padding: 72px 0; }
+    .sand-studio, .duo-section, .desk-section, .pricing-section { padding: 72px 0; }
 }
 
 /* ==========================================================================
@@ -1493,7 +1685,12 @@ footer .wrap {
     .hero-plane,
     .phone-video-stage,
     .flip-phone-shell,
-    .bento-media {
+    .bento-media,
+    .duo-device-shell,
+    .duo-bezel,
+    .duo-screen-wrap,
+    .duo-screen-video,
+    .duo-crease-line {
         transition: none;
         transform: none;
     }
