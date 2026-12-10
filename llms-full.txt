@@ -1,6 +1,6 @@
 # yoloabdo.com — Abdelrahman Eita
 
-> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has published eleven apps on the App Store: Sajdah (also spelled Sajda; Quran for Apple TV), Tally (scoreboard and score keeper for Apple TV and iPhone), Capybara Rush (iPhone reflex game), Wi-Fi QR (guest Wi-Fi QR code maker and printable sign app), Tateemi (Arabic vaccination tracker), Nightcap Awake (Mac menu bar app that keeps the Mac awake while chosen apps run), Angry Nona: Night Shift (iPhone nanny game), ColorTalk (iPad ABC coloring app for children 5 and under), SwingCoach (kettlebell rep counter and form coach for iPhone, iPad, and Apple Watch), Baba Abdo (كشري بابا عبده, an Egyptian koshary cooking game for iPhone in Arabic and English: https://yoloabdo.com/baba-abdo/en/), and Hona Elqahra (هنا القاهرة, Quran radio for iPhone on a vintage receiver with one tuning knob: https://yoloabdo.com/hona-elqahra/), plus the open-source Mac developer utility DiskSage (live via Homebrew; Mac App Store 1.0.0 prepared). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
+> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has published twelve apps on the App Store: Sajdah (also spelled Sajda; Quran for Apple TV), Tally (scoreboard and score keeper for Apple TV and iPhone), Capybara Rush (iPhone reflex game), Wi-Fi QR (guest Wi-Fi QR code maker and printable sign app), Tateemi (Arabic vaccination tracker), Nightcap Awake (Mac menu bar app that keeps the Mac awake while chosen apps run), Angry Nona: Night Shift (iPhone nanny game), ColorTalk (iPhone and iPad ABC coloring app for children 5 and under), SwingCoach (kettlebell rep counter and form coach for iPhone, iPad, and Apple Watch), Baba Abdo (كشري بابا عبده, an Egyptian koshary cooking game for iPhone in Arabic and English: https://yoloabdo.com/baba-abdo/en/), Hona Elqahra (هنا القاهرة, Quran radio for iPhone on a vintage receiver with one tuning knob: https://yoloabdo.com/hona-elqahra/), and Hourglass: Simple Sand Timer (optical Liquid Glass Pomodoro timer for iPhone and iPad: https://yoloabdo.com/hourglass/), plus the open-source Mac developer utility DiskSage (live via Homebrew; Mac App Store 1.0.0 prepared). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
 
 ## About Abdelrahman Eita
 
@@ -12,6 +12,7 @@
 
 ## Recent Writing
 
+- [Hourglass 1.0: Optical Liquid Glass Pomodoro Timer for iPhone & iPad](https://yoloabdo.com/blog/hourglass-1-0-release-notes/) (10 Dec 2026)
 - [أفضل ألعاب بدون إعلانات وبدون نت للآيفون (2026) — مقارنة 8 ألعاب حقيقية](https://yoloabdo.com/blog/best-offline-adfree-iphone-games/) (8 Dec 2026)
 - [Building a Christmas theme and live Cairo radio inside Baba Abdo](https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/) (8 Dec 2026)
 - [أفضل ألعاب الطبخ للآيفون بدون نت وبالعربي (2026) — مقارنة 7 ألعاب](https://yoloabdo.com/blog/best-cooking-games-iphone-offline-arabic/) (8 Dec 2026)
@@ -2326,3 +2327,22 @@ All 115 Dutch terms of Drive Town, A to Z, as "Dutch: English".
 Last checked: 27 October 2026
 
 Drive Town is an independent project. It is not made by or linked to CBR.
+
+---
+
+# Hourglass: Simple Sand Timer - Optical Liquid Glass Pomodoro Timer
+
+> Hourglass: Simple Sand Timer (v1.0) turns iPhone and iPad into an optical borosilicate Liquid Glass hourglass with custom Metal refraction, 60Hz gravity sand physics, physical 180-degree flip detection, free 25m Focus / 5m Short Break / 15m Long Break presets with a 4-block Pomodoro rhythm, iOS Focus Filters, Siri Shortcuts, CoreHaptics that stay automatically quiet when flat on a desk, and optional one-time Hourglass Pro (with Apple Family Sharing, zero subscriptions, 7 curated mineral palettes, native iOS ColorPicker, and 1–180 minute custom timers).
+
+## Links
+
+- [Landing Page](https://yoloabdo.com/hourglass/)
+- [App Store](https://apps.apple.com/us/app/hourglass-simple-sand-timer/id6844788638)
+- [Hourglass 1.0 release notes](https://yoloabdo.com/blog/hourglass-1-0-release-notes/)
+- [Support](https://yoloabdo.com/hourglass/support/)
+- [Privacy Policy](https://yoloabdo.com/hourglass/privacy/)
+
+## Platform
+
+- iOS 17 or later, iPadOS 17 or later (iPhone and iPad, Portrait, Landscape Studio, and foldable tabletop postures)
+- Free to download with 25/5/15 presets; optional one-time Hourglass Pro non-consumable purchase; no ads, no account, Release-only anonymous Firebase product usage stats without IDFA or IDFV
