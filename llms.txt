@@ -1,6 +1,6 @@
 # yoloabdo.com — Abdelrahman Eita
 
-> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has published twelve apps on the App Store: Sajdah (also spelled Sajda; Quran for Apple TV), Tally (scoreboard and score keeper for Apple TV and iPhone), Capybara Rush (iPhone reflex game), Wi-Fi QR (guest Wi-Fi QR code maker and printable sign app), Tateemi (Arabic vaccination tracker), Nightcap Awake (Mac menu bar app that keeps the Mac awake while chosen apps run), Angry Nona: Night Shift (iPhone nanny game), ColorTalk (iPhone and iPad ABC coloring app for children 5 and under), SwingCoach (kettlebell rep counter and form coach for iPhone, iPad, and Apple Watch), Baba Abdo (كشري بابا عبده, an Egyptian koshary cooking game for iPhone in Arabic and English: https://yoloabdo.com/baba-abdo/en/), Hona Elqahra (هنا القاهرة, Quran radio for iPhone on a vintage receiver with one tuning knob: https://yoloabdo.com/hona-elqahra/), and Hourglass: Simple Sand Timer (optical Liquid Glass Pomodoro timer for iPhone and iPad: https://yoloabdo.com/hourglass/), plus the open-source Mac developer utility DiskSage (live via Homebrew; Mac App Store 1.0.0 prepared). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
+> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has published twelve apps on the App Store: Sajdah (also spelled Sajda; Quran for Apple TV), Tally (scoreboard and score keeper for Apple TV and iPhone), Capybara Rush (iPhone reflex game), Wi-Fi QR (guest Wi-Fi QR code maker and printable sign app), Tateemi (Arabic vaccination tracker), Nightcap Awake (Mac menu bar app that keeps the Mac awake while chosen apps run), Angry Nona: Night Shift (iPhone nanny game), ColorTalk (iPhone and iPad ABC coloring app for children 5 and under), SwingCoach (kettlebell rep counter and form coach for iPhone, iPad, and Apple Watch), Baba Abdo (كشري بابا عبده, an Egyptian koshary cooking game for iPhone and iPad in Arabic and English: https://yoloabdo.com/baba-abdo/en/), Hona Elqahra (هنا القاهرة, Quran radio for iPhone on a vintage receiver with one tuning knob: https://yoloabdo.com/hona-elqahra/), and Hourglass: Simple Sand Timer (optical Liquid Glass Pomodoro timer for iPhone and iPad: https://yoloabdo.com/hourglass/), plus the open-source Mac developer utility DiskSage (live via Homebrew; Mac App Store 1.0.0 prepared). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
 
 ## About Abdelrahman Eita
 
@@ -12,6 +12,7 @@
 
 ## Recent Writing
 
+- [Baba Abdo 1.3: Week 2 Open Days, Subtitles, Shortcuts & Live Cairo Radio](https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/) (10 Dec 2026)
 - [Why the Pomodoro Technique Works (Science, 25/5 vs 50/10)](https://yoloabdo.com/blog/why-pomodoro-technique-works/) (10 Dec 2026)
 - [Hourglass 1.0: Optical Liquid Glass Pomodoro Timer for iPhone & iPad](https://yoloabdo.com/blog/hourglass-1-0-release-notes/) (10 Dec 2026)
 - [أفضل ألعاب بدون إعلانات وبدون نت للآيفون (2026) — مقارنة 8 ألعاب حقيقية](https://yoloabdo.com/blog/best-offline-adfree-iphone-games/) (8 Dec 2026)
@@ -557,9 +558,9 @@
 
 ---
 
-# Baba Abdo (كشري بابا عبده) - Egyptian Koshary Cooking Game for iPhone
+# Baba Abdo (كشري بابا عبده) - Egyptian Koshary Cooking Game for iPhone & iPad
 
-> Baba Abdo (كشري بابا عبده) is a free Egyptian koshary cooking game for iPhone, in Arabic and English (landscape orientation). Run a neighborhood koshary shop through a seven-day story with 16 neighbors, listen to each customer's exact order (rice, pasta, lentils, chickpeas, tomato sauce, fried onions, garlic vinegar and chili), build the bowl in layers, ring the service bell, spend earned in-game coins to decorate the shop, and unlock untimed Practice mode after week one. Version 1.0 includes Daily Orders, Game Center leaderboards and achievements, eight stickers, and a 50% extra-time accessibility setting. Free with no ads, no tracking, no analytics and no account required.
+> Baba Abdo (كشري بابا عبده) is a free offline Egyptian koshary cooking game for iPhone and iPad, in Arabic and English (landscape orientation). Run a neighborhood koshary shop through a seven-day story (opening back-to-back with no daily wait in version 1.3) plus voiced Week 2 Open Days (Days 8–10) with 16 neighbors, listen to each customer's exact order (rice, pasta, lentils, chickpeas, tomato sauce, fried onions, garlic vinegar and chili), drag or build the bowl in layers, ring the service bell, spend earned in-game pounds to decorate the shop anytime, and unlock untimed Practice and Best Service after week one. Version 1.3 includes Daily Orders after Day 1 with 10-bowl share strips, Game Center leaderboards and achievements, 17 free Shop Stickers, EN/AR counter subtitles, Siri Shortcuts, iPad Split View & keyboard/pointer support, automatic iCloud Save Sync, and two optional one-time extras with free previews (Christmas Pack and Live Egyptian Radio). Zero ads and zero subscriptions.
 
 ## Links
 
@@ -568,29 +569,30 @@
 - [App Store](https://apps.apple.com/app/id6821673461)
 - [Support](https://yoloabdo.com/baba-abdo/support/)
 - [Privacy Policy](https://yoloabdo.com/baba-abdo/privacy/)
-- [Launch post (English)](https://yoloabdo.com/blog/koshary-cooking-game-iphone-baba-abdo/) · [Launch post (Arabic)](https://yoloabdo.com/blog/koshary-cooking-game-iphone-baba-abdo/ar/)
+- [1.3 release notes (English)](https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/) · [1.3 release notes (Arabic)](https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/ar/)
 - [Christmas theme &amp; live Cairo radio engineering (English)](https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/) · [Arabic](https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/)
 - [Best offline ad-free iPhone games (2026, Arabic)](https://yoloabdo.com/blog/best-offline-adfree-iphone-games/): App Store verified comparison of 8 ad-free offline iPhone games
 - [Best offline Arabic cooking games for iPhone (2026)](https://yoloabdo.com/blog/best-cooking-games-iphone-offline-arabic/): App Store comparison of 7 cooking games (Arabic support, true offline mode, ads/IAP, download size)
 - [Koshary recipe (English)](https://yoloabdo.com/blog/koshary-recipe/) · [Koshary recipe (Arabic)](https://yoloabdo.com/blog/koshary-recipe/ar/)
 - [1.0 release notes (English)](https://yoloabdo.com/blog/baba-abdo-1-0-release-notes/) · [1.0 release notes (Arabic)](https://yoloabdo.com/blog/baba-abdo-1-0-release-notes/ar/)
+- [Launch post (English)](https://yoloabdo.com/blog/koshary-cooking-game-iphone-baba-abdo/) · [Launch post (Arabic)](https://yoloabdo.com/blog/koshary-cooking-game-iphone-baba-abdo/ar/)
 
 ## Key Features
 
-- **Seven-Day Story & 16 Neighbors** - neighborhood regulars with custom orders and dialogue in Egyptian Arabic
-- **Layered Koshary Bowl Gameplay** - assemble rice, pasta, lentils, chickpeas, sauce, onions and condiments; hold any ticket to pause the timer and read the order
-- **Shop Decoration & Untimed Practice** - spend in-game shift earnings on shop furnishings (no real money); unlock untimed practice after the 7-day story
-- **Daily Orders, Stickers & Game Center** - daily orders, eight stickers, optional Game Center scores and achievements
-- **Accessibility & Privacy** - 50% extra-time mode, reduced motion support, no ads, no analytics, no tracking, local save on device
+- **Seven-Day Story, No Daily Wait & Week 2 Open Days** - all 7 free story days open back-to-back with 16 neighbors, followed by voiced Open Days 8–10 and planned guests through Day 14
+- **Layered Koshary Bowl Gameplay & Drills** - assemble rice, pasta, lentils, chickpeas, sauce, onions and condiments; hold any ticket to pause the clock; untimed two-bowl, condiment, and usual-recipe drills plus a Day 2 rehearsal
+- **Anytime Shop Decoration, Daily Orders & Best Service** - spend in-game shift earnings on 9 furnishings (no real money), play Daily Orders after Day 1, and continue Best Service or untimed practice
+- **17 Free Stickers, Subtitles, Shortcuts & Game Center** - 17 free Shop Stickers (1-tap copy & WhatsApp pack), EN/AR counter subtitles (on by default in EN), Siri & Shortcuts, optional Game Center scores and achievements
+- **Accessibility & Optional One-Time Packs** - 50% extra-time mode, Light Haptics, reduced motion, zero ads; optional one-time Christmas Pack (with free Hassan tasting) and Live Egyptian Radio (with 30-second live tasting bench and offline 78 RPM fallback)
 
 ## Pricing
 
-- Free, with no ads, no in-app purchases and no subscriptions
+- Free offline gameplay (zero ads, zero subscriptions, zero gameplay paywalls); two optional one-time cosmetic/audio packs (`Christmas Pack` and `Live Egyptian Radio`) with free interactive previews beforehand
 
 ## Platform
 
-- iOS (iPhone), requires iOS 17 or later, landscape orientation, Arabic and English interface and text
-- Plays fully offline (Game Center is optional)
+- iOS & iPadOS (iPhone and iPad, including Split View and keyboard/pointer support), requires iOS 17 or later, landscape orientation, Arabic and English interface and subtitles, automatic iCloud Save Sync
+- Plays fully offline (Game Center, iCloud sync, and live radio streams are optional; shelf radio falls back to bundled 78 RPM records offline)
 
 ## Developer
 

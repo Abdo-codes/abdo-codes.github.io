@@ -5,13 +5,33 @@
     <id>https://yoloabdo.com/blog/</id>
     <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/"/>
     <link rel="self" type="application/atom+xml" href="https://yoloabdo.com/blog/feed.xml"/>
-    <updated>2026-12-10T10:30:00Z</updated>
+    <updated>2026-12-10T11:00:00Z</updated>
     <author>
         <name>Abdelrahman Eita</name>
         <uri>https://yoloabdo.com/</uri>
     </author>
     <icon>https://yoloabdo.com/favicon-32.png</icon>
     <logo>https://yoloabdo.com/apple-touch-icon.png</logo>
+
+    <entry>
+        <title>Baba Abdo 1.3: Week 2 Open Days, Subtitles, Shortcuts &amp; Live Cairo Radio</title>
+        <id>https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/"/>
+        <published>2026-12-10T11:00:00Z</published>
+        <updated>2026-12-10T11:00:00Z</updated>
+        <category term="Release notes"/>
+        <summary>Baba Abdo 1.3 brings no-wait story pacing across all 7 free days, voiced Week 2 Open Days 8–10, faster counter snap, 10-bowl Daily strips, 17 free Shop Stickers, EN/AR subtitles, Siri Shortcuts, iPad Split View polish, plus optional one-time Christmas Pack and Live Egyptian Radio previews.</summary>
+    </entry>
+
+    <entry>
+        <title>ملاحظات إصدار «كشري بابا عبده» 1.3: الأسبوع الثاني وراديو مصر والكريسماس</title>
+        <id>https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/ar/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/ar/"/>
+        <published>2026-12-10T11:00:00Z</published>
+        <updated>2026-12-10T11:00:00Z</updated>
+        <category term="Release notes"/>
+        <summary>إصدار كشري بابا عبده 1.3 متاح مجانًا على الآيفون والآيباد: كل أيام الحكاية السبعة بلا انتظار، الأيام المفتوحة ٨–١٠ بصوت الجيران، كلام مكتوب على الشاشة، ١٧ استيكر مجاني، سيري والاختصارات، وتجربة باقة الكريسماس وراديو مصر المباشر.</summary>
+    </entry>
 
     <entry>
         <title>Why the Pomodoro Technique Works (Science, 25/5 vs 50/10)</title>
