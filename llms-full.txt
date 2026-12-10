@@ -12,6 +12,7 @@
 
 ## Recent Writing
 
+- [Why the Pomodoro Technique Works (Science, 25/5 vs 50/10)](https://yoloabdo.com/blog/why-pomodoro-technique-works/) (10 Dec 2026)
 - [Hourglass 1.0: Optical Liquid Glass Pomodoro Timer for iPhone & iPad](https://yoloabdo.com/blog/hourglass-1-0-release-notes/) (10 Dec 2026)
 - [أفضل ألعاب بدون إعلانات وبدون نت للآيفون (2026) — مقارنة 8 ألعاب حقيقية](https://yoloabdo.com/blog/best-offline-adfree-iphone-games/) (8 Dec 2026)
 - [Building a Christmas theme and live Cairo radio inside Baba Abdo](https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/) (8 Dec 2026)
@@ -2338,6 +2339,7 @@ Drive Town is an independent project. It is not made by or linked to CBR.
 
 - [Landing Page](https://yoloabdo.com/hourglass/)
 - [App Store](https://apps.apple.com/us/app/hourglass-simple-sand-timer/id6844788638)
+- [Why the Pomodoro Technique works (guide)](https://yoloabdo.com/blog/why-pomodoro-technique-works/)
 - [Hourglass 1.0 release notes](https://yoloabdo.com/blog/hourglass-1-0-release-notes/)
 - [Support](https://yoloabdo.com/hourglass/support/)
 - [Privacy Policy](https://yoloabdo.com/hourglass/privacy/)
