@@ -524,6 +524,122 @@
         phaseVideo.addEventListener('ended', function () { enforcePhaseSegment(true); });
     }
 
+    /* ==========================================================================
+       CHAPTER 4: IPHONE DUO POSTURE SWITCHER (COVER / UNFOLDED / TABLETOP)
+       ========================================================================== */
+    var DUO_POSTURES = {
+        cover: {
+            src: '/hourglass/media/real-duo-cover.mp4',
+            poster: '/hourglass/media/real-duo-cover-poster.webp',
+            caption: 'Recorded live on iPhone Duo \u00B7 Cover Display (466\u00D7678 pt)',
+            title: 'Cover Display (Closed \u00B7 466\u00D7678 pt)',
+            desc: 'Side-rail layout maximizes the Liquid Glass vessel on the left while docking circular duration, play/pause, and flip controls below the camera ring.',
+            aria: 'Real iPhone Duo recording of Hourglass on the closed outer Cover Display'
+        },
+        unfolded: {
+            src: '/hourglass/media/real-duo-unfolded.mp4',
+            poster: '/hourglass/media/real-duo-unfolded-poster.webp',
+            caption: 'Recorded live on iPhone Duo \u00B7 Unfolded Studio (180\u00B0 \u00B7 669\u00D7951 pt)',
+            title: 'Unfolded Studio (180\u00B0 \u00B7 669\u00D7951 pt)',
+            desc: 'Asymmetric wide-canvas studio centers the hourglass\u2019s pinched waist on the fold crease, placing the countdown and 4-block rhythm above and thumb controls below.',
+            aria: 'Real iPhone Duo recording of Hourglass unfolded flat across the horizontal fold'
+        },
+        tabletop: {
+            src: '/hourglass/media/real-duo-tabletop.mp4',
+            poster: '/hourglass/media/real-duo-tabletop-poster.webp',
+            caption: 'Recorded live on iPhone Duo \u00B7 Half-Folded Tabletop Stand (75\u00B0\u2013145\u00B0)',
+            title: 'Half-Folded Tabletop Stand (75\u00B0\u2013145\u00B0)',
+            desc: 'Native ArrangementView vertical split turns iPhone Duo into an L-stand desk hourglass: upright glass and 68pt timer on top, desk-paddle controls and warm hinge caustic glow below.',
+            aria: 'Real iPhone Duo recording of Hourglass in Half-Folded Tabletop Stand mode'
+        }
+    };
+
+    var duoShell = document.getElementById('duo-device-shell');
+    var duoVideo = document.getElementById('duo-video');
+    var duoCaption = document.getElementById('duo-caption');
+    var duoTitle = document.getElementById('duo-posture-title');
+    var duoDesc = document.getElementById('duo-posture-desc');
+    var duoButtons = Array.prototype.slice.call(document.querySelectorAll('.duo-posture-btn[data-duo-posture]'));
+    var duoSwitchTimer = 0;
+    var activeDuoKey = 'tabletop';
+    var pendingDuoOnMeta = null;
+
+    function finishDuoSwitch() {
+        if (!duoVideo) return;
+        duoVideo.classList.remove('is-switching');
+        if (duoSwitchTimer) {
+            clearTimeout(duoSwitchTimer);
+            duoSwitchTimer = 0;
+        }
+    }
+
+    function clearPendingDuoMeta() {
+        if (duoVideo && pendingDuoOnMeta) {
+            duoVideo.removeEventListener('loadedmetadata', pendingDuoOnMeta);
+            pendingDuoOnMeta = null;
+        }
+    }
+
+    function shouldPlayDuoVideo() {
+        return !reducedMotion && (visibleVideoSet.has(duoVideo) || !('IntersectionObserver' in window));
+    }
+
+    function applyDuoPosture(key) {
+        var cfg = DUO_POSTURES[key];
+        if (!cfg || !duoShell || !duoVideo) return;
+        activeDuoKey = key;
+        duoShell.setAttribute('data-posture', key);
+        if (duoCaption) duoCaption.textContent = cfg.caption;
+        if (duoTitle) duoTitle.textContent = cfg.title;
+        if (duoDesc) duoDesc.textContent = cfg.desc;
+        duoVideo.setAttribute('aria-label', cfg.aria);
+
+        var currentAttr = duoVideo.getAttribute('src') || '';
+        clearPendingDuoMeta();
+        duoVideo.classList.add('is-switching');
+        if (duoSwitchTimer) clearTimeout(duoSwitchTimer);
+        duoSwitchTimer = setTimeout(finishDuoSwitch, 280);
+
+        if (currentAttr === cfg.src) {
+            if (shouldPlayDuoVideo()) {
+                duoVideo.play().catch(function () {});
+            }
+            setTimeout(finishDuoSwitch, 120);
+            return;
+        }
+
+        duoVideo.setAttribute('poster', cfg.poster);
+        duoVideo.setAttribute('src', cfg.src);
+
+        pendingDuoOnMeta = function () {
+            clearPendingDuoMeta();
+            if (activeDuoKey !== key) return;
+            if (shouldPlayDuoVideo()) {
+                duoVideo.play().catch(function () {});
+            }
+            finishDuoSwitch();
+        };
+        duoVideo.addEventListener('loadedmetadata', pendingDuoOnMeta);
+        duoVideo.load();
+    }
+
+    duoButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var key = btn.getAttribute('data-duo-posture') || 'tabletop';
+            if (!DUO_POSTURES[key]) return;
+            duoButtons.forEach(function (b) {
+                var active = b === btn;
+                b.classList.toggle('is-active', active);
+                b.setAttribute('aria-pressed', active ? 'true' : 'false');
+            });
+            applyDuoPosture(key);
+        });
+    });
+
+    if (duoVideo) {
+        duoVideo.addEventListener('loadeddata', finishDuoSwitch);
+    }
+
     measure();
     applyPhaseSelection(PHASES.focus);
     renderScroll();
