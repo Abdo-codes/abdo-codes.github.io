@@ -174,6 +174,16 @@
                 item.el.style.transform = 'translate3d(0,' + dy.toFixed(1) + 'px,0)';
             });
         } else {
+            heroPlanes.forEach(function (plane) {
+                plane.style.transform = '';
+            });
+            if (heroEditorial) {
+                heroEditorial.style.transform = '';
+                heroEditorial.style.opacity = '';
+            }
+            parallaxNodes.forEach(function (el) {
+                el.style.transform = '';
+            });
             if (glassSection) {
                 glassSection.style.setProperty('--glass-p', '0.5');
                 glassChips.forEach(function (chip) { chip.classList.add('is-lit'); });
