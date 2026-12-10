@@ -6,51 +6,107 @@
 
     var PHASES = {
         focus: {
-            label: 'Focus',
-            time: '25:00',
+            src: '/hourglass/media/real-glass-swirl.mp4',
+            poster: '/hourglass/media/real-glass-swirl-poster.webp',
+            seek: 0,
             hex: '#E88033',
-            rgb: '232, 128, 51',
             plate: 'amber',
-            dotIndex: 1,
-            name: 'Amber'
+            readout: 'Auto (Phases) \u00B7 25m Focus \u00B7 Amber'
         },
         shortBreak: {
-            label: 'Short Break',
-            time: '05:00',
+            src: '/hourglass/media/real-phase-mint.mp4',
+            poster: '/hourglass/media/real-phase-mint-poster.webp',
+            seek: 0,
             hex: '#2EAD8F',
-            rgb: '46, 173, 143',
             plate: 'mint',
-            dotIndex: 2,
-            name: 'Mint'
+            readout: 'Auto (Phases) \u00B7 5m Short Break \u00B7 Mint'
         },
         longBreak: {
-            label: 'Long Break',
-            time: '15:00',
+            src: '/hourglass/media/real-phase-cobalt.mp4',
+            poster: '/hourglass/media/real-phase-cobalt-poster.webp',
+            seek: 0,
             hex: '#408AE0',
-            rgb: '64, 138, 224',
             plate: 'cobalt',
-            dotIndex: 4,
-            name: 'Cobalt'
+            readout: 'Auto (Phases) \u00B7 15m Long Break \u00B7 Cobalt'
+        }
+    };
+
+    var SWATCHES = {
+        amber: {
+            src: '/hourglass/media/real-glass-swirl.mp4',
+            poster: '/hourglass/media/real-glass-swirl-poster.webp',
+            seek: 0,
+            hex: '#E88033',
+            plate: 'amber',
+            readout: 'Amber \u00B7 Hourglass Pro Palette'
+        },
+        mint: {
+            src: '/hourglass/media/real-phase-mint.mp4',
+            poster: '/hourglass/media/real-phase-mint-poster.webp',
+            seek: 0,
+            hex: '#2EAD8F',
+            plate: 'mint',
+            readout: 'Mint \u00B7 Hourglass Pro Palette'
+        },
+        cobalt: {
+            src: '/hourglass/media/real-phase-cobalt.mp4',
+            poster: '/hourglass/media/real-phase-cobalt-poster.webp',
+            seek: 0,
+            hex: '#408AE0',
+            plate: 'cobalt',
+            readout: 'Cobalt \u00B7 Hourglass Pro Palette'
+        },
+        rose: {
+            src: '/hourglass/media/real-pro-palettes.mp4',
+            poster: '/hourglass/media/real-pro-palettes-poster.webp',
+            seek: 0.1,
+            end: 2.6,
+            hex: '#E0577D',
+            plate: 'amber',
+            readout: 'Rose \u00B7 Hourglass Pro Palette'
+        },
+        lavender: {
+            src: '/hourglass/media/real-pro-palettes.mp4',
+            poster: '/hourglass/media/real-pro-palettes-poster.webp',
+            seek: 3.45,
+            end: 5.6,
+            hex: '#8C6EE8',
+            plate: 'cobalt',
+            readout: 'Lavender \u00B7 Hourglass Pro Palette'
+        },
+        gold: {
+            src: '/hourglass/media/real-pro-palettes.mp4',
+            poster: '/hourglass/media/real-pro-palettes-poster.webp',
+            seek: 6.45,
+            end: 8.6,
+            hex: '#DBAB2E',
+            plate: 'amber',
+            readout: 'Gold \u00B7 Hourglass Pro Palette'
+        },
+        graphite: {
+            src: '/hourglass/media/real-pro-palettes.mp4',
+            poster: '/hourglass/media/real-pro-palettes-poster.webp',
+            seek: 9.45,
+            end: 11.85,
+            hex: '#6E788A',
+            plate: 'cobalt',
+            readout: 'Obsidian \u00B7 Hourglass Pro Palette'
         }
     };
 
     var body = document.body;
     var heroEl = document.querySelector('.hero-runway');
     var glassSection = document.getElementById('optical-glass');
-    var flipSection = document.getElementById('gravity-flip');
     var heroPlanes = Array.prototype.slice.call(document.querySelectorAll('.hero-plane[data-depth]'));
     var heroEditorial = document.querySelector('.hero-editorial');
     var glassChips = Array.prototype.slice.call(document.querySelectorAll('.callout-chip[data-reveal]'));
     var parallaxNodes = Array.prototype.slice.call(document.querySelectorAll('[data-parallax]'));
-    var flipShell = document.getElementById('flip-phone-shell');
-    var flipPill = document.getElementById('flip-hud-pill');
-    var flipTime = document.getElementById('flip-hud-time');
+    var flipVideo = document.getElementById('flip-video');
     var flipTelemetry = document.getElementById('flip-telemetry');
     var manualFlipBtn = document.getElementById('manual-flip-btn');
 
     var pointerX = 0;
     var pointerY = 0;
-    var manualFlipCount = 0;
     var metrics = {
         vh: window.innerHeight || 900,
         vw: window.innerWidth || 1440,
@@ -59,13 +115,20 @@
         floatingThreshold: 500,
         glassTop: 0,
         glassSpan: 1,
-        flipTop: 0,
-        flipSpan: 1,
         bentoRects: []
     };
 
     function clamp01(v) {
         return v < 0 ? 0 : (v > 1 ? 1 : v);
+    }
+
+    function hexToRgbArray(hex) {
+        var clean = hex.replace('#', '');
+        if (clean.length === 3) {
+            clean = clean[0] + clean[0] + clean[1] + clean[1] + clean[2] + clean[2];
+        }
+        var n = parseInt(clean, 16);
+        return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
     }
 
     function measure() {
@@ -84,11 +147,6 @@
             metrics.glassTop = gr.top + sy;
             metrics.glassSpan = Math.max(1, gr.height - metrics.vh);
         }
-        if (flipSection) {
-            var fr = flipSection.getBoundingClientRect();
-            metrics.flipTop = fr.top + sy;
-            metrics.flipSpan = Math.max(1, fr.height - metrics.vh);
-        }
         metrics.bentoRects = parallaxNodes.map(function (el) {
             var r = el.getBoundingClientRect();
             return {
@@ -98,29 +156,6 @@
                 speed: parseFloat(el.getAttribute('data-parallax')) || 0.08
             };
         });
-    }
-
-    function updateFlipReadout(isFlippedVisual) {
-        if (!flipShell || !flipPill || !flipTime || !flipTelemetry) return;
-        flipShell.classList.toggle('is-inverted', isFlippedVisual);
-        flipShell.style.setProperty('--hud-counter-deg', isFlippedVisual ? '-180deg' : '0deg');
-        if (isFlippedVisual) {
-            flipPill.textContent = 'Short Break · Flowing';
-            flipTime.textContent = '05:00';
-            flipTelemetry.textContent = 'Inverted · Short Break 05:00 running';
-            flipShell.style.setProperty('--sand-top-y', '0px');
-            flipShell.style.setProperty('--sand-top-op', '1');
-            flipShell.style.setProperty('--sand-bot-y', '-58px');
-            flipShell.style.setProperty('--sand-stream-op', '0.95');
-        } else {
-            flipPill.textContent = 'Focus · Complete';
-            flipTime.textContent = '00:00';
-            flipTelemetry.textContent = 'Upright · Focus complete → ready for Short Break';
-            flipShell.style.setProperty('--sand-top-y', '-110px');
-            flipShell.style.setProperty('--sand-top-op', '0');
-            flipShell.style.setProperty('--sand-bot-y', '58px');
-            flipShell.style.setProperty('--sand-stream-op', '0');
-        }
     }
 
     var rafScheduled = false;
@@ -158,16 +193,6 @@
                 });
             }
 
-            if (flipSection && flipShell) {
-                var flipP = clamp01((sy - metrics.flipTop) / metrics.flipSpan);
-                var scrubNorm = clamp01((flipP - 0.14) / 0.64);
-                var totalDeg = scrubNorm * 180 + manualFlipCount * 180;
-                var modDeg = ((totalDeg % 360) + 360) % 360;
-                flipShell.classList.add('is-scrubbing');
-                flipShell.style.setProperty('--flip-deg', totalDeg.toFixed(1) + 'deg');
-                updateFlipReadout(modDeg >= 90 && modDeg < 270);
-            }
-
             metrics.bentoRects.forEach(function (item) {
                 var rel = ((sy + vh * 0.5) - (item.top + item.height * 0.5)) / vh;
                 var dy = Math.max(-42, Math.min(42, -rel * 90 * item.speed));
@@ -187,12 +212,6 @@
             if (glassSection) {
                 glassSection.style.setProperty('--glass-p', '0.5');
                 glassChips.forEach(function (chip) { chip.classList.add('is-lit'); });
-            }
-            if (flipShell) {
-                flipShell.classList.remove('is-scrubbing');
-                var manualDeg = manualFlipCount * 180;
-                flipShell.style.setProperty('--flip-deg', manualDeg + 'deg');
-                updateFlipReadout(manualFlipCount % 2 === 1);
             }
         }
     }
@@ -223,24 +242,40 @@
         }, { passive: true });
     }
 
-    if (manualFlipBtn) {
+    /* ==========================================================================
+       CHAPTER 3: REAL 180-DEGREE FLIP VIDEO SYNC & REPLAY
+       ========================================================================== */
+    function updateFlipTelemetryForTime(t) {
+        if (!flipTelemetry) return;
+        if (t < 4.3) {
+            flipTelemetry.textContent = 'Amber Focus completing \u00B7 00:03 \u2192 00:00';
+        } else if (t < 5.1) {
+            flipTelemetry.textContent = '180\u00B0 Metal flip in motion';
+        } else {
+            flipTelemetry.textContent = 'Flipped \u00B7 Mint Short Break 05:00 flowing';
+        }
+    }
+
+    if (flipVideo) {
+        flipVideo.addEventListener('timeupdate', function () {
+            updateFlipTelemetryForTime(flipVideo.currentTime || 0);
+        });
+    }
+
+    if (manualFlipBtn && flipVideo) {
         manualFlipBtn.addEventListener('click', function () {
-            manualFlipCount += 1;
-            if (flipShell) {
-                flipShell.classList.remove('is-scrubbing');
-                var baseDeg = (!reducedMotion && metrics.vw > 900 && flipSection)
-                    ? clamp01((clamp01(((window.scrollY || 0) - metrics.flipTop) / metrics.flipSpan) - 0.14) / 0.64) * 180
-                    : 0;
-                var nextDeg = baseDeg + manualFlipCount * 180;
-                var modDeg = ((nextDeg % 360) + 360) % 360;
-                flipShell.style.setProperty('--flip-deg', nextDeg.toFixed(1) + 'deg');
-                updateFlipReadout(modDeg >= 90 && modDeg < 270);
+            try {
+                flipVideo.currentTime = 0;
+            } catch (e) {}
+            updateFlipTelemetryForTime(0);
+            if (!reducedMotion) {
+                flipVideo.play().catch(function () {});
             }
         });
     }
 
     /* ==========================================================================
-       CINEMA KEYNOTE MODAL + VIDEO LIFECYCLE
+       CINEMA KEYNOTE MODAL + REAL APP VIDEO LIFECYCLE
        ========================================================================== */
     var filmModal = document.getElementById('film-modal');
     var filmVideo = document.getElementById('film-video');
@@ -280,12 +315,14 @@
         });
     }
 
-    var ambientVideos = Array.prototype.slice.call(document.querySelectorAll('#hero-video, .inset-video'));
+    var ambientVideos = Array.prototype.slice.call(document.querySelectorAll('#hero-video, [data-autoplay-video]'));
     var vidObserver = null;
+    var visibleVideoSet = new Set();
 
     function syncAmbientMotion() {
         if (reducedMotion) {
             if (vidObserver) vidObserver.disconnect();
+            visibleVideoSet.clear();
             ambientVideos.forEach(function (vid) {
                 vid.removeAttribute('autoplay');
                 vid.pause();
@@ -295,12 +332,22 @@
                 vidObserver = new IntersectionObserver(function (entries) {
                     entries.forEach(function (entry) {
                         var v = entry.target;
-                        if (entry.isIntersecting && !reducedMotion) v.play().catch(function () {});
-                        else v.pause();
+                        if (entry.isIntersecting && !reducedMotion) {
+                            visibleVideoSet.add(v);
+                            v.play().catch(function () {});
+                        } else {
+                            visibleVideoSet.delete(v);
+                            v.pause();
+                        }
                     });
-                }, { threshold: 0.05 });
+                }, { rootMargin: '250px 0px', threshold: 0.05 });
             }
             ambientVideos.forEach(function (v) { vidObserver.observe(v); });
+        } else {
+            ambientVideos.forEach(function (v) {
+                visibleVideoSet.add(v);
+                v.play().catch(function () {});
+            });
         }
     }
     syncAmbientMotion();
@@ -310,18 +357,6 @@
         syncAmbientMotion();
         measure();
         requestScrollRender();
-        if (sandCanvas) {
-            if (reducedMotion) {
-                if (canvasRaf) {
-                    cancelAnimationFrame(canvasRaf);
-                    canvasRaf = 0;
-                }
-                drawCanvasFrame(0.016);
-            } else if (canvasVisible && !canvasRaf) {
-                lastTime = performance.now();
-                canvasRaf = requestAnimationFrame(tickCanvas);
-            }
-        }
     }
     if (typeof reduceMotionQuery.addEventListener === 'function') {
         reduceMotionQuery.addEventListener('change', onReducedMotionChange);
@@ -330,82 +365,126 @@
     }
 
     /* ==========================================================================
-       60HZ INTERACTIVE SAND CANVAS & PHASE / PRO PALETTE STUDIO
+       CHAPTER 2: REAL IPHONE PHASE & PRO PALETTE SWITCHER
        ========================================================================== */
     var livingSand = document.getElementById('living-sand');
-    var sandCanvas = document.getElementById('sand-canvas');
-    var hudPhaseLabel = document.getElementById('hud-phase-label');
-    var hudTimer = document.getElementById('hud-timer');
-    var hudDots = document.getElementById('hud-rhythm-dots');
+    var phaseVideo = document.getElementById('phase-video');
     var paletteReadout = document.getElementById('palette-readout');
     var phaseButtons = Array.prototype.slice.call(document.querySelectorAll('.phase-pill[data-phase]'));
     var swatchButtons = Array.prototype.slice.call(document.querySelectorAll('.swatch-btn[data-swatch]'));
-    var customColorInput = document.getElementById('custom-sand-color');
     var macroPlates = Array.prototype.slice.call(document.querySelectorAll('.macro-plate'));
+    var switchTimer = 0;
+    var activePhaseCfg = null;
+    var activeSegment = null;
+    var pendingOnMeta = null;
 
-    var currentPhaseKey = 'focus';
-    var activeHex = '#E88033';
-    var activeRgb = [232, 128, 51];
-    var isCustomPalette = false;
-    var activePaletteName = 'Amber';
-
-    function hexToRgbArray(hex) {
-        var clean = hex.replace('#', '');
-        if (clean.length === 3) {
-            clean = clean[0] + clean[0] + clean[1] + clean[1] + clean[2] + clean[2];
+    function finishVideoSwitch() {
+        if (!phaseVideo) return;
+        phaseVideo.classList.remove('is-switching');
+        if (switchTimer) {
+            clearTimeout(switchTimer);
+            switchTimer = 0;
         }
-        var n = parseInt(clean, 16);
-        return [(n >> 16) & 255, (n >> 8) & 255, n & 255];
     }
 
-    function mixRgb(a, b, t) {
-        return [
-            Math.round(a[0] + (b[0] - a[0]) * t),
-            Math.round(a[1] + (b[1] - a[1]) * t),
-            Math.round(a[2] + (b[2] - a[2]) * t)
-        ];
+    function clearPendingMeta() {
+        if (phaseVideo && pendingOnMeta) {
+            phaseVideo.removeEventListener('loadedmetadata', pendingOnMeta);
+            pendingOnMeta = null;
+        }
     }
 
-    function rgbStr(arr, alpha) {
-        if (alpha === undefined) return 'rgb(' + arr[0] + ',' + arr[1] + ',' + arr[2] + ')';
-        return 'rgba(' + arr[0] + ',' + arr[1] + ',' + arr[2] + ',' + alpha + ')';
+    function shouldPlayPhaseVideo() {
+        return !reducedMotion && (visibleVideoSet.has(phaseVideo) || !('IntersectionObserver' in window));
     }
 
-    function applyThemeVisuals() {
-        if (!livingSand) return;
-        activeRgb = hexToRgbArray(activeHex);
-        livingSand.style.setProperty('--phase-hex', activeHex);
-        livingSand.style.setProperty('--phase-rgb', activeRgb.join(', '));
-        var phase = PHASES[currentPhaseKey];
-        if (hudPhaseLabel) hudPhaseLabel.textContent = phase.label;
-        if (hudTimer) hudTimer.textContent = isCustomPalette ? '45:00' : phase.time;
-        if (hudDots) {
-            var dots = hudDots.querySelectorAll('i');
-            for (var i = 0; i < dots.length; i++) {
-                dots[i].classList.toggle('on', i < phase.dotIndex);
+    function enforcePhaseSegment(forceRestart) {
+        if (!phaseVideo || !activeSegment || phaseVideo.readyState < 1) return;
+        var t = phaseVideo.currentTime || 0;
+        if (forceRestart || t < activeSegment.start - 0.15 || t >= activeSegment.end) {
+            try {
+                phaseVideo.currentTime = activeSegment.start;
+            } catch (e) {}
+            if (forceRestart && shouldPlayPhaseVideo()) {
+                phaseVideo.play().catch(function () {});
             }
         }
-        if (paletteReadout) {
-            paletteReadout.textContent = isCustomPalette
-                ? (activePaletteName + ' · Hourglass Pro Palette · 45m Custom')
-                : ('Auto (Phases) · ' + (phase.label === 'Focus' ? '25m Focus' : (phase.label === 'Short Break' ? '5m Short Break' : '15m Long Break')) + ' · ' + phase.name);
+    }
+
+    function applyPhaseSelection(cfg) {
+        if (!livingSand || !cfg) return;
+        activePhaseCfg = cfg;
+        var rgb = hexToRgbArray(cfg.hex);
+        livingSand.style.setProperty('--phase-hex', cfg.hex);
+        livingSand.style.setProperty('--phase-rgb', rgb.join(', '));
+        if (paletteReadout) paletteReadout.textContent = cfg.readout;
+
+        macroPlates.forEach(function (plate) {
+            plate.classList.toggle('is-active', plate.classList.contains('plate-' + cfg.plate));
+        });
+
+        if (!phaseVideo) return;
+        var currentAttr = phaseVideo.getAttribute('src') || '';
+        var seekTarget = cfg.seek || 0;
+        activeSegment = (typeof cfg.end === 'number' && cfg.end > seekTarget)
+            ? { start: seekTarget, end: cfg.end }
+            : null;
+        phaseVideo.loop = !activeSegment;
+        clearPendingMeta();
+
+        phaseVideo.classList.add('is-switching');
+        if (switchTimer) clearTimeout(switchTimer);
+        switchTimer = setTimeout(finishVideoSwitch, 280);
+
+        if (currentAttr === cfg.src) {
+            if (phaseVideo.readyState >= 1) {
+                try {
+                    phaseVideo.currentTime = seekTarget;
+                } catch (e) {}
+                if (shouldPlayPhaseVideo()) {
+                    phaseVideo.play().catch(function () {});
+                }
+                setTimeout(finishVideoSwitch, 120);
+                return;
+            }
+            pendingOnMeta = function () {
+                clearPendingMeta();
+                var target = activePhaseCfg ? (activePhaseCfg.seek || 0) : 0;
+                try {
+                    phaseVideo.currentTime = target;
+                } catch (e) {}
+                if (shouldPlayPhaseVideo()) {
+                    phaseVideo.play().catch(function () {});
+                }
+                finishVideoSwitch();
+            };
+            phaseVideo.addEventListener('loadedmetadata', pendingOnMeta);
+            return;
         }
 
-        var plateKey = isCustomPalette
-            ? (activePaletteName === 'Mint' ? 'mint' : (activePaletteName === 'Cobalt' ? 'cobalt' : 'amber'))
-            : phase.plate;
-        macroPlates.forEach(function (plate) {
-            plate.classList.toggle('is-active', plate.classList.contains('plate-' + plateKey));
-        });
+        phaseVideo.setAttribute('poster', cfg.poster);
+        phaseVideo.setAttribute('src', cfg.src);
+
+        pendingOnMeta = function () {
+            clearPendingMeta();
+            var target = activePhaseCfg ? (activePhaseCfg.seek || 0) : 0;
+            try {
+                phaseVideo.currentTime = target;
+            } catch (e) {}
+            if (shouldPlayPhaseVideo()) {
+                phaseVideo.play().catch(function () {});
+            }
+            finishVideoSwitch();
+        };
+        phaseVideo.addEventListener('loadedmetadata', pendingOnMeta);
+        phaseVideo.load();
     }
 
     phaseButtons.forEach(function (btn) {
         btn.addEventListener('click', function () {
-            currentPhaseKey = btn.getAttribute('data-phase') || 'focus';
-            isCustomPalette = false;
-            var phase = PHASES[currentPhaseKey];
-            activeHex = phase.hex;
-            activePaletteName = phase.name;
+            var key = btn.getAttribute('data-phase') || 'focus';
+            var cfg = PHASES[key];
+            if (!cfg) return;
             phaseButtons.forEach(function (b) {
                 var active = b === btn;
                 b.classList.toggle('is-active', active);
@@ -415,276 +494,37 @@
                 s.classList.remove('is-active');
                 s.setAttribute('aria-pressed', 'false');
             });
-            applyThemeVisuals();
-            if (reducedMotion) drawCanvasFrame(0.016);
+            applyPhaseSelection(cfg);
         });
     });
 
     swatchButtons.forEach(function (btn) {
         btn.addEventListener('click', function () {
-            isCustomPalette = true;
-            activeHex = btn.getAttribute('data-hex') || '#E88033';
-            activePaletteName = btn.getAttribute('data-name') || 'Custom';
+            var key = btn.getAttribute('data-swatch') || 'amber';
+            var cfg = SWATCHES[key];
+            if (!cfg) return;
             swatchButtons.forEach(function (s) {
                 var active = s === btn;
                 s.classList.toggle('is-active', active);
                 s.setAttribute('aria-pressed', active ? 'true' : 'false');
             });
-            if (customColorInput) customColorInput.value = activeHex;
-            applyThemeVisuals();
-            if (reducedMotion) drawCanvasFrame(0.016);
+            phaseButtons.forEach(function (b) {
+                b.classList.remove('is-active');
+                b.setAttribute('aria-pressed', 'false');
+            });
+            applyPhaseSelection(cfg);
         });
     });
 
-    if (customColorInput) {
-        customColorInput.addEventListener('input', function () {
-            isCustomPalette = true;
-            activeHex = customColorInput.value;
-            activePaletteName = 'Custom (' + activeHex.toUpperCase() + ')';
-            swatchButtons.forEach(function (s) {
-                s.classList.remove('is-active');
-                s.setAttribute('aria-pressed', 'false');
-            });
-            applyThemeVisuals();
-            if (reducedMotion) drawCanvasFrame(0.016);
-        });
-    }
-
-    var sandState = {
-        tilt: 0,
-        targetTilt: 0,
-        tiltVel: 0,
-        swirl: 0,
-        progress: 0.34,
-        grains: []
-    };
-
-    function initGrains() {
-        sandState.grains = [];
-        for (var i = 0; i < 120; i++) {
-            sandState.grains.push({
-                y: Math.random(),
-                xJitter: (Math.random() - 0.5) * 4,
-                vx: 0,
-                speed: 0.45 + Math.random() * 0.55,
-                size: 1.0 + Math.random() * 1.4,
-                alpha: 0.45 + Math.random() * 0.55
-            });
-        }
-    }
-    initGrains();
-
-    if (sandCanvas) {
-        var canvasWrap = sandCanvas.parentElement;
-        if (canvasWrap) {
-            canvasWrap.addEventListener('pointermove', function (e) {
-                var r = canvasWrap.getBoundingClientRect();
-                var nx = ((e.clientX - r.left) / Math.max(1, r.width)) * 2 - 1;
-                sandState.targetTilt = Math.max(-0.52, Math.min(0.52, nx * 0.45));
-                sandState.swirl = nx * 0.6;
-            }, { passive: true });
-            canvasWrap.addEventListener('pointerleave', function () {
-                sandState.targetTilt = 0;
-                sandState.swirl = 0;
-            }, { passive: true });
-        }
-    }
-
-    function traceVesselPath(ctx, w, h) {
-        var cx = w * 0.5;
-        var padX = w * 0.12;
-        var left = padX;
-        var right = w - padX;
-        var topY = h * 0.06;
-        var botY = h * 0.94;
-        var midY = h * 0.5;
-        var r = w * 0.14;
-        var waist = 7;
-
-        ctx.beginPath();
-        ctx.moveTo(left + r, topY);
-        ctx.lineTo(right - r, topY);
-        ctx.quadraticCurveTo(right, topY, right, topY + r);
-        ctx.lineTo(right, midY - h * 0.13);
-        ctx.bezierCurveTo(right, midY - h * 0.05, cx + waist, midY - 12, cx + waist, midY);
-        ctx.bezierCurveTo(cx + waist, midY + 12, right, midY + h * 0.05, right, midY + h * 0.13);
-        ctx.lineTo(right, botY - r);
-        ctx.quadraticCurveTo(right, botY, right - r, botY);
-        ctx.lineTo(left + r, botY);
-        ctx.quadraticCurveTo(left, botY, left, botY - r);
-        ctx.lineTo(left, midY + h * 0.13);
-        ctx.bezierCurveTo(left, midY + h * 0.05, cx - waist, midY + 12, cx - waist, midY);
-        ctx.bezierCurveTo(cx - waist, midY - 12, left, midY - h * 0.05, left, midY - h * 0.13);
-        ctx.lineTo(left, topY + r);
-        ctx.quadraticCurveTo(left, topY, left + r, topY);
-        ctx.closePath();
-    }
-
-    function drawCanvasFrame(dt) {
-        if (!sandCanvas) return;
-        var dpr = Math.min(window.devicePixelRatio || 1, 2);
-        var rect = sandCanvas.getBoundingClientRect();
-        var w = Math.max(240, rect.width || 320);
-        var h = Math.max(280, rect.height || 380);
-        if (sandCanvas.width !== Math.round(w * dpr) || sandCanvas.height !== Math.round(h * dpr)) {
-            sandCanvas.width = Math.round(w * dpr);
-            sandCanvas.height = Math.round(h * dpr);
-        }
-        var ctx = sandCanvas.getContext('2d');
-        if (!ctx) return;
-
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-        ctx.clearRect(0, 0, w, h);
-
-        // Step spring physics
-        var accel = (sandState.targetTilt - sandState.tilt) * 32 - sandState.tiltVel * 6.5;
-        sandState.tiltVel += accel * dt;
-        sandState.tilt += sandState.tiltVel * dt;
-        if (!reducedMotion) {
-            sandState.progress = (sandState.progress + dt * 0.025) % 0.85;
-            if (sandState.progress < 0.18) sandState.progress = 0.18;
-        }
-
-        var hi = mixRgb(activeRgb, [255, 255, 255], 0.45);
-        var lo = mixRgb(activeRgb, [12, 10, 14], 0.55);
-        var cx = w * 0.5;
-        var midY = h * 0.5;
-        var botY = h * 0.94;
-        var topSurfaceY = h * (0.21 + sandState.progress * 0.2);
-        var tiltPx = sandState.tilt * w * 0.24;
-
-        // Ambient caustic bloom behind vessel
-        var bloom = ctx.createRadialGradient(cx, midY, 10, cx, midY, w * 0.48);
-        bloom.addColorStop(0, rgbStr(activeRgb, 0.24));
-        bloom.addColorStop(1, 'rgba(0,0,0,0)');
-        ctx.fillStyle = bloom;
-        ctx.fillRect(0, 0, w, h);
-
-        // Clip interior for sand
-        ctx.save();
-        traceVesselPath(ctx, w, h);
-        ctx.clip();
-
-        // Subtle cylindrical dark glass interior tint
-        var glassBg = ctx.createLinearGradient(0, 0, w, 0);
-        glassBg.addColorStop(0, 'rgba(255,255,255,0.06)');
-        glassBg.addColorStop(0.5, 'rgba(10,12,16,0.28)');
-        glassBg.addColorStop(1, 'rgba(255,255,255,0.05)');
-        ctx.fillStyle = glassBg;
-        ctx.fillRect(0, 0, w, h);
-
-        // Upper chamber sand mass
-        var upperGrad = ctx.createLinearGradient(cx - w * 0.35, topSurfaceY, cx + w * 0.35, midY);
-        upperGrad.addColorStop(0, rgbStr(hi, 0.96));
-        upperGrad.addColorStop(0.55, rgbStr(activeRgb, 0.95));
-        upperGrad.addColorStop(1, rgbStr(lo, 0.98));
-        ctx.fillStyle = upperGrad;
-        ctx.beginPath();
-        ctx.moveTo(0, topSurfaceY - tiltPx);
-        ctx.quadraticCurveTo(cx + sandState.swirl * 18, topSurfaceY + 14, w, topSurfaceY + tiltPx);
-        ctx.lineTo(w, midY);
-        ctx.lineTo(0, midY);
-        ctx.closePath();
-        ctx.fill();
-
-        // Lower conical mound
-        var moundHeight = h * (0.09 + sandState.progress * 0.22);
-        var apexY = botY - moundHeight;
-        var apexX = cx + sandState.tilt * w * 0.14;
-        var lowerGrad = ctx.createRadialGradient(apexX, apexY, 4, cx, botY, w * 0.44);
-        lowerGrad.addColorStop(0, rgbStr(hi, 1.0));
-        lowerGrad.addColorStop(0.5, rgbStr(activeRgb, 0.98));
-        lowerGrad.addColorStop(1, rgbStr(lo, 1.0));
-        ctx.fillStyle = lowerGrad;
-        ctx.beginPath();
-        ctx.moveTo(0, botY - moundHeight * 0.28);
-        ctx.quadraticCurveTo(apexX - w * 0.11, apexY + moundHeight * 0.32, apexX, apexY);
-        ctx.quadraticCurveTo(apexX + w * 0.11, apexY + moundHeight * 0.32, w, botY - moundHeight * 0.28);
-        ctx.lineTo(w, h);
-        ctx.lineTo(0, h);
-        ctx.closePath();
-        ctx.fill();
-
-        // Curved falling stream & animated silica grains
-        var streamCtrlX = cx + sandState.tilt * w * 0.18;
-        ctx.strokeStyle = rgbStr(hi, 0.85);
-        ctx.lineWidth = 2.1;
-        ctx.beginPath();
-        ctx.moveTo(cx, midY - 2);
-        ctx.quadraticCurveTo(streamCtrlX, (midY + apexY) * 0.5, apexX, apexY + 2);
-        ctx.stroke();
-
-        var spanY = Math.max(24, apexY - midY);
-        for (var i = 0; i < sandState.grains.length; i++) {
-            var g = sandState.grains[i];
-            if (!reducedMotion) {
-                g.y = (g.y + dt * g.speed) % 1;
-            }
-            var t = g.y;
-            var gx = (1 - t) * (1 - t) * cx + 2 * (1 - t) * t * streamCtrlX + t * t * apexX + g.xJitter * (0.4 + t);
-            var gy = midY + t * spanY;
-            ctx.fillStyle = rgbStr(hi, g.alpha);
-            ctx.beginPath();
-            ctx.arc(gx, gy, g.size, 0, Math.PI * 2);
-            ctx.fill();
-        }
-        ctx.restore();
-
-        // Outer glass wall Fresnel specular outline
-        ctx.save();
-        traceVesselPath(ctx, w, h);
-        var rimGrad = ctx.createLinearGradient(0, 0, w, h);
-        rimGrad.addColorStop(0, 'rgba(255,255,255,0.52)');
-        rimGrad.addColorStop(0.35, 'rgba(180,220,255,0.22)');
-        rimGrad.addColorStop(0.7, 'rgba(255,255,255,0.34)');
-        rimGrad.addColorStop(1, 'rgba(255,255,255,0.16)');
-        ctx.strokeStyle = rimGrad;
-        ctx.lineWidth = 3.2;
-        ctx.stroke();
-
-        // Crisp inner bevel glint on top-left & lower-right walls
-        ctx.strokeStyle = 'rgba(255,255,255,0.22)';
-        ctx.lineWidth = 1.6;
-        ctx.beginPath();
-        ctx.moveTo(w * 0.155, h * 0.11);
-        ctx.quadraticCurveTo(w * 0.148, h * 0.24, w * 0.18, h * 0.34);
-        ctx.stroke();
-        ctx.restore();
-    }
-
-    var canvasVisible = true;
-    var lastTime = performance.now();
-    var canvasRaf = 0;
-
-    function tickCanvas(now) {
-        var dt = Math.min(0.05, Math.max(0.004, (now - lastTime) / 1000));
-        lastTime = now;
-        drawCanvasFrame(dt);
-        if (!reducedMotion && canvasVisible) {
-            canvasRaf = requestAnimationFrame(tickCanvas);
-        } else {
-            canvasRaf = 0;
-        }
-    }
-
-    if (sandCanvas) {
-        if (reducedMotion) {
-            drawCanvasFrame(0.016);
-        } else if ('IntersectionObserver' in window) {
-            var canvasObserver = new IntersectionObserver(function (entries) {
-                canvasVisible = !!entries[0].isIntersecting;
-                if (canvasVisible && !canvasRaf) {
-                    lastTime = performance.now();
-                    canvasRaf = requestAnimationFrame(tickCanvas);
-                }
-            }, { threshold: 0.05 });
-            canvasObserver.observe(sandCanvas);
-        } else {
-            canvasRaf = requestAnimationFrame(tickCanvas);
-        }
+    if (phaseVideo) {
+        phaseVideo.addEventListener('seeked', finishVideoSwitch);
+        phaseVideo.addEventListener('loadeddata', finishVideoSwitch);
+        phaseVideo.addEventListener('timeupdate', function () { enforcePhaseSegment(false); });
+        phaseVideo.addEventListener('play', function () { enforcePhaseSegment(false); });
+        phaseVideo.addEventListener('ended', function () { enforcePhaseSegment(true); });
     }
 
     measure();
-    applyThemeVisuals();
+    applyPhaseSelection(PHASES.focus);
     renderScroll();
 })();

@@ -44,12 +44,12 @@
     ] }
     </script>
 
-    <link rel="stylesheet" href="/hourglass/assets/home.css?v=20261210-2">
+    <link rel="stylesheet" href="/hourglass/assets/home.css?v=20261210-4">
     <script>/* No Google Analytics on local hosts or on a device opted out with ?notrack (undo with ?track) */(function(){var q=location.search,off=/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)||/[?&]notrack\b/.test(q);try{if(/[?&]notrack\b/.test(q))localStorage.setItem("notrack","1");if(/[?&]track\b/.test(q))localStorage.removeItem("notrack");off=off||!!localStorage.getItem("notrack")}catch(e){}if(off)window["ga-disable-G-MKWK9CX2JJ"]=true})();</script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKWK9CX2JJ"></script>
     <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-MKWK9CX2JJ");</script>
     <script src="/assets/track.js" defer></script>
-    <script src="/hourglass/assets/parallax.js?v=20261210-2" defer></script>
+    <script src="/hourglass/assets/parallax.js?v=20261210-4" defer></script>
 </head>
 <body>
     <nav class="site-nav" aria-label="Primary navigation">
@@ -135,13 +135,12 @@
         <section id="optical-glass" class="chapter-runway chapter-glass">
             <div class="chapter-sticky">
                 <div class="wrap glass-grid">
-                    <div class="glass-depth-stage" aria-label="Optical Liquid Glass vessel anatomy">
+                    <div class="glass-depth-stage" aria-label="Optical Liquid Glass vessel running on iPhone">
                         <div class="glass-ambient-halo" aria-hidden="true"></div>
-                        <div class="glass-hero-plate">
-                            <img src="/hourglass/media/layer-glass-hero.webp" alt="Optical borosilicate glass hourglass filled with amber quartz sand" width="1000" height="1250" loading="lazy">
-                        </div>
-                        <div class="glass-reveal-inset" aria-hidden="true">
-                            <video class="inset-video" src="/hourglass/media/intro-reveal.mp4" poster="/hourglass/media/intro-poster.webp" autoplay muted loop playsinline preload="metadata"></video>
+                        <div class="phone-video-stage glass-phone" data-parallax="0.08">
+                            <div class="phone-video-bezel">
+                                <video class="app-screen-video" src="/hourglass/media/real-glass-swirl.mp4" poster="/hourglass/media/real-glass-swirl-poster.webp" muted loop playsinline preload="none" data-autoplay-video aria-label="Real iPhone recording of Hourglass optical Liquid Glass swirling amber sand at 60Hz"></video>
+                            </div>
                         </div>
 
                         <div class="callout-chip chip-1" data-reveal="0.10">
@@ -202,24 +201,11 @@
             <div class="wrap sand-grid">
                 <div class="vessel-showcase">
                     <div class="vessel-device">
-                        <div class="vessel-island" aria-hidden="true"></div>
-                        <div class="vessel-hud">
-                            <div class="hud-pill">
-                                <span class="hud-dot"></span>
-                                <span id="hud-phase-label">Focus</span>
-                                <span class="hud-sep">&middot;</span>
-                                <span>Flowing</span>
-                                <span class="hud-dots" id="hud-rhythm-dots" aria-hidden="true">
-                                    <i class="on"></i><i></i><i></i><i></i>
-                                </span>
-                            </div>
-                            <div class="hud-timer" id="hud-timer">25:00</div>
+                        <div class="phone-screen-wrap">
+                            <video id="phase-video" class="app-screen-video" src="/hourglass/media/real-glass-swirl.mp4" poster="/hourglass/media/real-glass-swirl-poster.webp" muted loop playsinline preload="none" data-autoplay-video aria-label="Real iPhone recording of Hourglass Pomodoro phase and mineral palette"></video>
                         </div>
-                        <div class="canvas-wrap">
-                            <canvas id="sand-canvas" width="420" height="540" aria-label="Interactive 60Hz falling mineral sand simulation"></canvas>
-                        </div>
-                        <p class="canvas-hint" id="canvas-hint">Drag or hover across the glass to tilt &amp; swirl sand</p>
                     </div>
+                    <p class="canvas-hint" id="canvas-hint">Recorded live on iPhone &middot; Metal 60Hz</p>
                 </div>
 
                 <div class="sand-controls-col">
@@ -261,12 +247,9 @@
                             <button type="button" class="swatch-btn" data-swatch="lavender" data-hex="#8C6EE8" data-name="Lavender" title="Lavender" aria-label="Lavender mineral palette" aria-pressed="false"></button>
                             <button type="button" class="swatch-btn" data-swatch="gold" data-hex="#DBAB2E" data-name="Gold" title="Gold" aria-label="Gold mineral palette" aria-pressed="false"></button>
                             <button type="button" class="swatch-btn" data-swatch="graphite" data-hex="#6E788A" data-name="Obsidian" title="Obsidian" aria-label="Obsidian mineral palette" aria-pressed="false"></button>
-                            <label class="swatch-picker-ring" title="Custom ColorPicker (Pro)">
-                                <input type="color" id="custom-sand-color" value="#E88033" aria-label="Custom sand color picker">
-                                <span class="picker-center" aria-hidden="true"></span>
-                            </label>
                         </div>
                         <p class="active-palette-readout" id="palette-readout">Auto (Phases) &middot; 25m Focus &middot; Amber</p>
+                        <p class="picker-note">Plus any custom shade via the native iOS ColorPicker inside Hourglass Pro.</p>
                     </div>
                 </div>
             </div>
@@ -284,9 +267,9 @@
                         <div class="flip-action-row">
                             <button type="button" id="manual-flip-btn" class="flip-btn">
                                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-2.64-6.36"/><path d="M21 3v6h-6"/></svg>
-                                <span>Flip 180&deg;</span>
+                                <span>Replay 180&deg; flip</span>
                             </button>
-                            <span class="flip-telemetry" id="flip-telemetry">Upright &middot; Focus complete &rarr; ready for Short Break</span>
+                            <span class="flip-telemetry" id="flip-telemetry">Amber Focus completing &middot; Flip to launch Short Break</span>
                         </div>
 
                         <ul class="flip-specs">
@@ -307,50 +290,9 @@
 
                     <div class="flip-stage-col">
                         <div class="flip-stage-glow" aria-hidden="true"></div>
-                        <div class="flip-phone-shell" id="flip-phone-shell">
-                            <div class="flip-phone-bezel">
-                                <div class="flip-phone-island" aria-hidden="true"></div>
-                                <div class="flip-phone-screen">
-                                    <div class="flip-hud-upright" id="flip-hud-upright">
-                                        <span class="flip-hud-pill" id="flip-hud-pill">Focus &middot; Complete</span>
-                                        <span class="flip-hud-time" id="flip-hud-time">00:00</span>
-                                    </div>
-                                    <div class="flip-glass-art" aria-hidden="true">
-                                        <svg viewBox="0 0 240 400" class="flip-svg">
-                                            <defs>
-                                                <clipPath id="upper-chamber-clip">
-                                                    <path d="M24 38 C24 14 48 14 120 14 C192 14 216 14 216 38 L216 102 C216 138 140 166 125 198 L115 198 C100 166 24 138 24 102 Z"/>
-                                                </clipPath>
-                                                <clipPath id="lower-chamber-clip">
-                                                    <path d="M115 202 C100 234 24 262 24 298 L24 362 C24 386 48 386 120 386 C192 386 216 386 216 362 L216 298 C216 262 140 234 125 202 Z"/>
-                                                </clipPath>
-                                                <linearGradient id="flip-sand-grad-a" x1="0" y1="0" x2="1" y2="1">
-                                                    <stop offset="0%" stop-color="#F8C27A"/>
-                                                    <stop offset="55%" stop-color="#E88033"/>
-                                                    <stop offset="100%" stop-color="#B05717"/>
-                                                </linearGradient>
-                                                <linearGradient id="flip-sand-grad-b" x1="0" y1="0" x2="1" y2="1">
-                                                    <stop offset="0%" stop-color="#6FE7C8"/>
-                                                    <stop offset="55%" stop-color="#2EAD8F"/>
-                                                    <stop offset="100%" stop-color="#196E5B"/>
-                                                </linearGradient>
-                                            </defs>
-                                            <g clip-path="url(#upper-chamber-clip)">
-                                                <rect class="flip-sand-top" x="16" y="14" width="208" height="78" fill="url(#flip-sand-grad-b)"/>
-                                            </g>
-                                            <g clip-path="url(#lower-chamber-clip)">
-                                                <rect class="flip-sand-bottom" x="16" y="202" width="208" height="190" fill="url(#flip-sand-grad-a)"/>
-                                            </g>
-                                            <line class="flip-sand-stream" x1="120" y1="200" x2="120" y2="80" stroke-width="2.4" stroke-linecap="round"/>
-                                            <path d="M20 38 C20 10 44 10 120 10 C196 10 220 10 220 38 L220 102 C220 144 136 170 124 200 C136 230 220 256 220 298 L220 362 C220 390 196 390 120 390 C44 390 20 390 20 362 L20 298 C20 256 104 230 116 200 C104 170 20 144 20 102 Z" fill="none" stroke="rgba(255,255,255,0.42)" stroke-width="3.2"/>
-                                            <path d="M32 42 C32 22 50 22 120 22 M32 298 L32 358" fill="none" stroke="rgba(255,255,255,0.22)" stroke-width="2" stroke-linecap="round"/>
-                                        </svg>
-                                    </div>
-                                    <div class="flip-hud-controls" id="flip-hud-controls" aria-hidden="true">
-                                        <span class="flip-ctrl-btn">Pause</span>
-                                        <span class="flip-ctrl-round">&#8635;</span>
-                                    </div>
-                                </div>
+                        <div class="flip-phone-shell" id="flip-phone-shell" data-parallax="0.06">
+                            <div class="phone-video-bezel">
+                                <video id="flip-video" class="app-screen-video" src="/hourglass/media/real-flip-180.mp4" poster="/hourglass/media/real-flip-180-poster.webp" muted loop playsinline preload="none" data-autoplay-video aria-label="Real iPhone recording of Amber Focus finishing at 00:00 and flipping 180 degrees into Mint Short Break"></video>
                             </div>
                         </div>
                     </div>
@@ -369,14 +311,15 @@
 
                 <div class="bento-grid">
                     <article class="bento-card bento-wide">
-                        <div class="bento-media" data-parallax="0.10">
-                            <img src="/hourglass/media/layer-desk-scene.webp" alt="Hourglass running on iPhone on a matte anodized stand beside an iPad Pro on a dark desk" width="1400" height="788" loading="lazy">
-                        </div>
-                        <div class="bento-scrim" aria-hidden="true"></div>
                         <div class="bento-body">
                             <span class="bento-eyebrow">iPhone &amp; iPad &middot; Adaptive Layouts</span>
                             <h3>Portrait, Landscape Studio &amp; Tabletop Mode</h3>
                             <p>Place your phone upright on a MagSafe stand or tilt an iPad beside your keyboard. Hourglass shifts cleanly between vertical vessel focus and side-by-side desk controls.</p>
+                        </div>
+                        <div class="bento-ipad-stage">
+                            <div class="ipad-video-bezel">
+                                <video class="bento-video" src="/hourglass/media/real-ipad-studio.mp4" poster="/hourglass/media/real-ipad-studio-poster.webp" muted loop playsinline preload="none" data-autoplay-video aria-label="Real iPad Pro recording of Hourglass Landscape Studio mode transitioning from Focus to Short Break"></video>
+                            </div>
                         </div>
                     </article>
 
@@ -539,7 +482,7 @@
 
         <section class="cta-section" id="download">
             <div class="wrap">
-                <img class="cta-icon" src="/hourglass/app-icon-256.webp" alt="Hourglass app icon" width="92" height="92" loading="lazy">
+                <img class="cta-icon" src="/hourglass/app-icon-256.webp" alt="Hourglass app icon" width="92" height="92">
                 <h2>Feel every minute <em>fall.</em></h2>
                 <p>Turn your iPhone and iPad into a calm Liquid Glass hourglass for deep focus, study, and distraction-free work.</p>
                 <div class="actions">
