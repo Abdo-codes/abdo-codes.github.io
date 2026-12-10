@@ -166,6 +166,27 @@
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/18/10/d2/1810d20c-0c6a-505f-ce9c-90971df4ff07/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
     },
     {
+      "id": 6844788638,
+      "bundleID": "com.abdoelrhman.HourglassPomo",
+      "name": {
+        "en": "Hourglass",
+        "ar": "ساعة رملية"
+      },
+      "subtitle": {
+        "en": "Pomodoro sand timer",
+        "ar": "مؤقت بومودورو للتركيز"
+      },
+      "category": {
+        "en": "Productivity",
+        "ar": "إنتاجية"
+      },
+      "platforms": [
+        "iPhone",
+        "iPad"
+      ],
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/b0/0f/04/b00f04da-02c3-69e7-63cc-360ce56fba05/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg"
+    },
+    {
       "id": 6759179587,
       "bundleID": "com.sajdahQuraan.app",
       "name": {
