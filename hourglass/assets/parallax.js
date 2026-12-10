@@ -59,7 +59,8 @@
         rose: {
             src: '/hourglass/media/real-pro-palettes.mp4',
             poster: '/hourglass/media/real-pro-palettes-poster.webp',
-            seek: 0.2,
+            seek: 0.1,
+            end: 2.6,
             hex: '#E0577D',
             plate: 'amber',
             readout: 'Rose \u00B7 Hourglass Pro Palette'
@@ -67,7 +68,8 @@
         lavender: {
             src: '/hourglass/media/real-pro-palettes.mp4',
             poster: '/hourglass/media/real-pro-palettes-poster.webp',
-            seek: 3.4,
+            seek: 3.45,
+            end: 5.6,
             hex: '#8C6EE8',
             plate: 'cobalt',
             readout: 'Lavender \u00B7 Hourglass Pro Palette'
@@ -75,7 +77,8 @@
         gold: {
             src: '/hourglass/media/real-pro-palettes.mp4',
             poster: '/hourglass/media/real-pro-palettes-poster.webp',
-            seek: 6.4,
+            seek: 6.45,
+            end: 8.6,
             hex: '#DBAB2E',
             plate: 'amber',
             readout: 'Gold \u00B7 Hourglass Pro Palette'
@@ -83,7 +86,8 @@
         graphite: {
             src: '/hourglass/media/real-pro-palettes.mp4',
             poster: '/hourglass/media/real-pro-palettes-poster.webp',
-            seek: 9.4,
+            seek: 9.45,
+            end: 11.85,
             hex: '#6E788A',
             plate: 'cobalt',
             readout: 'Obsidian \u00B7 Hourglass Pro Palette'
@@ -370,6 +374,9 @@
     var swatchButtons = Array.prototype.slice.call(document.querySelectorAll('.swatch-btn[data-swatch]'));
     var macroPlates = Array.prototype.slice.call(document.querySelectorAll('.macro-plate'));
     var switchTimer = 0;
+    var activePhaseCfg = null;
+    var activeSegment = null;
+    var pendingOnMeta = null;
 
     function finishVideoSwitch() {
         if (!phaseVideo) return;
@@ -380,8 +387,33 @@
         }
     }
 
+    function clearPendingMeta() {
+        if (phaseVideo && pendingOnMeta) {
+            phaseVideo.removeEventListener('loadedmetadata', pendingOnMeta);
+            pendingOnMeta = null;
+        }
+    }
+
+    function shouldPlayPhaseVideo() {
+        return !reducedMotion && (visibleVideoSet.has(phaseVideo) || !('IntersectionObserver' in window));
+    }
+
+    function enforcePhaseSegment(forceRestart) {
+        if (!phaseVideo || !activeSegment || phaseVideo.readyState < 1) return;
+        var t = phaseVideo.currentTime || 0;
+        if (forceRestart || t < activeSegment.start - 0.15 || t >= activeSegment.end) {
+            try {
+                phaseVideo.currentTime = activeSegment.start;
+            } catch (e) {}
+            if (forceRestart && shouldPlayPhaseVideo()) {
+                phaseVideo.play().catch(function () {});
+            }
+        }
+    }
+
     function applyPhaseSelection(cfg) {
         if (!livingSand || !cfg) return;
+        activePhaseCfg = cfg;
         var rgb = hexToRgbArray(cfg.hex);
         livingSand.style.setProperty('--phase-hex', cfg.hex);
         livingSand.style.setProperty('--phase-rgb', rgb.join(', '));
@@ -394,38 +426,57 @@
         if (!phaseVideo) return;
         var currentAttr = phaseVideo.getAttribute('src') || '';
         var seekTarget = cfg.seek || 0;
+        activeSegment = (typeof cfg.end === 'number' && cfg.end > seekTarget)
+            ? { start: seekTarget, end: cfg.end }
+            : null;
+        phaseVideo.loop = !activeSegment;
+        clearPendingMeta();
 
         phaseVideo.classList.add('is-switching');
         if (switchTimer) clearTimeout(switchTimer);
         switchTimer = setTimeout(finishVideoSwitch, 280);
 
         if (currentAttr === cfg.src) {
-            try {
-                phaseVideo.currentTime = seekTarget;
-            } catch (e) {}
-            if (!reducedMotion && (visibleVideoSet.has(phaseVideo) || !('IntersectionObserver' in window))) {
-                phaseVideo.play().catch(function () {});
+            if (phaseVideo.readyState >= 1) {
+                try {
+                    phaseVideo.currentTime = seekTarget;
+                } catch (e) {}
+                if (shouldPlayPhaseVideo()) {
+                    phaseVideo.play().catch(function () {});
+                }
+                setTimeout(finishVideoSwitch, 120);
+                return;
             }
-            setTimeout(finishVideoSwitch, 120);
+            pendingOnMeta = function () {
+                clearPendingMeta();
+                var target = activePhaseCfg ? (activePhaseCfg.seek || 0) : 0;
+                try {
+                    phaseVideo.currentTime = target;
+                } catch (e) {}
+                if (shouldPlayPhaseVideo()) {
+                    phaseVideo.play().catch(function () {});
+                }
+                finishVideoSwitch();
+            };
+            phaseVideo.addEventListener('loadedmetadata', pendingOnMeta);
             return;
         }
 
         phaseVideo.setAttribute('poster', cfg.poster);
         phaseVideo.setAttribute('src', cfg.src);
 
-        var onMeta = function () {
-            phaseVideo.removeEventListener('loadedmetadata', onMeta);
-            if (seekTarget > 0) {
-                try {
-                    phaseVideo.currentTime = seekTarget;
-                } catch (e) {}
-            }
-            if (!reducedMotion && (visibleVideoSet.has(phaseVideo) || !('IntersectionObserver' in window))) {
+        pendingOnMeta = function () {
+            clearPendingMeta();
+            var target = activePhaseCfg ? (activePhaseCfg.seek || 0) : 0;
+            try {
+                phaseVideo.currentTime = target;
+            } catch (e) {}
+            if (shouldPlayPhaseVideo()) {
                 phaseVideo.play().catch(function () {});
             }
             finishVideoSwitch();
         };
-        phaseVideo.addEventListener('loadedmetadata', onMeta);
+        phaseVideo.addEventListener('loadedmetadata', pendingOnMeta);
         phaseVideo.load();
     }
 
@@ -468,6 +519,9 @@
     if (phaseVideo) {
         phaseVideo.addEventListener('seeked', finishVideoSwitch);
         phaseVideo.addEventListener('loadeddata', finishVideoSwitch);
+        phaseVideo.addEventListener('timeupdate', function () { enforcePhaseSegment(false); });
+        phaseVideo.addEventListener('play', function () { enforcePhaseSegment(false); });
+        phaseVideo.addEventListener('ended', function () { enforcePhaseSegment(true); });
     }
 
     measure();
