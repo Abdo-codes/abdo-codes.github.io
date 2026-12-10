@@ -5,13 +5,23 @@
     <id>https://yoloabdo.com/blog/</id>
     <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/"/>
     <link rel="self" type="application/atom+xml" href="https://yoloabdo.com/blog/feed.xml"/>
-    <updated>2026-12-10T10:00:00Z</updated>
+    <updated>2026-12-10T10:30:00Z</updated>
     <author>
         <name>Abdelrahman Eita</name>
         <uri>https://yoloabdo.com/</uri>
     </author>
     <icon>https://yoloabdo.com/favicon-32.png</icon>
     <logo>https://yoloabdo.com/apple-touch-icon.png</logo>
+
+    <entry>
+        <title>Why the Pomodoro Technique Works (Science, 25/5 vs 50/10)</title>
+        <id>https://yoloabdo.com/blog/why-pomodoro-technique-works/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/why-pomodoro-technique-works/"/>
+        <published>2026-12-10T10:30:00Z</published>
+        <updated>2026-12-10T10:30:00Z</updated>
+        <category term="Guide"/>
+        <summary>Why the Pomodoro Technique works (Biwer 2023 effort-regulation study, Ariga &amp; Lleras 2011 goal reactivation, Albulescu 2022 micro-break meta-analysis, and Leroy 2009 attention residue), matching 15/5 vs 25/5 vs 50/10 vs Flowtime to your work, and fixing countdown timer anxiety with visual sand timers.</summary>
+    </entry>
 
     <entry>
         <title>Hourglass 1.0: Optical Liquid Glass Pomodoro Timer for iPhone &amp; iPad</title>
