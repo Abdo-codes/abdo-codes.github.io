@@ -1633,6 +1633,7 @@ footer .wrap {
     }
 
     .hero-stage {
+        height: auto;
         min-height: calc(100svh - 54px);
     }
 
@@ -1695,8 +1696,13 @@ footer .wrap {
     .chapter-sticky {
         position: relative;
         top: 0;
-        min-height: auto;
+        height: auto;
+        min-height: calc(100svh - 54px);
         padding: 64px 0;
+    }
+
+    .chapter-sticky {
+        min-height: auto;
     }
 
     .callout-chip {
