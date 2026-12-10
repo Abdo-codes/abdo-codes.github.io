@@ -5,7 +5,7 @@
     <id>https://yoloabdo.com/blog/</id>
     <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/"/>
     <link rel="self" type="application/atom+xml" href="https://yoloabdo.com/blog/feed.xml"/>
-    <updated>2026-12-10T11:00:00Z</updated>
+    <updated>2026-12-10T12:00:00Z</updated>
     <author>
         <name>Abdelrahman Eita</name>
         <uri>https://yoloabdo.com/</uri>
@@ -174,13 +174,13 @@
     </entry>
 
     <entry>
-        <title>مشاركة الواي فاي بباركود QR من الآيفون في 4 خطوات (2026)</title>
+        <title>مشاركة الواي فاي بباركود QR للآيفون: Android ونقطة الاتصال</title>
         <id>https://yoloabdo.com/blog/share-wifi-qr-code-iphone/ar/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/share-wifi-qr-code-iphone/ar/"/>
         <published>2026-12-02T04:30:00Z</published>
-        <updated>2026-12-02T04:30:00Z</updated>
+        <updated>2026-12-10T12:00:00Z</updated>
         <category term="Guide"/>
-        <summary>في iOS 18+: افتح تطبيق كلمات السر، اختر Wi-Fi ثم الشبكة، واضغط إظهار رمز QR. ويشمل عمل باركود لنقطة الاتصال الشخصية وبطاقة واي فاي للضيوف وAndroid.</summary>
+        <summary>3 طرق لمشاركة الواي فاي بباركود QR من الآيفون لـ iOS 18+ وأندرويد: الباركود المدمج، باركود فوري مجاني لنقطة الاتصال، وبطاقة ضيوف للطباعة، وحل اختفاء QR.</summary>
     </entry>
 
     <entry>
@@ -204,13 +204,13 @@
     </entry>
 
     <entry>
-        <title>Keep Your Mac Awake While Claude Code or Codex Runs Overnight</title>
+        <title>Keep Mac Awake for AI Agents: Free App &amp; caffeinate Guide</title>
         <id>https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/"/>
         <published>2026-11-27T15:00:00Z</published>
-        <updated>2026-12-01T12:00:00Z</updated>
+        <updated>2026-12-10T12:00:00Z</updated>
         <category term="Developer"/>
-        <summary>Run caffeinate -i claude (or caffeinate -i codex) to block Mac idle sleep overnight. Plus Nightcap Awake for desktop apps and what works with a closed lid.</summary>
+        <summary>Stop your Mac sleeping while Claude Code or Codex runs overnight: a free menu-bar app, the right caffeinate flag (screen off), and closed-lid limits.</summary>
     </entry>
 
     <entry>
@@ -304,13 +304,13 @@
     </entry>
 
     <entry>
-        <title>100 Kettlebell Swings a Day: 30-Day Plan, Results &amp; Weight</title>
+        <title>100 Kettlebell Swings a Day for a Month: Results &amp; Plan</title>
         <id>https://yoloabdo.com/blog/100-kettlebell-swings-a-day/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/100-kettlebell-swings-a-day/"/>
         <published>2026-11-21T12:00:00Z</published>
-        <updated>2026-12-01T12:00:00Z</updated>
+        <updated>2026-12-10T12:00:00Z</updated>
         <category term="Guide"/>
-        <summary>Do 100 kettlebell swings a day in 10×10, 5×20, then 4×25 sets (50/day if new). Start light (12–16 kg). Real 30-day results, form cues, and back safety tips.</summary>
+        <summary>What happens after 100 kettlebell swings a day for a month: honest tester results, how to pick your bell weight, 30-day &amp; 100-day plans, and back safety.</summary>
     </entry>
 
     <entry>
@@ -514,13 +514,13 @@
     </entry>
 
     <entry>
-        <title>How to share your Wi-Fi with a QR code on iPhone</title>
+        <title>Share Wi-Fi QR Code on iPhone: Built-in, Android &amp; Hotspot</title>
         <id>https://yoloabdo.com/blog/share-wifi-qr-code-iphone/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/share-wifi-qr-code-iphone/"/>
         <published>2026-11-01T12:00:00Z</published>
-        <updated>2026-11-01T12:00:00Z</updated>
+        <updated>2026-12-10T12:00:00Z</updated>
         <category term="Guide"/>
-        <summary>Three ways to share Wi-Fi from an iPhone: the QR code in the Passwords app, Share Password for nearby Apple devices, and a QR code you can print for guests. Also how guests scan, what is inside the code, and what to do when it does not work.</summary>
+        <summary>3 ways to share Wi-Fi by QR on iPhone (iOS 18+ &amp; Android): built-in screen QR, free instant Hotspot QR, or a printable guest card—plus missing-QR fixes.</summary>
     </entry>
 
     <entry>
