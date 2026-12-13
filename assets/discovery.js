@@ -39,6 +39,7 @@
             }
             heading.hidden = list.hidden = count === 0;
         }
+        finder.closest('main').classList.toggle('filtering', searching);
         navigation.hidden = searching;
         extras.forEach(element => element.hidden = searching);
         clear.hidden = !input.value;

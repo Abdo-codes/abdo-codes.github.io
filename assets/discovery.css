@@ -80,3 +80,28 @@
     html { scroll-behavior: auto; }
     .shortcuts a, .shelf a, .compact-app { transition: none; }
 }
+
+/* Search results prioritize the app name and links over full-size artwork. */
+.filtering .group-title, .filtering .section-title { margin-block: 22px 12px; }
+.filtering .app-card { position: relative; }
+.filtering .visual {
+    position: absolute; inset: 18px auto auto 18px; width: 44px; height: 44px;
+    background: transparent; border-radius: 11px;
+}
+.filtering .visual .corner-icon { inset: 0; width: 100%; height: 100%; border: 0; border-radius: inherit; }
+.filtering .app-body { padding: 18px; gap: 10px; }
+.filtering .app-title-row { display: block; }
+.filtering .app-title-row h3 {
+    padding-inline-start: 56px; min-height: 44px; display: flex;
+    align-items: center; flex-wrap: wrap; column-gap: 6px;
+}
+.filtering .status { display: none; }
+.filtering .app-title-row p { margin-top: 12px; }
+.filtering .post-item.featured {
+    grid-template-columns: minmax(0, 1fr) 24%; padding: 14px; gap: 14px;
+}
+.filtering .post-item.featured img { grid-area: 1 / 2; aspect-ratio: 1; object-fit: cover; border-radius: 10px; }
+.filtering .post-item.featured h3 { font-size: 16px; margin: 0; line-height: 1.4; }
+.filtering .post-item.featured p:not(.meta) { display: none; }
+.filtering .post-item.featured div { min-width: 0; overflow-wrap: anywhere; }
+.filtering .links a { padding-inline: 10px; }

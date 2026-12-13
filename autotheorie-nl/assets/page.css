@@ -333,3 +333,4 @@ footer {
     .contact-card, .notice-card { padding: 22px 18px; }
     .contact-email { max-width: 100%; padding: 12px 16px; font-size: 15px; word-break: break-all; }
 }
+main :is(p, li) a { text-decoration: underline; text-underline-offset: .2em; }

@@ -291,3 +291,4 @@ footer {
 }
 
 main :is(a, code) { overflow-wrap: anywhere; }
+main :is(p, li) a { text-decoration: underline; text-underline-offset: .2em; }

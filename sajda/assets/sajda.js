@@ -12,12 +12,22 @@
     var dropdown = document.getElementById('lang-dropdown');
     function closeDropdown() { if (!dropdown) return; dropdown.classList.remove('open'); toggle.setAttribute('aria-expanded', 'false'); }
     if (toggle && dropdown) {
+        var label = document.getElementById('current-lang-label');
+        if (label) toggle.setAttribute('aria-labelledby', label.id);
+        toggle.setAttribute('aria-controls', dropdown.id);
+        toggle.removeAttribute('aria-haspopup');
+        dropdown.addEventListener('focusout', function (event) {
+            if (event.relatedTarget !== toggle && !dropdown.contains(event.relatedTarget)) closeDropdown();
+        });
         toggle.addEventListener('click', function () {
             var open = dropdown.classList.toggle('open');
             toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
         document.addEventListener('click', function (e) { if (!e.target.closest('.lang-bar')) closeDropdown(); });
-        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeDropdown(); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && dropdown.classList.contains('open')) {
+                closeDropdown();
+                toggle.focus();
+            } });
     }
 
     // Interactive TV screen switchers (Hero TV showcase & Prayer Screen style stage)

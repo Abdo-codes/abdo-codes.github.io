@@ -4,7 +4,7 @@
 #practice-modes button { flex:1; }
 #practice-modes [aria-pressed="true"] { background:#dfe9d9; color:#284c36; font-weight:650; }
 #open-lessons { border:1px solid #c5d0be; border-radius:8px; }
-.independent-count { display:block; margin:7px 0; color:#70816b; font-size:10px; }
+.independent-count { display:block; margin:7px 0; color:#576650; font-size:10px; }
 .hint-button { min-height:44px; padding:8px 12px; background:#fffbed; color:#44614e; border:1px solid #c5d0be; border-radius:8px; font-size:11px; line-height:1.3; letter-spacing:0; }
 .world-toolbar>div:first-child { min-width:0; }
 body[data-mode="independent"][data-status="driving"] .world-toolbar .live-dot,
