@@ -92,6 +92,7 @@ h2{font:400 clamp(2.6rem,5vw,4.4rem)/1.16 Lalezar,sans-serif;color:var(--teal)}
 .blog-card p{font-weight:600;color:#3a5048}
 .blog-all{display:inline-block;margin-top:1.4rem;font-weight:800;color:var(--teal)}
 footer{background:var(--teal);color:var(--paper);padding-block:1.4rem}
+.foot nav{flex-wrap:wrap;max-width:100%}
 .foot{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 .footer-brand{font:400 1.8rem/1.55 Lalezar,sans-serif;text-decoration:none}.foot nav{gap:1.4rem}
 .lightbox{width:min(97vw,1450px);max-width:none;max-height:95vh;max-height:95dvh;padding:0;background:var(--teal);color:white;border:2px solid var(--paper);overflow:auto}
@@ -119,7 +120,7 @@ footer{background:var(--teal);color:var(--paper);padding-block:1.4rem}
  .whats-next{padding-block:2.5rem}.next-grid{grid-template-columns:1fr;gap:1rem}.next-card h3{font-size:1.45rem}
  .blog{padding-block:2.5rem}.blog-list{grid-template-columns:1fr;gap:1rem}.blog-card h3{font-size:1.4rem}
  .people{grid-template-columns:1fr;gap:1rem}.neighbor{min-height:202px}.neighbor img{max-width:210px}
- .foot{gap:.4rem 1.2rem}.foot nav{gap:1rem}
+ .foot{gap:.4rem 1.2rem}.foot nav{gap:.25rem 1rem}
 }
 @media(max-width:520px){
  .masthead nav a[href="#neighbors"]{display:none}
