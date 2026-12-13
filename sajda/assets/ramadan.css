@@ -126,7 +126,7 @@
 /* Interactive TV Showcase (Hero & Prayer Screen) */
 .tv-showcase { position: relative; }
 .tv-ambilight {
-    position: absolute; inset: -24px -18px 28px; border-radius: 28px; pointer-events: none;
+    position: absolute; inset: -24px -16px 28px; border-radius: 28px; pointer-events: none;
     background: radial-gradient(60% 55% at 50% 50%, rgba(227, 165, 62, 0.24), rgba(46, 184, 134, 0.15) 48%, transparent 74%);
     filter: blur(34px);
 }
@@ -219,6 +219,7 @@
     display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-top: 32px;
 }
 .prayer-style-btn {
+    min-width: 0; overflow-wrap: anywhere;
     display: flex; flex-direction: column; justify-content: flex-start;
     text-align: start; padding: 16px 16px 18px; border-radius: 14px; cursor: pointer; font-family: inherit;
     background: var(--bg-card); border: 1px solid var(--border); color: var(--text);

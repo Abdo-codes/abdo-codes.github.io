@@ -47,11 +47,11 @@ h1 em, h2 em { font-style: normal; color: var(--accent); }
 
 /* Nav */
 .site-nav { border-bottom: 1px solid var(--divider); }
-.site-nav .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px; }
+.site-nav .wrap { display: flex; flex-wrap: wrap; row-gap: 4px; align-items: center; justify-content: space-between; column-gap: 16px; padding-top: 14px; padding-bottom: 14px; }
 .brand { display: inline-flex; align-items: center; gap: 12px; color: var(--text); font-family: var(--font-heading); font-weight: 700; font-size: 20px; }
 .brand img { width: 36px; height: 36px; border-radius: 9px; }
-.nav-links { display: flex; gap: 8px; }
-.nav-links a { color: var(--text-dim); font-size: 16px; padding: 10px 8px; }
+.nav-links { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.nav-links a { display: inline-flex; align-items: center; min-height: 44px; color: var(--text-dim); font-size: 16px; padding: 10px 8px; }
 .nav-links a:hover { color: var(--text); opacity: 1; }
 
 /* Hero */

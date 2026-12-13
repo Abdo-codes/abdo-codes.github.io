@@ -211,3 +211,9 @@
     .section-heading-decorated::before, .section-heading-decorated::after { width: 24px; }
     .sticky-cta small { display: none; }
 }
+
+@media (max-width: 800px) {
+    .sticky-cta { gap: 8px; padding-inline: 8px; }
+    .sticky-cta a.get { white-space: normal; text-align: center; padding-inline: 12px; }
+    .sticky-cta strong { overflow-wrap: anywhere; }
+}

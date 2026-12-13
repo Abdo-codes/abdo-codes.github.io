@@ -226,3 +226,17 @@ footer.site-footer a:hover { color: var(--accent); }
     .crumbs a { display: inline-block; padding: 12px 8px; margin: -12px -8px; }
     .wordmark, .topnav a { display: inline-flex; align-items: center; min-height: 44px; }
 }
+
+/* Let long paths wrap without widening the article. Keep code blocks scrollable. */
+.prose { overflow-wrap: anywhere; }
+.prose :not(pre) > code { white-space: normal; overflow-wrap: anywhere; }
+.prose pre { max-width: 100%; overflow-x: auto; }
+.prose pre code { overflow-wrap: normal; }
+:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+:where(h2,h3,section)[id] { scroll-margin-block-start: 1.5rem; }
+@media (max-width: 600px) {
+    .lang-strip a, .group-nav a { min-height: 44px; display: inline-flex; align-items: center; }
+    .crumbs { line-height: 1.65; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+.post-title { overflow-wrap: anywhere; }

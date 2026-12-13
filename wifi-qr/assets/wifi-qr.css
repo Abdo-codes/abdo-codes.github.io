@@ -336,3 +336,10 @@ h2 {
     background: var(--paper);
     padding: 20px;
 }
+
+main code { overflow-wrap: anywhere; }
+html[dir="rtl"] .skip-link:not(:focus) { left: auto; right: -9999px; }
+html[dir="rtl"] .skip-link:focus { left: auto; right: 16px; }
+@media (max-width: 480px) {
+    body.landing-v2 .hero .hero-inner { grid-template-columns: minmax(0, 1fr); }
+}
