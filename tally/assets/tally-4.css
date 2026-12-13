@@ -114,3 +114,5 @@
 .blog-card time { display: block; color: var(--text-muted); font-size: 13px; margin-bottom: 10px; }
 .blog-card p:last-child { color: var(--text-dim); font-size: 15px; line-height: 1.5; }
 .blog-all { text-align: center; margin-top: 28px; font-weight: 600; }
+
+@media (max-width: 370px) { .sports-grid { grid-template-columns: 1fr; } }

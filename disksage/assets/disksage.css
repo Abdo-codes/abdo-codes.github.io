@@ -284,3 +284,5 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
 }
+
+.edition-card { min-width: 0; overflow-wrap: anywhere; }
