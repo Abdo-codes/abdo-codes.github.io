@@ -68,7 +68,7 @@
   align-items:center;
   border-radius:7px;
   background:#eff0e4;
-  color:#84937a;
+  color:#54634f;
   font-size:18px;
   line-height:16px;
 }
@@ -83,7 +83,7 @@
 }
 .cruise-button {
   background:#edf0e3;
-  color:#6e8469;
+  color:#54634f;
   border-radius:8px;
   padding:9px 10px;
   font-size:9px;
@@ -96,7 +96,7 @@
 }
 .cruise-button small {
   font-size:6px;
-  opacity:.6;
+  opacity:1;
 }
 .cruise-button.active {
   background:#d7e7cf;
@@ -129,11 +129,11 @@
 .pedal small {
   font-size:5px;
   letter-spacing:.8px;
-  opacity:.65;
+  opacity:1;
 }
 .brake {
   background:#efe4d5;
-  color:#9b8067;
+  color:#735438;
 }
 .brake.held {
   background:#d8b8a0;

@@ -178,7 +178,7 @@ section { padding: 96px 0; }
     font-size: 14px;
     color: var(--text);
     overflow-x: auto;
-    white-space: nowrap;
+    white-space: normal; overflow-wrap: anywhere;
 }
 .edition-note { font-size: 14px; color: var(--text-muted); margin-top: auto; }
 

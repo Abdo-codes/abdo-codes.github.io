@@ -29,7 +29,7 @@
     border-radius: 16px; padding: 28px 16px; text-align: center;
 }
 .gn-player::before { content: ""; display: block; width: 10px; height: 10px; border-radius: 50%; background: var(--c); margin: 0 auto 8px; }
-.gn-player b { display: block; color: var(--c); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
+.gn-player b { display: block; color: color-mix(in srgb, var(--c) 80%, white); font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
 .gn-player span { display: block; color: #fff; font-family: var(--font-heading); font-size: 52px; font-weight: 700; letter-spacing: -0.03em; line-height: 1; margin-top: 8px; }
 
 .gn-stats { display: flex; justify-content: center; gap: 48px; margin-top: 48px; flex-wrap: wrap; }
@@ -43,7 +43,7 @@
 .cta-row { text-align: center; margin-top: 40px; }
 .cta-row small { display: block; color: var(--text-muted); font-size: 13px; margin-top: 12px; }
 .btn-primary {
-    display: inline-flex; align-items: center; gap: 10px; background: var(--accent); color: #fff;
+    display: inline-flex; align-items: center; gap: 10px; background: #be4225; color: #fff;
     font-family: var(--font-heading); font-size: 16px; font-weight: 600; padding: 14px 32px; border-radius: 12px;
 }
 .btn-primary:hover { opacity: 0.9; }
@@ -116,3 +116,4 @@
 .blog-all { text-align: center; margin-top: 28px; font-weight: 600; }
 
 @media (max-width: 370px) { .sports-grid { grid-template-columns: 1fr; } }
+.lead a { text-decoration: underline; text-underline-offset: .2em; }

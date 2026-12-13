@@ -44,7 +44,7 @@ export class GameUI {
       button.setAttribute('aria-label', 'Park in the bakery bay (F)');
     }
     element('cruise').querySelector('strong').textContent = slow;
-    element('cruise').setAttribute('aria-label', `Slow to ${slow} kilometres per hour (C)`);
+    element('cruise').setAttribute('aria-description', `Slow to ${slow} kilometres per hour (C)`);
   }
   toast(message) {
     clearTimeout(this.toastTimer);
@@ -66,7 +66,7 @@ export class GameUI {
     element('speed-limit').textContent = speedLimit(mission, view.distance);
     element('speed-limit').setAttribute('aria-label', `${speedLimit(mission, view.distance)} kilometres per hour maximum`);
     element('drive-hint').textContent = `TAP ${driveTarget(mission, state.distance)} / HOLD`;
-    element('accelerate').setAttribute('aria-label', `Drive: tap for ${driveTarget(mission, state.distance)} kilometres per hour or hold to accelerate (W)`);
+    element('accelerate').setAttribute('aria-description', `Drive: tap for ${driveTarget(mission, state.distance)} kilometres per hour or hold to accelerate (W)`);
     element('show-hint').hidden = !isIndependent(state) || state.hintUsed || state.status !== 'driving';
     element('attempt-credit').hidden = !isIndependent(state) || !state.hintUsed || state.status !== 'driving';
     element('independent-count').textContent = `${independent.length}/${MISSIONS.length} independent passes`;
@@ -111,7 +111,7 @@ export class GameUI {
       element('mission-list').innerHTML = chapter.indices.map(index => {
         const item = MISSIONS[index];
         const done = practised.includes(item.id), clean = independent.includes(item.id), active = index === state.missionIndex;
-        return `<button class="mission-item ${active ? 'active' : ''} ${done ? 'done' : ''}" data-mission="${index}" ${active ? 'disabled' : ''} ${active ? 'aria-current="step"' : ''} aria-label="${clean ? 'Independent pass. ' : ''}${done ? 'Practise again: ' : ''}${item.title}"><span class="mission-icon ${item.icon.length >= 4 ? 'stop-icon' : ''}">${clean ? '★' : done ? '✓' : item.icon}</span><span><strong>${item.title}</strong><small>${clean ? '★ Independent pass' : item.skill}</small></span><span class="mission-short-name" aria-hidden="true">${item.shortTitle}</span><span class="item-end">${active ? '›' : done ? '✓' : '·'}</span></button>`;
+        return `<button class="mission-item ${active ? 'active' : ''} ${done ? 'done' : ''}" data-mission="${index}" aria-description="${clean ? 'Independent pass. ' : ''}${done ? 'Practise again. ' : ''}${item.title}" ${active ? 'disabled' : ''} ${active ? 'aria-current="step"' : ''}><span aria-hidden="true" class="mission-icon ${item.icon.length >= 4 ? 'stop-icon' : ''}">${clean ? '★' : done ? '✓' : item.icon}</span><span><strong>${item.title}</strong><small>${clean ? '★ Independent pass' : item.skill}</small></span><span class="mission-short-name">${item.shortTitle}</span><span class="item-end" aria-hidden="true">${active ? '›' : done ? '✓' : '·'}</span></button>`;
       }).join('');
     }
     const coach = coachFor(state);

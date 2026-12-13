@@ -36,139 +36,10 @@
     }
   </script>
 <script src="/assets/track.js" defer></script>
-<style>
-/* The guide page (/drive-town/guide/). The palette is the palette of base.css. The build puts this file inline in the page. */
-:root {
-  --paper:#f7f4eb;
-  --card:#fffdf6;
-  --ink:#30473e;
-  --muted:#7b877b;
-  --muted-text:#5c6a5f;
-  --coral:#d9755e;
-  --green:#4c7665;
-  --green-dark:#3b5f51;
-  --line:#e4e5d8;
-  --focus:#a85d1c;
-  color-scheme:light;
-}
-* { box-sizing:border-box; }
-html { -webkit-text-size-adjust:100%; scroll-padding-top:16px; }
-body {
-  margin:0;
-  background:var(--paper);
-  color:var(--ink);
-  font:17px/1.65 ui-sans-serif,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
-  overflow-wrap:break-word;
-}
-a { color:var(--green); text-decoration-thickness:1px; text-underline-offset:3px; }
-a:hover { color:var(--green-dark); text-decoration-thickness:2px; }
-a:focus-visible, .table-wrap:focus-visible { outline:3px solid var(--focus); outline-offset:3px; border-radius:4px; }
-.skip { position:absolute; left:16px; top:-60px; padding:8px 14px; background:var(--ink); color:#fff; border-radius:8px; z-index:2; }
-.skip:focus { top:12px; color:#fff; }
-
-.top {
-  max-width:760px;
-  margin:0 auto;
-  padding:18px 16px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:16px;
-  border-bottom:1px solid var(--line);
-}
-.brand { display:flex; align-items:center; gap:10px; color:var(--ink); text-decoration:none; font-size:24px; font-weight:750; letter-spacing:-1px; }
-.brand:hover { color:var(--ink); }
-.brand-town { font-weight:400; }
-.brand-icon {
-  width:32px; height:36px; border-radius:11px; background:var(--coral); color:#fff2d9;
-  font-size:32px; line-height:27px; text-align:center; letter-spacing:0; box-shadow:0 3px 0 #c26853;
-}
-.button {
-  display:inline-block;
-  padding:11px 20px;
-  border-radius:999px;
-  background:var(--green);
-  color:#fff;
-  font-weight:650;
-  text-decoration:none;
-  box-shadow:0 3px 0 var(--green-dark);
-}
-.button:hover { background:var(--green-dark); color:#fff; }
-.button.small { padding:7px 16px; font-size:15px; }
-
-main { max-width:760px; margin:0 auto; padding:8px 16px 40px; }
-h1, h2, h3, h4 { font-family:Georgia,"Times New Roman",serif; font-weight:400; line-height:1.25; letter-spacing:-.3px; }
-h1 { font-size:clamp(30px, 6vw, 42px); margin:18px 0 16px; }
-h2 { font-size:clamp(24px, 4.6vw, 30px); margin:0 0 14px; }
-h3 { font-size:22px; margin:30px 0 10px; }
-h4 { font-size:19px; margin:0 0 6px; }
-p, ul, ol, dl { margin:0 0 14px; }
-section { padding-top:34px; margin-top:34px; border-top:1px solid var(--line); }
-
-.crumbs ol { list-style:none; display:flex; flex-wrap:wrap; gap:4px; padding:0; margin:16px 0 0; font-size:14px; color:var(--muted-text); }
-.crumbs li + li::before { content:"›"; margin-right:6px; color:var(--muted); }
-.lede { font-size:19px; }
-.cta { margin:22px 0; }
-.disclaimer { padding:10px 14px; border-left:4px solid var(--coral); background:var(--card); border-radius:0 10px 10px 0; font-size:15px; }
-.meta { font-size:15px; color:var(--muted-text); }
-.jump { margin-top:22px; padding:14px 18px; background:var(--card); border:1px solid var(--line); border-radius:14px; font-size:15px; }
-.jump p { margin:0 0 6px; font-weight:650; }
-.jump ol { display:flex; flex-wrap:wrap; gap:6px 18px; padding:0; margin:0; list-style:none; }
-
-.table-wrap { overflow-x:auto; margin:0 0 14px; border:1px solid var(--line); border-radius:12px; background:var(--card); }
-table { width:100%; border-collapse:collapse; font-size:15px; }
-caption { text-align:left; padding:10px 14px 0; font-weight:650; }
-th, td { text-align:left; vertical-align:top; padding:9px 14px; border-bottom:1px solid var(--line); }
-thead th { font-size:13px; letter-spacing:.3px; color:var(--muted-text); background:var(--paper); white-space:nowrap; }
-tbody tr:last-child th, tbody tr:last-child td { border-bottom:0; }
-tfoot th, tfoot td { border-top:2px solid var(--line); border-bottom:0; font-weight:650; }
-.num { text-align:right; white-space:nowrap; }
-.terms-table tr:target { background:#fdf1dc; }
-.terms-table th[lang="nl"] { min-width:11em; hyphens:auto; -webkit-hyphens:auto; }
-.terms-table td ul { margin:0; padding:0; list-style:none; }
-.terms-table td li { white-space:nowrap; }
-
-.source { font-size:14px; color:var(--muted-text); }
-.inline-list { display:flex; flex-wrap:wrap; gap:6px 20px; padding-left:20px; }
-.facts dt { font-weight:650; margin-top:12px; }
-.facts dd { margin:4px 0 0; }
-.lesson { padding:14px 16px; margin:0 0 12px; background:var(--card); border:1px solid var(--line); border-radius:12px; scroll-margin-top:16px; }
-.lesson:target { border-color:var(--coral); box-shadow:0 0 0 2px #f2c4b6; }
-.lesson p { margin:0 0 8px; }
-.lesson p:last-child { margin:0; }
-.ref { font-size:15px; }
-.terms { display:flex; flex-wrap:wrap; align-items:baseline; gap:6px; font-size:14px; }
-.terms p { margin:0 4px 0 0; color:var(--muted-text); }
-.terms ul { display:flex; flex-wrap:wrap; gap:6px; margin:0; padding:0; list-style:none; }
-.terms li { padding:2px 10px; border:1px solid var(--line); border-radius:999px; background:var(--paper); }
-.terms a { font-weight:650; }
-.note { color:var(--muted-text); }
-.sources li { margin-bottom:6px; }
-
-.foot { max-width:760px; margin:0 auto; padding:22px 16px 40px; border-top:1px solid var(--line); font-size:15px; color:var(--muted-text); }
-.foot p { margin:0 0 8px; }
-
-@media (max-width:520px) {
-  body { font-size:16px; }
-  .lede { font-size:17px; }
-  .brand { font-size:21px; }
-  th, td { padding:8px 10px; }
-}
-@media print {
-  body { background:#fff; color:#000; font-size:12pt; }
-  .skip, .top .button, .cta, .jump { display:none; }
-  .top, main, .foot { max-width:none; }
-  a { color:#000; }
-  .table-wrap { overflow:visible; border:0; }
-  .lesson, tr, .facts dd { break-inside:avoid; }
-  section { break-before:auto; }
-  h2, h3, h4 { break-after:avoid; }
-}
-</style>
-</head>
-<body>
+<link rel="stylesheet" href="./guide.css">
+</head><body>
 <a class="skip" href="#main">Skip to the guide</a>
-<header class="top"><a class="brand" href="../" aria-label="Drive Town"><span class="brand-icon" aria-hidden="true">⫶</span><span>drive<span class="brand-town">town</span></span></a><a class="button small" href="../">Play</a></header>
+<header class="top"><a class="brand" href="../"><span class="brand-icon" aria-hidden="true">⫶</span><span>drive<span class="brand-town">town</span></span></a><a class="button small" href="../">Play</a></header>
 <main id="main">
 <nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="../">Drive Town</a></li><li aria-current="page">Guide</li></ol></nav>
 <h1>The Dutch car theory exam in English: a free study guide</h1>
@@ -476,5 +347,4 @@ tfoot th, tfoot td { border-top:2px solid var(--line); border-bottom:0; font-wei
 </section>
 </main>
 <footer class="foot"><p>Drive Town is an independent project. It is not made by or linked to CBR.</p><p><a href="../">Play Drive Town</a> · <a href="../credits.html">3D artwork credits</a> · <a href="/surfing/">How Surfing Works</a> · <a href="/apps/">Apps</a> · <a href="/">Home</a></p></footer>
-</body>
-</html>
+</body></html>

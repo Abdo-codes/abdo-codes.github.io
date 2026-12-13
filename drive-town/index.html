@@ -58,7 +58,7 @@
 </head>
 <body data-status="loading">
   <header class="site-header">
-    <a class="brand" href="./" aria-label="Drive Town home"><span class="brand-icon">⫶</span><span>drive<span class="brand-town">town</span><small>A little drive. A lot to learn.</small></span></a>
+    <a class="brand" href="./"><span class="brand-icon" aria-hidden="true">⫶</span><span>drive<span class="brand-town">town</span><small>A little drive. A lot to learn.</small></span></a>
     <div class="header-center"><span class="live-dot"></span> PRACTICE FOR THE DUTCH CAR THEORY EXAM</div>
     <div class="header-actions"><span class="country"><span class="flag">▰</span> Netherlands</span><div class="practice-menu"><button id="practice-open" class="hazard-open" type="button" aria-expanded="false" aria-controls="practice-list">Practice <span aria-hidden="true">▾</span></button><div id="practice-list" class="practice-list" hidden><button id="exam-open" type="button"><strong>Mock exam</strong><small>50 questions · 30 minutes</small></button><button id="hazard-open" type="button"><strong>Hazard test</strong><small>25 short clips</small></button></div></div><button id="help" class="quiet-button" aria-label="Help and controls">?</button></div>
   </header>
@@ -83,7 +83,7 @@
       <div class="world-toolbar"><div><span class="live-dot"></span> <span id="toolbar-chapter">BAKERY RUN / NEIGHBOURHOOD 01</span>
         <button id="show-hint" class="hint-button" hidden>Show a hint · practice credit only</button>
         <span id="attempt-credit" class="attempt-credit" role="status" hidden>Practice attempt · hint used</span>
-      </div><div class="view-controls"><button id="camera" class="glass-button" aria-label="Switch camera view">◈ <span>Overview</span></button><button id="sound" class="glass-button" aria-label="Enable sound">♫</button><button id="pause" class="glass-button" aria-label="Pause driving">Ⅱ</button></div></div>
+      </div><div class="view-controls"><button id="camera" class="glass-button" aria-description="Switch camera view">◈ <span>Overview</span></button><button id="sound" class="glass-button" aria-label="Enable sound">♫</button><button id="pause" class="glass-button" aria-label="Pause driving">Ⅱ</button></div></div>
       <canvas id="world" aria-label="3D town with a yellow learner car following a blue route"></canvas>
       <div class="mission-ribbon"><span class="ribbon-icon" id="ribbon-icon">30</span><div><small id="mission-number">MISSION 01 / 05</small><strong id="mission-title">A gentle start</strong></div><span id="distance-hint">Ready when you are</span></div>
       <section id="direction-alert" class="direction-alert" aria-label="Route directions" hidden><span id="direction-arrow" class="direction-arrow" aria-hidden="true">↑</span><div class="direction-copy"><strong id="direction-title"></strong><small id="direction-detail"></small></div><span id="direction-distance" class="direction-distance"></span></section>
@@ -97,8 +97,8 @@
       <div class="driving-hud">
         <div class="speed-block"><div class="speed-value"><strong id="speed">0</strong><span>km/h</span></div><span id="speed-limit" class="speed-limit" aria-label="30 kilometres per hour maximum">30</span></div>
         <div class="signal-controls"><button id="signal-left" class="control-button" aria-label="Signal left (Q or left arrow)">←<small>Signal<br>left</small></button><span class="signal-label" aria-hidden="true">SIGNAL</span><button id="signal-right" class="control-button" aria-label="Signal right (E or right arrow)">→<small>Signal<br>right</small></button></div>
-        <button id="cruise" class="cruise-button" aria-label="Slow to 10 kilometres per hour (C)">Slow <strong>10</strong><small>C</small></button>
-        <div class="pedals"><button id="brake" class="pedal brake" aria-label="Stop: tap for a full stop or hold to brake (Space)"><span>▥</span><strong>Stop</strong><small>TAP / HOLD</small></button><button id="accelerate" class="pedal accelerate" aria-label="Drive: tap for 22 kilometres per hour or hold to accelerate (W)"><span>▤</span><strong>Drive</strong><small id="drive-hint">TAP 22 / HOLD</small></button><button id="park" class="pedal park" aria-label="Park in the bakery bay (F)"><span>P</span><strong>Park</strong><small>F</small></button></div>
+        <button id="cruise" class="cruise-button" aria-description="Slow to 10 kilometres per hour (C)">Slow <strong>10</strong><small>C</small></button>
+        <div class="pedals"><button id="brake" class="pedal brake" aria-description="Stop: tap for a full stop or hold to brake (Space)"><span aria-hidden="true">▥</span><strong>Stop</strong><small>TAP / HOLD</small></button><button id="accelerate" class="pedal accelerate" aria-description="Drive: tap for 22 kilometres per hour or hold to accelerate (W)"><span aria-hidden="true">▤</span><strong>Drive</strong><small id="drive-hint">TAP 22 / HOLD</small></button><button id="park" class="pedal park" aria-label="Park in the bakery bay (F)"><span>P</span><strong>Park</strong><small>F</small></button></div>
       </div>
       <div class="drive-footer"><span><span class="live-dot"></span> Assisted steering · you make the decisions</span><span id="footer-state">Take your time. There is no timer.</span></div>
     </section>

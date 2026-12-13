@@ -1,5 +1,5 @@
 .chapter-tabs { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:6px; margin-top:13px; }
-.chapter-tabs button { flex:1; min-height:36px; border:1px solid #d8decd; border-radius:7px; background:transparent; color:#70816b; font-size:10px; padding:6px 4px; line-height:1.2; overflow-wrap:anywhere; }
+.chapter-tabs button { flex:1; min-height:36px; border:1px solid #d8decd; border-radius:7px; background:transparent; color:#576650; font-size:10px; padding:6px 4px; line-height:1.2; overflow-wrap:anywhere; }
 .chapter-tabs [aria-pressed="true"] { background:#e5ebdd; border-color:#91aa8c; color:#345c46; }
 .signal-controls .control-button { width:42px; }
 .control-button small { font-size:6px; white-space:nowrap; }

@@ -244,3 +244,4 @@ footer .wrap { display: flex; justify-content: space-between; align-items: cente
 @media (max-width: 420px) {
     .nav-links .home-link { display: none; }
 }
+.faq-more a, .crumbs a, .sources a, .vs-section li a { text-decoration: underline; text-underline-offset: .2em; }

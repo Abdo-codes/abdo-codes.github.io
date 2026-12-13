@@ -285,9 +285,9 @@ footer .wrap { display: flex; justify-content: space-between; align-items: cente
     .bento-wide { grid-column: auto; grid-template-columns: 1fr; gap: 24px; padding: 26px; }
     .ipad-video-bezel { border-radius: 20px; padding: 8px; }
     .ipad-video-bezel video.bento-video { border-radius: 13px; }
-    .gallery { grid-template-columns: none; grid-auto-flow: column; grid-auto-columns: 210px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 14px; }
+    .gallery { grid-template-columns: repeat(auto-fit, minmax(min(150px, 100%), 1fr)); gap: 24px 12px; }
     .shot-card[data-stagger] { margin-top: 0; }
-    .shot-card { scroll-snap-align: start; }
+    .shot-card { max-width: 240px; justify-self: center; }
 }
 @media (max-width: 350px) { .floating-pill img { display: none; } }
 @media (max-width: 680px) {
@@ -329,3 +329,4 @@ footer .wrap { display: flex; justify-content: space-between; align-items: cente
     .nav-links { flex-direction: column; gap: 0; }
     .nav-links a { padding-block: 3px; }
 }
+.faq-more a, .crumbs a, .sources a { text-decoration: underline; text-underline-offset: .2em; }

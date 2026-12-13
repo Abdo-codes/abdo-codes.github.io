@@ -290,3 +290,4 @@ footer {
 @media (max-width: 640px) {
     .nav-brand { display: inline-block; padding: 10px 0; margin: -10px 0; }
 }
+main :is(p, li) a { text-decoration: underline; text-underline-offset: .2em; }

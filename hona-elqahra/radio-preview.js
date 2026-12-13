@@ -2,6 +2,20 @@
 (function () {
     'use strict';
 
+    // Only add tab stops when there is actually more content to scroll.
+    if ('ResizeObserver' in window) {
+        var regions = new ResizeObserver(function (entries) {
+            entries.forEach(function (entry) {
+                var region = entry.target;
+                if (region.scrollWidth > region.clientWidth) region.tabIndex = 0;
+                else region.removeAttribute('tabindex');
+            });
+        });
+        document.querySelectorAll('.table-wrap, .gallery, .shots').forEach(function (region) {
+            regions.observe(region);
+        });
+    }
+
     function initHeroStages() {
         document.querySelectorAll('[data-stage-switcher]').forEach(function (tablist) {
             var stage = tablist.closest('.hero-stage');
