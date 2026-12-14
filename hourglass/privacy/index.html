@@ -53,7 +53,7 @@
     <main>
         <div class="container policy">
             <h1>Privacy Policy</h1>
-            <p class="last-updated">Last updated: December 10, 2026</p>
+            <p class="last-updated">Last updated: December 14, 2026</p>
 
             <h2>Overview</h2>
             <p><a href="/hourglass/">Hourglass: Simple Sand Timer</a> is a tactile Pomodoro and countdown timer for iPhone and iPad. The app requires no account or sign-up, runs timers and physics locally on your device, displays zero advertisements, and never tracks you across other companies&rsquo; apps or websites.</p>
@@ -66,6 +66,7 @@
                 <li>Onboarding completion status and in-app What&rsquo;s New display history.</li>
             </ul>
             <p>This state stays on your device and is not synced to any developer server.</p>
+            <p>To avoid counting a purchase twice, Hourglass also stores a random checkout token and transaction information on your device. It sends the token to Apple with the purchase so it can recognize a delayed approval. The token is specific to that checkout.</p>
 
             <h2>Motion Sensors &amp; Notifications</h2>
             <ul>
@@ -74,11 +75,13 @@
                 <li><strong>No sensitive hardware access:</strong> Hourglass does not request access to your camera, microphone, contacts, photos, or GPS location.</li>
             </ul>
 
-            <h2>Anonymous Usage Statistics (Google Analytics for Firebase)</h2>
-            <p>Release builds of Hourglass running on iPhone and iPad use <code>FirebaseCore</code> and <code>FirebaseAnalyticsCore</code> without any advertising SDK or identifier (IDFA). In code and <code>Info.plist</code>, ad personalization signals, ad-network registration, IDFV collection, and automatic screen reporting are disabled.</p>
+            <h2>Usage and purchase analytics</h2>
+            <p>Release builds of Hourglass running on iPhone and iPad use <code>FirebaseCore</code> and <code>FirebaseAnalyticsCore</code> to measure how people find and use the app. Hourglass does not access the advertising identifier (IDFA). Ad personalization, ad network registration, vendor identifier collection and automatic screen reporting are disabled.</p>
             <p>Consistent with Apple&rsquo;s App Privacy label (<strong>Data Not Linked to You</strong>), Firebase Analytics may collect:</p>
             <ul>
                 <li><strong>Usage Data (Product Interaction):</strong> Coarse interaction events such as onboarding completion, timer started/completed, hourglass flipped, preset or custom duration selected, color theme chosen, paywall/purchase/restore outcomes, Focus Filter applied, and Shortcut started, along with distribution channel and Pro status properties.</li>
+                <li><strong>Advertising data.</strong> Starting with version 1.2.1, when you install Hourglass after tapping an Apple Ads placement, Apple’s AdServices framework can provide attribution information to Firebase, including campaign, ad group and keyword identifiers where available. We use this information to measure which ads lead to downloads, timer use and Pro purchases. We do not use it to track you across other companies’ apps or websites.</li>
+                <li><strong>Purchase history.</strong> Starting with version 1.2.1, Hourglass reports verified Pro sales to Firebase for revenue measurement. This can include the product, price, currency and transaction information. We do not send your name, Apple Account or payment details. Restoring a purchase or receiving a shared entitlement does not count as a new sale.</li>
                 <li><strong>Identifiers (Device ID):</strong> A random Firebase app-instance identifier generated per installation so sessions are counted accurately; it resets if you uninstall the app and is never linked to your name, email, or Apple Account.</li>
                 <li><strong>Coarse Location:</strong> Approximate city, region, and country derived by Google from your IP address during network requests; the raw IP address is not stored.</li>
             </ul>
