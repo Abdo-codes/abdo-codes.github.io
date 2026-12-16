@@ -90,7 +90,10 @@ tfoot th, tfoot td { border-top:2px solid var(--line); border-bottom:0; font-wei
 .terms-table td li { white-space:nowrap; }
 
 .source { font-size:14px; color:var(--muted-text); }
-.inline-list { display:flex; flex-wrap:wrap; gap:6px 20px; padding-left:20px; }
+details { margin-bottom:8px; border:1px solid var(--line); border-radius:12px; background:var(--card); }
+summary { padding:10px 16px; cursor:pointer; font-weight:650; color:var(--green-dark); }
+summary:focus-visible { outline:3px solid var(--focus); border-radius:12px; }
+details p { margin:0; padding:0 16px 14px; }
 .facts dt { font-weight:650; margin-top:12px; }
 .facts dd { margin:4px 0 0; }
 .lesson { padding:14px 16px; margin:0 0 12px; background:var(--card); border:1px solid var(--line); border-radius:12px; scroll-margin-top:16px; }

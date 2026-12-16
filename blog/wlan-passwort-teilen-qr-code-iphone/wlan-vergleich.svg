@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="494" viewBox="0 0 720 494" lang="de" role="img" aria-labelledby="title">
+  <title id="title">Wie oft kommen Gäste?</title>
+  <rect width="720" height="494" rx="28" fill="#eef4fa"/>
+  <g font-family="Arial,sans-serif" fill="#132c45">
+    <text x="34" y="64" font-size="40" font-weight="700">Wie oft kommen Gäste?</text>
+    <g transform="translate(22 90)">
+      <rect width="676" height="114" rx="20" fill="white"/>
+      <circle cx="57" cy="57" r="40" fill="#dcf5ee"/>
+      <path transform="translate(33 33) scale(.75)" d="M28 34a14 14 0 1 1 6 6L20 54H10V44ZM46 20h.1" fill="none" stroke="#086858" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="48" font-size="30" font-weight="700">Einmaliger Besuch</text>
+      <text x="116" y="85" font-size="27" fill="#354d65">Zeige den Code in der App Passwörter.</text>
+    </g>
+    <g transform="translate(22 216)">
+      <rect width="676" height="114" rx="20" fill="white"/>
+      <circle cx="57" cy="57" r="40" fill="#dcf5ee"/>
+      <path transform="translate(33 33) scale(.75)" d="M9 10h46v44H9zM10 44l14-14 10 10 7-7 14 14M43 22a4 4 0 1 1-8 0 4 4 0 1 1 8 0" fill="none" stroke="#086858" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="48" font-size="30" font-weight="700">Regelmäßiger Besuch</text>
+      <text x="116" y="85" font-size="27" fill="#354d65">Speichere den QR-Code als Foto.</text>
+    </g>
+    <g transform="translate(22 342)">
+      <rect width="676" height="114" rx="20" fill="white"/>
+      <circle cx="57" cy="57" r="40" fill="#dcf5ee"/>
+      <path transform="translate(33 33) scale(.75)" d="M17 22V8h30v14M17 45H7V22h50v23H47M17 36h30v20H17zM46 29h1" fill="none" stroke="#086858" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="48" font-size="30" font-weight="700">Ferienwohnung oder Café</text>
+      <text x="116" y="85" font-size="27" fill="#354d65">Drucke den Code fürs Gäste-WLAN aus.</text>
+    </g>
+  </g>
+</svg>
