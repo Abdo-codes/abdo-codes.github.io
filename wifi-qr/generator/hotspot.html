@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; form-action 'none'; base-uri 'none'">
+  <title>Make a Personal Hotspot QR code</title>
+  <style>
+    * { box-sizing: border-box }
+    body { margin: 0; color: #172e35; background: #edf6f5; font: 16px/1.45 system-ui, sans-serif }
+    main { padding: clamp(14px, 4vw, 24px); max-width: 500px; margin: auto }
+    h1 { margin: 0 0 10px; font-size: 1.25rem }
+    label { display: block; margin-top: 12px; font-weight: 600 }
+    input, button { font: inherit; border-radius: 10px; padding: 11px; width: 100% }
+    input { border: 1px solid #718a91; margin-top: 4px; background: white; color: inherit }
+    button { margin-top: 14px; cursor: pointer; border: 0; font-weight: 650; color: white; background: #08605a }
+    p { margin: 8px 0; font-size: .94rem }
+    svg { display: block; margin: auto; width: min(100%, 248px); border-radius: 10px }
+    [role=alert] { color: #942e12 }
+  </style>
+  <script defer src="./qr.js"></script>
+  <script defer src="./hotspot.js"></script>
+</head>
+<body>
+  <main>
+    <h1>Make a hotspot QR code</h1>
+    <div id="entry">
+      <p>Your details stay in this browser. Anyone with the code can read the password.</p>
+      <label for="phone">Exact iPhone name</label>
+      <input id="phone" type="text" required autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Sam’s iPhone">
+      <label for="secret">Hotspot password</label>
+      <input id="secret" type="password" required autocomplete="off" autocapitalize="off" spellcheck="false">
+      <button id="generate" type="button" disabled>Show QR code</button>
+      <noscript>Turn on JavaScript to make a code, or join manually in Wi-Fi settings.</noscript>
+      <p role="alert" id="error"></p>
+    </div>
+    <div id="result" hidden>
+      <div id="code"></div>
+      <p>Scan with the other phone, then clear the code.</p>
+      <button id="clear" type="button">Clear code</button>
+    </div>
+  </main>
+</body>
+</html>

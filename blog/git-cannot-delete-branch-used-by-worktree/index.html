@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Git says “cannot delete branch used by worktree”</title>
+    <meta name="description" content="Use the path in Git’s error to find the checkout, keep the folder if you need it, and check that your changes reached the right branch.">
+    <meta name="keywords" content="git cannot delete branch used by worktree, error cannot delete branch used by worktree, git branch -d used by worktree, git worktree active rebase, git worktree prune missing drive, DiskSage">
+    <link rel="canonical" href="https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/">
+    <meta property="og:site_name" content="Abdelrahman Eita">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="Git says “cannot delete branch used by worktree”">
+    <meta property="og:description" content="Use the path in Git’s error to find the checkout, keep the folder if you need it, and check that your changes reached the right branch.">
+    <meta property="og:image" content="https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="Git says “cannot delete branch used by worktree”">
+    <meta property="article:published_time" content="2026-12-16T15:00:00Z">
+    <meta property="article:modified_time" content="2026-12-16T15:00:00Z">
+    <meta property="article:author" content="https://yoloabdo.com/">
+    <meta property="article:section" content="Developer tools">
+    <meta property="article:tag" content="Git">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@yoloabdo">
+    <meta name="twitter:title" content="Git says “cannot delete branch used by worktree”">
+    <meta name="twitter:description" content="Use the path in Git’s error to find the checkout, keep the folder if you need it, and check that your changes reached the right branch.">
+    <meta name="twitter:image" content="https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/og-image.jpg">
+    <meta name="twitter:image:alt" content="Git says “cannot delete branch used by worktree”">
+    <meta name="author" content="Abdelrahman Eita">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9f7">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0c0c0e">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="help" href="/llms.txt" type="text/plain" title="LLM context">
+    <link rel="alternate" type="application/atom+xml" href="/blog/feed.xml" title="Abdelrahman Eita's blog">
+    <link rel="stylesheet" href="/blog/assets/blog.css?v=20261128">
+    <script src="/blog/assets/theme.js"></script>
+    <script>/* No Google Analytics on local hosts or on a device opted out with ?notrack (undo with ?track) */(function(){var q=location.search,off=/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)||/[?&]notrack\b/.test(q);try{if(/[?&]notrack\b/.test(q))localStorage.setItem("notrack","1");if(/[?&]track\b/.test(q))localStorage.removeItem("notrack");off=off||!!localStorage.getItem("notrack")}catch(e){}if(off)window["ga-disable-G-MKWK9CX2JJ"]=true})();</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKWK9CX2JJ"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-MKWK9CX2JJ");</script>
+    <script src="/assets/track.js" defer></script>
+    <style>
+        .prose code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.88em; background: var(--accent-soft); padding: 1px 6px; border-radius: 6px; overflow-wrap: anywhere; }
+        .prose pre { background: #0e1a16; color: #d8efe2; border-radius: 14px; padding: 16px 18px; overflow-x: auto; font-size: 14.5px; line-height: 1.55; }
+        .prose pre code { background: none; padding: 0; color: inherit; font-size: inherit; overflow-wrap: normal; }
+        .compare { min-width: 720px; }
+        .compare td, .compare th { min-width: 0 !important; }
+        .app-cta .actions a.gh { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 12px; background: var(--sajdah-emerald); color: #06201a; font-weight: 700; text-decoration: none; }
+        .app-cta .actions a.gh:hover { filter: brightness(1.08); }
+    </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+        {"@type": "BlogPosting", "@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#post", "headline": "Git says “cannot delete branch used by worktree”", "description": "Use the path in Git’s error to find the checkout, keep the folder if you need it, and check that your changes reached the right branch.", "url": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/", "mainEntityOfPage": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/", "image": ["https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/og-image.jpg", {"@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#img-diagram"}, {"@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#img-prune"}], "datePublished": "2026-12-16T15:00:00Z", "dateModified": "2026-12-16T15:00:00Z", "inLanguage": "en", "articleSection": "Developer tools", "keywords": ["git cannot delete branch used by worktree", "cannot delete branch used by worktree", "git branch -d error", "git worktree active rebase", "git worktree prune external drive"], "author": {"@type": "Person", "@id": "https://yoloabdo.com/#person", "name": "Abdelrahman Eita", "url": "https://yoloabdo.com/"}, "publisher": {"@id": "https://yoloabdo.com/#person"}, "about": {"@type": "SoftwareSourceCode", "name": "DiskSage", "description": "A free, open-source macOS menu-bar utility whose Homebrew edition includes a manual Git Worktrees review.", "codeRepository": "https://github.com/Abdo-codes/DiskSage", "license": "https://opensource.org/licenses/MIT", "programmingLanguage": "Swift", "runtimePlatform": "macOS 14 or later"}, "isPartOf": {"@id": "https://yoloabdo.com/blog/#blog"}},
+        {"@type": "ImageObject", "@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#img-diagram", "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/diagram.webp", "contentUrl": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/diagram.webp", "width": 1400, "height": 520, "name": "How a linked Git worktree connects to a shared repository and branch", "caption": "A linked worktree keeps its own checkout folder and admin link while sharing branches and commits with the main repository.", "representativeOfPage": true},
+        {"@type": "ImageObject", "@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#img-prune", "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/remove-vs-prune.webp", "contentUrl": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/remove-vs-prune.webp", "width": 1400, "height": 570, "name": "Comparison of git worktree remove and git worktree prune", "caption": "Use git worktree remove for an existing checkout you no longer need, and preview git worktree prune only for genuinely deleted folders."},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://yoloabdo.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://yoloabdo.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Fix cannot delete branch used by worktree", "item": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/"}]}
+    ]}</script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="glow" aria-hidden="true"></div>
+    <div class="page">
+        <header class="topbar">
+            <a class="wordmark mono" href="/"><b>~</b>/yoloabdo</a>
+            <nav class="topnav" aria-label="Site">
+                <a href="/apps/">Apps</a>
+                <a href="/blog/">Blog</a>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+                    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </nav>
+        </header>
+
+        <main id="main">
+        <article>
+            <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Cannot delete branch used by worktree</nav>
+            <p class="eyebrow mono">Developer tools · Git Troubleshooting</p>
+            <h1 class="post-title">Git says “cannot delete branch used by worktree”</h1>
+            <p class="dek">You merged the pull request. You switched back to main. Why does Git still think you’re using the branch? The clue is the path at the end of the error.</p>
+            <div class="byline">
+                <img src="/images/optimized/profile.webp" alt="" width="36" height="36">
+                <span><a href="/">Abdelrahman Eita</a> · Published <time datetime="2026-12-16">16 December 2026</time> · 6 min read</span>
+            </div>
+
+            <div class="prose">
+                <p>Here is the exact error Git prints when another checkout still holds the branch:</p>
+                <pre><code>$ git branch -d feature/billing-fix
+error: cannot delete branch 'feature/billing-fix' used by worktree at '/Users/alex/src/app-billing'</code></pre>
+                <p>Per the <a href="https://git-scm.com/docs/git-branch" target="_blank" rel="noopener">official git-branch documentation</a>, Git refuses to delete any branch currently checked out—or being rebased—in any linked worktree, even if you try a stronger flag. That guard exists to prevent leaving another working tree pointing at a nonexistent branch. If you keep running into stray checkouts across multiple macOS repositories, I built <a href="/disksage/">DiskSage</a> (my free, open-source macOS app, whose Homebrew edition includes a visual Git Worktrees review that shows branch state, ignored files, and locks before you remove a checkout, while always keeping branches for you to delete once confirmed). For the broader command guide on removing worktrees, see <a href="/blog/git-worktree-remove-keep-branch/">git worktree remove: delete the folder, keep the branch</a>.</p>
+
+                <figure class="hero-figure">
+                    <img src="/blog/git-worktree-remove-keep-branch/diagram.webp" width="1400" height="520" style="aspect-ratio: 1400 / 520" alt="Diagram showing how a linked worktree links its checkout folder and admin entry to shared repository branches" fetchpriority="high">
+                    <figcaption>Git blocks branch deletion until the linked worktree stops pointing at that branch.</figcaption>
+                </figure>
+
+                <h2 id="inspect-first">Start with one read-only command</h2>
+                <p>Before changing anything, inspect every registered worktree in the repository:</p>
+                <pre><code>git worktree list --porcelain</code></pre>
+                <p>Find the block matching the path printed in your error message, then follow the exact case that fits your situation below.</p>
+
+                <h2 id="keep-folder">Case 1: Keep the folder and free the branch</h2>
+                <p>Maybe you spent half the morning setting up that folder and just want to retire the branch name. Check the path first. If you see changes or a Git operation in progress, stop here and finish or save that work. Otherwise choose <strong>one</strong> of the two options below.</p>
+                <pre><code>git -C /Users/alex/src/app-billing status --short --ignored --untracked-files=all</code></pre>
+                <p><strong>Option A.</strong> Stay at the same commit and free the branch name.</p>
+                <pre><code>git -C /Users/alex/src/app-billing switch --detach HEAD</code></pre>
+                <p><strong>Option B.</strong> Start your next branch in the same folder. Replace <code>origin/main</code> with your starting point.</p>
+                <pre><code>git -C /Users/alex/src/app-billing switch --no-overwrite-ignore --no-track -c feature/next-task origin/main</code></pre>
+                <p>Detaching at the same commit leaves the files in place. Start a new branch before making more commits there. If you switch to a different commit instead, back up your local files first.</p>
+
+                <h2 id="active-rebase">Case 2: Check for an unfinished rebase or bisect</h2>
+                <p>A rebase or bisect can keep a branch busy even when the checkout says <code>detached</code>. Check the operation in the folder named by the error.</p>
+                <pre><code>git -C /Users/alex/src/app-billing status</code></pre>
+                <p>If Git reports <code>interactive rebase in progress</code> (or <code>rebase in progress</code>), resolve it cleanly inside that worktree before touching the branch:</p>
+                <ul>
+                    <li>Want to keep the rebased changes? Finish conflicts and run <code>git -C /Users/alex/src/app-billing rebase --continue</code>.</li>
+                    <li>Only use <code>git rebase --abort</code> in that worktree if you intend to abandon the rebase. Save any conflict resolutions you want to keep first.</li>
+                </ul>
+
+                <p>Running a bisect? Once you’ve finished and recorded the result, run <code>git -C /Users/alex/src/app-billing bisect reset</code>. This usually checks out your original branch again, so follow Case 1 to free it.</p>
+
+                <h2 id="remove-folder">Case 3: The folder exists and you are done with it</h2>
+                <p>If you no longer need that checkout folder at all, inspect both tracked changes <em>and</em> ignored files before removing it—because a clean <code>git worktree remove</code> deletes ignored files like <code>.env</code> silently (per the <a href="https://git-scm.com/docs/git-worktree#Documentation/git-worktree.txt-remove" target="_blank" rel="noopener">git-worktree docs</a>):</p>
+                <pre><code>git -C /Users/alex/src/app-billing status --short --ignored --untracked-files=all</code></pre>
+                <p>Check that no session is using the folder. Save any local work, including ignored files. If HEAD is detached, <a href="/blog/clean-up-codex-claude-worktrees/#audit">protect its commits first</a>. Run the next command from your main checkout only when you’re ready to lose this folder and everything left in it.</p>
+                <pre><code>git worktree remove /Users/alex/src/app-billing</code></pre>
+                <p>If you are cleaning up worktrees created by Codex or Claude Code, follow our dedicated <a href="/blog/clean-up-codex-claude-worktrees/">Codex and Claude Code worktree audit</a> so you do not interrupt an active agent thread or lose detached HEAD commits.</p>
+
+                <h2 id="missing-folder">Case 4: The folder is missing — external volume vs. stale registration</h2>
+                <figure>
+                    <img src="/blog/git-worktree-remove-keep-branch/remove-vs-prune.webp" width="1400" height="570" style="aspect-ratio: 1400 / 570" loading="lazy" alt="Comparison of git worktree remove versus git worktree prune for existing and missing folders">
+                    <figcaption>Only prune when the folder is genuinely gone—never when a removable drive is simply unplugged.</figcaption>
+                </figure>
+                <p>If the path in the error message does not exist on disk right now, pause and ask <em>why</em> it is missing before running prune:</p>
+                <ul>
+                    <li><strong>Unmounted external drive, network share, or disk image:</strong> if the worktree lives on a removable volume that is currently disconnected, <strong>do not run <code>git worktree prune</code></strong>. Pruning removes Git's registration for an unlocked missing path while your files are still sitting on that drive. Reconnect the volume first, then use Case 1 or Case 3. In the future, protect removable-drive worktrees with <code>git worktree lock --reason "external drive" &lt;path&gt;</code> (as recommended in the <a href="https://git-scm.com/docs/git-worktree#Documentation/git-worktree.txt-lock" target="_blank" rel="noopener">git-worktree lock docs</a>).</li>
+                    <li><strong>Stale registration after manual deletion:</strong> if you already deleted the folder yourself earlier and <code>git worktree list --porcelain</code> marks it <code>prunable</code>, preview what Git will clean up first:</li>
+                </ul>
+                <pre><code>git worktree prune --dry-run --verbose</code></pre>
+                <p>Confirm the dry run lists only the deleted worktree you expect, then run:</p>
+                <pre><code>git worktree prune</code></pre>
+
+                <h2 id="verify-before-delete">One last check before running <code>git branch -d</code></h2>
+                <p>Once the worktree is switched, removed, or pruned, confirm the branch's commits are truly integrated into your target branch (such as <code>main</code> or <code>origin/main</code>) before deleting it:</p>
+                <pre><code># Refresh remote-tracking refs. Substitute your actual remote and target branch.
+git fetch origin
+
+# List commits on the branch that are not yet in origin/main
+git log --oneline origin/main..feature/billing-fix
+
+# Check patch-equivalent commits (helpful after rebases)
+git cherry -v origin/main feature/billing-fix</code></pre>
+                <p>If the log is empty after a successful fetch, the target contains every commit from the branch. If you see commits, stop and compare them with the merged pull request. Squashing and rebasing change commit IDs. Keep the branch if there’s any doubt.</p>
+                <p>Once you’ve confirmed the work is safe, run this from your main checkout:</p>
+                <pre><code>git branch -d feature/billing-fix</code></pre>
+                <p><code>-d</code> checks the branch’s configured upstream, or HEAD if it has no upstream. That might be a feature branch on the remote. It’s why we checked <code>origin/main</code> separately. If Git refuses, keep the branch while you check the history.</p>
+            </div>
+
+            <aside class="app-cta" aria-labelledby="cta-title">
+                <img class="icon" src="/disksage/app-icon-256.webp" alt="" width="72" height="72">
+                <div>
+                    <h2 id="cta-title">DiskSage: see every worktree and lock across your Mac</h2>
+                    <p>Inspect worktree paths, active operations, ignored files, and commit status across repositories before removing any checkout. Free and open source (MIT, macOS 14+): <code>brew install --cask Abdo-codes/tap/disksage</code>.</p>
+                </div>
+                <div class="actions">
+                    <a class="gh" href="/disksage/" data-cta="cannot-delete-branch-disksage">Explore DiskSage</a>
+                    <a class="more" href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+                </div>
+            </aside>
+        </article>
+
+        <div class="section-title"><h2>Keep reading</h2><span class="rule"></span></div>
+        <div class="post-list">
+            <a class="post-item" href="/blog/git-worktree-remove-keep-branch/">
+                <p class="meta mono">Developer tools · Updated 6 Dec 2026</p>
+                <h3>Git worktree remove: delete the folder, keep the branch</h3>
+                <p>Full command reference for removing worktrees, handling locks, and keeping branches intact.</p>
+            </a>
+            <a class="post-item" href="/blog/clean-up-codex-claude-worktrees/">
+                <p class="meta mono">Developer tools · 16 Dec 2026</p>
+                <h3>Clean up Codex and Claude Code worktrees without losing work</h3>
+                <p>A safe one-at-a-time audit for AI coding agent checkouts, detached HEADs, and ignored files.</p>
+            </a>
+            <a class="post-item" href="/blog/xcode-deriveddata-safe-to-delete/">
+                <p class="meta mono">Developer tools · Updated 6 Dec 2026</p>
+                <h3>Is Xcode DerivedData safe to delete? Every folder</h3>
+                <p>Reclaim macOS developer disk space safely across DerivedData, simulators, and SwiftPM caches.</p>
+            </a>
+        </div>
+        </main>
+
+        <footer class="site-footer">
+            <span>&copy; 2026 Abdelrahman Eita</span>
+            <span><a href="/disksage/">DiskSage</a> · <a href="https://github.com/Abdo-codes/DiskSage">GitHub</a> · <a href="/apps/">Apps</a> · <a href="/blog/">Blog</a></span>
+        </footer>
+    </div>
+</body>
+</html>
