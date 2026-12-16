@@ -55,13 +55,60 @@
         link.href = url.toString();
     }
 
+    // Only product landing pages, excluding support, privacy, and browser tools.
+    var productNames = {
+        'sajda': APPS['6759179587'], 'tally': APPS['6760623633'], 'tateemi': APPS['6760822504'],
+        'capybara-rush': APPS['6766263673'], 'wifi-qr': APPS['6776169783'],
+        'angry-nona': APPS['6819626561'], 'colortalk': APPS['6768992579'],
+        'swingcoach': APPS['6806616079'], 'nightcap-awake': APPS['6769450957'],
+        'baba-abdo': APPS['6821673461'], 'hona-elqahra': APPS['6831580861'],
+        'autotheorie-nl': APPS['6804648233'], 'autobees-complete': APPS['6844300502'],
+        'stampt': APPS['6763900018'], 'lugtune': APPS['6844323353'], 'hourglass': APPS['6844788638'],
+        'disksage': 'DiskSage', 'drive-town': 'Drive Town', 'kashfna': 'Kashfna'
+    };
+
+    function trackNavigation(link) {
+        if (typeof gtag !== 'function' || link.origin !== location.origin ||
+            link.pathname === location.pathname || link.hasAttribute('download')) return;
+
+        // A cross-language recommendation is not necessarily a translation.
+        var alternates = document.querySelectorAll('link[rel="alternate"][hreflang]');
+        for (var i = 0; i < alternates.length; i++) {
+            var alt = alternates[i];
+            if (alt.hreflang === 'x-default' || new URL(alt.href).pathname !== link.pathname) continue;
+            gtag('event', 'language_switch', {
+                language: document.documentElement.lang || 'en',
+                target_language: alt.hreflang,
+                placement: placement(link),
+                link_url: link.origin + link.pathname,
+                transport_type: 'beacon'
+            });
+            return;
+        }
+
+        if (!/^\/blog\/[^/]+\//.test(location.pathname)) return;
+        var match = /^\/([a-z0-9-]+)\/(?:[a-z]{2}\/)?$/.exec(link.pathname);
+        if (!match || !Object.prototype.hasOwnProperty.call(productNames, match[1])) return;
+        gtag('event', 'guide_app_click', {
+            app_name: productNames[match[1]],
+            placement: placement(link),
+            language: document.documentElement.lang || 'en',
+            link_url: link.origin + link.pathname,
+            transport_type: 'beacon'
+        });
+    }
+
     function onClick(e) {
         // Ignore right-click context menu on auxclick; only count middle-click (button 1)
         if (e.type === 'auxclick' && e.button !== 1) return;
         var el = e.target && e.target.nodeType === 1 ? e.target : e.target && e.target.parentElement;
-        var link = el && el.closest ? el.closest('a[href*="apps.apple.com"], a[href*="testflight.apple.com"]') : null;
+        var link = el && el.closest ? el.closest('a[href]') : null;
         if (!link) return;
         var beta = link.hostname === 'testflight.apple.com';
+        if (!beta && link.hostname !== 'apps.apple.com') {
+            trackNavigation(link);
+            return;
+        }
         if (!beta) addCampaign(link);
         if (typeof gtag !== 'function') return;
         var id = beta ? link.pathname.split('/').pop() : (link.href.match(/id(\d+)/) || [])[1] || '';
