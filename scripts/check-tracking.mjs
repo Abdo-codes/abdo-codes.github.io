@@ -54,4 +54,15 @@ assert.equal(events[2].target_language, 'ar')
 assert.equal(events[4].app_name, 'SwingCoach')
 assert.ok(events.every(e => e.command === 'event' && e.placement === 'inline' && e.transport_type === 'beacon'))
 assert.equal(new URL(store).searchParams.get('ct'), 'web-share-wifi-qr-code-iphone')
-console.log('Navigation, language, store and beta tracking passed.')
+events.length = 0
+location.pathname = '/'
+for (const href of ['#apps', '/blog/', '/wifi-qr/', '/apps/subpage/', 'https://example.org/apps/']) click(href)
+click('/apps/', 2)
+assert.equal(events.length, 0)
+click('/apps/?token=private#games')
+location.pathname = '/index.html'
+click('/apps/', 1)
+assert.deepEqual(events.map(e => e.name), ['home_catalog_click', 'home_catalog_click'])
+assert.ok(events.every(e => e.placement === 'inline' && e.link_url === 'https://yoloabdo.com/apps/' &&
+  e.transport_type === 'beacon'))
+console.log('Catalog, guide, language, store and beta tracking passed.')
