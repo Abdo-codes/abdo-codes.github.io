@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="620" viewBox="0 0 720 620" lang="de" role="img" aria-labelledby="title">
+  <title id="title">WLAN teilen ab iOS 18</title>
+  <rect width="720" height="620" rx="28" fill="#eef4fa"/>
+  <g font-family="Arial,sans-serif" fill="#132c45">
+    <text x="34" y="64" font-size="40" font-weight="700">WLAN teilen ab iOS 18</text>
+    <g transform="translate(22 90)">
+      <rect width="676" height="114" rx="20" fill="white"/>
+      <circle cx="57" cy="57" r="40" fill="#dcf5ee"/>
+      <path transform="translate(33 33) scale(.75)" d="M28 34a14 14 0 1 1 6 6L20 54H10V44ZM46 20h.1" fill="none" stroke="#086858" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="48" font-size="30" font-weight="700">Passwörter öffnen</text>
+      <text x="116" y="85" font-size="27" fill="#354d65">Entsperre die App mit Face ID oder Code.</text>
+    </g>
+    <g transform="translate(22 216)">
+      <rect width="676" height="114" rx="20" fill="white"/>
+      <circle cx="57" cy="57" r="40" fill="#dcf5ee"/>
+      <path transform="translate(33 33) scale(.75)" d="M6 24Q32 0 58 24M15 34Q32 17 49 34M24 44Q32 36 40 44M32 53h.1" fill="none" stroke="#086858" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="48" font-size="30" font-weight="700">WLAN auswählen</text>
+      <text x="116" y="85" font-size="27" fill="#354d65">Tippe auf das WLAN-Symbol.</text>
+    </g>
+    <g transform="translate(22 342)">
+      <rect width="676" height="114" rx="20" fill="white"/>
+      <circle cx="57" cy="57" r="40" fill="#dcf5ee"/>
+      <path transform="translate(33 33) scale(.75)" d="M8 33l16 16L56 15" fill="none" stroke="#086858" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="48" font-size="30" font-weight="700">Netzwerk finden</text>
+      <text x="116" y="85" font-size="27" fill="#354d65">Wähle den Namen deines WLANs.</text>
+    </g>
+    <g transform="translate(22 468)">
+      <rect width="676" height="114" rx="20" fill="white"/>
+      <circle cx="57" cy="57" r="40" fill="#dcf5ee"/>
+      <path transform="translate(33 33) scale(.75)" d="M8 8h17v17H8zM39 8h17v17H39zM8 39h17v17H8zM39 39h8v8h9M39 55h1M56 36v1" fill="none" stroke="#086858" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="48" font-size="30" font-weight="700">QR-Code zeigen</text>
+      <text x="116" y="85" font-size="27" fill="#354d65">Tippe auf „Netzwerk-QR-Code anzeigen“.</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="494" viewBox="0 0 720 494" lang="de" role="img" aria-labelledby="title">
+  <title id="title">Dein persönlicher Hotspot</title>
+  <rect width="720" height="494" rx="28" fill="#eef4fa"/>
+  <g font-family="Arial,sans-serif" fill="#132c45">
+    <text x="34" y="64" font-size="40" font-weight="700">Dein persönlicher Hotspot</text>
+    <g transform="translate(22 90)">
+      <rect width="676" height="114" rx="20" fill="white"/>
+      <circle cx="57" cy="57" r="40" fill="#dcf5ee"/>
+      <path transform="translate(33 33) scale(.75)" d="M6 24Q32 0 58 24M15 34Q32 17 49 34M24 44Q32 36 40 44M32 53h.1" fill="none" stroke="#086858" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="48" font-size="30" font-weight="700">Freigabe einschalten</text>
+      <text x="116" y="85" font-size="27" fill="#354d65">Erlaube den Zugriff für andere.</text>
+    </g>
+    <g transform="translate(22 216)">
+      <rect width="676" height="114" rx="20" fill="white"/>
+      <circle cx="57" cy="57" r="40" fill="#dcf5ee"/>
+      <path transform="translate(33 33) scale(.75)" d="M28 34a14 14 0 1 1 6 6L20 54H10V44ZM46 20h.1" fill="none" stroke="#086858" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="48" font-size="30" font-weight="700">Daten eintragen</text>
+      <text x="116" y="85" font-size="27" fill="#354d65">Nutze iPhone-Namen, Passwort und WPA.</text>
+    </g>
+    <g transform="translate(22 342)">
+      <rect width="676" height="114" rx="20" fill="white"/>
+      <circle cx="57" cy="57" r="40" fill="#dcf5ee"/>
+      <path transform="translate(33 33) scale(.75)" d="M8 8h17v17H8zM39 8h17v17H39zM8 39h17v17H8zM39 39h8v8h9M39 55h1M56 36v1" fill="none" stroke="#086858" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="116" y="48" font-size="30" font-weight="700">Code als Foto sichern</text>
+      <text x="116" y="85" font-size="27" fill="#354d65">Hotspot einschalten und scannen lassen.</text>
+    </g>
+  </g>
+</svg>

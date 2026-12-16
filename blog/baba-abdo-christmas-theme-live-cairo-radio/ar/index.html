@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>كيف بنينا ثيم الكريسماس وراديو مصر المباشر داخل لعبة «كشري بابا عبده»</title>
+    <title>هندسة الصوت في «كشري بابا عبده»: الراديو المباشر وثيم الكريسماس</title>
     <meta name="keywords" content="كشري بابا عبده, ثيم الكريسماس, راديو مصر المباشر, لعبة طبخ مصرية, صوتيات الألعاب iOS, AVAudioEngine, AVPlayer, SpriteKit">
-    <meta name="description" content="كواليس بناء ثيم «كريسماس عند بابا عبده» مع المعاينة الحيّة، وبناء «راديو مصر المباشر» بـ 14 محطة مع أسطوانات 78 لفة من غير نت داخل اللعبة.">
+    <meta name="description" content="إزاي بننقل الصوت من أسطوانات المحل للبث المباشر من غير صمت، ونوطّي الراديو وقت طلب الزبون؟ كواليس برمجة الصوت وإضاءة الكريسماس في كشري بابا عبده.">
     <link rel="canonical" href="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/">
     <link rel="alternate" hreflang="en" href="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/">
     <link rel="alternate" hreflang="ar" href="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/">
@@ -14,14 +14,15 @@
     <meta property="og:url" content="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/">
     <meta property="og:site_name" content="Abdelrahman Eita">
     <meta property="og:locale" content="ar_AR">
-    <meta property="og:title" content="كيف بنينا ثيم الكريسماس وراديو مصر المباشر داخل لعبة «كشري بابا عبده»">
-    <meta property="og:description" content="كواليس بناء ثيم «كريسماس عند بابا عبده» مع المعاينة الحيّة، وبناء «راديو مصر المباشر» بـ 14 محطة مع أسطوانات 78 لفة من غير نت داخل اللعبة.">
+    <meta property="og:title" content="هندسة الصوت في «كشري بابا عبده»: الراديو المباشر وثيم الكريسماس">
+    <meta property="og:description" content="إزاي بننقل الصوت من أسطوانات المحل للبث المباشر من غير صمت، ونوطّي الراديو وقت طلب الزبون؟ كواليس برمجة الصوت وإضاءة الكريسماس في كشري بابا عبده.">
     <meta property="og:image" content="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:alt" content="واجهة باقة كريسماس عند بابا عبده وقت الغروب: المحل بالأنوار الدافية وطبق الكشري الأحمر وجرس العيد والاستيكر وأزرار المقارنة المباشرة.">
     <meta property="article:published_time" content="2026-12-08T13:00:00Z">
+    <meta property="article:modified_time" content="2026-12-16T12:00:00Z">
     <meta property="article:author" content="https://yoloabdo.com/">
     <meta property="article:section" content="Engineering">
     <meta property="article:tag" content="Baba Abdo">
@@ -30,8 +31,8 @@
     <meta property="article:tag" content="StoreKit 2">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:creator" content="@yoloabdo">
-    <meta name="twitter:title" content="كيف بنينا ثيم الكريسماس وراديو مصر المباشر داخل لعبة «كشري بابا عبده»">
-    <meta name="twitter:description" content="كواليس بناء ثيم «كريسماس عند بابا عبده» مع المعاينة الحيّة، وبناء «راديو مصر المباشر» بـ 14 محطة مع أسطوانات 78 لفة من غير نت داخل اللعبة.">
+    <meta name="twitter:title" content="هندسة الصوت في «كشري بابا عبده»: الراديو المباشر وثيم الكريسماس">
+    <meta name="twitter:description" content="إزاي بننقل الصوت من أسطوانات المحل للبث المباشر من غير صمت، ونوطّي الراديو وقت طلب الزبون؟ كواليس برمجة الصوت وإضاءة الكريسماس في كشري بابا عبده.">
     <meta name="twitter:image" content="https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/og-image.jpg">
     <meta name="twitter:image:alt" content="واجهة باقة كريسماس عند بابا عبده وقت الغروب: المحل بالأنوار الدافية وطبق الكشري الأحمر وجرس العيد والاستيكر وأزرار المقارنة المباشرة.">
     <meta name="author" content="Abdelrahman Eita">
@@ -60,8 +61,8 @@
     {
       "@type": "BlogPosting",
       "@id": "https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/#post",
-      "headline": "كيف بنينا ثيم الكريسماس وراديو مصر المباشر داخل لعبة «كشري بابا عبده»",
-      "description": "كواليس بناء ثيم «كريسماس عند بابا عبده» مع المعاينة الحيّة، وبناء «راديو مصر المباشر» بـ 14 محطة مع أسطوانات 78 لفة من غير نت داخل اللعبة.",
+      "headline": "هندسة الصوت في «كشري بابا عبده»: الراديو المباشر وثيم الكريسماس",
+      "description": "إزاي بننقل الصوت من أسطوانات المحل للبث المباشر من غير صمت، ونوطّي الراديو وقت طلب الزبون؟ كواليس برمجة الصوت وإضاءة الكريسماس في كشري بابا عبده.",
       "url": "https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/",
       "mainEntityOfPage": "https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/ar/",
       "image": [
@@ -71,7 +72,7 @@
         "https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/06-cairo-radio-tuner.webp"
       ],
       "datePublished": "2026-12-08T13:00:00Z",
-      "dateModified": "2026-12-08T13:00:00Z",
+      "dateModified": "2026-12-16T12:00:00Z",
       "inLanguage": "ar",
       "articleSection": "Engineering",
       "keywords": [
@@ -108,10 +109,10 @@
       "mainEntity": [
         {
           "@type": "Question",
-          "name": "هل تحديث 1.3 بثيم الكريسماس والراديو المباشر نزل على App Store؟",
+          "name": "إزاي صوت الزبون بيفضل واضح والراديو شغّال؟",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "أجواء القاهرة الصوتية الأوفلاين وراديو الرف 78 لفة متاحة الآن في الإصدار 1.2 على App Store. أما باقة «كريسماس عند بابا عبده» و«راديو مصر المباشر» فتم بناؤهما لتحديث 1.3 الذي وافقت عليه Apple وجاهز للإطلاق التالي."
+            "text": "أول ما الزبون يتكلم، اللعبة بتحط سقف مؤقت لصوت الراديو. لو الصوت واطي أصلًا، بيفضل واطي. ولما الكلام يخلص، اللعبة بترجع تستخدم مستوى الصوت اللي اختاره اللاعب."
           }
         },
         {
@@ -182,27 +183,23 @@
                 </button>
             </nav>
         </header>
-
         <main id="main">
         <article>
             <nav class="crumbs" aria-label="مسار التنقل"><a href="/">الرئيسية</a> / <a href="/blog/">المدونة</a> / ثيم الكريسماس وراديو مصر في كشري بابا عبده</nav>
             <p class="eyebrow">كواليس البناء · كشري بابا عبده · <a href="../" hreflang="en" lang="en">Read in English</a></p>
-            <h1 class="post-title">كيف بنينا ثيم الكريسماس وراديو مصر المباشر داخل لعبة «كشري بابا عبده»</h1>
-            <p class="dek">قصة إعادة رسم محل الكشري للعيد بواجهة معاينة حيّة وقابلة للّعب، ودمج أسطوانات القاهرة القديمة من غير نت مع 13 محطة راديو مصرية مباشرة على رفّ المطبخ.</p>
+            <h1 class="post-title">هندسة الصوت في «كشري بابا عبده»: الراديو المباشر وثيم الكريسماس</h1>
+            <p class="dek">الزبون بيقول «من غير بصل» في نفس اللحظة اللي المذيع بيعلي صوته. إزاي نسمع الطلب من غير ما نطفي الراديو؟ وإزاي نغيّر نور المحل للكريسماس من غير ما نغيّر مكان اللعب؟</p>
             <div class="byline">
                 <img src="/images/optimized/profile.webp" alt="" width="36" height="36">
-                <span><a href="/">عبد الرحمن عيطة</a> · <time datetime="2026-12-08">8 ديسمبر 2026</time></span>
+                <span><a href="/">عبد الرحمن عيطة</a> · <time datetime="2026-12-08">8 ديسمبر 2026</time> · تحديث <time datetime="2026-12-16">16 ديسمبر 2026</time></span>
             </div>
-
             <figure class="hero-figure">
                 <img src="../01-christmas-kitchen-final.webp" width="1200" height="555" style="aspect-ratio: 1200 / 555" alt="أبونا مينا عند كاونتر كشري بابا عبده في المطبخ المزيّن للكريسماس: أنوار دافية وإكليل خضرة وشجرة عيد من الباب وطبق كشري أحمر بلمعة دهبي." fetchpriority="high">
                 <figcaption>مطبخ الكريسماس النهائي وقت النهار في تحديث 1.3: إعادة رسم الغرفة وإضاءتها بالكامل حول الكاونتر بدل لصق شجرة فوق الحائط العادي.</figcaption>
             </figure>
-
             <div class="prose">
                 <p>لما تدخل محل شعبي في القاهرة في عصاري ديسمبر، أول حاجتين تحس بيهم قبل ما تطلب طبقك هما لون النور اللي داخل من الباب المفتوح، وصوت الراديو الصغير اللي محطوط على الرف. ولما بدأنا نضيف ترقيات اختيارية داخل <a href="/baba-abdo/">«كشري بابا عبده»</a> (<a href="/baba-abdo/en/" lang="en">Baba Abdo</a>)، كان الهدف إن الإحساسين دول يشتغلوا كجزء طبيعي من المطبخ نفسه، مش أزرار شكلية في قائمة إعدادات.</p>
-                <p>نقطة سريعة عن التوقيت قبل التفاصيل التقنية: أصوات الشارع والقهوة وأسطوانات راديو الرف <span dir="ltr">78 RPM</span> الأوفلاين شغالة بالفعل الآن في الإصدار <strong>1.2</strong> على App Store، أما باقة <strong>«كريسماس عند بابا عبده»</strong> و<strong>«راديو مصر المباشر»</strong> فبنيناهم لإصدار <strong>1.3</strong> الذي وافقت عليه Apple بالفعل وجاهز للطرح التالي. اللعبة الأساسية تظل مجانية تمامًا ومن غير إعلانات ولا اشتراكات، والترقيتان اختياريتان بسعر ثابت لمرة واحدة (<span dir="ltr">$0.99</span>) مع تجربة حيّة مجانية لكل واحدة قبل أي قرار.</p>
-
+                <p>لو عايز تعرف إيه اللي اتضاف للّعبة، شوف <a href="/blog/baba-abdo-1-3-release-notes/ar/">تفاصيل تحديث 1.3</a>. هنا هنفتح الكود ونشوف <a href="#dialogue-mix">إزاي بنظبط صوت الراديو وقت الكلام</a>.</p>
                 <aside class="summary">
                     <h2>ملخص ما بنيناه</h2>
                     <ul>
@@ -211,7 +208,6 @@
                         <li><strong>راديو مصر المباشر (<code dir="ltr">AVPlayer</code> + <code dir="ltr">AVAudioEngine</code>):</strong> 14 محطة (13 بث مباشر من القاهرة وإذاعات القرآن + وضع 78 لفة أوفلاين)، تبديل صامت مضمون الفريمات، مراقب اتصال <code dir="ltr">8 s / 12 s</code>، وتوطية تلقائية وقت الزحمة والحوار.</li>
                     </ul>
                 </aside>
-
                 <nav class="toc" aria-label="في هذه التدوينة">
                     <ul>
                         <li><a href="#why-atmosphere">ليه النور والراديو جزء من الكاونتر؟</a></li>
@@ -224,19 +220,15 @@
                         <li><a href="#faq">أسئلة شائعة</a></li>
                     </ul>
                 </nav>
-
                 <h2 id="why-atmosphere">ليه النور والراديو جزء من الكاونتر؟</h2>
                 <p>الخلفية الثابتة بتنجح في أول يوم، لكن بعد أسبوع لعب العين بتلاحظ إن الحيطان مبتتغيرش من فتح الصبح لحد قفل بالليل. ولو حطيت صورة شجرة كريسماس لوحدها على البلاط الأخضر الكلاسيكي، بتبان مقصوصة في خمس ثواني. ونفس الكلام في الصوت: أي مقطع قهوة مدته 30 ثانية بيتحول بعد ورديتين إلى صوت متكرر ممل.</p>
                 <p>عشان كده تعاملنا مع الجو العام كحالة حقيقية جوه عالم <code dir="ltr">SpriteKit</code> و<code dir="ltr">UIKit</code> نفسه، مش طبقة زينة سطحية.</p>
-
                 <h2 id="christmas-repaint">من شجرة ملزوقة إلى إعادة رسم المحل بالكامل</h2>
                 <p>في أول تجربة لثيم الكريسماس، سيبنا خلفية المحل العادية كما هي وحطينا فوقها لمبات خفيفة وشجرة صغيرة في الركن وإكليل على الباب. الصورة التالية من النسخة المبكرة دي بتوضّح المشكلة فورًا: الزينة عايمة فوق حيطان منوّرة بنور شمس عادي مش متفاعل معاها.</p>
-
                 <figure>
                     <img src="../02-christmas-early-tree.webp" width="1200" height="555" style="aspect-ratio: 1200 / 555" alt="نسخة أولية من مطبخ الكريسماس مع إضافة شجرة وإكليل وفروع زينة فوق خلفية المحل الكلاسيكية مباشرة." loading="lazy">
                     <figcaption>النموذج المبكر: لصق عناصر الزينة فوق الخلفية الكلاسيكية خلى الأنوار والشجرة تبان منفصلة عن إضاءة المحل.</figcaption>
                 </figure>
-
                 <p>الحل كان إعادة رسم الغرفة بالكامل في ثلاث أوقات لليوم: الصبح، ونهار الخدمة، والمغرب وقت القفلة. داخل <code dir="ltr">ShopWorldRegistration</code> بتشتغل كل المشاهد على كاميرا موحّدة <code dir="ltr">667×375</code> نقطة مع هوامش ممتدة (<span dir="ltr">outpaint</span> بعرض <code dir="ltr">1671 px / 1672 px</code>) عشان شاشات الآيفون والآيباد في تقسيم الشاشة تفضل مليانة بدون حواف سوداء.</p>
                 <p>وعشان ما نضغطش الذاكرة للي بيلعب بالمحل الكلاسيكي، بيقوم <code dir="ltr">ShopWorldArt</code> بتحميل الزوج النشط فقط في <code dir="ltr">seasonalRoomImages</code> ويمسحه أول ما ترجع للشكل العادي. وبتكمل الباقة التجربة في باقي التفاصيل:</p>
                 <ul>
@@ -244,26 +236,20 @@
                     <li><strong>المطبخ والرنّة:</strong> طبق كشري أحمر بحافة دهبي ونجمة، ونغمة جرس جديدة بروح العيد (<code dir="ltr">christmas-serve-bell.wav</code>)، وإيصالات قفلة بطابع العيد.</li>
                     <li><strong>استيكرات وأيقونة مع حماية الاسترجاع:</strong> <strong>7 استيكرات لواتساب بالعامية المصرية</strong> (زي «سانتا طلب شطّة» و«بابا نويل وصل» و«الهدية كشري» و«دلّعني يا سانتا»)، وأيقونة كريسماس للشاشة الرئيسية عبر <code dir="ltr">ChristmasAppIcon</code> مع رجوع تلقائي للأيقونة العادية لو حصل إلغاء أو استرجاع للمعاملة (<code dir="ltr">shouldResetIcon</code>).</li>
                 </ul>
-
                 <h2 id="live-storefront">تحويل شاشة الشراء إلى محل حقيقي يتجرّب</h2>
                 <p>كتالوج نصوص يقولك «زينة + طبق + 7 استيكرات» مبيوصّلش الجو. لذلك <code dir="ltr">ChristmasPackView</code> بيعرض نفس <code dir="ltr">ShopWorldView</code> الحيّة جوه SwiftUI عبر <code dir="ltr">ChristmasStorefrontWorld</code> بدل صورة ثابتة.</p>
-
                 <figure>
                     <img src="../03-christmas-storefront-dusk.webp" width="1200" height="552" style="aspect-ratio: 1200 / 552" alt="واجهة عرض كريسماس عند بابا عبده وقت المغرب مع أزرار التبديل المباشر للشكل العادي والنهار وطبق العيد والجرس والاستيكر وأيقونة اللعبة على الكاونتر." loading="lazy">
                     <figcaption>واجهة الغروب التفاعلية: المحل الحقيقي شغال خلف عناصر SwiftUI مع تبديل حي بين العادي والكريسماس، والنهار والمغرب.</figcaption>
                 </figure>
-
                 <p>كل حاجة على الكاونتر شغالة قبل الشراء: تقدر تقلّب لحظيًا بين العادي والكريسماس وبين الصبح والمغرب، وتدوس على الجرس عشان تسمع نغمة الكريسماس مع دعم كامل لـ <span dir="ltr">VoiceOver</span>. والأهم إنك تقدر تفتح <code dir="ltr">ChristmasSampleOrderView</code> وتعمل لحسن طبق كريسماس تذوّق ببلاش بصوته الكامل.</p>
-
                 <figure>
                     <img src="../04-christmas-hassan-tasting.webp" width="1200" height="552" style="aspect-ratio: 1200 / 552" alt="شاشة تجربة طبق الكريسماس المجانية مع حسن وهو مبتسم بجانب طبق العيد فيه رز وعدس وصلصة بعد رن الجرس." loading="lazy">
                     <figcaption>تجربة تذوّق مجانية كاملة: تحضير طبق لحسن ببلاش حتى لو الجهاز أوفلاين أو طلب <span dir="ltr">StoreKit</span> لسه بيحمّل.</figcaption>
                 </figure>
-
                 <p>أثناء الاختبار اكتشفنا تفصيلة مهمة: لو ربطنا فتح التجربة المجانية بتحميل منتج <span dir="ltr">StoreKit</span> الأول، أي لاعب فاتح أوفلاين هيتحرم من التجربة نفسها! ففصلنا عيّنة التذوّق تمامًا عن حالة المتجر، بينما يتولى <code dir="ltr">ChristmasPackStore</code> حالات الشراء والموافقات المعلّقة (<span dir="ltr">Ask to Buy</span>) وإعادة المحاولة واسترجاع المشتريات من الإعدادات.</p>
-
                 <h2 id="offline-78rpm">الطبقة الأولى: أطوال أولية وأسطوانات 1909 و1915</h2>
-                <p>حتى لو مفيش إنترنت نهائيًا، محل الكشري لازم يكون صوته حي زي شوارع وسط البلد. في تحديث 1.2 المتاح حاليًا بنينا محرك صوت من 3 مسارات مستقلة داخل <code dir="ltr">AVAudioEngine</code>—وزي ما تطبيق <a href="/hona-elqahra/ar/">«هنا القاهرة»</a> مخصص لتجربة الراديو المستقل، «كشري بابا عبده» بيعامل الراديو كجزء طبيعي من ضجيج المطبخ.</p>
+                <p>حتى لو مفيش إنترنت نهائيًا، محل الكشري لازم يكون صوته حي زي شوارع وسط البلد. في تحديث 1.2 بنينا محرك صوت من 3 مسارات مستقلة داخل <code dir="ltr">AVAudioEngine</code>—وزي ما تطبيق <a href="/hona-elqahra/ar/">«هنا القاهرة»</a> مخصص لتجربة الراديو المستقل، «كشري بابا عبده» بيعامل الراديو كجزء طبيعي من ضجيج المطبخ.</p>
                 <p>بدل ملف صوت واحد مدموج يتعاد كل نصف دقيقة، <code dir="ltr">KitchenAudio</code> بيشغّل ثلاث طبقات <span dir="ltr">AAC 44.1 kHz</span> بأطوال <strong>أعداد أولية (<span dir="ltr">coprime</span>)</strong>:</p>
                 <ul>
                     <li><code dir="ltr">bed-ahwa.m4a</code> — <strong>113 ثانية</strong> لصوت القهوة والدومينو والكوبايات والونَس.</li>
@@ -272,9 +258,8 @@
                 </ul>
                 <p>لأن <code dir="ltr">113</code> و<code dir="ltr">127</code> و<code dir="ltr">149</code> أعداد أولية، التلات مسارات مش هيرجعوا يتقابلوا عند نفس الثانية غير بعد <code dir="ltr">113 × 127 × 149 = 2,138,299</code> ثانية، يعني حوالي <strong>24.7 يوم لعب متواصل</strong> بدون تكرار ميكانيكي! وداخل <code dir="ltr">KitchenBedStem</code> بيتغذى كل مسار بأربع شرائح مدة كل شريحة ثانية واحدة على نفس ساعة <code dir="ltr">AVAudioTime</code> عشان تمنع أي تكة بين اللوب واللوب.</p>
                 <p>أما محتوى <code dir="ltr">bed-radio.m4a</code> فاعتمد على تسجيلات قاهرية أصلية في الملك العام (<span dir="ltr">Public Domain</span>) من قبل سنة 1925 من <span dir="ltr">Internet Archive</span>: أسطوانات زكي أفندي مراد («هاتي لي ياما» قرابة 1915) والشيخ يوسف المنيلاوي («ساحل جفون» 1909 و«جددي يا نفس»)، مع فلتر نطاق ترددي (<code dir="ltr">220 Hz – 3800 Hz</code> عند <code dir="ltr">-37 LUFS</code>) يطلع بنفس دفء السماعة الخشب القديمة من غير ما يزاحم صوت الزباين.</p>
-
                 <h2 id="live-radio-engine">الطبقة الثانية: بث مباشر بدون تداخل صوتين</h2>
-                <p>في تحديث 1.3 ينضم <strong>«راديو مصر المباشر»</strong> (<code dir="ltr">com.abdoelrhman.KosharyFatma.cairo_radio</code>) كإضافة دائمة بمبلغ <span dir="ltr">$0.99</span> تضم 14 خيارًا: 13 محطة <span dir="ltr">HTTPS</span> حية (من بينها إذاعة القرآن الكريم القاهرة والحرمين والحصري وعبد الباسط والمنشاوي ومصطفى إسماعيل، وأم كلثوم، وراديو 9090، وهيتس 88.2، وميكس دراما، وعرب ميكس، ووياك، وأون سبورت) مع محطة الـ <span dir="ltr">78 RPM</span> الأوفلاين.</p>
+                <p>في تحديث 1.3 أضفنا <strong>«راديو مصر المباشر»</strong> (<code dir="ltr">com.abdoelrhman.KosharyFatma.cairo_radio</code>) كإضافة دائمة بمبلغ <span dir="ltr">$0.99</span> تضم 14 خيارًا: 13 محطة <span dir="ltr">HTTPS</span> حية (من بينها إذاعة القرآن الكريم القاهرة والحرمين والحصري وعبد الباسط والمنشاوي ومصطفى إسماعيل، وأم كلثوم، وراديو 9090، وهيتس 88.2، وميكس دراما، وعرب ميكس، ووياك، وأون سبورت) مع محطة الـ <span dir="ltr">78 RPM</span> الأوفلاين.</p>
                 <p>تحدّي الصوت هنا هو الدمج بين <code dir="ltr">AVAudioEngine</code> (السريع لمؤثرات الغرف والجرس والكلام) وبين <code dir="ltr">AVPlayer</code> (اللازم لفك ضغط بث الإنترنت وتتبّع التحويلات). لو شغّلت الاتنين عشوائيًا في وقت واحد هتسمع أغنيتين فوق بعض، ولو قطعت الأوفلاين بدري قبل اتصال البث هتحس بفراغ صامت ثواني.</p>
                 <p>عشان نحل ده في <code dir="ltr">LiveCairoRadioTransport</code> و<code dir="ltr">CairoRadioController</code>:</p>
                 <ol>
@@ -283,27 +268,24 @@
                     <li><strong>حارس تعافي من مرحلتين (<span dir="ltr">8 s / 12 s</span>):</strong> لو المحطة مبدأتشي خلال 8 ثواني أو وقفت أثناء التشغيل 12 ثانية (مع إشارة «بنحمّل البث…» بعد 1.5 ثانية)، ينتقل المشغّل تلقائيًا للرابط البديل (مثل <code dir="ltr">qurango.net</code> ← <code dir="ltr">backup.qurango.net</code>)، ولو الشبكة كلها قطعت يرجع بصمت لأسطوانات الـ <span dir="ltr">78 RPM</span> الأوفلاين.</li>
                     <li><strong>توطية ذكية وقت الشغل:</strong> مع تفعيل توطية الزحمة، ينخفض صوت الراديو إلى <strong>25% (<code dir="ltr">0.25×</code>)</strong> وقت ذروة الزبائن، وإلى <strong>63% (<code dir="ltr">0.63×</code>)</strong> وقت كلام أي زبون عند الكاونتر.</li>
                 </ol>
-
+                <h3 id="dialogue-mix">ليه بنحط سقف للصوت بدل ما نثبّته؟</h3>
+                <p>في <code dir="ltr">KitchenRadioTransport</code> بنفصل اختيار اللاعب عن مستوى الصوت اللي بيوصل للسماعة. وقت الكلام بناخد الأصغر بين اختيار اللاعب و<span dir="ltr">0.45</span> ونضربه في <span dir="ltr">0.4</span>. الناتج هو أقصى مستوى مسموح قبل ضبط فرق الصوت بين المحطات.</p>
+                <p>مثلاً لو اللاعب ظابط الراديو على <span dir="ltr">0.80</span>، السقف وقت الطلب يبقى <span dir="ltr">0.18</span>. لو زحمة المحل وطّت الصوت أصلًا لـ<span dir="ltr">0.10</span>، بنسيبه على <span dir="ltr">0.10</span>. كده بداية الكلام عمرها ما تعلّي الراديو بالغلط، وحتى لو اللاعب كاتمه هيفضل ساكت.</p>
                 <h2 id="shelf-prop-tuner">تثبيت الراديو على الرف والضبط التناظري</h2>
                 <p>بدل زرار طاير فوق اللعبة، حطينا الراديو نفسه على الرف الخشب فوق البرطمانات.</p>
-
                 <figure>
                     <img src="../05-cairo-radio-shelf.webp" width="1000" height="562" style="aspect-ratio: 1000 / 562" alt="جهاز راديو قديم مرسوم مثبّت بميل محسوب وظل على الرف الخشب فوق مطبخ كشري بابا عبده بجانب برطمانات المكونات." loading="lazy">
                     <figcaption>الراديو على الرف: ميل منظور محسوب (<span dir="ltr">0.125</span>)، وظل تماس مرسوم بالكود تحت الأرجل، وتلوين إضاءة المغرب على حدود الألفا فقط.</figcaption>
                 </figure>
-
                 <p>لأن الرف مرسوم بمنظور مائل، طبّقنا <code dir="ltr">perspectiveShear = 0.125</code> عشان حافة الراديو توازي الخشب تمامًا، مع ظل تماس إسبريسو مرسوم برمجيًا تحت رجليه (<code dir="ltr">ShopWorldArt.cairoRadioShelfShadowImage</code>) وطبقة دمج دافئة بالمساء تحترم قناة الشفافية. وبالضغط على الراديو يفتح جهاز الضبط الكامل بـ 31 شرطة نحاسية:</p>
-
                 <figure>
                     <img src="../06-cairo-radio-tuner.webp" width="1200" height="555" style="aspect-ratio: 1200 / 555" alt="شاشة ضبط راديو الرف القاهرة بـ 6 أزرار للمحطات المحفوظة ومؤشر نحاسي مضيء بـ 31 شرطة ومستوى الصوت وتوطية الزحمة والبحث الفوري." loading="lazy">
                     <figcaption>راديو الرف · القاهرة: مؤشر من 31 شرطة، و5 محطات محفوظة قابلة للتعديل + زر 06 للأوفلاين 78 لفة، وبحث عربي ذكي.</figcaption>
                 </figure>
-
                 <ul>
                     <li><strong>6 محطات سريعة وبحث بدون همزات:</strong> 5 أزرار قابلة للتعديل مع زر سادس ثابت لأسطوانات <span dir="ltr">78 RPM</span>. دالة <code dir="ltr">CairoRadioStation.normalize</code> توحّد الهمزات والألف اللينة والتاء المربوطة وتزيل التشكيل والتطويل، فالبحث عن «ام كلثوم» يجيب «أم كلثوم» مباشرة.</li>
                     <li><strong>تجربة 30 ثانية قبل الشراء:</strong> من صفحة عرض الراديو تقدر تسمع أي محطة مصرية لايف على الهواء لمدة 30 ثانية داخل المحل قبل ما تقرر تفتحها.</li>
                 </ul>
-
                 <h2 id="lessons">أربع خلاصات هندسية</h2>
                 <ul>
                     <li><strong>غيّر إضاءة الغرفة كلها بدل لصق عناصر متفرقة:</strong> أزواج الصبح والنهار والمغرب تقضي على إحساس الملصق العائم، والكاش لزوج واحد فقط يحافظ على الذاكرة.</li>
@@ -311,14 +293,12 @@
                     <li><strong>الأطوال الأولية تحل تكرار الأصوات المحيطة:</strong> ثلاثة ملفات صغيرة (<code dir="ltr">113</code> و<code dir="ltr">127</code> و<code dir="ltr">149</code> ثانية) تدي أكثر من 24 يومًا بلا تكرار متطابق.</li>
                     <li><strong>اربط تبديل البث بتقدّم الفريمات الفعلية:</strong> التأكد من حركة الوقت في <code dir="ltr">AVPlayer</code> قبل كتم الأوفلاين يمنع لحظات الصمت المربكة أو تداخل الموسيقى.</li>
                 </ul>
-
                 <h2 id="faq">أسئلة شائعة</h2>
-                <p><strong>هل تحديث 1.3 بثيم الكريسماس والراديو المباشر نزل على App Store؟</strong> أجواء القاهرة الصوتية الأوفلاين وراديو الرف <span dir="ltr">78 RPM</span> متاحة الآن في الإصدار 1.2 على App Store. أما باقة «كريسماس عند بابا عبده» و«راديو مصر المباشر» فتم بناؤهما لتحديث 1.3 الذي وافقت عليه Apple وجاهز للإطلاق التالي.</p>
+                <p><strong>إزاي صوت الزبون بيفضل واضح والراديو شغّال؟</strong> أول ما الزبون يتكلم، اللعبة بتحط سقف مؤقت لصوت الراديو. لو الصوت واطي أصلًا، بيفضل واطي. ولما الكلام يخلص، اللعبة بترجع تستخدم مستوى الصوت اللي اختاره اللاعب.</p>
                 <p><strong>هل الشراء إجباري عشان تلعب «كشري بابا عبده»؟</strong> لا. اللعبة الأساسية مجانية بالكامل ومن غير إعلانات ولا اشتراكات. باقة الكريسماس وراديو مصر المباشر إضافات اختيارية لمرة واحدة مقابل <span dir="ltr">$0.99</span> لكل منهما، ولكل إضافة تجربة مجانية كاملة داخل المحل قبل الشراء.</p>
                 <p><strong>ماذا يحدث لراديو المحل لو انقطع الإنترنت؟</strong> إذا لم يتصل البث خلال 8 ثوانٍ أو توقف أثناء التشغيل لمدة 12 ثانية، يحاول المشغّل الرابط البديل تلقائيًا، ثم يعود بسلاسة إلى أسطوانات راديو الرف <span dir="ltr">78 RPM</span> المدمجة أوفلاين بدون أي تقطيع مزعج.</p>
                 <p><strong>كيف تمنع اللعبة تداخل صوت الراديو المباشر مع الموسيقى الأوفلاين؟</strong> يبدأ <code dir="ltr">AVPlayer</code> بصوت صفر تمامًا ولا يرفع الصوت تدريجيًا خلال <code dir="ltr">200 ms</code> إلا بعد التأكد عبر <code dir="ltr">addPeriodicTimeObserver</code> أن ثواني البث تتحرك فعلًا، وفي اللحظة نفسها يسكت مسار الـ <span dir="ltr">78 RPM</span> في <code dir="ltr">AVAudioEngine</code>.</p>
             </div>
-
             <aside class="app-cta" aria-labelledby="cta-title">
                 <img class="icon" src="/images/optimized/baba-abdo-icon.webp" alt="" width="72" height="72">
                 <div>
@@ -331,7 +311,6 @@
                 </div>
             </aside>
         </article>
-
         <div class="section-title" id="keep-reading"><h2>اقرأ كمان</h2><span class="rule"></span></div>
         <div class="post-list">
             <a class="post-item" href="/blog/best-cooking-games-iphone-offline-arabic/">
