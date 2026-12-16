@@ -4,20 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Privacy Policy — AutoTheorie NL</title>
-    <meta name="description" content="AutoTheorie NL privacy policy. All study progress, mistakes, bookmarks, and language preferences stay on your device. No accounts, no ads, and no tracking.">
+    <meta name="description" content="AutoTheorie NL privacy policy. No accounts, no ads, and no cross-app tracking. Explains local device storage, Firebase Analytics &amp; Crashlytics, and RevenueCat subscription checks.">
     <link rel="canonical" href="https://yoloabdo.com/autotheorie-nl/privacy/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://yoloabdo.com/autotheorie-nl/privacy/">
     <meta property="og:site_name" content="AutoTheorie NL">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="Privacy Policy — AutoTheorie NL">
-    <meta property="og:description" content="AutoTheorie NL privacy policy. Study progress and preferences stay on your device.">
+    <meta property="og:description" content="AutoTheorie NL privacy policy. Study progress stays on your device; covers Firebase Analytics, Crashlytics, and RevenueCat subscriptions.">
     <meta property="og:image" content="https://yoloabdo.com/autotheorie-nl/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="Privacy Policy — AutoTheorie NL">
-    <meta name="twitter:description" content="AutoTheorie NL privacy policy. Study progress and preferences stay on your device.">
+    <meta name="twitter:description" content="AutoTheorie NL privacy policy. Study progress stays on your device; covers Firebase Analytics, Crashlytics, and RevenueCat subscriptions.">
     <meta name="twitter:image" content="https://yoloabdo.com/autotheorie-nl/og-image.jpg">
     <link rel="icon" type="image/png" sizes="32x32" href="/autotheorie-nl/favicon-32.png">
     <link rel="apple-touch-icon" sizes="180x180" href="/autotheorie-nl/apple-touch-icon.png">
@@ -54,40 +54,55 @@
     <main>
         <div class="container policy">
             <h1>Privacy Policy</h1>
-            <p class="last-updated">Last updated: December 2, 2026</p>
+            <p class="last-updated">Last updated: December 16, 2026</p>
 
             <h2>Overview</h2>
-            <p>AutoTheorie NL helps you study Dutch driving theory at your own pace on iPhone and iPad. The app works offline using bundled study materials, requires no account, and keeps all study progress and preferences on your device.</p>
+            <p>AutoTheorie NL helps you study Dutch driving theory at your own pace on iPhone and iPad. The app works offline using bundled study materials, requires no account or sign-up, shows zero advertisements, and never tracks you across other companies&rsquo; apps or websites. Distribution builds use Google Firebase Analytics and Crashlytics for non-personal app diagnostics and analytics, and RevenueCat to manage App Store subscriptions.</p>
 
             <h2>Data Stored on Your Device</h2>
-            <p>AutoTheorie NL stores only the following information locally on your device using Apple&rsquo;s standard storage:</p>
+            <p>AutoTheorie NL stores your study data and app preferences locally on your device using Apple&rsquo;s standard storage:</p>
             <ul>
-                <li><strong>Study progress:</strong> completed lessons, lesson scores, total XP, and study streak dates.</li>
-                <li><strong>Practice review state:</strong> question IDs marked for review or saved as mistakes, plus your most recently opened Reading and Practice categories.</li>
-                <li><strong>Practice game progress:</strong> which levels of the practice games you completed, which you solved on the first try or need to review, and earned bonus points.</li>
-                <li><strong>App preferences:</strong> your selected study language and onboarding status/timeline choice.</li>
+                <li><strong>Study progress:</strong> completed lessons, lesson scores, active lesson checkpoints, total XP, and study streak dates.</li>
+                <li><strong>Practice review &amp; saved sessions:</strong> question IDs marked for review or saved as mistakes, recently opened Reading and Practice categories, saved Practice topic drafts, and timed CBR Mock Exam drafts (including the original exam deadline so you can resume where you left off). Other short Practice drills start over after a relaunch.</li>
+                <li><strong>Practice game progress:</strong> which levels of the 7 practice games you completed, which you solved on the first try or need to review, and earned bonus points.</li>
+                <li><strong>App preferences:</strong> your selected study language, onboarding and study-plan preferences, daily study reminder schedule (local notifications via Apple&rsquo;s <code>UNUserNotificationCenter</code>), appearance and layout options, selected app icon, and What&rsquo;s New history.</li>
             </ul>
-            <p>Answers and question position inside an unfinished Learn, Practice, or Mock Exam session are kept only in memory while that session is open. If the app closes or restarts, unfinished sessions start from the beginning while your saved progress and preferences remain on your device.</p>
+            <p>This study state stays on your device and is not synced to a developer-operated account or cloud database.</p>
 
-            <h2>No Accounts, Analytics, Ads, or Tracking</h2>
+            <h2>Usage Analytics &amp; Crash Reporting (Firebase)</h2>
+            <p>Release builds of AutoTheorie NL running on iPhone and iPad use <code>FirebaseCore</code>, <code>FirebaseAnalyticsCore</code>, and <code>FirebaseCrashlytics</code> (disabled in debug, simulator, and test runs). The app does not access the advertising identifier (IDFA) or Apple&rsquo;s identifier for vendors (IDFV); ad storage, ad user data, ad personalization, ad network registration, and automatic screen reporting are all disabled.</p>
+            <p>Consistent with Apple&rsquo;s App Privacy label (<strong>Data Not Linked to You</strong>), Firebase may collect:</p>
+            <ul>
+                <li><strong>Usage Data (Product Interaction):</strong> Coarse screen and feature events such as onboarding steps and actions, lesson/practice/mock-exam/mini-game completions, reading and traffic-sign openings, paywall and verified subscription/trial outcomes, language/icon/plan/reminder changes, What&rsquo;s New or review prompts, and sibling-app catalog taps, along with distribution channel and app language properties. Events never include exam dates, StoreKit transaction identifiers, billing amounts, or raw question answers.</li>
+                <li><strong>Identifiers (Device ID):</strong> A random Firebase app-instance identifier and Crashlytics installation identifier generated per installation so sessions and crash diagnostics are counted accurately; these reset if you delete and reinstall the app and are never linked to your identity.</li>
+                <li><strong>Coarse Location:</strong> Approximate country, region, or city derived by Google from your IP address during network requests; the raw IP address is not stored.</li>
+                <li><strong>Crash Data &amp; Other Diagnostic Data:</strong> Crash stack traces, OS/device/app metadata, and non-personal event breadcrumbs, distribution channel, and app language properties used solely to diagnose and fix crashes (App Functionality).</li>
+            </ul>
+            <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Read Google&rsquo;s Privacy Policy</a>.</p>
+
+            <h2>Purchases &amp; Subscriptions (Apple &amp; RevenueCat)</h2>
+            <p>You can try a free sample question and junction preview during onboarding. Full course access requires an auto-renewing weekly, monthly, or three-month subscription processed by Apple through the App Store. We never receive your name, Apple Account, billing address, or payment card details.</p>
+            <p>AutoTheorie NL uses <strong>RevenueCat</strong> (<code>RevenueCat</code> and <code>RevenueCatUI</code>) to present subscription options, validate App Store receipts, migrate prior StoreKit purchases, handle Ask-to-Buy approvals and offer-code redemptions, and keep your <code>pro</code> entitlement synced and restorable. Consistent with Apple&rsquo;s App Privacy label (<strong>Data Not Linked to You</strong>), RevenueCat receives an anonymous app user ID alongside App Store <strong>Purchase History</strong> and active entitlement status solely for App Functionality and subscription Analytics, with no user login or cross-app tracking. <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s Privacy Policy</a> &middot; <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">RevenueCat&rsquo;s Privacy Policy</a>.</p>
+
+            <h2>No Accounts, Ads, or Cross-App Tracking</h2>
             <ul>
                 <li>AutoTheorie NL has no sign-up or login.</li>
-                <li>The app does not include third-party advertising, crash-reporting, or analytics SDKs.</li>
-                <li>The app does not access the advertising identifier (IDFA) and does not track you across apps or websites.</li>
-                <li>The app does not transmit your study data or preferences to our servers or any third-party server.</li>
+                <li>The app shows no ads and includes no third-party advertising SDKs.</li>
+                <li>The app does not access IDFA and does not track you across other companies&rsquo; apps or websites.</li>
+                <li>In <strong>Settings &gt; More apps by us</strong>, the app can fetch the developer&rsquo;s public app catalog from <code>yoloabdo.com</code> and open App Store pages or installed sibling apps when tapped.</li>
             </ul>
 
             <h2>Device Backups &amp; Apple Diagnostics</h2>
             <p>Your device backups (such as iCloud or encrypted local backups) and operating-system crash diagnostics are controlled by your iOS/iPadOS settings and Apple&rsquo;s privacy policies.</p>
 
             <h2>Deleting Your Data</h2>
-            <p>You can remove all locally stored AutoTheorie NL progress and preferences at any time by deleting the app from your iPhone or iPad.</p>
+            <p>You can clear local study progress inside <strong>Settings</strong> or remove all locally stored AutoTheorie NL progress, preferences, and random installation identifiers at any time by deleting the app from your iPhone or iPad. Analytics and crash reports already sent remain subject to Google&rsquo;s retention schedules, and App Store purchase records remain associated with your Apple Account.</p>
 
             <h2>Support Emails</h2>
             <p>If you email us for support, we receive your email address and the details you choose to include. We use that information only to respond to your request and investigate reported issues. Please avoid sharing sensitive personal information.</p>
 
             <h2>This Website</h2>
-            <p>This privacy policy applies to the AutoTheorie NL iOS/iPadOS app. The <strong>yoloabdo.com</strong> website uses Google Analytics to measure page visits; that website analytics is separate from the AutoTheorie NL app, which sends no analytics.</p>
+            <p>This privacy policy applies to the AutoTheorie NL iOS/iPadOS app. The <strong>yoloabdo.com</strong> website uses Google Analytics to measure website visits; that website analytics is separate from the app&rsquo;s Firebase Analytics, Crashlytics, and RevenueCat services described above.</p>
 
             <h2>Independent App Disclaimer</h2>
             <p>AutoTheorie NL is an independent study app and is not affiliated with CBR.</p>
