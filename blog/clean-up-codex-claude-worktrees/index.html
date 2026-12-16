@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to clean up Codex and Claude Code worktrees safely</title>
+    <meta name="description" content="Check one agent checkout at a time. Spot ignored files, protect detached commits and find out whether a session still needs the folder.">
+    <meta name="keywords" content="clean up codex worktrees, clean up claude code worktrees, codex git worktrees disk space, claude code worktrees cleanup, detached head worktree cleanup, safe git worktree audit, DiskSage">
+    <link rel="canonical" href="https://yoloabdo.com/blog/clean-up-codex-claude-worktrees/">
+    <meta property="og:type" content="article">
+    <meta property="og:url" content="https://yoloabdo.com/blog/clean-up-codex-claude-worktrees/">
+    <meta property="og:site_name" content="Abdelrahman Eita">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:title" content="How to clean up Codex and Claude Code worktrees safely">
+    <meta property="og:description" content="Check one agent checkout at a time. Spot ignored files, protect detached commits and find out whether a session still needs the folder.">
+    <meta property="og:image" content="https://yoloabdo.com/blog/clean-up-codex-claude-worktrees/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:alt" content="How to clean up Codex and Claude Code worktrees safely">
+    <meta property="article:published_time" content="2026-12-16T15:00:00Z">
+    <meta property="article:modified_time" content="2026-12-16T15:00:00Z">
+    <meta property="article:author" content="https://yoloabdo.com/">
+    <meta property="article:section" content="Developer tools">
+    <meta property="article:tag" content="Git">
+    <meta property="article:tag" content="AI coding agents">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@yoloabdo">
+    <meta name="twitter:title" content="How to clean up Codex and Claude Code worktrees safely">
+    <meta name="twitter:description" content="Check one agent checkout at a time. Spot ignored files, protect detached commits and find out whether a session still needs the folder.">
+    <meta name="twitter:image" content="https://yoloabdo.com/blog/clean-up-codex-claude-worktrees/og-image.jpg">
+    <meta name="twitter:image:alt" content="How to clean up Codex and Claude Code worktrees safely">
+    <meta name="author" content="Abdelrahman Eita">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf9f7">
+    <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0c0c0e">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="help" href="/llms.txt" type="text/plain" title="LLM context">
+    <link rel="alternate" type="application/atom+xml" href="/blog/feed.xml" title="Abdelrahman Eita's blog">
+    <link rel="stylesheet" href="/blog/assets/blog.css?v=20261128">
+    <script src="/blog/assets/theme.js"></script>
+    <script>/* No Google Analytics on local hosts or on a device opted out with ?notrack (undo with ?track) */(function(){var q=location.search,off=/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)||/[?&]notrack\b/.test(q);try{if(/[?&]notrack\b/.test(q))localStorage.setItem("notrack","1");if(/[?&]track\b/.test(q))localStorage.removeItem("notrack");off=off||!!localStorage.getItem("notrack")}catch(e){}if(off)window["ga-disable-G-MKWK9CX2JJ"]=true})();</script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKWK9CX2JJ"></script>
+    <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-MKWK9CX2JJ");</script>
+    <script src="/assets/track.js" defer></script>
+    <style>
+        .prose code { font-family: ui-monospace, "SF Mono", Menlo, monospace; font-size: 0.88em; background: var(--accent-soft); padding: 1px 6px; border-radius: 6px; overflow-wrap: anywhere; }
+        .prose pre { background: #0e1a16; color: #d8efe2; border-radius: 14px; padding: 16px 18px; overflow-x: auto; font-size: 14.5px; line-height: 1.55; }
+        .prose pre code { background: none; padding: 0; color: inherit; font-size: inherit; overflow-wrap: normal; }
+        .compare { min-width: 720px; }
+        .compare td, .compare th { min-width: 0 !important; }
+        .app-cta .actions a.gh { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 12px; background: var(--sajdah-emerald); color: #06201a; font-weight: 700; text-decoration: none; }
+        .app-cta .actions a.gh:hover { filter: brightness(1.08); }
+    </style>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
+        {"@type": "BlogPosting", "@id": "https://yoloabdo.com/blog/clean-up-codex-claude-worktrees/#post", "headline": "How to clean up Codex and Claude Code worktrees safely", "description": "Check one agent checkout at a time. Spot ignored files, protect detached commits and find out whether a session still needs the folder.", "url": "https://yoloabdo.com/blog/clean-up-codex-claude-worktrees/", "mainEntityOfPage": "https://yoloabdo.com/blog/clean-up-codex-claude-worktrees/", "image": ["https://yoloabdo.com/blog/clean-up-codex-claude-worktrees/og-image.jpg", {"@id": "https://yoloabdo.com/blog/clean-up-codex-claude-worktrees/#img-checklist"}, {"@id": "https://yoloabdo.com/blog/clean-up-codex-claude-worktrees/#img-disksage"}], "datePublished": "2026-12-16T15:00:00Z", "dateModified": "2026-12-16T15:00:00Z", "inLanguage": "en", "articleSection": "Developer tools", "keywords": ["clean up codex worktrees", "clean up claude code worktrees", "codex git worktrees", "claude code worktrees", "detached HEAD worktree", "git worktree ignored files"], "author": {"@type": "Person", "@id": "https://yoloabdo.com/#person", "name": "Abdelrahman Eita", "url": "https://yoloabdo.com/"}, "publisher": {"@id": "https://yoloabdo.com/#person"}, "about": {"@type": "SoftwareSourceCode", "name": "DiskSage", "description": "A free, open-source macOS menu-bar utility whose Homebrew edition includes a manual Git Worktrees review.", "codeRepository": "https://github.com/Abdo-codes/DiskSage", "license": "https://opensource.org/licenses/MIT", "programmingLanguage": "Swift", "runtimePlatform": "macOS 14 or later"}, "isPartOf": {"@id": "https://yoloabdo.com/blog/#blog"}},
+        {"@type": "ImageObject", "@id": "https://yoloabdo.com/blog/clean-up-codex-claude-worktrees/#img-checklist", "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/checklist.webp", "contentUrl": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/checklist.webp", "width": 1200, "height": 700, "name": "Five checks before removing a Git worktree", "caption": "Check the main worktree, working tree status, commit preservation, locks and active tools, and ignored files before removing any checkout.", "representativeOfPage": true},
+        {"@type": "ImageObject", "@id": "https://yoloabdo.com/blog/clean-up-codex-claude-worktrees/#img-disksage", "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/disksage-worktrees.webp", "contentUrl": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/disksage-worktrees.webp", "width": 1400, "height": 600, "name": "DiskSage Git Worktrees review illustration", "caption": "DiskSage Git Worktrees review showing uncommitted changes, local-only commits, ignored file counts, and manual confirmation."},
+        {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://yoloabdo.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://yoloabdo.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Clean up Codex & Claude Code worktrees", "item": "https://yoloabdo.com/blog/clean-up-codex-claude-worktrees/"}]}
+    ]}</script>
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="glow" aria-hidden="true"></div>
+    <div class="page">
+        <header class="topbar">
+            <a class="wordmark mono" href="/"><b>~</b>/yoloabdo</a>
+            <nav class="topnav" aria-label="Site">
+                <a href="/apps/">Apps</a>
+                <a href="/blog/">Blog</a>
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">
+                    <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg>
+                    <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+                </button>
+            </nav>
+        </header>
+
+        <main id="main">
+        <article>
+            <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Clean up Codex &amp; Claude Code worktrees</nav>
+            <p class="eyebrow mono">Developer tools · AI Agents &amp; Git</p>
+            <h1 class="post-title">How to clean up Codex and Claude Code worktrees safely</h1>
+            <p class="dek">You closed the chat days ago. Can you delete the folder? Here’s how to tell whether it holds a disposable build, your only copy of a fix, or both.</p>
+            <div class="byline">
+                <img src="/images/optimized/profile.webp" alt="" width="36" height="36">
+                <span><a href="/">Abdelrahman Eita</a> · Published <time datetime="2026-12-16">16 December 2026</time> · 6 min read</span>
+            </div>
+
+            <div class="prose">
+                <p>Imagine two worktrees called <code>fix-login</code> and <code>fix-login-2</code>. Both look clean in Git. One holds an ignored <code>.env</code> and a commit that never made it onto a branch. Let’s find that one before you clear any space.</p>
+                <p>I built the Git Worktrees view in the Homebrew edition of <a href="/disksage/">DiskSage</a> for this kind of review on Mac. You can do the same checks from a terminal. For a single ordinary checkout, here’s the <a href="/blog/git-worktree-remove-keep-branch/">short removal guide</a>.</p>
+
+                <figure class="hero-figure">
+                    <img src="/blog/git-worktree-remove-keep-branch/checklist.webp" width="1200" height="700" style="aspect-ratio: 1200 / 700" alt="Five checks before removing a Git worktree: main checkout, clean status, commits saved on a branch, locks and running tools, and ignored files" fetchpriority="high">
+                    <figcaption>Check all five signals before deleting any agent-created worktree.</figcaption>
+                </figure>
+
+                <h2 id="lifecycles">What happens when you close a session?</h2>
+                <p>Start in the app that created the checkout. Is the task still running? Does a teammate need the folder? Pause here if you’re unsure. Save the work you need before choosing any option that archives or removes a checkout.</p>
+                <div class="table-wrap" role="region" aria-labelledby="agents-table-caption" tabindex="0">
+                    <table class="compare">
+                        <caption id="agents-table-caption">How Claude Code and Codex manage Git worktrees by default.</caption>
+                        <thead>
+                            <tr><th scope="col">Tool</th><th scope="col">Default location</th><th scope="col">Typical state</th><th scope="col">Built-in lifecycle detail</th></tr>
+                        </thead>
+                        <tbody>
+                            <tr><th scope="row">Claude Code</th><td><code>.claude/worktrees/&lt;name&gt;/</code></td><td>Branch <code>worktree-&lt;name&gt;</code>; locked while running</td><td><a href="https://code.claude.com/docs/en/worktrees" target="_blank" rel="noopener">Claude Code docs</a> note that choosing removal on exit deletes both the worktree and its branch—unlike core Git.</td></tr>
+                            <tr><th scope="row">Codex</th><td><code>$CODEX_HOME/worktrees</code></td><td>Often starts on a detached HEAD until you name/checkout a branch</td><td><a href="https://learn.chatgpt.com/docs/environments/git-worktrees" target="_blank" rel="noopener">Codex docs</a> explain that Codex manages retention (keeping recent worktrees automatically) and archiving threads.</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p>Check what your version of the app offers when you close a session. If the folder is still there, use the steps below before deciding what to keep.</p>
+
+                <h2 id="audit">A safe, one-at-a-time worktree audit</h2>
+                <p>Work through one checkout at a time. None of these inspection commands change or delete files, and the final removal step relies on standard clean checks from the <a href="https://git-scm.com/docs/git-worktree" target="_blank" rel="noopener">official git-worktree documentation</a> rather than forced overrides.</p>
+
+                <h3>Step 1: List every worktree and its real state</h3>
+                <p>From the main checkout, list the worktrees. Set <code>wt</code> to the full path of one linked checkout from that list. Replace the example path and keep the quotes around it.</p>
+                <pre><code>git worktree list --porcelain
+wt="/Users/alex/src/app billing"</code></pre>
+                <p>Read the output block by block:</p>
+                <ul>
+                    <li>The <strong>first block</strong> is always your main repository checkout—never try to remove it.</li>
+                    <li>Look for <code>branch refs/heads/...</code> versus <code>detached</code>.</li>
+                    <li>Look for <code>locked</code> (along with any lock reason) or <code>prunable</code> (meaning the folder is already missing from disk).</li>
+                    <li>Want to see which folders actually consume disk space? Check one path at a time with <code>du -sh "$wt"</code>.</li>
+                </ul>
+
+                <h3>Step 2: Confirm no active agent, terminal, or editor is inside it</h3>
+                <p>Git cannot reliably tell you whether an AI agent, dev server, or IDE window still has the folder open. Check your open Codex/Claude Code tabs and terminals first. On macOS or Linux, you can also check for open file handles inside that directory:</p>
+                <pre><code>lsof +D "$wt"</code></pre>
+                <p>If you see <code>locked</code>, stop. Check who set the lock and why. An empty list of open files alone doesn’t prove a session is finished.</p>
+
+                <h3>Step 3: Check uncommitted changes AND ignored files</h3>
+                <p>This is where generic cleanup tips burn people most often. Per the <a href="https://git-scm.com/docs/git-worktree#Documentation/git-worktree.txt-remove" target="_blank" rel="noopener">git-worktree remove docs</a>, Git considers a worktree clean when it has no modified tracked files and no untracked files—<strong>ignored files do not count</strong>. That means a normal <code>git worktree remove</code> silently deletes ignored <code>.env</code> files, local SQLite databases, certificates, or scratch notes.</p>
+                <pre><code>git -C "$wt" status --short --ignored --untracked-files=all</code></pre>
+                <ul>
+                    <li>Lines starting with <code>M</code>, <code>A</code>, <code>D</code>, or <code>??</code> are uncommitted or untracked work—commit, patch, or move them before removing the folder.</li>
+                    <li>Lines starting with <code>!!</code> are ignored files. Build folders like <code>node_modules</code> or <code>.build</code> are fine to let go, but copy any <code>.env</code>, credentials, or local notes out first.</li>
+                </ul>
+
+                <h3>Step 4: Protect unpushed and detached HEAD commits</h3>
+                <p>On a named branch, Git keeps the branch when it removes the checkout. On a detached HEAD, the checkout itself might be the only thing pointing to your last commit. Check what’s reachable from a branch, tag or remote-tracking ref before you let it go.</p>
+                <pre><code># Check whether HEAD is a named branch or detached
+git -C "$wt" status -sb
+
+# Find commits unique to this tip relative to local branches, tags and cached remote refs
+git -C "$wt" log --oneline HEAD --not --branches --tags --remotes</code></pre>
+                <p>In a test checkout, <code>status --short</code> printed nothing. Adding <code>--ignored</code> revealed <code>!! .env</code>, and the log above showed one local commit. Two different saves were needed. Copy the file to a secure location and give the detached tip a name. Pick a fresh branch name for each checkout.</p>
+                <pre><code>git -C "$wt" branch save/agent-experiment HEAD</code></pre>
+                <p>Run the log again. The saved commit should disappear from the list because a branch now points to it. An empty list doesn’t prove the change was merged or backed up. If you’re unsure, keep the branch and the folder.</p>
+
+                <h3>Step 5: Remove one verified checkout cleanly</h3>
+                <p>Once the session is closed, ignored files are copied out, working status is clean, and any detached commits have a branch, remove that single checkout without force:</p>
+                <pre><code>git worktree remove "$wt"</code></pre>
+                <p>If Git refuses because something is modified, untracked, or locked, treat that refusal as a safety catch and re-check steps 2–3 instead of forcing past it. If a worktree folder was already removed earlier and shows <code>prunable</code>, preview the metadata cleanup first:</p>
+                <pre><code>git worktree prune --dry-run --verbose</code></pre>
+                <p>Verify the dry run only lists folders you know are gone (never an unmounted external drive), then run <code>git worktree prune</code>. If you later hit <code>cannot delete branch used by worktree</code> while tidying old branches, walk through our <a href="/blog/git-cannot-delete-branch-used-by-worktree/">step-by-step branch unlock guide</a>.</p>
+
+                <h2 id="disksage">Inspecting agent worktrees visually on macOS</h2>
+                <p>If you have several repositories to check, open <strong>Cleanup Review → Git Worktrees</strong> in the Homebrew edition of <a href="/disksage/">DiskSage</a>. Review the paths one at a time, just as you would in Terminal.</p>
+                <figure>
+                    <img src="/blog/git-worktree-remove-keep-branch/disksage-worktrees.webp" width="1400" height="600" style="aspect-ratio: 1400 / 600" loading="lazy" alt="Illustration of the DiskSage Git Worktrees review showing uncommitted changes, local-only commits, ignored files, and manual selection">
+                    <figcaption>DiskSage surfaces uncommitted changes, ignored files, detached HEADs, and local-only commits with nothing preselected.</figcaption>
+                </figure>
+                <ul>
+                    <li><strong>Manual review only:</strong> nothing is preselected, and worktrees are never included in automatic, scheduled, or low-risk cleanup.</li>
+                    <li><strong>Full safety signals:</strong> shows separate counts for staged, modified, conflicted, untracked, and ignored files (with paths and sizes), flags <strong>Detached</strong>, <strong>Local-only commits</strong>, <strong>Not proven merged</strong>, <strong>Locked</strong>, and <strong>In use</strong>, and marks missing upstreams as <strong>Unknown</strong> rather than zero.</li>
+                    <li><strong>Keeps branches:</strong> the default action removes only the verified checkout path and keeps shared local branches intact.</li>
+                    <li><strong>Honest limits:</strong> inspection runs locally without fetching from remotes (so remote status can be stale), no process check can guarantee every editor or agent has stopped, and once you confirm checkout removal, those folder files are permanently deleted.</li>
+                </ul>
+            </div>
+
+            <aside class="app-cta" aria-labelledby="cta-title">
+                <img class="icon" src="/disksage/app-icon-256.webp" alt="" width="72" height="72">
+                <div>
+                    <h2 id="cta-title">DiskSage: visual Git Worktrees review for Mac</h2>
+                    <p>Review leftover Codex and Claude Code checkouts, ignored files, and detached HEADs before removing anything. Free and open source (MIT, macOS 14+): <code>brew install --cask Abdo-codes/tap/disksage</code>.</p>
+                </div>
+                <div class="actions">
+                    <a class="gh" href="/disksage/" data-cta="agent-worktrees-disksage">Explore DiskSage</a>
+                    <a class="more" href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+                </div>
+            </aside>
+        </article>
+
+        <div class="section-title"><h2>Keep reading</h2><span class="rule"></span></div>
+        <div class="post-list">
+            <a class="post-item" href="/blog/git-worktree-remove-keep-branch/">
+                <p class="meta mono">Developer tools · Updated 6 Dec 2026</p>
+                <h3>Git worktree remove: delete the folder, keep the branch</h3>
+                <p>Core Git reference covering remove vs. prune, error messages, locks, and ignored-file behavior.</p>
+            </a>
+            <a class="post-item" href="/blog/git-cannot-delete-branch-used-by-worktree/">
+                <p class="meta mono">Developer tools · 16 Dec 2026</p>
+                <h3>Fix: Git cannot delete branch used by worktree</h3>
+                <p>Keep the folder or remove it safely, clear active rebases, and verify integration before running git branch -d.</p>
+            </a>
+            <a class="post-item" href="/blog/keep-mac-awake-ai-agents-overnight/">
+                <p class="meta mono">Developer tools · Updated 10 Dec 2026</p>
+                <h3>Keep your Mac awake while Claude Code or Codex runs overnight</h3>
+                <p>Stop idle sleep from pausing long agent runs with caffeinate -i or Nightcap Awake.</p>
+            </a>
+        </div>
+        </main>
+
+        <footer class="site-footer">
+            <span>&copy; 2026 Abdelrahman Eita</span>
+            <span><a href="/disksage/">DiskSage</a> · <a href="https://github.com/Abdo-codes/DiskSage">GitHub</a> · <a href="/apps/">Apps</a> · <a href="/blog/">Blog</a></span>
+        </footer>
+    </div>
+</body>
+</html>
