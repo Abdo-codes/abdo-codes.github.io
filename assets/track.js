@@ -71,6 +71,16 @@
         if (typeof gtag !== 'function' || link.origin !== location.origin ||
             link.pathname === location.pathname || link.hasAttribute('download')) return;
 
+        if ((location.pathname === '/' || location.pathname === '/index.html') &&
+            link.pathname === '/apps/') {
+            gtag('event', 'home_catalog_click', {
+                placement: placement(link),
+                link_url: link.origin + link.pathname,
+                transport_type: 'beacon'
+            });
+            return;
+        }
+
         // A cross-language recommendation is not necessarily a translation.
         var alternates = document.querySelectorAll('link[rel="alternate"][hreflang]');
         for (var i = 0; i < alternates.length; i++) {
