@@ -12,6 +12,7 @@
 
 ## Recent Writing
 
+- [Count kettlebell swings on Apple Watch with SwingCoach 1.5](https://yoloabdo.com/blog/swingcoach-1-5-release-notes/) (17 Dec 2026)
 - [Baba Abdo 1.3: Week 2 Open Days, Subtitles, Shortcuts & Live Cairo Radio](https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/) (10 Dec 2026)
 - [Why the Pomodoro Technique Works (Science, 25/5 vs 50/10)](https://yoloabdo.com/blog/why-pomodoro-technique-works/) (10 Dec 2026)
 - [Hourglass 1.0: Optical Liquid Glass Pomodoro Timer for iPhone & iPad](https://yoloabdo.com/blog/hourglass-1-0-release-notes/) (10 Dec 2026)
@@ -488,6 +489,7 @@
 - [Support](https://yoloabdo.com/swingcoach/support/)
 - [Privacy Policy](https://yoloabdo.com/swingcoach/privacy/)
 - [Launch post](https://yoloabdo.com/blog/swingcoach-kettlebell-swing-counter-launch/): why I built it, why a phone app, and how the Apple Watch helps
+- [SwingCoach 1.5 release notes](https://yoloabdo.com/blog/swingcoach-1-5-release-notes/) — Watch workouts, rep-by-rep video review, training plans and Pro pricing
 - [1.2.1 release notes](https://yoloabdo.com/blog/swingcoach-1-2-1-release-notes/): daily swing challenges of 50, 100 or 200 swings a day, a daily reminder, and better rep counting, rep review and Apple Watch controls
 - [1.2 release notes](https://yoloabdo.com/blog/kettlebell-workout-app-hands-free/): the 1.2 dark look with one big number, the hands-free end, round workout results and Skip rest
 - [1.1 release notes](https://yoloabdo.com/blog/swingcoach-1-1-release-notes/): the hands-free start, spoken cues and rest, the big rep count, Apple Watch changes, the 1.1.1 fixes and the Firebase analytics change
@@ -505,6 +507,7 @@
 ## Availability
 
 - App Store: https://apps.apple.com/us/app/swingcoach-kettlebell-workout/id6806616079
+- Existing users and people who find SwingCoach directly in the App Store can count two-hand swings for free with the camera in Open Training and Rep Goal. Some new ad installs require Pro for all training. Pro includes Watch workouts, more movements, programs and video. In the US, Pro costs $2.99 per week (auto-renewing) or $14.99 once for lifetime access.
 
 ## Platform
 
