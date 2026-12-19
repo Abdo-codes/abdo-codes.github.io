@@ -52,11 +52,11 @@
     <main>
         <div class="container policy">
             <h1>Privacy Policy</h1>
-            <p class="last-updated">Last updated December 18, 2026</p>
+            <p class="last-updated">Last updated December 19, 2026</p>
 
             <h2>Overview</h2>
             <p>CalmWave: Contraction Timer ("CalmWave") is built so you can track contractions, breathe calmly through labor, and prepare information for your care team without creating an account. Contraction logs, intensity tags, personal notes, and optional partner voice recordings remain strictly on your device.</p>
-            <p>CalmWave contains no third-party advertising, does not sell personal data, and does not run third-party behavioral analytics inside the app.</p>
+            <p>CalmWave contains no third-party advertising and does not sell personal data.</p>
 
             <h2>Data Stored on Your Device</h2>
             <p>CalmWave stores the following information locally inside the app container on your iPhone, iPad, and paired Apple Watch:</p>
@@ -74,6 +74,19 @@
             <h2>Purchases &amp; Subscriptions</h2>
             <p>All payments for the one-time Full Access purchase or the weekly auto-renewing subscription are processed directly by Apple via the App Store (StoreKit 2). CalmWave uses RevenueCat solely to validate receipts, unlock entitlements, and support <strong>Restore Purchases</strong>.</p>
             <p>In line with RevenueCat's App Privacy manifest, anonymous purchase history (StoreKit transaction state) is processed for app functionality only, is not linked to your personal identity (no name, email, or account is collected), and is never used for tracking or advertising. See <a href="https://www.revenuecat.com/privacy/" rel="noopener">RevenueCat's Privacy Policy</a> and Apple's <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noopener">Standard Terms of Use</a>.</p>
+
+            <h2>Usage, Crash Diagnostics &amp; Attribution</h2>
+            <p>Starting with version 1.0.1, release builds of CalmWave on iPhone and iPad use <code>FirebaseCore</code>, <code>FirebaseAnalyticsCore</code>, and <code>FirebaseCrashlytics</code> to understand aggregate feature usage, diagnose crashes, and measure Apple Ads performance. CalmWave does not access the advertising identifier (IDFA), does not show an App Tracking Transparency prompt, and disables ad personalization, ad network registration, vendor identifier (IDFV) collection, and automatic screen reporting.</p>
+            <p>Consistent with Apple&rsquo;s App Privacy label (<strong>Data Not Linked to You</strong>), Firebase Analytics, Crashlytics, and Apple&rsquo;s <code>AdServices</code> framework may collect:</p>
+            <ul>
+                <li><strong>Usage Data (Product Interaction):</strong> Coarse, anonymous events such as onboarding step and completion, paywall/purchase/restore outcomes, contraction started/completed (bucketed duration and count only), rhythm rule reached, milestone kind, PDF export, voice note recorded, and coaching role changes. Events never include notes, voice recordings, free text, names, or email addresses.</li>
+                <li><strong>Advertising Data (Apple Ads Attribution):</strong> When you install CalmWave after tapping an Apple Ads placement, Apple&rsquo;s <code>AdServices</code> framework can provide attribution tokens to Firebase and RevenueCat so we can measure which campaigns lead to downloads and verified purchases. We never use this data to track you across other companies&rsquo; apps or websites.</li>
+                <li><strong>Purchase History:</strong> Verified production StoreKit 2 purchases are reported to Firebase Analytics and validated via RevenueCat for revenue measurement and entitlement unlock. No name, Apple Account, or payment card details are sent; restores and renewals are excluded from initial purchase conversion counts.</li>
+                <li><strong>Identifiers (Device ID):</strong> A random Firebase app-instance identifier generated per installation to count sessions accurately; it resets on uninstall and is not linked to your identity.</li>
+                <li><strong>Coarse Location:</strong> Approximate city, region, and country derived by Google from your IP address during network requests; the raw IP address is not stored.</li>
+                <li><strong>Crash Data:</strong> Anonymous crash stack traces, device model, OS version, and coarse breadcrumb events sent to Firebase Crashlytics so we can fix crashes quickly.</li>
+            </ul>
+            <p><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Read Google&rsquo;s Privacy Policy</a> and <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase Privacy &amp; Security</a>.</p>
 
             <h2>Deleting Your Data</h2>
             <p>You can swipe to delete individual contractions, remove voice recordings individually in <strong>Settings &rarr; Audio &amp; Voice Notes</strong>, or clear an entire labor session using <strong>Start New Labor Session</strong> in Settings. Uninstalling CalmWave removes all local app files. To cancel an active weekly subscription, open iOS Settings &rarr; Apple Account &rarr; Subscriptions.</p>
