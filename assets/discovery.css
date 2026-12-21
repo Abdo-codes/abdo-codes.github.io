@@ -14,7 +14,7 @@
 .hero-role, .links a.store { color: var(--ink-accent); }
 .hero h1, .post-title { text-wrap: balance; overflow-wrap: anywhere; }
 .shortcuts { display: flex; gap: 12px; flex-wrap: wrap; margin-block: 22px 30px; }
-.shortcuts a, .compact-app, .shelf a {
+.shortcuts a, .shelf a {
     display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text);
     border-radius: 14px; transition: background-color .18s, transform .18s;
 }
@@ -28,16 +28,10 @@
     padding: 14px 0; border-block: 1px solid var(--border);
 }
 .shelf a { padding-block: 10px; flex-direction: column; font-size: 14px; font-weight: 600; }
-.shelf img, .compact-app img { border-radius: 23%; box-shadow: var(--shadow); }
-.shelf img { width: clamp(42px, 13vw, 62px); height: auto; }
-.compact-app {
-    padding: 18px; gap: 16px; background: var(--surface); border: 1px solid var(--border);
-    font-size: 14px; line-height: 1.5; color: var(--text-secondary);
-}
-.compact-app strong { font-size: 17px; color: var(--text); }
+.shelf img { width: clamp(42px, 13vw, 62px); height: auto; border-radius: 23%; box-shadow: var(--shadow); }
 @media (hover: hover) {
-    .shelf a:hover, .compact-app:hover { background: var(--accent-soft); }
-    .shortcuts a:hover, .shelf a:hover, .compact-app:hover { transform: translateY(-2px); }
+    .shelf a:hover { background: var(--accent-soft); }
+    .shortcuts a:hover, .shelf a:hover { transform: translateY(-2px); }
 }
 .page > .hero { margin-bottom: 0; }
 .hero .eyebrow { color: var(--ink-accent); font-size: 13px; margin: 0 0 12px; }
@@ -78,7 +72,7 @@
 }
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .shortcuts a, .shelf a, .compact-app { transition: none; }
+    .shortcuts a, .shelf a { transition: none; }
 }
 
 /* Search results prioritize the app name and links over full-size artwork. */
