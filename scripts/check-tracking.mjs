@@ -65,4 +65,23 @@ click('/apps/', 1)
 assert.deepEqual(events.map(e => e.name), ['home_catalog_click', 'home_catalog_click'])
 assert.ok(events.every(e => e.placement === 'inline' && e.link_url === 'https://yoloabdo.com/apps/' &&
   e.transport_type === 'beacon'))
+events.length = 0
+location.pathname = '/blog/share-wifi-qr-code-iphone/'
+click('/calmwave/')
+const calmGuideStore = click('https://apps.apple.com/app/id6848814672')
+location.pathname = '/calmwave/'
+const calmHomeStore = click('https://apps.apple.com/app/id6848814672')
+assert.deepEqual(events.map(e => e.name), ['guide_app_click', 'app_store_click', 'app_store_click'])
+assert.equal(events[0].app_name, 'CalmWave')
+assert.equal(events[0].link_url, 'https://yoloabdo.com/calmwave/')
+assert.equal(events[1].app_name, 'CalmWave')
+assert.equal(events[1].app_id, '6848814672')
+const calmGuideUrl = new URL(calmGuideStore)
+assert.equal(calmGuideUrl.searchParams.get('pt'), '118222814')
+assert.equal(calmGuideUrl.searchParams.get('ct'), 'web-share-wifi-qr-code-iphone')
+assert.equal(calmGuideUrl.searchParams.get('mt'), '8')
+const calmHomeUrl = new URL(calmHomeStore)
+assert.equal(calmHomeUrl.searchParams.get('pt'), '118222814')
+assert.equal(calmHomeUrl.searchParams.get('ct'), 'web-calmwave')
+assert.equal(calmHomeUrl.searchParams.get('mt'), '8')
 console.log('Catalog, guide, language, store and beta tracking passed.')
