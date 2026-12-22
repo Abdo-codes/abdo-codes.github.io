@@ -121,6 +121,15 @@
 .copy-name-btn:hover { background: rgba(242, 213, 142, 0.22); }
 .copy-name-btn.copied { background: rgba(143, 227, 196, 0.16); border-color: rgba(143, 227, 196, 0.45); color: var(--mint); }
 .copy-name-btn svg { width: 14px; height: 14px; stroke: currentColor; fill: none; stroke-width: 2; }
+.tv-install-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.tv-store-btn {
+    display: inline-flex; align-items: center; min-height: 36px; padding: 0 13px; border-radius: 8px;
+    background: linear-gradient(135deg, #f2d58e, #d4a045); color: #19122b;
+    font: 700 13px/1 inherit; text-decoration: none; white-space: nowrap;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+.tv-store-btn:hover { transform: translateY(-1px); box-shadow: 0 6px 18px rgba(242, 213, 142, 0.3); }
+.prayer-cta { margin-top: 22px; text-align: center; }
 .hero-trust { margin-top: 12px; font-size: 13.5px; color: var(--text-muted); }
 
 /* Interactive TV Showcase (Hero & Prayer Screen) */

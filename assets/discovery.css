@@ -23,11 +23,21 @@
     background: var(--surface); border: 1px solid var(--border-strong); min-height: 48px;
 }
 .shortcuts .browse, .links a.main:hover { background: var(--text); color: var(--bg); border-color: var(--text); }
+.shelf-head {
+    display: flex; align-items: baseline; justify-content: space-between; gap: 12px;
+    margin-bottom: 8px; font-size: 12px; color: var(--text-tertiary);
+}
+.shelf-head a {
+    display: inline-flex; align-items: center; gap: 4px; min-height: 44px; margin-block: -10px;
+    font-size: 13.5px; font-weight: 600; color: var(--ink-accent); text-decoration: none;
+}
+.shelf-head a:hover { text-decoration: underline; text-underline-offset: 3px; }
 .shelf {
     display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px;
     padding: 14px 0; border-block: 1px solid var(--border);
 }
-.shelf a { padding-block: 10px; flex-direction: column; font-size: 14px; font-weight: 600; }
+.shelf a { padding: 10px 4px; gap: 6px; flex-direction: column; font-size: 14px; font-weight: 600; text-align: center; }
+.shelf small { display: block; font-size: 11.5px; font-weight: 400; color: var(--text-secondary); line-height: 1.25; }
 .shelf img { width: clamp(42px, 13vw, 62px); height: auto; border-radius: 23%; box-shadow: var(--shadow); }
 @media (hover: hover) {
     .shelf a:hover { background: var(--accent-soft); }
@@ -64,6 +74,7 @@
     .hero-head .avatar { width: 19vw; max-width: 76px; height: auto; }
     .hero-role { font-size: 12px; }
     .shelf a { font-size: clamp(11px, 3.2vw, 14px); }
+    .shelf small { font-size: 10.5px; }
     .shortcuts { gap: 8px; }
     .shortcuts a { padding-inline: 12px; font-size: 14px; }
     .topnav { gap: 2px; }

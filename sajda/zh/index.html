@@ -60,13 +60,13 @@
     <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@600;700&family=DM+Sans:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/sajda/assets/base.css">
     <link rel="stylesheet" href="/sajda/assets/sections.css">
-    <link rel="stylesheet" href="/sajda/assets/ramadan.css">
+    <link rel="stylesheet" href="/sajda/assets/ramadan.css?v=20261222">
     <noscript><style>.fade-in{opacity:1!important;transform:none!important}.hero-anim{opacity:1!important;animation:none!important}.faq-a{max-height:none!important;padding:0 26px 22px!important}</style></noscript>
     <script>/* No Google Analytics on local hosts or on a device opted out with ?notrack (undo with ?track) */(function(){var q=location.search,off=/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)||/[?&]notrack\b/.test(q);try{if(/[?&]notrack\b/.test(q))localStorage.setItem("notrack","1");if(/[?&]track\b/.test(q))localStorage.removeItem("notrack");off=off||!!localStorage.getItem("notrack")}catch(e){}if(off)window["ga-disable-G-MKWK9CX2JJ"]=true})();</script>
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-MKWK9CX2JJ"></script>
     <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', 'G-MKWK9CX2JJ');</script>
     <script src="/assets/track.js" defer></script>
-    <script src="/sajda/assets/sajda.js" defer></script>
+    <script src="/sajda/assets/sajda.js?v=20261222" defer></script>
 </head>
 <body class="theme-ramadan">
     <a class="skip-link" href="#main" data-i18n="skipToContent">跳至正文</a>
@@ -78,7 +78,7 @@
         <nav class="lang-bar" aria-label="Site">
             <div class="top-links">
                 <a href="/">yoloabdo.com</a>
-                <a href="/blog/sajdah-1-7-4-release-notes/" data-i18n="footerNotes">发布说明</a>
+                <a href="/blog/sajdah-2-1-release-notes/" data-i18n="footerNotes">发布说明</a>
                 <a href="/blog/" data-i18n="footerBlog">博客</a>
             </div>
             <div class="nav-actions">
@@ -132,11 +132,14 @@
                             <a class="hero-secondary-btn" href="#prayer"><span data-i18n="heroSeePrayer">探索礼拜屏幕</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
                         </div>
                         <div class="tv-install-bar">
-                            <span class="tv-install-text"><span data-i18n="installHintPre">正在使用 iPhone 或 Mac？打开 Apple TV 上的 App Store 搜索</span> <strong>Sajdah</strong> <span data-i18n="installHintPost">— 免费、无广告、无需账号。</span></span>
-                            <button type="button" class="copy-name-btn" data-copy-text="Sajdah">
-                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span class="copy-label" data-i18n="copyBtn">复制“Sajdah”</span>
-                            </button>
+                            <span class="tv-install-text"><span data-i18n="installHintPre">正在使用 iPhone 或 Mac？可先打开 App Store 查看，或在 Apple TV 搜索</span> <strong>Sajdah</strong> <span data-i18n="installHintPost">— 免费、无广告、无需账号。</span></span>
+                            <div class="tv-install-actions">
+                                <a class="tv-store-btn" href="https://apps.apple.com/app/id6759179587" target="_blank" rel="noopener" data-cta="hero-install-bar">打开 App Store</a>
+                                <button type="button" class="copy-name-btn" data-copy-text="Sajdah">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                                    <span class="copy-label" data-i18n="copyBtn">复制“Sajdah”</span>
+                                </button>
+                            </div>
                         </div>
                         <p class="hero-trust" data-i18n="heroNote">免费下载 · Apple TV (tvOS 17+) · 零广告 · 11 种语言</p>
                     </div>
@@ -330,6 +333,9 @@
                 </div>
             </div>
             <p class="center fade-in"><a class="text-link" href="/blog/sajdah-prayer-screen-apple-tv/"><span data-i18n="prayerScreenTourCta">探索全部 11 种礼拜屏幕样式</span> <span class="arrow" aria-hidden="true">&rarr;</span></a></p>
+            <div class="prayer-cta fade-in">
+                <a class="cta-btn" href="https://apps.apple.com/app/id6759179587" target="_blank" rel="noopener" data-cta="prayer">在 App Store 免费获取 Sajdah</a>
+            </div>
         </section>
 
         <section class="section" id="compare" aria-labelledby="compare-title">
@@ -498,7 +504,7 @@
                 <a href="/sajda/privacy/" data-i18n="footerPrivacy">隐私</a>
                 <a href="/blog/sajdah-2-1-release-notes/" data-i18n="footerNotes">发布说明</a>
                 <a href="/blog/" data-i18n="footerBlog">博客</a>
-                <a href="https://apps.apple.com/app/id6759179587" target="_blank" rel="noopener">App Store</a>
+                <a href="https://apps.apple.com/app/id6759179587" target="_blank" rel="noopener" data-cta="footer">App Store</a>
                 <a href="https://buymeacoffee.com/yoloabdo" target="_blank" rel="noopener">Buy Me a Coffee</a>
                 <a href="mailto:abdulrhman.eaita@gmail.com" data-i18n="footerContact">联系</a>
             </nav>

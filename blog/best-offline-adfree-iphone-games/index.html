@@ -53,6 +53,21 @@
         .faq-list dd { margin: 0.3em 0 0; color: var(--text-secondary); font-size: 16.5px; }
         .sources { font-size: 14.5px; color: var(--text-secondary); }
         .note-box { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px 18px; margin: 18px 0 26px; font-size: 15.5px; }
+        .inline-promo {
+            margin: 1.6em 0; padding: 20px 22px; border-radius: 16px; background: var(--surface);
+            border: 1px solid var(--border-strong); box-shadow: var(--shadow);
+            display: flex; flex-direction: column; gap: 14px;
+        }
+        .inline-promo p { margin: 0; font-size: 15.5px; color: var(--text-secondary); line-height: 1.6; }
+        .inline-promo strong { color: var(--text); }
+        .inline-promo .btns, .game-cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+        .game-cta-row { margin-top: 14px; }
+        .inline-promo a.btn, .game-cta-row a.btn {
+            display: inline-flex; align-items: center; min-height: 44px; padding: 9px 15px; border-radius: 10px;
+            font-size: 14px; font-weight: 650; text-decoration: none; border: 1px solid var(--border-strong); color: var(--text);
+        }
+        .inline-promo a.btn.primary, .game-cta-row a.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+        [data-theme="dark"] .prose .game-cta-row a.btn.primary { color: var(--bg); }
     </style>
     <script src="/blog/assets/theme.js"></script>
     <script>/* No Google Analytics on local hosts or on a device opted out with ?notrack (undo with ?track) */(function(){var q=location.search,off=/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)||/[?&]notrack\b/.test(q);try{if(/[?&]notrack\b/.test(q))localStorage.setItem("notrack","1");if(/[?&]track\b/.test(q))localStorage.removeItem("notrack");off=off||!!localStorage.getItem("notrack")}catch(e){}if(off)window["ga-disable-G-MKWK9CX2JJ"]=true})();</script>
@@ -103,10 +118,19 @@
                         <li><strong>أفضل لعبة مدفوعة مرة واحدة وتدعم العربية:</strong> <a href="#altos-odyssey">Alto's Odyssey</a> ($4.99)، أو لعبة الزراعة والحكاية الطويلة <a href="#stardew-valley">Stardew Valley</a> ($4.99، إنجليزي).</li>
                     </ul>
                 </section>
+                <div class="inline-promo">
+                    <p><strong>جرّب الألعاب المجانية بدون إعلانات مباشرة من App Store:</strong> تعمل أوفلاين 100% على الآيفون بدون حساب أو عملات انتظار.</p>
+                    <div class="btns">
+                        <a class="btn primary" href="https://apps.apple.com/app/id6821673461" target="_blank" rel="noopener" data-cta="offline-ar-top-baba">كشري بابا عبده</a>
+                        <a class="btn" href="https://apps.apple.com/app/id6819626561" target="_blank" rel="noopener" data-cta="offline-ar-top-nona">سكّت النونة</a>
+                        <a class="btn" href="https://apps.apple.com/app/id6766263673" target="_blank" rel="noopener" data-cta="offline-ar-top-capy">كابيبارا راش</a>
+                        <a class="btn" href="https://apps.apple.com/app/id6768992579" target="_blank" rel="noopener" data-cta="offline-ar-top-colortalk">ColorTalk للأطفال</a>
+                    </div>
+                </div>
                 <h2 id="travel">لعبتان بالمصري قبل السفر</h2>
                 <p>لو بتحب تسمع كلام شبه كلامنا، شوف <a href="/blog/egyptian-iphone-games/">الألعاب اللي بتتكلم بالمصري</a>. ولو رحلتك بكرة، جرّب <a href="/blog/offline-iphone-games-for-travel/">اختبار وضع الطيران</a> وإنت لسه في البيت.</p>
-                <p><strong>لو بتحب الطبخ،</strong> جرّب طلب حسن من غير بصل في <a href="/baba-abdo/#game">كشري بابا عبده</a>. تقدر تكمّل القصة كلها من غير نت. البث المباشر للراديو اختياري وبيحتاج نت. <a href="https://apps.apple.com/app/id6821673461" data-cta="offline-ar-koshary">نزّل كشري بابا عبده</a>.</p>
-                <p><strong>لو بتحب التحدّي،</strong> جرّب تهدّي ستة أطفال قبل ما يصحّوا بعض في <a href="/angry-nona/ar/#screens">سكّت النونة</a>. أول ٨ ليالي ببلاش، وباقي الليالي بتتفتح بشراء واحد. <a href="https://apps.apple.com/app/id6819626561" data-cta="offline-ar-nona">نزّل سكّت النونة</a>.</p>
+                <p><strong>لو بتحب الطبخ،</strong> جرّب طلب حسن من غير بصل في <a href="/baba-abdo/#game">كشري بابا عبده</a>. تقدر تكمّل القصة كلها من غير نت. البث المباشر للراديو اختياري وبيحتاج نت. <a href="https://apps.apple.com/app/id6821673461" target="_blank" rel="noopener" data-cta="offline-ar-koshary">نزّل كشري بابا عبده</a>.</p>
+                <p><strong>لو بتحب التحدّي،</strong> جرّب تهدّي ستة أطفال قبل ما يصحّوا بعض في <a href="/angry-nona/ar/#screens">سكّت النونة</a>. أول ٨ ليالي ببلاش، وباقي الليالي بتتفتح بشراء واحد. <a href="https://apps.apple.com/app/id6819626561" target="_blank" rel="noopener" data-cta="offline-ar-nona">نزّل سكّت النونة</a>.</p>
                 <nav class="toc" aria-label="في هذه المقارنة">
                     <ul>
                         <li><a href="#comparison">جدول المقارنة الشامل (8 ألعاب)</a></li>
@@ -240,22 +264,38 @@
                     <li><strong>صفر إعلانات وكل اللعب مجاني:</strong> كل الـ 14 يومًا المكتوبة على أسبوعين والأيام المفتوحة بلا نهاية وطلبية النهارده والملصقات مجانية 100%، وكل قروش المحل تربحها من خدمتك لفتح زينة المحل الـ ٩، مع مزامنة iCloud وإضافتين اختياريتين لمرة واحدة فقط في 1.3 (باقة الكريسماس وراديو مصر المباشر) بتجربة مجانية كاملة.</li>
                     <li><strong>تستاهل وقتك لو:</strong> تحب الألعاب الدافئة بالعربية المصرية والآيفون والآيباد دون أي انقطاع إعلاني. وللمزيد عن منافسي الطبخ اقرأ <a href="/blog/best-cooking-games-iphone-offline-arabic/">مقارنة ألعاب الطبخ للآيفون بدون نت وبالعربي</a>.</li>
                 </ul>
+                <div class="game-cta-row">
+                    <a class="btn primary" href="https://apps.apple.com/app/id6821673461" target="_blank" rel="noopener" data-cta="offline-ar-sec-baba-abdo">حمّل من App Store</a>
+                    <a class="btn" href="/baba-abdo/" data-cta="offline-ar-sec-baba-abdo-page">صفحة اللعبة</a>
+                </div>
                 <h3 id="capybara-rush">2. كابيبارا راش (Capybara Rush: Swipe Fast) — جولات 30 ثانية خفيفة جدًا</h3>
                 <p>لعبة بديهة وردّ فعل سريعة للغاية بحجم <span dir="ltr">38 MB</span> فقط (<span dir="ltr">v1.6.0</span>): مدة الجولة 30 ثانية بتحكم إبهام واحد في أي مكان على الشاشة، مع أوامر خداعية (أوامر طبيعية ومزيّفة ومعكوسة) ترفع الإيقاع تدريجيًا.</p>
                 <ul>
                     <li><strong>مجانية بلا مشتريات ولا إعلانات:</strong> كل أشكال الكابيبارا تُفتح باللعب وحده داخل اللعبة، وتشتغل أوفلاين بالكامل (بينما يتصل Game Center بالنت اختياريًا فقط لحفظ لوحة الصدارة).</li>
                     <li><strong>ملاحظة صريحة:</strong> واجهة <a href="/capybara-rush/">Capybara Rush</a> بالإنجليزية حاليًا، لكنها تعتمد على أسهم ورموز لحظية ولا تحتاج قراءة نصوص طويلة أثناء اللعب.</li>
                 </ul>
+                <div class="game-cta-row">
+                    <a class="btn primary" href="https://apps.apple.com/app/id6766263673" target="_blank" rel="noopener" data-cta="offline-ar-sec-capybara-rush">حمّل من App Store</a>
+                    <a class="btn" href="/capybara-rush/" data-cta="offline-ar-sec-capybara-rush-page">صفحة اللعبة</a>
+                </div>
                 <h3 id="data-wing">3. DATA WING — سباق نيون وقصة كاملة مجانًا تمامًا</h3>
                 <p>من أندر الجواهر المجانية على الآيفون (بتقييم <span dir="ltr">★4.93</span> في المتجر المصري، حجم <span dir="ltr">103 MB</span>، تعمل حتى على أقدم الأجهزة من <span dir="ltr">iOS 8.0+</span>): تتسابق بمركبة مثلثة عبر أكثر من 40 مرحلة مع فيزياء ارتداد ممتعة وحكاية مكتوبة بعناية، ومن غير قسم مشتريات داخل التطبيق (<span dir="ltr">In-App Purchases</span>) ولا إعلانات مزعجة. واجهتها إنجليزية ولا تدعم العربية.</p>
                 <h3 id="colortalk">4. ColorTalk (تعليم الحروف العربية: تلوين) — للأطفال من 2 إلى 5 سنوات</h3>
                 <p>نضيفها هنا بوضوح لمن يبحث عن لعبة هادئة وآمنة للصغار في السفر بدون نت: <a href="/colortalk/ar/">ColorTalk</a> (<span dir="ltr">v1.3.1</span>، <span dir="ltr">72 MB</span>) مصنّفة تعليميًا للأطفال بعمر 2 إلى 5 سنوات وتجمع 4 كتب مصورة (الحروف العربية الـ28، والحروف الإنجليزية، والأرقام 1–10، و20 ديناصورًا)، مع دعم الآيفون والآيباد وميزة الطباعة و<strong>صفر إعلانات أو مشتريات أو روابط خارجة في مسار الطفل</strong>.</p>
+                <div class="game-cta-row">
+                    <a class="btn primary" href="https://apps.apple.com/app/id6768992579" target="_blank" rel="noopener" data-cta="offline-ar-sec-colortalk">حمّل من App Store</a>
+                    <a class="btn" href="/colortalk/ar/" data-cta="offline-ar-sec-colortalk-page">صفحة اللعبة</a>
+                </div>
                 <h2 id="free-one-time">ثانيًا: ألعاب مجانية بفتح اختياري لمرة واحدة (بلا إعلانات)</h2>
                 <h3 id="angry-nona">5. سكّت النونة (Angry Nona: Night Shift) — تحدي حضانة هادئ بالعربي</h3>
                 <p>بحجم <span dir="ltr">35 MB</span> فقط (<span dir="ltr">v1.8</span>، تحتاج <span dir="ltr">iOS 18+</span>)، تلعب في <a href="/angry-nona/ar/">سكّت النونة</a> دور دادة تحاول إبقاء ستة أطفال نائمين من الساعة 9 مساءً حتى الفجر عبر التسكيت السريع وتوصيل الزجاجة أو الدبدوب أو الحدوتة قبل أن تصحي الأميرة نونة الغرفة كلها.</p>
                 <ul>
                     <li><strong>بداية مجانية واسعة ومن غير إعلانات:</strong> الليالي من 1 إلى 8 والليلة اليومية وتجربة برج الجرس كلها مجانية وأوفلاين 100% وبالعربية المصرية والإنجليزية؛ وإذا أحببت الإكمال توجد عملية شراء اختيارية واحدة (<span lang="en" dir="ltr">Full Shift</span>) تفتح الليالي 9–25 والسهرة المفتوحة للأبد من غير أي اشتراك.</li>
                 </ul>
+                <div class="game-cta-row">
+                    <a class="btn primary" href="https://apps.apple.com/app/id6819626561" target="_blank" rel="noopener" data-cta="offline-ar-sec-angry-nona">حمّل من App Store</a>
+                    <a class="btn" href="/angry-nona/ar/" data-cta="offline-ar-sec-angry-nona-page">صفحة اللعبة</a>
+                </div>
                 <h3 id="polytopia">6. The Battle of Polytopia — استراتيجية عميقة بدون نت</h3>
                 <p>لعبة استراتيجية قائمة على الأدوار وبناء الحضارات (<span dir="ltr">★4.70</span> في مصر، <span dir="ltr">224 MB</span>، واجهة إنجليزية). ينص وصفها الرسمي على دعم اللعب بدون نت بالكامل، وتتيح البدء مجانًا بدون إعلانات نهائيًا مع خيار شراء قبائل إضافية لمرة واحدة فقط لمن أراد التنويع.</p>
                 <h2 id="paid-no-ads">ثالثًا: ألعاب مدفوعة لمرة واحدة بلا إعلانات ولا اشتراكات</h2>
