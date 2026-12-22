@@ -140,7 +140,13 @@
             var hr = heroEl.getBoundingClientRect();
             metrics.heroTop = hr.top + sy;
             metrics.heroSpan = Math.max(1, hr.height - metrics.vh);
-            metrics.floatingThreshold = hr.top + sy + Math.max(hr.height - metrics.vh * 0.45, hr.height * 0.65);
+            var heroActions = heroEl.querySelector('.actions');
+            if (metrics.vw <= 900 || reducedMotion) {
+                var actionsBottom = heroActions ? (heroActions.getBoundingClientRect().bottom + sy - 54) : (hr.top + sy + hr.height * 0.55);
+                metrics.floatingThreshold = Math.max(160, actionsBottom);
+            } else {
+                metrics.floatingThreshold = hr.top + sy + Math.min(metrics.heroSpan * 0.45, 360);
+            }
         }
         if (glassSection) {
             var gr = glassSection.getBoundingClientRect();

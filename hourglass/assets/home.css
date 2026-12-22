@@ -19,7 +19,7 @@ h1 em, h2 em { font-style: normal; background: linear-gradient(135deg, #ffd492 0
 .nav-links { display: flex; align-items: center; gap: 20px; min-width: 0; }
 .nav-links a { color: var(--text-dim); font-size: 14px; font-weight: 500; white-space: nowrap; padding: 8px 2px; }
 .nav-links a:hover { color: var(--text); opacity: 1; }
-.nav-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 34px; padding: 0 15px; border-radius: 999px; background: var(--text); color: #050608; font-size: 13px; font-weight: 600; flex-shrink: 0; transition: transform 0.2s ease, background 0.2s ease; }
+.nav-cta { display: inline-flex; align-items: center; justify-content: center; min-height: 34px; padding: 0 15px; border-radius: 999px; background: var(--text); color: #050608; font-size: 13px; font-weight: 600; white-space: nowrap; flex-shrink: 0; transition: transform 0.2s ease, background 0.2s ease; }
 .nav-cta:hover { background: #ffffff; transform: translateY(-1px); opacity: 1; }
 /* Buttons */
 .actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; }
@@ -221,6 +221,7 @@ body.is-scrolled .scroll-cue { opacity: 0; }
 .price-list { list-style: none; display: grid; gap: 11px; font-size: 15px; color: var(--text-dim); }
 .price-list li { position: relative; padding-left: 22px; }
 .price-list li::before { content: ""; position: absolute; left: 0; top: 8px; width: 8px; height: 8px; border-radius: 50%; background: var(--accent-bright); }
+.sand-cta-row { margin-top: 20px; display: flex; flex-wrap: wrap; gap: 12px; }
 .full-btn { width: 100%; margin-top: auto; }
 /* Privacy */
 .privacy-section { padding: 48px 0 96px; background: #07080b; }
@@ -296,7 +297,7 @@ footer .wrap { display: flex; justify-content: space-between; align-items: cente
     .nav-links .nav-apps { display: none; }
     .nav-links { gap: 14px; }
     .spec-pills { grid-template-columns: 1fr; }
-    .actions .button { width: 100%; }
+    .actions .button, .sand-cta-row .button { width: 100%; }
     .privacy-card { padding: 30px 22px; }
     .price-card { padding: 28px 22px; }
     .sand-studio, .duo-section, .desk-section, .pricing-section { padding: 72px 0; }

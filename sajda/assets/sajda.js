@@ -125,7 +125,8 @@
             sticky.setAttribute('aria-hidden', show ? 'false' : 'true');
             sticky.querySelector('a').tabIndex = show ? 0 : -1;
         };
-        new IntersectionObserver(function (e) { heroVisible = e[0].isIntersecting; update(); }).observe(hero);
+        var heroTrigger = hero.querySelector('.appstore-link') || hero;
+        new IntersectionObserver(function (e) { heroVisible = e[0].isIntersecting; update(); }).observe(heroTrigger);
         new IntersectionObserver(function (e) { footerVisible = e[0].isIntersecting; update(); }).observe(footer);
     }
 })();
