@@ -3,30 +3,30 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Git says “cannot delete branch used by worktree”</title>
-    <meta name="description" content="Use the path in Git’s error to find the checkout, keep the folder if you need it, and check that your changes reached the right branch.">
+    <title>Fix &quot;cannot delete branch used by worktree&quot; in Git (3 Steps)</title>
+    <meta name="description" content="Fix Git's &quot;cannot delete branch used by worktree&quot; error safely: inspect git worktree list, detach or remove the checkout, prune missing paths, and delete.">
     <meta name="keywords" content="git cannot delete branch used by worktree, error cannot delete branch used by worktree, git branch -d used by worktree, git worktree active rebase, git worktree prune missing drive, DiskSage">
     <link rel="canonical" href="https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/">
     <meta property="og:site_name" content="Abdelrahman Eita">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="Git says “cannot delete branch used by worktree”">
-    <meta property="og:description" content="Use the path in Git’s error to find the checkout, keep the folder if you need it, and check that your changes reached the right branch.">
+    <meta property="og:title" content="Fix &quot;cannot delete branch used by worktree&quot; in Git (3 Steps)">
+    <meta property="og:description" content="Fix Git's &quot;cannot delete branch used by worktree&quot; error safely: inspect git worktree list, detach or remove the checkout, prune missing paths, and delete.">
     <meta property="og:image" content="https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:alt" content="Git says “cannot delete branch used by worktree”">
     <meta property="article:published_time" content="2026-12-16T15:00:00Z">
-    <meta property="article:modified_time" content="2026-12-16T15:00:00Z">
+    <meta property="article:modified_time" content="2026-12-23T12:00:00Z">
     <meta property="article:author" content="https://yoloabdo.com/">
     <meta property="article:section" content="Developer tools">
     <meta property="article:tag" content="Git">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:creator" content="@yoloabdo">
-    <meta name="twitter:title" content="Git says “cannot delete branch used by worktree”">
-    <meta name="twitter:description" content="Use the path in Git’s error to find the checkout, keep the folder if you need it, and check that your changes reached the right branch.">
+    <meta name="twitter:title" content="Fix &quot;cannot delete branch used by worktree&quot; in Git (3 Steps)">
+    <meta name="twitter:description" content="Fix Git's &quot;cannot delete branch used by worktree&quot; error safely: inspect git worktree list, detach or remove the checkout, prune missing paths, and delete.">
     <meta name="twitter:image" content="https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/og-image.jpg">
     <meta name="twitter:image:alt" content="Git says “cannot delete branch used by worktree”">
     <meta name="author" content="Abdelrahman Eita">
@@ -53,9 +53,10 @@
         .app-cta .actions a.gh:hover { filter: brightness(1.08); }
     </style>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
-        {"@type": "BlogPosting", "@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#post", "headline": "Git says “cannot delete branch used by worktree”", "description": "Use the path in Git’s error to find the checkout, keep the folder if you need it, and check that your changes reached the right branch.", "url": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/", "mainEntityOfPage": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/", "image": ["https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/og-image.jpg", {"@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#img-diagram"}, {"@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#img-prune"}], "datePublished": "2026-12-16T15:00:00Z", "dateModified": "2026-12-16T15:00:00Z", "inLanguage": "en", "articleSection": "Developer tools", "keywords": ["git cannot delete branch used by worktree", "cannot delete branch used by worktree", "git branch -d error", "git worktree active rebase", "git worktree prune external drive"], "author": {"@type": "Person", "@id": "https://yoloabdo.com/#person", "name": "Abdelrahman Eita", "url": "https://yoloabdo.com/"}, "publisher": {"@id": "https://yoloabdo.com/#person"}, "about": {"@type": "SoftwareSourceCode", "name": "DiskSage", "description": "A free, open-source macOS menu-bar utility whose Homebrew edition includes a manual Git Worktrees review.", "codeRepository": "https://github.com/Abdo-codes/DiskSage", "license": "https://opensource.org/licenses/MIT", "programmingLanguage": "Swift", "runtimePlatform": "macOS 14 or later"}, "isPartOf": {"@id": "https://yoloabdo.com/blog/#blog"}},
+        {"@type": "BlogPosting", "@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#post", "headline": "Fix \"cannot delete branch used by worktree\" in Git (3 Steps)", "description": "Fix Git's \"cannot delete branch used by worktree\" error safely: inspect git worktree list, detach or remove the checkout, prune missing paths, and delete.", "url": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/", "mainEntityOfPage": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/", "image": ["https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/og-image.jpg", {"@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#img-diagram"}, {"@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#img-prune"}], "datePublished": "2026-12-16T15:00:00Z", "dateModified": "2026-12-23T12:00:00Z", "inLanguage": "en", "articleSection": "Developer tools", "keywords": ["git cannot delete branch used by worktree", "cannot delete branch used by worktree", "git branch -d error", "git worktree active rebase", "git worktree prune external drive"], "author": {"@type": "Person", "@id": "https://yoloabdo.com/#person", "name": "Abdelrahman Eita", "url": "https://yoloabdo.com/"}, "publisher": {"@id": "https://yoloabdo.com/#person"}, "about": {"@type": "SoftwareSourceCode", "name": "DiskSage", "description": "A free, open-source macOS menu-bar utility whose Homebrew edition includes a manual Git Worktrees review.", "codeRepository": "https://github.com/Abdo-codes/DiskSage", "license": "https://opensource.org/licenses/MIT", "programmingLanguage": "Swift", "runtimePlatform": "macOS 14 or later"}, "isPartOf": {"@id": "https://yoloabdo.com/blog/#blog"}},
         {"@type": "ImageObject", "@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#img-diagram", "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/diagram.webp", "contentUrl": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/diagram.webp", "width": 1400, "height": 520, "name": "How a linked Git worktree connects to a shared repository and branch", "caption": "A linked worktree keeps its own checkout folder and admin link while sharing branches and commits with the main repository.", "representativeOfPage": true},
         {"@type": "ImageObject", "@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#img-prune", "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/remove-vs-prune.webp", "contentUrl": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/remove-vs-prune.webp", "width": 1400, "height": 570, "name": "Comparison of git worktree remove and git worktree prune", "caption": "Use git worktree remove for an existing checkout you no longer need, and preview git worktree prune only for genuinely deleted folders."},
+        {"@type": "FAQPage", "@id": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/#faq", "mainEntity": [{"@type": "Question", "name": "Why does git branch -D still fail with 'cannot delete branch used by worktree'?", "acceptedAnswer": {"@type": "Answer", "text": "Git blocks both -d and -D whenever any linked worktree has that branch checked out or is mid-rebase on it. Switch that worktree to a detached HEAD or another branch, remove the checkout, or prune a deleted folder first."}}, {"@type": "Question", "name": "How do I free the branch while keeping the worktree folder?", "acceptedAnswer": {"@type": "Answer", "text": "After checking git status --short --ignored --untracked-files=all in that worktree, run git -C <path> switch --detach HEAD (or start a new branch there with switch -c). Then run git branch -d <branch> from your main checkout."}}, {"@type": "Question", "name": "When is git worktree prune safe vs. unsafe?", "acceptedAnswer": {"@type": "Answer", "text": "Prune is safe only when you already deleted the folder yourself and git worktree prune --dry-run --verbose lists only that stale path. Do not run prune when an external drive or disk image holding the worktree is merely unplugged—reconnect it first."}}]},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://yoloabdo.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://yoloabdo.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "Fix cannot delete branch used by worktree", "item": "https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/"}]}
     ]}</script>
 </head>
@@ -79,11 +80,11 @@
         <article>
             <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <a href="/blog/">Blog</a> / Cannot delete branch used by worktree</nav>
             <p class="eyebrow mono">Developer tools · Git Troubleshooting</p>
-            <h1 class="post-title">Git says “cannot delete branch used by worktree”</h1>
+            <h1 class="post-title">Fix “cannot delete branch used by worktree” in Git</h1>
             <p class="dek">You merged the pull request. You switched back to main. Why does Git still think you’re using the branch? The clue is the path at the end of the error.</p>
             <div class="byline">
                 <img src="/images/optimized/profile.webp" alt="" width="36" height="36">
-                <span><a href="/">Abdelrahman Eita</a> · Published <time datetime="2026-12-16">16 December 2026</time> · 6 min read</span>
+                <span><a href="/">Abdelrahman Eita</a> · Updated <time datetime="2026-12-23">23 December 2026</time> · 6 min read</span>
             </div>
 
             <div class="prose">
@@ -157,6 +158,16 @@ git cherry -v origin/main feature/billing-fix</code></pre>
                 <p>Once you’ve confirmed the work is safe, run this from your main checkout:</p>
                 <pre><code>git branch -d feature/billing-fix</code></pre>
                 <p><code>-d</code> checks the branch’s configured upstream, or HEAD if it has no upstream. That might be a feature branch on the remote. It’s why we checked <code>origin/main</code> separately. If Git refuses, keep the branch while you check the history.</p>
+
+                <h2 id="faq">Quick answers</h2>
+                <dl class="faq-list">
+                    <dt>Why does <code>git branch -D</code> still fail with “cannot delete branch used by worktree”?</dt>
+                    <dd>Git blocks both <code>-d</code> and <code>-D</code> whenever any linked worktree has that branch checked out or is mid-rebase on it. Switch that worktree to a detached HEAD or another branch, remove the checkout, or prune a deleted folder first.</dd>
+                    <dt>How do I free the branch while keeping the worktree folder?</dt>
+                    <dd>After checking <code>git status --short --ignored --untracked-files=all</code> in that worktree, run <code>git -C &lt;path&gt; switch --detach HEAD</code> (or start a new branch there with <code>switch -c</code>). Then run <code>git branch -d &lt;branch&gt;</code> from your main checkout.</dd>
+                    <dt>When is <code>git worktree prune</code> safe vs. unsafe?</dt>
+                    <dd>Prune is safe only when you already deleted the folder yourself and <code>git worktree prune --dry-run --verbose</code> lists only that stale path. Do not run prune when an external drive or disk image holding the worktree is merely unplugged—reconnect it first.</dd>
+                </dl>
             </div>
 
             <aside class="app-cta" aria-labelledby="cta-title">

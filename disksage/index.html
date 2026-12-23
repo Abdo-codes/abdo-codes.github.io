@@ -83,7 +83,7 @@
                 <p class="lead">DiskSage scans Xcode DerivedData, SwiftPM <code>.build</code> folders, npm, Cargo, Gradle, and CocoaPods caches from your menu bar, labels the risk of every item, and waits for your confirmation before anything moves.</p>
                 <div class="actions">
                     <a class="button primary" href="#install" data-cta="disksage-hero">Install with Homebrew</a>
-                    <a class="button" href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener">View on GitHub</a>
+                    <a class="button" href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener" data-cta="disksage-hero-github">View on GitHub</a>
                 </div>
                 <ul class="notes" aria-label="App highlights">
                     <li>Free &amp; open source (MIT)</li>
@@ -173,14 +173,17 @@
                             <span class="edition-badge live">Live now</span>
                         </div>
                         <p>Developer ID signed &amp; notarized universal macOS binary for full developer machine maintenance.</p>
-                        <div class="install-box">brew install --cask Abdo-codes/tap/disksage</div>
+                        <div class="install-box" style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;">
+                            <code id="brew-cmd" style="overflow-wrap:anywhere;">brew install --cask Abdo-codes/tap/disksage</code>
+                            <button type="button" class="button" style="min-height:36px;padding:0 12px;font-size:13px;" data-copy-install="DiskSage" data-cta="disksage-brew-copy" onclick="(function(b){var t=document.getElementById('brew-cmd').textContent;if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){var o=b.textContent;b.textContent='Copied';setTimeout(function(){b.textContent=o},2000)})}})(this)">Copy command</button>
+                        </div>
                         <ul class="edition-list">
                             <li>Git Worktrees review (keeps branches, checks uncommitted &amp; ignored files)</li>
                             <li>Xcode Simulators, runtimes &amp; read-only <code>disksage</code> CLI</li>
                             <li>Local MCP server (<code>--mcp</code>) plus optional Ollama, Codex &amp; Claude advisors</li>
                             <li>Permanent deletion &amp; low-disk automatic cleanup on by default (opt out via <code>defaults write</code>)</li>
                         </ul>
-                        <p class="edition-note">Also available as a notarized ZIP on <a href="https://github.com/Abdo-codes/DiskSage/releases" target="_blank" rel="noopener">GitHub Releases</a>.</p>
+                        <p class="edition-note">Also available as a notarized ZIP on <a href="https://github.com/Abdo-codes/DiskSage/releases" target="_blank" rel="noopener" data-cta="disksage-releases">GitHub Releases</a>.</p>
                     </article>
 
                     <article class="edition-card">

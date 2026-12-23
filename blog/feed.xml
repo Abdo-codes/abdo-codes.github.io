@@ -5,13 +5,23 @@
     <id>https://yoloabdo.com/blog/</id>
     <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/"/>
     <link rel="self" type="application/atom+xml" href="https://yoloabdo.com/blog/feed.xml"/>
-    <updated>2026-12-23T08:00:00Z</updated>
+    <updated>2026-12-23T12:00:00Z</updated>
     <author>
         <name>Abdelrahman Eita</name>
         <uri>https://yoloabdo.com/</uri>
     </author>
     <icon>https://yoloabdo.com/favicon-32.png</icon>
     <logo>https://yoloabdo.com/apple-touch-icon.png</logo>
+
+    <entry xml:lang="en">
+        <title>The 5-1-1 Contraction Rule: How to Time Waves &amp; When to Call</title>
+        <id>https://yoloabdo.com/blog/5-1-1-contraction-rule-when-to-call-midwife/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/5-1-1-contraction-rule-when-to-call-midwife/"/>
+        <published>2026-12-23T12:00:00Z</published>
+        <updated>2026-12-23T12:00:00Z</updated>
+        <category term="Guide"/>
+        <summary>Learn how the 5-1-1 contraction rule works, how to measure start-to-start intervals, when midwives use 4-1-1 or 3-1-1 instead, and what to log before calling.</summary>
+    </entry>
 
     <entry xml:lang="en">
         <title>Count kettlebell swings on Apple Watch with SwingCoach 1.5</title>
@@ -32,13 +42,13 @@
         <summary>مساحة الموبايل ضيّقة؟ قارن بين ٣ ألعاب خفيفة وبديل مدفوع، وشوف حجم كل لعبة في متجر آبل المصري وإزاي تراجع مساحتها بعد التنزيل.</summary>
     </entry>
     <entry xml:lang="en">
-        <title>How to make an iPhone hotspot QR code for Android</title>
+        <title>iPhone Personal Hotspot QR Code for Android (Free Generator)</title>
         <id>https://yoloabdo.com/blog/iphone-personal-hotspot-qr-code/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/iphone-personal-hotspot-qr-code/"/>
         <published>2026-12-16T15:00:00Z</published>
-        <updated>2026-12-16T15:00:00Z</updated>
+        <updated>2026-12-23T12:00:00Z</updated>
         <category term="Guide"/>
-        <summary>Make a QR code here with your iPhone name and hotspot password. Let a friend scan it on Android, or join manually if the network stays hidden.</summary>
+        <summary>Make a free iPhone Personal Hotspot QR code for Android in seconds—runs locally with no app. Includes exact iPhone Name &amp; Settings tips plus manual steps.</summary>
     </entry>
     <entry xml:lang="ar">
         <title>ألعاب آيفون بتتكلم بالمصري وألعاب للَمّة</title>
@@ -86,13 +96,13 @@
         <summary>جرّب أول دور مع طفلك، وراجع الإعلانات والمشتريات واللعب من غير نت في أربع تطبيقات. ومعاهم لعبة حروف تلعبوها سوا وخطوات الوصول الموجّه.</summary>
     </entry>
     <entry xml:lang="en">
-        <title>Git says “cannot delete branch used by worktree”</title>
+        <title>Fix "cannot delete branch used by worktree" in Git (3 Steps)</title>
         <id>https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/"/>
         <published>2026-12-16T15:00:00Z</published>
-        <updated>2026-12-16T15:00:00Z</updated>
+        <updated>2026-12-23T12:00:00Z</updated>
         <category term="Guide"/>
-        <summary>Use the path in Git’s error to find the checkout, keep the folder if you need it, and check that your changes reached the right branch.</summary>
+        <summary>Fix Git's "cannot delete branch used by worktree" error safely: inspect git worktree list, detach or remove the checkout, prune missing paths, and delete.</summary>
     </entry>
     <entry>
         <title>Baba Abdo 1.3: Two Full Weeks of Story, Subtitles and Live Cairo Radio</title>
@@ -365,23 +375,23 @@
     </entry>
 
     <entry>
-        <title>Git Worktree Remove: Does It Delete the Branch? (Real Output)</title>
+        <title>git worktree remove: Delete the Folder, Keep the Branch</title>
         <id>https://yoloabdo.com/blog/git-worktree-remove-keep-branch/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/"/>
         <published>2026-11-21T14:00:00Z</published>
-        <updated>2026-11-21T14:00:00Z</updated>
+        <updated>2026-12-23T12:00:00Z</updated>
         <category term="Developer"/>
-        <summary>No: git worktree remove deletes the folder and keeps the branch. Real output, remove vs prune, and how to fix: cannot delete branch used by worktree.</summary>
+        <summary>Copy-paste git worktree remove commands to delete a checkout and keep its branch, avoid silent .env loss, handle locked worktrees, and batch-clean.</summary>
     </entry>
 
     <entry>
-        <title>Xcode DerivedData: Safe to Delete? How to Clear It (2026)</title>
+        <title>Delete Xcode DerivedData Safely: Path, Command &amp; What to Keep</title>
         <id>https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/"/>
         <published>2026-11-21T13:00:00Z</published>
-        <updated>2026-11-21T13:00:00Z</updated>
+        <updated>2026-12-23T12:00:00Z</updated>
         <category term="Developer"/>
-        <summary>Yes, DerivedData is safe to delete. See every Xcode folder in ~/Library/Developer: what it holds, the risk, the size check and the exact command.</summary>
+        <summary>Yes, Xcode DerivedData is safe to delete. Copy the exact path and rm command, see what Xcode rebuilds, and check which ~/Library/Developer folders to keep.</summary>
     </entry>
 
     <entry>
@@ -595,13 +605,13 @@
     </entry>
 
     <entry>
-        <title>How to Show a Wi-Fi QR Code on iPhone (No Extra App)</title>
+        <title>How to Show a Wi-Fi QR Code on iPhone (iOS 18+ &amp; Android)</title>
         <id>https://yoloabdo.com/blog/share-wifi-qr-code-iphone/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/share-wifi-qr-code-iphone/"/>
         <published>2026-11-01T12:00:00Z</published>
-        <updated>2026-12-13T08:45:00Z</updated>
+        <updated>2026-12-23T12:00:00Z</updated>
         <category term="Guide"/>
-        <summary>Open Passwords on iOS 18 or later, tap Wi-Fi, choose your network and tap Show Network QR Code. See how Android guests join and how to print a guest sign.</summary>
+        <summary>Show a Wi-Fi QR code on iPhone in 4 taps with Passwords (iOS 18+)—no app needed. Scan from Android, fix missing QR buttons, or print a free guest card.</summary>
     </entry>
 
     <entry>
