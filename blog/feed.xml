@@ -5,7 +5,7 @@
     <id>https://yoloabdo.com/blog/</id>
     <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/"/>
     <link rel="self" type="application/atom+xml" href="https://yoloabdo.com/blog/feed.xml"/>
-    <updated>2026-12-17T12:43:00Z</updated>
+    <updated>2026-12-23T08:00:00Z</updated>
     <author>
         <name>Abdelrahman Eita</name>
         <uri>https://yoloabdo.com/</uri>
@@ -95,23 +95,23 @@
         <summary>Use the path in Git’s error to find the checkout, keep the folder if you need it, and check that your changes reached the right branch.</summary>
     </entry>
     <entry>
-        <title>Baba Abdo 1.3: Week 2 Open Days, Subtitles, Shortcuts &amp; Live Cairo Radio</title>
+        <title>Baba Abdo 1.3: Two Full Weeks of Story, Subtitles and Live Cairo Radio</title>
         <id>https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/"/>
         <published>2026-12-10T11:00:00Z</published>
-        <updated>2026-12-10T11:00:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>Baba Abdo 1.3 brings no-wait story pacing across 14 authored days (2 full weeks) plus endless Open Days from Day 15 onward, voiced Days 8–10, faster counter snap, 10-bowl Daily strips, 17 free Shop Stickers, EN/AR subtitles, Siri Shortcuts, iPad Split View polish, plus optional one-time Christmas Pack and Live Egyptian Radio previews.</summary>
+        <summary>Two full weeks of story (14 days) with no daily wait plus endless Open Days from Day 15, voiced Days 8–10, counter subtitles, 17 free stickers, Siri and Shortcuts, and optional Christmas and Live Egyptian Radio packs you can try free first.</summary>
     </entry>
 
     <entry>
-        <title>ملاحظات إصدار «كشري بابا عبده» 1.3: الأسبوع الثاني وراديو مصر والكريسماس</title>
+        <title>كشري بابا عبده 1.3: أسبوعين من الحكاية وكلام على الشاشة وراديو مصر المباشر</title>
         <id>https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/ar/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/ar/"/>
         <published>2026-12-10T11:00:00Z</published>
-        <updated>2026-12-10T11:00:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>إصدار كشري بابا عبده 1.3 متاح مجانًا على الآيفون والآيباد: ١٤ يومًا مكتوبًا على أسبوعين بلا انتظار، أيام مفتوحة مستمرة من اليوم ١٥، كلام مكتوب على الشاشة، ١٧ استيكر مجاني، سيري والاختصارات، وتجربة باقة الكريسماس وراديو مصر المباشر.</summary>
+        <summary>أسبوعين كاملين من الحكاية (١٤ يوم) من غير انتظار وبعدهم أيام مفتوحة مستمرة من اليوم ١٥، كلام مكتوب على الشاشة، ١٧ استيكر مجاني، وتجربة مجانية لباقة الكريسماس وراديو مصر المباشر.</summary>
     </entry>
 
     <entry>
@@ -125,13 +125,13 @@
     </entry>
 
     <entry>
-        <title>Hourglass 1.0: Optical Liquid Glass Pomodoro Timer for iPhone &amp; iPad</title>
+        <title>Hourglass 1.0: A Calm Sand Timer for iPhone and iPad</title>
         <id>https://yoloabdo.com/blog/hourglass-1-0-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/hourglass-1-0-release-notes/"/>
         <published>2026-12-10T10:00:00Z</published>
-        <updated>2026-12-10T10:00:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>Hourglass 1.0 brings an optical Metal Liquid Glass Pomodoro sand timer to iPhone and iPad with 60Hz falling sand physics, physical 180-degree flip detection, free 25/5/15 presets, iOS Focus Filters, Siri Shortcuts, quiet flat-desk CoreHaptics, and optional one-time Hourglass Pro.</summary>
+        <summary>Watch sand flow with gravity, flip your iPhone or iPad upside down to start the next block, use free 25/5/15 Pomodoro timers, and unlock extra sand colors and custom lengths with one-time Pro.</summary>
     </entry>
 
     <entry>
@@ -175,83 +175,83 @@
     </entry>
 
     <entry>
-        <title>Wi-Fi QR 2.1: Live Scanner HUD, Smart Paste, Cached Signs &amp; Multi-Network Widgets</title>
+        <title>Wi-Fi QR 2.1: Faster Scanning, Instant Guest Signs and Multi-Network Widgets</title>
         <id>https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/"/>
         <published>2026-12-08T11:30:00Z</published>
-        <updated>2026-12-08T11:30:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>Wi-Fi QR 2.1 adds 1-tap Wi-Fi auto-lookup and Precise Location recovery, smart paste with live editor QR preview, instant library quick actions, a smarter live camera scanner HUD with 0/O &amp; 1/l lookalike highlighting, cached guest print signs, configurable multi-network widgets, and app-switcher password redaction.</summary>
+        <summary>Fill your current Wi-Fi in one tap, paste router notes with a live QR preview, spot lookalike 0/O and 1/l characters while scanning, open guest signs right away, set separate widgets per network, and hide passwords when you switch apps.</summary>
     </entry>
 
     <entry>
-        <title>Hona Elqahra 1.5: Dial Setup Guide, Stream Failover &amp; Control Center</title>
+        <title>Hona Elqahra 1.5: Welcome Guide, Steadier Streams and Control Center</title>
         <id>https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/"/>
         <published>2026-12-08T10:00:00Z</published>
-        <updated>2026-12-08T10:00:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>Hona Elqahra 1.5 adds an interactive walnut dial welcome guide, primary/backup stream failover with instant network recovery, 176 verified stations, Control Center playback, Spotlight search, Handoff, Siri sleep timer, VoiceOver failover announcements, and proportional iPad and iPhone Duo layouts with keyboard shortcuts.</summary>
+        <summary>Learn the walnut dial and six presets on first launch, listen to 176 working stations with automatic backup broadcasts, and control playback from Control Center, Spotlight, Handoff, Siri sleep timers, and iPad keyboard shortcuts.</summary>
     </entry>
 
     <entry>
-        <title>Sajdah 2.1 for Apple TV: 1-Click Playlists, OLED Prayer Screen &amp; Family Sharing</title>
+        <title>Sajdah 2.1 for Apple TV: One-Click Playlists, Calmer Prayer Screen and Family Sharing</title>
         <id>https://yoloabdo.com/blog/sajdah-2-1-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/sajdah-2-1-release-notes/"/>
         <published>2026-12-03T12:00:00Z</published>
-        <updated>2026-12-03T12:00:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>Sajdah 2.1 ships 1-click Today playlists, in-player reciter switching, all 11 Prayer Screen styles including Liquid Glass Quick Control Dock, OLED ambient dimming, Family Sharing for Sajdah Premium, and 4 new word-by-word reciters.</summary>
+        <summary>Start curated playlists in one click from Today, switch reciters inside the player, dim the Prayer Screen gently for living-room TVs, share Premium with Apple Family Sharing, and follow word-by-word highlighting with 4 more reciters.</summary>
     </entry>
 
     <entry>
-        <title>ColorTalk 1.3.1: iPhone, iPhone Duo, Scratch Cards &amp; Arabic Polish</title>
+        <title>ColorTalk 1.3.1: Now on iPhone, Scratch-to-Reveal Cards and Arabic Polish</title>
         <id>https://yoloabdo.com/blog/colortalk-1-3-1-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/colortalk-1-3-1-release-notes/"/>
         <published>2026-12-02T12:10:00Z</published>
-        <updated>2026-12-02T12:10:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>ColorTalk 1.3 and 1.3.1 bring universal iPhone, iPad, and foldable iPhone Duo layouts, gold-foil scratch-to-reveal surprise cards in all 4 books, Arabic RTL typography improvements, and VoiceOver polish.</summary>
+        <summary>ColorTalk now runs on iPhone and foldable iPhone Duo as well as iPad, with gold-foil scratch-to-reveal surprise cards across all 4 books, cleaner Arabic layout, bigger tap targets, and smoother audio and VoiceOver.</summary>
     </entry>
 
     <entry>
-        <title>Wi-Fi QR 2.0: Scan-to-Join Hub, NFC Tags, Apple Watch &amp; 14 Sign Styles</title>
+        <title>Wi-Fi QR 2.0: Scan to Join, NFC Tags, Apple Watch and 14 Sign Styles</title>
         <id>https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/"/>
         <published>2026-12-02T12:00:00Z</published>
-        <updated>2026-12-02T12:00:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>Wi-Fi QR 2.0 expands into a complete guest Wi-Fi toolkit with Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tags, Speed Badge, Apple Watch and Watch Complication, Hosting Live Activity, Face ID Guest-Lock, Folders, and 14 sign templates (Classic and Code Only free, 12 in Pro).</summary>
+        <summary>Join Wi-Fi QR codes and check web links first, build venue QR previews, read and write NFC tags, show passes on Apple Watch, StandBy and your Lock Screen, organize networks in folders, and print 14 sign styles.</summary>
     </entry>
 
     <entry>
-        <title>Capybara Rush 1.6.0: 1-Tap Retry, Next-Skin Progress &amp; iPhone Duo Landscape</title>
+        <title>Capybara Rush 1.6.0: One-Tap Retry, Skin Progress and Landscape Play</title>
         <id>https://yoloabdo.com/blog/capybara-rush-1-6-0-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/capybara-rush-1-6-0-release-notes/"/>
         <published>2026-12-02T12:00:00Z</published>
-        <updated>2026-12-02T12:00:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>Capybara Rush 1.6.0 adds 1-tap instant retry, next-skin progress and Daily Challenge jump on Results, adaptive iPhone Duo and landscape layouts, and VoiceOver refinements.</summary>
+        <summary>Restart a 30-second run in one tap, see how many coins away your next capybara skin is on Results, jump straight into today’s Daily Challenge, and play in landscape or on foldable iPhone Duo.</summary>
     </entry>
 
     <entry>
-        <title>Tally 1.7.0: 11 New Game Night Presets, Quick Rematch &amp; 5 Languages</title>
+        <title>Tally 1.7.0: 11 New Game Night Presets, Quick Rematch and 5 Languages</title>
         <id>https://yoloabdo.com/blog/tally-1-7-0-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/tally-1-7-0-release-notes/"/>
         <published>2026-11-28T12:00:00Z</published>
-        <updated>2026-11-28T12:00:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>Tally 1.7.0 adds 11 new Game Night presets (18 total), Most Played on Home, quick undo and instant rematch, and 5 app languages including full RTL Arabic.</summary>
+        <summary>Adds 11 new Game Night presets (18 total), Most Played games on Home, quick undo, one-tap rematch, and 5 languages including Arabic reading right to left.</summary>
     </entry>
 
     <entry>
-        <title>Angry Nona 1.8: Nights 5–8 free, one-tap mute &amp; iPhone Duo</title>
+        <title>Angry Nona 1.8: Nights 5 to 8 Free, Quick Mute and iPad Layouts</title>
         <id>https://yoloabdo.com/blog/angry-nona-1-8-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/angry-nona-1-8-release-notes/"/>
         <published>2026-12-02T15:30:00Z</published>
-        <updated>2026-12-02T15:30:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>Angry Nona: Night Shift 1.8 doubles the free campaign to Nights 1–8, adds one-tap shift mute, 1.5-second background resume grace, instant intro skip, balanced early item requests, 4 new App Store locales, and iPhone Duo &amp; iPad ergonomics.</summary>
+        <summary>Doubles the free game to Nights 1–8, adds a one-tap mute button during shifts, gives you 1.5 seconds of breathing room after switching apps, makes the bedtime intro easier to skip, and improves iPhone Duo and iPad layouts.</summary>
     </entry>
 
     <entry>
@@ -305,53 +305,53 @@
     </entry>
 
     <entry>
-        <title>Hona Elqahra 1.2: Quran Radio Live Activity &amp; Dynamic Island</title>
+        <title>Hona Elqahra 1.2: Quran Radio on Your Lock Screen and Dynamic Island</title>
         <id>https://yoloabdo.com/blog/hona-elqahra-1-2-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/hona-elqahra-1-2-release-notes/"/>
         <published>2026-11-26T12:00:00Z</published>
-        <updated>2026-11-26T12:00:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>Hona Elqahra 1.2 brings interactive Lock Screen and Dynamic Island Live Activities with 6-preset switching plus stream failover for 178 live Quran radio stations on iPhone.</summary>
+        <summary>Keep your six radio presets on the Lock Screen, StandBy, and Dynamic Island while listening, with steadier streams across 178 live Quran stations.</summary>
     </entry>
 
     <entry>
-        <title>Angry Nona 1.7: faster first nights, title shop hints &amp; polish</title>
+        <title>Angry Nona 1.7: Faster First Nights and Shop Hints</title>
         <id>https://yoloabdo.com/blog/angry-nona-1-7-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/angry-nona-1-7-release-notes/"/>
         <published>2026-11-26T12:00:00Z</published>
-        <updated>2026-11-26T12:00:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>Angry Nona: Night Shift 1.7 makes Night 1 a 60-second shh-only shift, trims Nights 2 and 3 to 75 seconds, adds Nanny shop hints right on the title screen, and polishes audio, haptics, VoiceOver and Dynamic Type.</summary>
+        <summary>Starts Night 1 as a brisk 60-second shh-only shift, trims Nights 2 and 3 to 75 seconds, shows when your earned points can unlock something in the Nanny shop, and improves sound, VoiceOver, and large text.</summary>
     </entry>
 
     <entry>
-        <title>Sajdah 2.0 for Apple TV: Ramadan Living Room Mode, Free Prayer Times &amp; Family Hifz</title>
+        <title>Sajdah 2.0 for Apple TV: Ramadan Mode, Free Prayer Times and Family Hifz</title>
         <id>https://yoloabdo.com/blog/sajdah-2-0-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/sajdah-2-0-release-notes/"/>
         <published>2026-11-24T12:20:00Z</published>
-        <updated>2026-11-24T12:20:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>Sajdah 2.0 brings Ramadan 1448 Living Room Mode, free daily prayer times and the Horizon Prayer Screen, Family Hifz for all 114 surahs, Playlists, Juz 1–30 jump, Quick Tafsir, Adhkar Auto-Pace, unified Home Screen sky, and 60-second daily Radio and Live TV previews.</summary>
+        <summary>Live Iftar and Suhoor countdowns, free five daily prayer times and the Horizon Prayer Screen, Family Hifz for all 114 surahs, starter playlists, Juz 1–30 jump, Quick Tafsir, Adhkar auto-pace, and 60-second daily Radio and Live TV previews.</summary>
     </entry>
 
     <entry>
-        <title>ColorTalk 1.2.1: Four Open Picture Books, Living Dinosaurs &amp; Four-Book Printing</title>
+        <title>ColorTalk 1.2.1: Open Picture Books, Living Dinosaurs and Four-Book Printing</title>
         <id>https://yoloabdo.com/blog/colortalk-1-2-1-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/colortalk-1-2-1-release-notes/"/>
         <published>2026-11-24T12:10:00Z</published>
-        <updated>2026-11-24T12:10:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>ColorTalk 1.2.1 turns all four books (ABC, 123, Arabic Letters, Dinosaurs) into tactile two-page picture books, brings 20 dinosaurs alive in their prehistoric habitats with storybook adventures, and adds 4-book AirPrint printing for parents.</summary>
+        <summary>All four books open as two-page picture books showing your child’s art, 20 dinosaurs come alive with gentle storybook adventures, and parents can print pages from every book.</summary>
     </entry>
 
     <entry>
-        <title>Wi-Fi QR 1.9: Home &amp; Lock Screen Widgets, Bright Mode &amp; Custom Branding</title>
+        <title>Wi-Fi QR 1.9: Home and Lock Screen Widgets, Bright Mode and Custom Signs</title>
         <id>https://yoloabdo.com/blog/wifi-qr-1-9-release-notes/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/wifi-qr-1-9-release-notes/"/>
         <published>2026-11-24T12:00:00Z</published>
-        <updated>2026-11-24T12:00:00Z</updated>
+        <updated>2026-12-23T08:00:00Z</updated>
         <category term="Release notes"/>
-        <summary>Wi-Fi QR 1.9 adds Home &amp; Lock Screen widgets, full-screen bright QR mode, one-tap Copy Password with 2-minute expiry and Send as Text, custom QR dot patterns, high-contrast brand colors, custom logos, and photo library QR scanning.</summary>
+        <summary>Pin Wi-Fi QR codes to your Home or Lock Screen with Pro, brighten any code full screen for guests, copy passwords that clear after two minutes, add your logo and brand color, and scan QR codes from photos.</summary>
     </entry>
 
     <entry>

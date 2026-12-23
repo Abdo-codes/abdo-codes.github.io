@@ -13,25 +13,25 @@
 ## Recent Writing
 
 - [Count kettlebell swings on Apple Watch with SwingCoach 1.5](https://yoloabdo.com/blog/swingcoach-1-5-release-notes/) (17 Dec 2026)
-- [Baba Abdo 1.3: Week 2 Open Days, Subtitles, Shortcuts & Live Cairo Radio](https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/) (10 Dec 2026)
+- [Baba Abdo 1.3: Two Full Weeks of Story, Subtitles and Live Cairo Radio](https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/) (10 Dec 2026)
 - [Why the Pomodoro Technique Works (Science, 25/5 vs 50/10)](https://yoloabdo.com/blog/why-pomodoro-technique-works/) (10 Dec 2026)
-- [Hourglass 1.0: Optical Liquid Glass Pomodoro Timer for iPhone & iPad](https://yoloabdo.com/blog/hourglass-1-0-release-notes/) (10 Dec 2026)
+- [Hourglass 1.0: A Calm Sand Timer for iPhone and iPad](https://yoloabdo.com/blog/hourglass-1-0-release-notes/) (10 Dec 2026)
 - [أفضل ألعاب بدون إعلانات وبدون نت للآيفون (2026) — مقارنة 8 ألعاب حقيقية](https://yoloabdo.com/blog/best-offline-adfree-iphone-games/) (8 Dec 2026) كيف أتأكد أن اللعبة ستعمل في الطائرة؟ نزّل اللعبة وافتحها قبل السفر. فعّل وضع الطيران وأوقف الواي فاي، ثم ابدأ جولة وأغلق اللعبة وافتحها من جديد للتأكد من حفظ التقدّم. أعد تشغيل الاتصال إذا احتجت إلى تنزيل محتوى إضافي.
 - [Building a Christmas theme and live Cairo radio inside Baba Abdo](https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/) (8 Dec 2026)
 - [أفضل ألعاب الطبخ للآيفون بدون نت وبالعربي (2026) — مقارنة 7 ألعاب](https://yoloabdo.com/blog/best-cooking-games-iphone-offline-arabic/) (8 Dec 2026) هل أحتاج إلى شراء الراديو لإكمال أيام كشري بابا عبده؟ لا. يمكنك لعب أيام القصة الأربعة عشر ومتابعة الأيام المفتوحة مجانًا وبدون نت. راديو مصر إضافة اختيارية، والاستماع إلى البث المباشر يحتاج إلى اتصال بالإنترنت.
-- [Wi-Fi QR 2.1: Live Scanner HUD, Smart Paste, Cached Signs & Multi-Network Widgets](https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/) (8 Dec 2026)
-- [Hona Elqahra 1.5: Dial Setup Guide, Stream Failover & Control Center](https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/) (8 Dec 2026)
-- [Sajdah 2.1 for Apple TV: 1-Click Playlists, OLED Prayer Screen & Family Sharing](https://yoloabdo.com/blog/sajdah-2-1-release-notes/) (3 Dec 2026)
-- [ColorTalk 1.3.1: iPhone, iPhone Duo, Scratch Cards & Arabic Polish](https://yoloabdo.com/blog/colortalk-1-3-1-release-notes/) (2 Dec 2026)
-- [Wi-Fi QR 2.0: Scan-to-Join Hub, NFC Tags, Apple Watch & 14 Sign Styles](https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/) (2 Dec 2026)
-- [Capybara Rush 1.6.0: 1-Tap Retry, Next-Skin Progress & iPhone Duo Landscape](https://yoloabdo.com/blog/capybara-rush-1-6-0-release-notes/) (2 Dec 2026)
-- [Tally 1.7.0: 11 New Game Night Presets, Quick Rematch & 5 Languages](https://yoloabdo.com/blog/tally-1-7-0-release-notes/) (28 Nov 2026)
-- [Angry Nona 1.8: Nights 5–8 free, one-tap mute & iPhone Duo](https://yoloabdo.com/blog/angry-nona-1-8-release-notes/) (2 Dec 2026)
+- [Wi-Fi QR 2.1: Faster Scanning, Instant Guest Signs and Multi-Network Widgets](https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/) (8 Dec 2026)
+- [Hona Elqahra 1.5: Welcome Guide, Steadier Streams and Control Center](https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/) (8 Dec 2026)
+- [Sajdah 2.1 for Apple TV: One-Click Playlists, Calmer Prayer Screen and Family Sharing](https://yoloabdo.com/blog/sajdah-2-1-release-notes/) (3 Dec 2026)
+- [ColorTalk 1.3.1: Now on iPhone, Scratch-to-Reveal Cards and Arabic Polish](https://yoloabdo.com/blog/colortalk-1-3-1-release-notes/) (2 Dec 2026)
+- [Wi-Fi QR 2.0: Scan to Join, NFC Tags, Apple Watch and 14 Sign Styles](https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/) (2 Dec 2026)
+- [Capybara Rush 1.6.0: One-Tap Retry, Skin Progress and Landscape Play](https://yoloabdo.com/blog/capybara-rush-1-6-0-release-notes/) (2 Dec 2026)
+- [Tally 1.7.0: 11 New Game Night Presets, Quick Rematch and 5 Languages](https://yoloabdo.com/blog/tally-1-7-0-release-notes/) (28 Nov 2026)
+- [Angry Nona 1.8: Nights 5 to 8 Free, Quick Mute and iPad Layouts](https://yoloabdo.com/blog/angry-nona-1-8-release-notes/) (2 Dec 2026)
 - [Keep Your Mac Awake While Claude Code or Codex Runs Overnight](https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/) (27 Nov 2026)
 - [Egyptian Koshary Recipe: Like the Cairo Shops, Step by Step](https://yoloabdo.com/blog/koshary-recipe/) (27 Nov 2026)
-- [Sajdah 2.0 for Apple TV: Ramadan Living Room Mode, Free Prayer Times & Family Hifz](https://yoloabdo.com/blog/sajdah-2-0-release-notes/) (24 Nov 2026)
-- [ColorTalk 1.2.1: Four Open Picture Books, Living Dinosaurs & Four-Book Printing](https://yoloabdo.com/blog/colortalk-1-2-1-release-notes/) (24 Nov 2026)
-- [Wi-Fi QR 1.9: Home & Lock Screen Widgets, Bright Mode & Custom Branding](https://yoloabdo.com/blog/wifi-qr-1-9-release-notes/) (24 Nov 2026)
+- [Sajdah 2.0 for Apple TV: Ramadan Mode, Free Prayer Times and Family Hifz](https://yoloabdo.com/blog/sajdah-2-0-release-notes/) (24 Nov 2026)
+- [ColorTalk 1.2.1: Open Picture Books, Living Dinosaurs and Four-Book Printing](https://yoloabdo.com/blog/colortalk-1-2-1-release-notes/) (24 Nov 2026)
+- [Wi-Fi QR 1.9: Home and Lock Screen Widgets, Bright Mode and Custom Signs](https://yoloabdo.com/blog/wifi-qr-1-9-release-notes/) (24 Nov 2026)
 - [SwiftUI Open App Store Page: 3 Ways, With Code](https://yoloabdo.com/blog/swiftui-open-app-store-page/) (21 Nov 2026)
 - [Git Worktree Remove: Does It Delete the Branch? (Real Output)](https://yoloabdo.com/blog/git-worktree-remove-keep-branch/) (21 Nov 2026)
 - [Xcode DerivedData: Safe to Delete? How to Clear It (2026)](https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/) (21 Nov 2026)
@@ -79,8 +79,8 @@
 - [App Store](https://apps.apple.com/app/id6759179587)
 - [The Prayer Screen on Apple TV](https://yoloabdo.com/blog/sajdah-prayer-screen-apple-tv/): all eleven full-screen Prayer Screen styles (Classic, Focus, Horizon, Timetable, Rosette, Board, Masjid, Sanctuary, Mihrab, Chronograph, Ayat), the Liquid Glass Quick Control Dock, dynamic living-sky Horizon (free), Arabic layout, and OLED burn-in protection
 - [Tracing every ayah and word](https://yoloabdo.com/blog/sajdah-ayah-word-tracking/): how verse-by-verse and word-by-word tracking works, seven problems (edition mismatch, one reciter's timing for all, repeats, rejected data, a CDN move, late answers), coverage today (six recordings with word timing) and next steps (forced alignment, a listening test)
-- [Sajdah 2.1 release notes](https://yoloabdo.com/blog/sajdah-2-1-release-notes/): 1-click Today playlists, in-player reciter switching, all 11 Prayer Screen styles including Liquid Glass Quick Control Dock, OLED Living-Room ambient dimming, Family Sharing for Sajdah Premium, and 4 new word-by-word reciters
-- [Sajdah 2.0 release notes](https://yoloabdo.com/blog/sajdah-2-0-release-notes/): Ramadan 1448 Living Room Mode, free five daily prayers and Horizon Prayer Screen, Family Hifz, Playlists, Juz 1-30 jump, Quick Tafsir, Adhkar Auto-Pace, and 60-second daily Radio and Live TV previews
+- [Sajdah 2.1 release notes](https://yoloabdo.com/blog/sajdah-2-1-release-notes/): one-click Today playlists, switching reciters inside the player, gentler dimming on the Prayer Screen, Automatic idle style, Family Sharing for Sajdah Premium, and 4 more word-by-word reciters
+- [Sajdah 2.0 release notes](https://yoloabdo.com/blog/sajdah-2-0-release-notes/): Ramadan Mode with live Iftar and Suhoor countdowns, free five daily prayers and Horizon Prayer Screen, Family Hifz, starter playlists, Juz 1–30 jump, Quick Tafsir, Adhkar auto-pace, and 60-second daily Radio and Live TV previews
 - [Sajdah 1.7.0 release notes](https://yoloabdo.com/blog/sajdah-1-7-0-release-notes/): choose your city, 15 calculation methods with a preview of today's times, Standard or Hanafi Asr, a short-night rule above 48°, and each prayer adjusted up to 30 minutes (all Premium)
 - [Sajdah 1.7.4 release notes](https://yoloabdo.com/blog/sajdah-1-7-4-release-notes/): a preview of the Premium feature you pick, scenic backgrounds, Khatmah, surah search, and Quran Radio and prayer-time fixes
 - [Sajdah 1.7.3 release notes](https://yoloabdo.com/blog/sajdah-1-7-3-release-notes/): lifetime Premium as a one-time purchase, and the radio, Athan and prayer-time fixes in 1.7.1 to 1.7.3
@@ -137,7 +137,7 @@
 - [App Store](https://apps.apple.com/us/app/tally-game-night-scoreboard/id6760623633)
 - [Support](https://yoloabdo.com/tally/support/)
 - [Privacy Policy](https://yoloabdo.com/tally/privacy/)
-- [Tally 1.7.0 release notes](https://yoloabdo.com/blog/tally-1-7-0-release-notes/): 11 new Game Night presets (18 total), Most Played home access, quick undo and instant rematch, and 5 languages including full RTL Arabic
+- [Tally 1.7.0 release notes](https://yoloabdo.com/blog/tally-1-7-0-release-notes/): 11 new Game Night presets (18 total), Most Played games on Home, quick undo, one-tap rematch, and 5 languages including Arabic reading right to left
 - [Tally 1.6 release notes](https://yoloabdo.com/blog/score-keeper-app-iphone-apple-tv/): iPhone app with iCloud sync, a house leaderboard, a chess clock, and game types for Rummy 500, Hearts, Darts 501 and Cornhole
 - [Tally 1.3.2 release notes](https://yoloabdo.com/blog/tally-1-3-2-release-notes/): Tally is now fully free; every sport and Game Night unlocked; no analytics
 
@@ -180,7 +180,7 @@
 
 - [Landing Page](https://yoloabdo.com/capybara-rush/)
 - [App Store](https://apps.apple.com/us/app/capybara-rush-swipe-fast/id6766263673)
-- [Capybara Rush 1.6.0 release notes](https://yoloabdo.com/blog/capybara-rush-1-6-0-release-notes/): 1-tap instant retry, next-skin progress & Daily Challenge jump on Results, adaptive iPhone Duo & landscape layouts, and VoiceOver polish
+- [Capybara Rush 1.6.0 release notes](https://yoloabdo.com/blog/capybara-rush-1-6-0-release-notes/): one-tap retry, next-skin progress and Daily Challenge jump on Results, landscape and foldable iPhone Duo play with auto-pause, and VoiceOver polish
 - [Capybara Rush 1.5 release notes](https://yoloabdo.com/blog/capybara-rush-1-5-release-notes/): daily Game Center run from 21 October 2026, the Capybara Cup from 11 November to 8 December 2026, share poster, six achievements
 - [Support](https://yoloabdo.com/capybara-rush/support/)
 - [Privacy Policy](https://yoloabdo.com/capybara-rush/privacy/)
@@ -227,9 +227,9 @@
 - [Wi-Fi QR vs Canva & Etsy templates (2026)](https://yoloabdo.com/wifi-qr/vs-canva-etsy/): pricing math and workflow comparison against Canva Pro, Etsy digital/acrylic signs, and Apple's iOS 18 Passwords app
 - [How to Show a Wi-Fi QR Code on iPhone (No Extra App)](https://yoloabdo.com/blog/share-wifi-qr-code-iphone/): On iOS 18 or later, open Passwords, tap Wi-Fi, select a saved network and tap Show Network QR Code. Guests can scan on Android too.
 - [The story behind Wi-Fi QR](https://yoloabdo.com/blog/wifi-qr-story/): why the app exists, from a hotel Wi-Fi card in London to the App Store in four days, built with Codex
-- [Wi-Fi QR 2.1 release notes](https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/): 1-tap Wi-Fi lookup, smart paste & live preview, live camera scanner HUD (`0/O` & `1/l` checks), cached print signs, configurable multi-network widgets, and app-switcher password redaction
-- [Wi-Fi QR 2.0 release notes](https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/): Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tags, Speed Badge, Apple Watch & Complication, Hosting Live Activity, Face ID Guest-Lock, Folders, and 14 sign templates (Classic & Code Only free, 12 in Pro)
-- [Wi-Fi QR 1.9 release notes](https://yoloabdo.com/blog/wifi-qr-1-9-release-notes/): Home & Lock Screen widgets (Pro), full-screen bright QR mode, Copy Password and Send as Text, custom QR patterns, brand color and logo (Pro), and photo QR scan
+- [Wi-Fi QR 2.1 release notes](https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/): one-tap Wi-Fi lookup, smart paste with live preview, live camera scanner with 0/O and 1/l lookalike checks, instant guest print signs, separate widgets per network (Pro), and hiding passwords in the app switcher
+- [Wi-Fi QR 2.0 release notes](https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/): Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tags, Speed Badge, Apple Watch, Hosting Mode on Lock Screen and StandBy, Face ID lock, Folders, and 14 sign styles (Classic and Code Only free, 12 in Pro)
+- [Wi-Fi QR 1.9 release notes](https://yoloabdo.com/blog/wifi-qr-1-9-release-notes/): Home and Lock Screen widgets (Pro), full-screen bright QR mode, Copy Password and Send as Text, custom dot styles, brand color and logo (Pro), and photo QR scanning
 - [Wi-Fi QR 1.8 printing guide and release notes](https://yoloabdo.com/blog/print-wifi-qr-code-sign-iphone/): printing a guest sign or 8 cut-out cards from the app, the place name, and Wi-Fi QR Pro
 - [Wi-Fi QR 1.7 release notes](https://yoloabdo.com/blog/wifi-qr-1-7-release-notes/): WPA or WEP with clear checks, guest signs that fit long passwords, better router-sticker scanning
 - [Support](https://yoloabdo.com/wifi-qr/support/)
@@ -393,8 +393,8 @@
 - [Launch post](https://yoloabdo.com/blog/angry-nona-night-shift-launch/): what the game is, how a night plays, and what is free
 - [1.5 release notes](https://yoloabdo.com/blog/angry-nona-1-5-release-notes/): what is in Topsy-Turvy Week (Nights 20 to 25), the Daily Night share grid and sound on silent
 - [1.6 release notes](https://yoloabdo.com/blog/angry-nona-1-6-release-notes/): streak rewards for the Daily Night, friends today, a new text from Mom each day and Arabic Game Center achievements
-- [1.7 release notes](https://yoloabdo.com/blog/angry-nona-1-7-release-notes/): 60-second shh-only Night 1, 75-second Nights 2 and 3, title-screen Nanny shop hints, and audio, haptics, VoiceOver and Dynamic Type polish
-- [1.8 release notes](https://yoloabdo.com/blog/angry-nona-1-8-release-notes/): Nights 5 to 8 free, one-tap HUD mute, 1.5-second background resume grace, instant intro skip, and iPhone Duo and iPad ergonomics
+- [1.7 release notes](https://yoloabdo.com/blog/angry-nona-1-7-release-notes/): 60-second shh-only Night 1, 75-second Nights 2 and 3, Nanny shop hints on the title screen, and sound, VoiceOver, and large-text polish
+- [1.8 release notes](https://yoloabdo.com/blog/angry-nona-1-8-release-notes/): Nights 5 to 8 free, one-tap mute beside Pause, 1.5 seconds of breathing room after switching apps, easier intro skip, and iPhone Duo and iPad layouts
 - [Best offline ad-free iPhone games (2026, Arabic)](https://yoloabdo.com/blog/best-offline-adfree-iphone-games/): verified comparison of 8 offline iPhone games with zero third-party ads (including Angry Nona, Baba Abdo, Capybara Rush, ColorTalk, DATA WING, Polytopia, Alto's Odyssey, and Stardew Valley)
 
 ## Key Features
@@ -441,8 +441,8 @@
 - [Support](https://yoloabdo.com/colortalk/support/)
 - [Privacy Policy](https://yoloabdo.com/colortalk/privacy/)
 - [Launch post](https://yoloabdo.com/blog/colortalk-abc-coloring-launch/): how a letter page works, who it is for, and the privacy promise
-- [1.3.1 release notes](https://yoloabdo.com/blog/colortalk-1-3-1-release-notes/): universal iPhone, iPad & iPhone Duo support, gold-foil scratch-to-reveal surprise cards in all 4 books, Arabic RTL typography polish & larger tap targets
-- [1.2.1 release notes](https://yoloabdo.com/blog/colortalk-1-2-1-release-notes/): tactile open picture books across all four books, 20 living dinosaurs in prehistoric habitats with storybook adventures, Lumo canvas cheering, and 4-book AirPrint printing
+- [1.3.1 release notes](https://yoloabdo.com/blog/colortalk-1-3-1-release-notes/): now on iPhone and foldable iPhone Duo alongside iPad, gold-foil scratch-to-reveal surprise cards in all 4 books, cleaner Arabic layout, and bigger tap targets
+- [1.2.1 release notes](https://yoloabdo.com/blog/colortalk-1-2-1-release-notes/): two-page open picture books across all four books, 20 living dinosaurs with gentle storybook adventures, Lumo cheering beside the page, and printing from all four books
 - [1.2 release notes](https://yoloabdo.com/blog/colortalk-1-2-release-notes/): the Dinosaurs book, the Arabic letters book, color by number for 3 to 5, Glow, My Art frames and screens in Arabic, German and French
 - [1.1 release notes](https://yoloabdo.com/blog/colortalk-1-1-release-notes/): the Numbers book (1 to 10), the sparkle tool, letter sounds, printing and Dutch screens
 
@@ -531,7 +531,7 @@
 - [All 176 Stations Directory (English)](https://yoloabdo.com/hona-elqahra/stations/)
 - [All 176 Stations Directory (Arabic)](https://yoloabdo.com/hona-elqahra/ar/stations/)
 - [App Store](https://apps.apple.com/us/app/hona-elqahra-quran-radio/id6831580861)
-- [1.5 release notes](https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/): interactive walnut dial welcome guide, stream failover & network recovery, Control Center, Spotlight search, Handoff, and iPad layouts
+- [1.5 release notes](https://yoloabdo.com/blog/hona-elqahra-1-5-release-notes/): welcome guide for the walnut dial, steadier listening across 176 working stations with automatic backup broadcasts, Control Center, Spotlight search, Handoff, Siri sleep timers, and iPad layouts
 - [1.1 release notes](https://yoloabdo.com/blog/hona-elqahra-1-1-release-notes/): Home Screen widgets with six presets, Siri and Shortcuts, station search and sleep timer
 - [Launch post](https://yoloabdo.com/blog/quran-radio-app-iphone-hona-elqahra/): how the vintage receiver and one-knob dial were designed
 - [Privacy Policy](https://hona-elqahra.web.app/privacy)
