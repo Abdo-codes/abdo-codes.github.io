@@ -3,31 +3,31 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>git worktree remove: Keep Branch &amp; Fix 'Cannot Delete Branch'</title>
-    <meta name="keywords" content="git worktree remove keep branch, cannot delete branch used by worktree, git remove worktree but keep branch, does git worktree remove delete the branch, git worktree remove vs prune, git worktree remove force, git worktree remove all, git worktree remove locked worktree, how to delete a git worktree, claude code worktrees disk space, DiskSage">
-    <meta name="description" content="Copy-paste commands to remove a git worktree and keep its branch, fix 'cannot delete branch used by worktree', avoid silent .env loss, and batch-clean.">
+    <title>git worktree remove: Delete the Folder, Keep the Branch</title>
+    <meta name="keywords" content="git worktree remove keep branch, git remove worktree but keep branch, does git worktree remove delete the branch, git worktree remove vs prune, git worktree remove force, git worktree remove all, git worktree remove locked worktree, how to delete a git worktree, claude code worktrees disk space, DiskSage">
+    <meta name="description" content="Copy-paste git worktree remove commands to delete a checkout and keep its branch, avoid silent .env loss, handle locked worktrees, and batch-clean.">
     <link rel="canonical" href="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/">
     <meta property="og:site_name" content="Abdelrahman Eita">
     <meta property="og:locale" content="en_US">
-    <meta property="og:title" content="git worktree remove: Keep Branch &amp; Fix 'Cannot Delete Branch'">
-    <meta property="og:description" content="Copy-paste commands to remove a git worktree and keep its branch, fix 'cannot delete branch used by worktree', avoid silent .env loss, and batch-clean.">
+    <meta property="og:title" content="git worktree remove: Delete the Folder, Keep the Branch">
+    <meta property="og:description" content="Copy-paste git worktree remove commands to delete a checkout and keep its branch, avoid silent .env loss, handle locked worktrees, and batch-clean.">
     <meta property="og:image" content="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:alt" content="Text: Remove a worktree. Keep the branch. The folder is struck out. The branch and the commits stay.">
     <meta property="article:published_time" content="2026-11-21T14:00:00Z">
-    <meta property="article:modified_time" content="2026-12-06T12:00:00Z">
+    <meta property="article:modified_time" content="2026-12-23T12:00:00Z">
     <meta property="article:author" content="https://yoloabdo.com/">
     <meta property="article:section" content="Developer tools">
     <meta property="article:tag" content="Git">
     <meta property="article:tag" content="AI coding agents">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:creator" content="@yoloabdo">
-    <meta name="twitter:title" content="git worktree remove: Keep Branch &amp; Fix 'Cannot Delete Branch'">
-    <meta name="twitter:description" content="Copy-paste commands to remove a git worktree and keep its branch, fix 'cannot delete branch used by worktree', avoid silent .env loss, and batch-clean.">
+    <meta name="twitter:title" content="git worktree remove: Delete the Folder, Keep the Branch">
+    <meta name="twitter:description" content="Copy-paste git worktree remove commands to delete a checkout and keep its branch, avoid silent .env loss, handle locked worktrees, and batch-clean.">
     <meta name="twitter:image" content="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/og-image.jpg">
     <meta name="twitter:image:alt" content="Text: Remove a worktree. Keep the branch. The folder is struck out. The branch and the commits stay.">
     <meta name="author" content="Abdelrahman Eita">
@@ -62,8 +62,8 @@
     {
       "@type": "BlogPosting",
       "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#post",
-      "headline": "git worktree remove: Keep Branch & Fix 'Cannot Delete Branch'",
-      "description": "Copy-paste commands to remove a git worktree and keep its branch, fix 'cannot delete branch used by worktree', avoid silent .env loss, and batch-clean.",
+      "headline": "git worktree remove: Delete the Folder, Keep the Branch",
+      "description": "Copy-paste git worktree remove commands to delete a checkout and keep its branch, avoid silent .env loss, handle locked worktrees, and batch-clean.",
       "url": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/",
       "mainEntityOfPage": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/",
       "image": [
@@ -76,7 +76,7 @@
         { "@id": "https://yoloabdo.com/blog/git-worktree-remove-keep-branch/#img-disksage" }
       ],
       "datePublished": "2026-11-21T14:00:00Z",
-      "dateModified": "2026-12-06T12:00:00Z",
+      "dateModified": "2026-12-23T12:00:00Z",
       "inLanguage": "en",
       "articleSection": "Developer tools",
       "keywords": ["git worktree remove keep branch", "cannot delete branch used by worktree", "git remove worktree but keep branch", "does git worktree remove delete the branch", "git worktree remove vs prune", "git worktree remove force", "git worktree remove all", "git worktree remove locked worktree"],
@@ -195,7 +195,7 @@
             <p class="dek">Removing a worktree keeps the branch and commits—but silently deletes ignored files like .env without --force. Exact commands, remove vs prune, error fixes, and a safe batch loop.</p>
             <div class="byline">
                 <img src="/images/optimized/profile.webp" alt="" width="36" height="36">
-                <span><a href="/">Abdelrahman Eita</a> · Updated <time datetime="2026-12-06">6 December 2026</time></span>
+                <span><a href="/">Abdelrahman Eita</a> · Updated <time datetime="2026-12-23">23 December 2026</time></span>
             </div>
             <figure class="hero-figure">
                 <img src="diagram.webp" width="1400" height="520" style="aspect-ratio: 1400 / 520" alt="Diagram of git worktree remove: the worktree folder and its link are deleted, the admin entry is deleted, and the shared objects, the branch and the commits stay." fetchpriority="high">
@@ -208,7 +208,7 @@
                     <h2 id="quick-cmd-title">Copy-paste commands</h2>
                     <ul>
                         <li><strong>Remove worktree, keep branch:</strong> first check ignored files like <code>.env</code> with <code>git -C ../wt status --short --ignored</code>; only if the output is empty (or after copying what you need), run <code>git worktree remove ../wt</code>.</li>
-                        <li><strong>Fix <code>cannot delete branch used by worktree</code>:</strong> after checking ignored files, run <code>git worktree remove ../wt</code> (or <code>git worktree prune</code> if the folder is already deleted), then <code>git branch -d &lt;branch&gt;</code>.</li>
+                        <li><strong>Seeing <code>cannot delete branch used by worktree</code>?</strong> Follow our dedicated <a href="/blog/git-cannot-delete-branch-used-by-worktree/">3-step fix for “cannot delete branch used by worktree”</a> (detach, remove, or safely prune).</li>
                         <li><strong>Review worktrees visually on macOS before deleting:</strong> <code>brew install --cask Abdo-codes/tap/disksage</code></li>
                     </ul>
                 </section>

@@ -29,6 +29,10 @@
         '4jjubyD7': 'ColorTalk',
         'bvBDeeQ5': 'Angry Nona'
     };
+    var GITHUB_APPS = {
+        'disksage': 'DiskSage',
+        'nightcap': 'Nightcap Awake'
+    };
 
     function placement(link) {
         var marked = link.closest('[data-cta]');
@@ -115,7 +119,41 @@
         if (e.type === 'auxclick' && e.button !== 1) return;
         var el = e.target && e.target.nodeType === 1 ? e.target : e.target && e.target.parentElement;
         var link = el && el.closest ? el.closest('a[href]') : null;
-        if (!link) return;
+        if (!link) {
+            if (e.type === 'click' && el && el.closest) {
+                var copyBtn = el.closest('[data-copy-install]');
+                if (copyBtn && typeof copyBtn.getAttribute === 'function') {
+                    if (typeof gtag === 'function') {
+                        gtag('event', 'brew_install_copy', {
+                            app_name: copyBtn.getAttribute('data-copy-install'),
+                            placement: placement(copyBtn),
+                            language: document.documentElement.lang || 'en',
+                            transport_type: 'beacon'
+                        });
+                    }
+                }
+            }
+            return;
+        }
+        if (link.hostname === 'github.com') {
+            var ghMatch = /^\/Abdo-codes\/([^/]+)(\/.*)?$/i.exec(link.pathname);
+            var repoKey = ghMatch ? ghMatch[1].toLowerCase() : '';
+            var rest = (ghMatch && ghMatch[2]) || '';
+            if (Object.prototype.hasOwnProperty.call(GITHUB_APPS, repoKey) &&
+                !/(?:PRIVACY|LICENSE|SECURITY)\.md$/i.test(rest)) {
+                if (typeof gtag === 'function') {
+                    gtag('event', 'github_app_click', {
+                        app_name: GITHUB_APPS[repoKey],
+                        link_kind: /^\/releases\b/i.test(rest) ? 'releases' : 'repo',
+                        placement: placement(link),
+                        language: document.documentElement.lang || 'en',
+                        link_url: link.origin + link.pathname,
+                        transport_type: 'beacon'
+                    });
+                }
+                return;
+            }
+        }
         var beta = link.hostname === 'testflight.apple.com';
         if (!beta && link.hostname !== 'apps.apple.com') {
             trackNavigation(link);

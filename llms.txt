@@ -1,6 +1,6 @@
 # yoloabdo.com — Abdelrahman Eita
 
-> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has published twelve apps on the App Store: Sajdah (also spelled Sajda; Quran for Apple TV), Tally (scoreboard and score keeper for Apple TV and iPhone), Capybara Rush (iPhone reflex game), Wi-Fi QR (guest Wi-Fi QR code maker and printable sign app), Tateemi (Arabic vaccination tracker), Nightcap Awake (Mac menu bar app that keeps the Mac awake while chosen apps run), Angry Nona: Night Shift (iPhone nanny game), ColorTalk (iPhone and iPad ABC coloring app for children 5 and under), SwingCoach (kettlebell rep counter and form coach for iPhone, iPad, and Apple Watch), Baba Abdo (كشري بابا عبده, an Egyptian koshary cooking game for iPhone and iPad in Arabic and English: https://yoloabdo.com/baba-abdo/en/), Hona Elqahra (هنا القاهرة, Quran radio for iPhone on a vintage receiver with one tuning knob: https://yoloabdo.com/hona-elqahra/), and Hourglass: Simple Sand Timer (optical Liquid Glass Pomodoro timer for iPhone and iPad: https://yoloabdo.com/hourglass/), plus the open-source Mac developer utility DiskSage (live via Homebrew; Mac App Store 1.0.0 prepared). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
+> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has published 14 apps on the App Store plus open-source Mac tools and browser projects: Sajdah (also spelled Sajda; Quran for Apple TV), Tally (scoreboard and score keeper for Apple TV and iPhone), Capybara Rush (iPhone reflex game), Wi-Fi QR (guest Wi-Fi QR code maker and printable sign app), Tateemi (Arabic vaccination tracker), Nightcap Awake (Mac menu bar app that keeps the Mac awake while chosen apps run), Angry Nona: Night Shift (iPhone nanny game), ColorTalk (iPhone and iPad ABC coloring app for children 5 and under), SwingCoach (kettlebell rep counter and form coach for iPhone, iPad, and Apple Watch), Baba Abdo (كشري بابا عبده, an Egyptian koshary cooking game for iPhone and iPad in Arabic and English: https://yoloabdo.com/baba-abdo/en/), Hona Elqahra (هنا القاهرة, Quran radio for iPhone on a vintage receiver with one tuning knob: https://yoloabdo.com/hona-elqahra/), Hourglass: Simple Sand Timer (optical Liquid Glass Pomodoro timer for iPhone and iPad: https://yoloabdo.com/hourglass/), Autobees Complete (أتوبيس كومبليت, Arabic categories party word game for iPhone and iPad: https://yoloabdo.com/autobees-complete/), and CalmWave (contraction timer and twilight breathing sanctuary for iPhone, iPad, and Apple Watch: https://yoloabdo.com/calmwave/), plus the open-source Mac developer utility DiskSage (live via Homebrew; Mac App Store 1.0.0 prepared). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
 
 ## About Abdelrahman Eita
 
@@ -12,6 +12,9 @@
 
 ## Recent Writing
 
+- [The 5-1-1 Contraction Rule: How to Time Waves & When to Call](https://yoloabdo.com/blog/5-1-1-contraction-rule-when-to-call-midwife/) (23 Dec 2026)
+- [iPhone Personal Hotspot QR Code for Android (Free Generator)](https://yoloabdo.com/blog/iphone-personal-hotspot-qr-code/) (23 Dec 2026)
+- [Fix "cannot delete branch used by worktree" in Git (3 Steps)](https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/) (23 Dec 2026)
 - [Count kettlebell swings on Apple Watch with SwingCoach 1.5](https://yoloabdo.com/blog/swingcoach-1-5-release-notes/) (17 Dec 2026)
 - [Baba Abdo 1.3: Two Full Weeks of Story, Subtitles and Live Cairo Radio](https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/) (10 Dec 2026)
 - [Why the Pomodoro Technique Works (Science, 25/5 vs 50/10)](https://yoloabdo.com/blog/why-pomodoro-technique-works/) (10 Dec 2026)
@@ -33,8 +36,8 @@
 - [ColorTalk 1.2.1: Open Picture Books, Living Dinosaurs and Four-Book Printing](https://yoloabdo.com/blog/colortalk-1-2-1-release-notes/) (24 Nov 2026)
 - [Wi-Fi QR 1.9: Home and Lock Screen Widgets, Bright Mode and Custom Signs](https://yoloabdo.com/blog/wifi-qr-1-9-release-notes/) (24 Nov 2026)
 - [SwiftUI Open App Store Page: 3 Ways, With Code](https://yoloabdo.com/blog/swiftui-open-app-store-page/) (21 Nov 2026)
-- [Git Worktree Remove: Does It Delete the Branch? (Real Output)](https://yoloabdo.com/blog/git-worktree-remove-keep-branch/) (21 Nov 2026)
-- [Xcode DerivedData: Safe to Delete? How to Clear It (2026)](https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/) (21 Nov 2026)
+- [git worktree remove: Delete the Folder, Keep the Branch](https://yoloabdo.com/blog/git-worktree-remove-keep-branch/) (23 Dec 2026)
+- [Delete Xcode DerivedData Safely: Path, Command & What to Keep](https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/) (23 Dec 2026)
 - [100 Kettlebell Swings a Day: 30-Day Plan, Results & Weight](https://yoloabdo.com/blog/100-kettlebell-swings-a-day/) (21 Nov 2026)
 - [جدول التطعيمات السعودي 2026: من الولادة حتى 18 سنة](https://yoloabdo.com/blog/saudi-vaccination-schedule-2026/) (21 Nov 2026)
 - [Share Wi-Fi Password From iPhone to Android](https://yoloabdo.com/blog/share-wifi-password-iphone-to-android/) (21 Nov 2026)
@@ -225,7 +228,7 @@
 - [Free Browser Wi-Fi QR Code & Printable Sign Generator](https://yoloabdo.com/wifi-qr/generator/): 100% client-side, zero-signup Wi-Fi QR and printable card generator with PNG, SVG, and print export (passwords never leave the browser)
 - [Airbnb WiFi sign guide](https://yoloabdo.com/wifi-qr/airbnb-wifi-sign/): what to put on an Airbnb WiFi sign or card, where to put it, which size to print, how guests scan the QR code, and how to make one with Wi-Fi QR
 - [Wi-Fi QR vs Canva & Etsy templates (2026)](https://yoloabdo.com/wifi-qr/vs-canva-etsy/): pricing math and workflow comparison against Canva Pro, Etsy digital/acrylic signs, and Apple's iOS 18 Passwords app
-- [How to Show a Wi-Fi QR Code on iPhone (No Extra App)](https://yoloabdo.com/blog/share-wifi-qr-code-iphone/): On iOS 18 or later, open Passwords, tap Wi-Fi, select a saved network and tap Show Network QR Code. Guests can scan on Android too.
+- [How to Show a Wi-Fi QR Code on iPhone (iOS 18+ & Android)](https://yoloabdo.com/blog/share-wifi-qr-code-iphone/): On iOS 18 or later, open Passwords, tap Wi-Fi, select a saved network and tap Show Network QR Code. Guests can scan on Android too.
 - [The story behind Wi-Fi QR](https://yoloabdo.com/blog/wifi-qr-story/): why the app exists, from a hotel Wi-Fi card in London to the App Store in four days, built with Codex
 - [Wi-Fi QR 2.1 release notes](https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/): one-tap Wi-Fi lookup, smart paste with live preview, live camera scanner with 0/O and 1/l lookalike checks, instant guest print signs, separate widgets per network (Pro), and hiding passwords in the app switcher
 - [Wi-Fi QR 2.0 release notes](https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/): Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tags, Speed Badge, Apple Watch, Hosting Mode on Lock Screen and StandBy, Face ID lock, Folders, and 14 sign styles (Classic and Code Only free, 12 in Pro)
@@ -674,3 +677,42 @@
 
 - iOS 17 or later, iPadOS 17 or later (iPhone and iPad, Portrait, Landscape Studio, and foldable tabletop postures)
 - Free to download with 25/5/15 presets; optional one-time Hourglass Pro non-consumable purchase; no ads, no account, Release-only anonymous Firebase product usage stats without IDFA or IDFV
+
+---
+
+# Autobees Complete (أتوبيس كومبليت) — Arabic Party Word Game
+
+> Autobees Complete (v1.1) is a free Arabic categories party word game (Boy, Girl, Animal, Plant, Object, Country) for iPhone and iPad. Race two computer players offline for free, play on paper (2–8 players), join a friend's Nearby room for free when the host has the one-time Pro Pack, play 2-player online Game Center duels (both players need Pro), or play the 60s Daily Letter with an offline Arabic dictionary of over 7,500 words and zero ads.
+
+## Links
+
+- [Landing Page](https://yoloabdo.com/autobees-complete/)
+- [App Store](https://apps.apple.com/app/id6844300502)
+- [Support](https://yoloabdo.com/autobees-complete/support/)
+- [Privacy Policy](https://yoloabdo.com/autobees-complete/privacy/)
+
+## Platform & Pricing
+
+- iOS 17 or later, iPadOS 17 or later; Arabic and English with full RTL support
+- Free: word race against two computer players offline, 2–8 player Table Companion (6 classic categories), joining Nearby rooms hosted by a Pro player, 60s solo practice, Daily Letter, 7,500+ offline dictionary, My Dictionary overrides, and latest 3 matches; zero ads
+- Optional one-time Pro Pack (with Family Sharing): host Nearby rooms, online Game Center duels (both players need Pro), 5 extra categories + 4 themed category packs for paper games, custom categories, 3 extra paper styles, and full match history
+
+---
+
+# CalmWave — Contraction Timer & Breath Coach
+
+> CalmWave (v1.0.2) is a twilight contraction timer and guided breathing sanctuary for labor across iPhone, iPad, and Apple Watch. Your contraction log and voice notes stay on your devices (100% offline, zero ads, no account). CalmWave is a supportive tracking companion, not a medical device.
+
+## Links
+
+- [Landing Page](https://yoloabdo.com/calmwave/)
+- [App Store](https://apps.apple.com/app/id6848814672)
+- [The 5-1-1 Contraction Rule guide](https://yoloabdo.com/blog/5-1-1-contraction-rule-when-to-call-midwife/)
+- [Support](https://yoloabdo.com/calmwave/support/)
+- [Privacy Policy](https://yoloabdo.com/calmwave/privacy/)
+
+## Platform & Pricing
+
+- iOS 17+, iPadOS 17+, watchOS 10+ across 13 languages including Arabic RTL
+- Free basic contraction timer (accessible directly from the welcome screen or full-access screen): recent contractions, edit/delete last wave with Undo, breathing sanctuary, Eyes-Closed Mode, 1-Tap Partner Coach, Lock Screen Live Activity, and Siri Start/Stop
+- Full access (one-time lifetime purchase or weekly auto-renewing subscription; no free trial): full multi-row timeline, 5-1-1 / 4-1-1 / 3-1-1 / custom rhythm alerts, Labor Trend Check, Midwife Triage Card & PDF export, Water Broke milestone, offline rain and ocean soundscapes, 15-second Partner Voice Notes, 13-language picker, and standalone offline Apple Watch app

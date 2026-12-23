@@ -37,6 +37,8 @@ const MONEY_ROUTES = new Set([
   '/nightcap-awake/',
   '/nightcap-awake/vs-amphetamine/',
   '/disksage/',
+  '/calmwave/',
+  '/autobees-complete/',
   '/hourglass/',
   '/surfing/',
   '/drive-town/',

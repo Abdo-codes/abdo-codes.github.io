@@ -84,4 +84,36 @@ const calmHomeUrl = new URL(calmHomeStore)
 assert.equal(calmHomeUrl.searchParams.get('pt'), '118222814')
 assert.equal(calmHomeUrl.searchParams.get('ct'), 'web-calmwave')
 assert.equal(calmHomeUrl.searchParams.get('mt'), '8')
-console.log('Catalog, guide, language, store and beta tracking passed.')
+events.length = 0
+location.pathname = '/disksage/'
+click('https://github.com/Abdo-codes/Nightcap/blob/main/PRIVACY.md')
+click('https://github.com/Abdo-codes')
+click('https://github.com/other/DiskSage')
+click('https://github.com/Abdo-codes/DiskSage', 2)
+assert.equal(events.length, 0)
+click('https://github.com/Abdo-codes/DiskSage')
+click('https://github.com/Abdo-codes/DiskSage/releases')
+click('https://github.com/Abdo-codes/Nightcap', 1)
+assert.deepEqual(events.map(e => [e.name, e.app_name, e.link_kind]), [
+  ['github_app_click', 'DiskSage', 'repo'],
+  ['github_app_click', 'DiskSage', 'releases'],
+  ['github_app_click', 'Nightcap Awake', 'repo']
+])
+assert.ok(events.every(e => e.placement === 'inline' && e.transport_type === 'beacon'))
+events.length = 0
+const copyTarget = {
+  nodeType: 1,
+  closest(selector) {
+    if (selector === '[data-copy-install]') return { getAttribute: () => 'DiskSage', closest: s => s === '[data-cta]' ? { getAttribute: () => 'inline' } : null }
+    return null
+  }
+}
+handlers.auxclick({ type: 'auxclick', target: copyTarget, button: 1 })
+assert.equal(events.length, 0)
+handlers.click({ type: 'click', target: copyTarget, button: 0 })
+assert.equal(events.length, 1)
+assert.equal(events[0].name, 'brew_install_copy')
+assert.equal(events[0].app_name, 'DiskSage')
+assert.equal(events[0].placement, 'inline')
+assert.equal(events[0].transport_type, 'beacon')
+console.log('Catalog, guide, language, store, beta, GitHub and Brew tracking passed.')
