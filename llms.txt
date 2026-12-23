@@ -662,7 +662,7 @@
 
 # Hourglass: Simple Sand Timer - Optical Liquid Glass Pomodoro Timer
 
-> Hourglass: Simple Sand Timer (v1.0) turns iPhone and iPad into an optical borosilicate Liquid Glass hourglass with custom Metal refraction, 60Hz gravity sand physics, physical 180-degree flip detection, free 25m Focus / 5m Short Break / 15m Long Break presets with a 4-block Pomodoro rhythm, iOS Focus Filters, Siri Shortcuts, CoreHaptics that stay automatically quiet when flat on a desk, and optional one-time Hourglass Pro (with Apple Family Sharing, zero subscriptions, 7 curated mineral palettes, native iOS ColorPicker, and 1–180 minute custom timers).
+> Hourglass: Simple Sand Timer (v1.0) turns iPhone and iPad into an optical borosilicate Liquid Glass hourglass with custom Metal refraction, 60Hz gravity sand physics, physical 180-degree flip detection, free 25m Focus / 5m Short Break / 15m Long Break presets with a 4-block Pomodoro rhythm, iOS Focus Filters, Siri Shortcuts, sand haptics that go quiet when flat on a desk, and optional one-time Hourglass Pro (with Apple Family Sharing, zero subscriptions, 7 curated mineral palettes, native iOS ColorPicker, and 1–180 minute custom timers).
 
 ## Links
 
