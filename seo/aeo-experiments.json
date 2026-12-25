@@ -176,7 +176,7 @@
       "cohort": "Cohort 2 (AEO Loop PR)",
       "route": "/sajda/",
       "shipped_date": "2026-12-25",
-      "pr": "pending",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/187",
       "change_summary": "Synced live v2.2.0 features, fixed Khatmah Free vs Premium boundary, added 5 AEO FAQs (Apple TV 4K/HD, Samsung/LG smart TVs, manual prayer city, Family Sharing, comparison link) in HTML + FAQPage JSON-LD.",
       "hypothesis": "Explicit tvOS compatibility, free manual city, and comparison answers raise AI impressions on #1 revenue app ($40.54/28d).",
       "baseline": {
@@ -199,7 +199,7 @@
       "cohort": "Cohort 2 (AEO Loop PR)",
       "route": "/sajda/ar/",
       "shipped_date": "2026-12-25",
-      "pr": "pending",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/187",
       "change_summary": "Synced live v2.2.0, fixed Khatmah Free vs Premium drift, fixed stale 1.7.4 nav link to 2.1, added 5 matching Arabic AEO FAQs (HTML + FAQPage JSON-LD).",
       "hypothesis": "Arabic compatibility and city-picker answers grow AI impressions from 2i/28d and lift clicks on #1 revenue app.",
       "baseline": {
@@ -222,7 +222,7 @@
       "cohort": "Cohort 2 (AEO Loop PR)",
       "route": "/blog/quran-apps-apple-tv-compared/",
       "shipped_date": "2026-12-25",
-      "pr": "pending",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/187",
       "change_summary": "Updated Sajdah row and prose to live v2.2.0 (no hardcoded USD prices), added Apple TV 4K / iPad / Samsung & LG smart TV FAQ in HTML + JSON-LD.",
       "hypothesis": "Answering real GSC platform queries ('apple tv 4k', 'smart tv', 'ipad') lifts AI clicks past 1/28d and drives traffic to /sajda/.",
       "baseline": {
@@ -245,7 +245,7 @@
       "cohort": "Cohort 2 (AEO Loop PR)",
       "route": "/swingcoach/",
       "shipped_date": "2026-12-25",
-      "pr": "pending",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/187",
       "change_summary": "Bumped live v1.5.1, added 3 buyer FAQs (Lifetime vs subscription, camera distance & lighting setup, comparison vs Watch/pocket sensors/timers) in HTML + FAQPage JSON-LD.",
       "hypothesis": "High-intent setup and pricing FAQs increase AI exposure on #2 revenue app ($16.00/28d, 37.5% site conversion).",
       "baseline": {
@@ -268,7 +268,7 @@
       "cohort": "Cohort 2 (AEO Loop PR)",
       "route": "/swingcoach/vs-kettlebell-apps/",
       "shipped_date": "2026-12-25",
-      "pr": "pending",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/187",
       "change_summary": "Refocused title to 'Best Kettlebell Swing Counter Apps (2026) — Camera vs Watch', added Free vs Pro/Pricing row (v1.5.1), added 3 buyer FAQs (subscription/free, camera vs Watch accuracy, 100/10,000 swing challenges).",
       "hypothesis": "Refocusing title away from irrelevant 'motion sensor vs kettlebell' queries converts AI impressions (11i/0c) into qualified clicks.",
       "baseline": {
@@ -291,7 +291,7 @@
       "cohort": "Cohort 2 (AEO Loop PR)",
       "route": "/wifi-qr/",
       "shipped_date": "2026-12-25",
-      "pr": "pending",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/187",
       "change_summary": "Synced live v2.3, fixed '10' vs '14' sign template contradiction in og:description, added 4-way comparison table (Wi-Fi QR vs iOS 18 Passwords vs Browser Generator vs Canva/Etsy), added 2 FAQs (Passwords app comparison, NFC tag writing & hybrid sign).",
       "hypothesis": "Resolving factual drift and differentiating against built-in iOS Passwords recovers lost AI visibility (5->2 impr, 1->0 click).",
       "baseline": {
@@ -314,7 +314,7 @@
       "cohort": "Cohort 2 (AEO Loop PR)",
       "route": "/wifi-qr/ar/",
       "shipped_date": "2026-12-25",
-      "pr": "pending",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/187",
       "change_summary": "Synced live v2.3, fixed '10' vs '14' template count in og:description, added 2 matching Arabic FAQs (iOS 18 Passwords comparison, NFC tag writing & hybrid sign).",
       "hypothesis": "Consistent template count and Arabic NFC/iOS comparison answers capture long-tail Arabic QR app searches.",
       "baseline": {
@@ -337,7 +337,7 @@
       "cohort": "Cohort 2 (AEO Loop PR)",
       "route": "/wifi-qr/airbnb-wifi-sign/",
       "shipped_date": "2026-12-25",
-      "pr": "pending",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/187",
       "change_summary": "Synced live v2.3, added 'Airbnb WiFi Card Options Compared' table, added 3 host FAQs (dual-band 2.4/5 GHz, bilingual signs, NFC tap + QR hybrid).",
       "hypothesis": "Structured comparison table and host buying answers turn 31 AI impressions / 44 'airbnb wifi card' impressions into clicks and recover the lost click.",
       "baseline": {
@@ -360,7 +360,7 @@
       "cohort": "Cohort 2 (AEO Loop PR)",
       "route": "/baba-abdo/",
       "shipped_date": "2026-12-25",
-      "pr": "pending",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/187",
       "change_summary": "Synced live v1.5 (to-go orders, receipt stamps, streaks, El-Swaisi, 3 optional one-time cosmetic/ambient packs incl. Midday Tea), added 6-question Arabic FAQ section + FAQPage JSON-LD and link to Arabic cooking-games guide.",
       "hypothesis": "Adding FAQPage schema and live 1.5 facts to #1 converting app page (45.5% ASC, 2,836 active users) lifts AI exposure from 1i/0c.",
       "baseline": {
@@ -383,7 +383,7 @@
       "cohort": "Cohort 2 (AEO Loop PR)",
       "route": "/baba-abdo/en/",
       "shipped_date": "2026-12-25",
-      "pr": "pending",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/187",
       "change_summary": "Synced live v1.5 and added 6-question English FAQ section + FAQPage JSON-LD with contextual link to launch story.",
       "hypothesis": "Structured FAQ content and accurate 1.5 metadata lift English AI visibility past 11i/1c and sustain 18%+ ASC conversion.",
       "baseline": {

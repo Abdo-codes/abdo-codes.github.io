@@ -32,7 +32,9 @@ Implements the 6-step Answer Engine Optimization (AEO) feedback loop using Googl
 6. **Log the new cohort:**
    - Append the new PR's pages and exact pre-change 28d baseline metrics to `seo/aeo-experiments.json`.
 
-## Proposed `schedule_task` Payload (Await Owner Approval Before Enabling)
+## Recurring `schedule_task` Payload (Enabled)
+- **Task ID:** `scheduled-task:70238579-7e34-4ee0-897b-4e0c9cd57027`
+- **Next run:** `2026-12-28T08:00:00.000Z` (Monday `09:00` CET, `weekdays: [1]`, `freshSession: true`, `bindToCurrentThread: false`)
 ```json
 {
   "title": "Weekly Monday AEO & SEO Growth Loop (yoloabdo.com)",
