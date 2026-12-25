@@ -1,9 +1,10 @@
 # SEO Backlog: yoloabdo.com (Ordered by Expected Installs per Hour)
 
-Last updated: 2026-11-22
+Last updated: 2026-12-25
 
 | Priority | Skill to run | Target URL / Query | Action | Status |
 | --- | --- | --- | --- | --- |
+| 0 | `aeo-loop` (GSC MCP + GA4) | `scripts/aeo-report.py`, `seo/aeo-experiments.json`, Cohort 2 (`/sajda/`, `/swingcoach/`, `/wifi-qr/`, `/baba-abdo/`) | Connected official GSC MCP (`scope: GENERATIVE_AI`) via `gsc-mcp-bridge`, built baseline & experiment log, upgraded 4 top commercial clusters | shipped (PR open) |
 | 1 | `vs-and-alternatives` | `/wifi-qr/vs-canva-etsy/` (`airbnb wifi sign template vs app`, `canva wifi qr code sign alternative`) | Shipped honest comparison with sourced pricing math (1/3/10 rentals), migration steps, and 4 "Where Canva/Etsy wins" scenarios | shipped |
 | 2 | `vs-and-alternatives` | `/nightcap-awake/vs-amphetamine/` (`amphetamine alternative mac`, `keep mac awake while specific app is running`) | Shipped 4-way comparison (Nightcap Awake vs Amphetamine vs KeepingYouAwake vs `caffeinate`) with self-contained blocks and 2-min migration | shipped |
 | 3 | `seo-autopilot` (Free Tool) | `/wifi-qr/generator/` (`free wifi qr code generator printable no signup`) | Shipped 100% browser-side ISO 18004 Wi-Fi QR & printable sign generator (`qr.js` verified bit-perfectly with `jsQR`) with PNG/SVG/Print export | shipped |

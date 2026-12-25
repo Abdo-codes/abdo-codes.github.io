@@ -1,0 +1,427 @@
+{
+  "schema_version": 1,
+  "site": "https://yoloabdo.com",
+  "gsc_site": "sc-domain:yoloabdo.com",
+  "ga4_property": "properties/529384107",
+  "mcp_endpoint": "https://searchconsole.googleapis.com/mcp",
+  "baseline_captured_at": "2026-12-25",
+  "baseline_window": {
+    "start": "2026-11-26",
+    "end": "2026-12-23"
+  },
+  "experiments": [
+    {
+      "id": "c1-wifi-guide-en",
+      "cohort": "Cohort 1 (PR #185)",
+      "route": "/blog/share-wifi-qr-code-iphone/",
+      "shipped_date": "2026-12-23",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/185",
+      "change_summary": "De-cannibalized from Personal Hotspot guide, refreshed CTR title/meta, routed hotspot queries to dedicated post.",
+      "hypothesis": "Reducing query overlap and clarifying iOS 18+ Passwords & Android steps raises AI and overall CTR from 1.0%.",
+      "baseline": {
+        "ai_impr": 510,
+        "ai_clicks": 5,
+        "ai_ctr": 0.0098,
+        "ov_impr": 1369,
+        "ov_clicks": 6,
+        "ov_pos": 6.2,
+        "ga_sessions": 48,
+        "ga_app_store_clicks": 2
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-06",
+      "next_checkin_28d": "2027-01-20",
+      "followups": []
+    },
+    {
+      "id": "c1-wifi-guide-ar",
+      "cohort": "Cohort 1 (PR #185)",
+      "route": "/blog/share-wifi-qr-code-iphone/ar/",
+      "shipped_date": "2026-12-23",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/185",
+      "change_summary": "Added upper-fold 44px CTA banner and removed Keychain/code jargon.",
+      "hypothesis": "Clearer Arabic framing and upper-fold CTA improve click-through and generate first App Store clicks.",
+      "baseline": {
+        "ai_impr": 104,
+        "ai_clicks": 1,
+        "ai_ctr": 0.0096,
+        "ov_impr": 326,
+        "ov_clicks": 3,
+        "ov_pos": 6.0,
+        "ga_sessions": 8,
+        "ga_app_store_clicks": 0
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-06",
+      "next_checkin_28d": "2027-01-20",
+      "followups": []
+    },
+    {
+      "id": "c1-offline-games-ar",
+      "cohort": "Cohort 1 (PR #179/#185)",
+      "route": "/blog/best-offline-adfree-iphone-games/",
+      "shipped_date": "2026-12-22",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/179",
+      "change_summary": "CTA placement polish (#179) plus contextual inbound links from Arabic cooking & Egyptian game posts (#185).",
+      "hypothesis": "Stronger internal authority and clearer above-the-fold CTA lift AI CTR above 0.6% and sustain App Store clicks.",
+      "baseline": {
+        "ai_impr": 155,
+        "ai_clicks": 1,
+        "ai_ctr": 0.0065,
+        "ov_impr": 762,
+        "ov_clicks": 19,
+        "ov_pos": 8.5,
+        "ga_sessions": 28,
+        "ga_app_store_clicks": 3
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-05",
+      "next_checkin_28d": "2027-01-19",
+      "followups": []
+    },
+    {
+      "id": "c1-100-kb-swings",
+      "cohort": "Cohort 1 (PR #185)",
+      "route": "/blog/100-kettlebell-swings-a-day/",
+      "shipped_date": "2026-12-23",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/185",
+      "change_summary": "Added scannable Week 1-4 summary box for AI extraction and featured snippets.",
+      "hypothesis": "Structured 4-week split summary lifts average position from 16.6 toward Page 1 and increases AI clicks.",
+      "baseline": {
+        "ai_impr": 55,
+        "ai_clicks": 1,
+        "ai_ctr": 0.0182,
+        "ov_impr": 464,
+        "ov_clicks": 1,
+        "ov_pos": 16.6,
+        "ga_sessions": 2,
+        "ga_app_store_clicks": 0
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-06",
+      "next_checkin_28d": "2027-01-20",
+      "followups": []
+    },
+    {
+      "id": "c1-wifi-generator",
+      "cohort": "Cohort 1 (PR #185)",
+      "route": "/wifi-qr/generator/",
+      "shipped_date": "2026-12-23",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/185",
+      "change_summary": "Trimmed meta description, added honest 'with logo' FAQ, strengthened cross-links to Airbnb guide and DE post.",
+      "hypothesis": "Answering 'with logo' queries and trimming snippet improves CTR and moves average position up from 38.3.",
+      "baseline": {
+        "ai_impr": 2,
+        "ai_clicks": 0,
+        "ai_ctr": 0.0,
+        "ov_impr": 165,
+        "ov_clicks": 0,
+        "ov_pos": 38.3,
+        "ga_sessions": 3,
+        "ga_app_store_clicks": 0
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-06",
+      "next_checkin_28d": "2027-01-20",
+      "followups": []
+    },
+    {
+      "id": "c1-apps-dir",
+      "cohort": "Cohort 1 (PR #185)",
+      "route": "/apps/",
+      "shipped_date": "2026-12-23",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/185",
+      "change_summary": "Added Autobees Complete and refreshed portfolio metadata & links.",
+      "hypothesis": "Expanded directory coverage recovers AI impressions (lost 2->0) while keeping 8%+ ASC conversion rate.",
+      "baseline": {
+        "ai_impr": 0,
+        "ai_clicks": 0,
+        "ai_ctr": 0.0,
+        "ov_impr": 26,
+        "ov_clicks": 1,
+        "ov_pos": 7.5,
+        "ga_sessions": 25,
+        "ga_app_store_clicks": 2
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-06",
+      "next_checkin_28d": "2027-01-20",
+      "followups": []
+    },
+    {
+      "id": "c1-hourglass",
+      "cohort": "Cohort 1 (PR #179)",
+      "route": "/hourglass/",
+      "shipped_date": "2026-12-22",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/179",
+      "change_summary": "CTA placement and conversion affordance polish.",
+      "hypothesis": "Higher visibility CTAs convert existing 15 sessions/28d into first direct App Store clicks.",
+      "baseline": {
+        "ai_impr": 5,
+        "ai_clicks": 2,
+        "ai_ctr": 0.4,
+        "ov_impr": 23,
+        "ov_clicks": 2,
+        "ov_pos": 7.7,
+        "ga_sessions": 15,
+        "ga_app_store_clicks": 0
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-05",
+      "next_checkin_28d": "2027-01-19",
+      "followups": []
+    },
+    {
+      "id": "c2-sajda-en",
+      "cohort": "Cohort 2 (AEO Loop PR)",
+      "route": "/sajda/",
+      "shipped_date": "2026-12-25",
+      "pr": "pending",
+      "change_summary": "Synced live v2.2.0 features, fixed Khatmah Free vs Premium boundary, added 5 AEO FAQs (Apple TV 4K/HD, Samsung/LG smart TVs, manual prayer city, Family Sharing, comparison link) in HTML + FAQPage JSON-LD.",
+      "hypothesis": "Explicit tvOS compatibility, free manual city, and comparison answers raise AI impressions on #1 revenue app ($40.54/28d).",
+      "baseline": {
+        "ai_impr": 7,
+        "ai_clicks": 0,
+        "ai_ctr": 0.0,
+        "ov_impr": 51,
+        "ov_clicks": 0,
+        "ov_pos": 9.3,
+        "ga_sessions": 10,
+        "ga_app_store_clicks": 1
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-08",
+      "next_checkin_28d": "2027-01-22",
+      "followups": []
+    },
+    {
+      "id": "c2-sajda-ar",
+      "cohort": "Cohort 2 (AEO Loop PR)",
+      "route": "/sajda/ar/",
+      "shipped_date": "2026-12-25",
+      "pr": "pending",
+      "change_summary": "Synced live v2.2.0, fixed Khatmah Free vs Premium drift, fixed stale 1.7.4 nav link to 2.1, added 5 matching Arabic AEO FAQs (HTML + FAQPage JSON-LD).",
+      "hypothesis": "Arabic compatibility and city-picker answers grow AI impressions from 2i/28d and lift clicks on #1 revenue app.",
+      "baseline": {
+        "ai_impr": 2,
+        "ai_clicks": 0,
+        "ai_ctr": 0.0,
+        "ov_impr": 28,
+        "ov_clicks": 0,
+        "ov_pos": 7.0,
+        "ga_sessions": 0,
+        "ga_app_store_clicks": 0
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-08",
+      "next_checkin_28d": "2027-01-22",
+      "followups": []
+    },
+    {
+      "id": "c2-quran-tv-compared",
+      "cohort": "Cohort 2 (AEO Loop PR)",
+      "route": "/blog/quran-apps-apple-tv-compared/",
+      "shipped_date": "2026-12-25",
+      "pr": "pending",
+      "change_summary": "Updated Sajdah row and prose to live v2.2.0 (no hardcoded USD prices), added Apple TV 4K / iPad / Samsung & LG smart TV FAQ in HTML + JSON-LD.",
+      "hypothesis": "Answering real GSC platform queries ('apple tv 4k', 'smart tv', 'ipad') lifts AI clicks past 1/28d and drives traffic to /sajda/.",
+      "baseline": {
+        "ai_impr": 25,
+        "ai_clicks": 1,
+        "ai_ctr": 0.04,
+        "ov_impr": 79,
+        "ov_clicks": 2,
+        "ov_pos": 7.7,
+        "ga_sessions": 3,
+        "ga_app_store_clicks": 0
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-08",
+      "next_checkin_28d": "2027-01-22",
+      "followups": []
+    },
+    {
+      "id": "c2-swingcoach-en",
+      "cohort": "Cohort 2 (AEO Loop PR)",
+      "route": "/swingcoach/",
+      "shipped_date": "2026-12-25",
+      "pr": "pending",
+      "change_summary": "Bumped live v1.5.1, added 3 buyer FAQs (Lifetime vs subscription, camera distance & lighting setup, comparison vs Watch/pocket sensors/timers) in HTML + FAQPage JSON-LD.",
+      "hypothesis": "High-intent setup and pricing FAQs increase AI exposure on #2 revenue app ($16.00/28d, 37.5% site conversion).",
+      "baseline": {
+        "ai_impr": 12,
+        "ai_clicks": 2,
+        "ai_ctr": 0.1667,
+        "ov_impr": 23,
+        "ov_clicks": 2,
+        "ov_pos": 9.0,
+        "ga_sessions": 8,
+        "ga_app_store_clicks": 3
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-08",
+      "next_checkin_28d": "2027-01-22",
+      "followups": []
+    },
+    {
+      "id": "c2-swingcoach-vs",
+      "cohort": "Cohort 2 (AEO Loop PR)",
+      "route": "/swingcoach/vs-kettlebell-apps/",
+      "shipped_date": "2026-12-25",
+      "pr": "pending",
+      "change_summary": "Refocused title to 'Best Kettlebell Swing Counter Apps (2026) — Camera vs Watch', added Free vs Pro/Pricing row (v1.5.1), added 3 buyer FAQs (subscription/free, camera vs Watch accuracy, 100/10,000 swing challenges).",
+      "hypothesis": "Refocusing title away from irrelevant 'motion sensor vs kettlebell' queries converts AI impressions (11i/0c) into qualified clicks.",
+      "baseline": {
+        "ai_impr": 11,
+        "ai_clicks": 0,
+        "ai_ctr": 0.0,
+        "ov_impr": 36,
+        "ov_clicks": 0,
+        "ov_pos": 10.7,
+        "ga_sessions": 5,
+        "ga_app_store_clicks": 0
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-08",
+      "next_checkin_28d": "2027-01-22",
+      "followups": []
+    },
+    {
+      "id": "c2-wifi-qr-en",
+      "cohort": "Cohort 2 (AEO Loop PR)",
+      "route": "/wifi-qr/",
+      "shipped_date": "2026-12-25",
+      "pr": "pending",
+      "change_summary": "Synced live v2.3, fixed '10' vs '14' sign template contradiction in og:description, added 4-way comparison table (Wi-Fi QR vs iOS 18 Passwords vs Browser Generator vs Canva/Etsy), added 2 FAQs (Passwords app comparison, NFC tag writing & hybrid sign).",
+      "hypothesis": "Resolving factual drift and differentiating against built-in iOS Passwords recovers lost AI visibility (5->2 impr, 1->0 click).",
+      "baseline": {
+        "ai_impr": 2,
+        "ai_clicks": 0,
+        "ai_ctr": 0.0,
+        "ov_impr": 61,
+        "ov_clicks": 0,
+        "ov_pos": 32.8,
+        "ga_sessions": 5,
+        "ga_app_store_clicks": 0
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-08",
+      "next_checkin_28d": "2027-01-22",
+      "followups": []
+    },
+    {
+      "id": "c2-wifi-qr-ar",
+      "cohort": "Cohort 2 (AEO Loop PR)",
+      "route": "/wifi-qr/ar/",
+      "shipped_date": "2026-12-25",
+      "pr": "pending",
+      "change_summary": "Synced live v2.3, fixed '10' vs '14' template count in og:description, added 2 matching Arabic FAQs (iOS 18 Passwords comparison, NFC tag writing & hybrid sign).",
+      "hypothesis": "Consistent template count and Arabic NFC/iOS comparison answers capture long-tail Arabic QR app searches.",
+      "baseline": {
+        "ai_impr": 0,
+        "ai_clicks": 0,
+        "ai_ctr": 0.0,
+        "ov_impr": 0,
+        "ov_clicks": 0,
+        "ov_pos": 0.0,
+        "ga_sessions": 0,
+        "ga_app_store_clicks": 0
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-08",
+      "next_checkin_28d": "2027-01-22",
+      "followups": []
+    },
+    {
+      "id": "c2-airbnb-wifi-sign",
+      "cohort": "Cohort 2 (AEO Loop PR)",
+      "route": "/wifi-qr/airbnb-wifi-sign/",
+      "shipped_date": "2026-12-25",
+      "pr": "pending",
+      "change_summary": "Synced live v2.3, added 'Airbnb WiFi Card Options Compared' table, added 3 host FAQs (dual-band 2.4/5 GHz, bilingual signs, NFC tap + QR hybrid).",
+      "hypothesis": "Structured comparison table and host buying answers turn 31 AI impressions / 44 'airbnb wifi card' impressions into clicks and recover the lost click.",
+      "baseline": {
+        "ai_impr": 31,
+        "ai_clicks": 0,
+        "ai_ctr": 0.0,
+        "ov_impr": 187,
+        "ov_clicks": 0,
+        "ov_pos": 13.0,
+        "ga_sessions": 3,
+        "ga_app_store_clicks": 0
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-08",
+      "next_checkin_28d": "2027-01-22",
+      "followups": []
+    },
+    {
+      "id": "c2-baba-abdo-ar",
+      "cohort": "Cohort 2 (AEO Loop PR)",
+      "route": "/baba-abdo/",
+      "shipped_date": "2026-12-25",
+      "pr": "pending",
+      "change_summary": "Synced live v1.5 (to-go orders, receipt stamps, streaks, El-Swaisi, 3 optional one-time cosmetic/ambient packs incl. Midday Tea), added 6-question Arabic FAQ section + FAQPage JSON-LD and link to Arabic cooking-games guide.",
+      "hypothesis": "Adding FAQPage schema and live 1.5 facts to #1 converting app page (45.5% ASC, 2,836 active users) lifts AI exposure from 1i/0c.",
+      "baseline": {
+        "ai_impr": 1,
+        "ai_clicks": 0,
+        "ai_ctr": 0.0,
+        "ov_impr": 6,
+        "ov_clicks": 0,
+        "ov_pos": 4.0,
+        "ga_sessions": 11,
+        "ga_app_store_clicks": 5
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-08",
+      "next_checkin_28d": "2027-01-22",
+      "followups": []
+    },
+    {
+      "id": "c2-baba-abdo-en",
+      "cohort": "Cohort 2 (AEO Loop PR)",
+      "route": "/baba-abdo/en/",
+      "shipped_date": "2026-12-25",
+      "pr": "pending",
+      "change_summary": "Synced live v1.5 and added 6-question English FAQ section + FAQPage JSON-LD with contextual link to launch story.",
+      "hypothesis": "Structured FAQ content and accurate 1.5 metadata lift English AI visibility past 11i/1c and sustain 18%+ ASC conversion.",
+      "baseline": {
+        "ai_impr": 11,
+        "ai_clicks": 1,
+        "ai_ctr": 0.0909,
+        "ov_impr": 42,
+        "ov_clicks": 1,
+        "ov_pos": 9.6,
+        "ga_sessions": 11,
+        "ga_app_store_clicks": 2
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-08",
+      "next_checkin_28d": "2027-01-22",
+      "followups": []
+    }
+  ],
+  "learnings": [
+    {
+      "date": "2026-12-25",
+      "confidence": "baseline",
+      "finding": "Google generative AI (AI Overviews + AI Mode) already accounts for 19.3% of total search impressions (1,629 / 8,433) and 34.7% of total clicks (33 / 95) in the 2026-11-26..2026-12-23 window."
+    },
+    {
+      "date": "2026-12-25",
+      "confidence": "baseline",
+      "finding": "chatgpt.com / ai-assistant is the #2 discovery source in GA4 (14 sessions, 11 engaged, 78.6% engagement rate), behind only google / organic (88 sessions, 54 engaged)."
+    },
+    {
+      "date": "2026-12-25",
+      "confidence": "baseline",
+      "finding": "Commercial pages lag far behind editorial blog posts in AI visibility: /baba-abdo/ converts at 45.5% (5 ASC/11 sess) with only 1 AI impression while /blog/best-cooking-games-iphone-offline-arabic/ gets 193 AI impressions; /sajda/ generates the #1 app revenue ($40.54/28d) with only 7 AI impressions."
+    },
+    {
+      "date": "2026-12-25",
+      "confidence": "baseline",
+      "finding": "Calibrate low-click AI threshold to >= 10 AI impressions on yoloabdo.com (only 1 page exceeds 500 AI impressions today: /blog/share-wifi-qr-code-iphone/ at 510i/5c)."
+    }
+  ]
+}

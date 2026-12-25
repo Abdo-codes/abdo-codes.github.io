@@ -73,7 +73,7 @@
 
 # Sajdah (Sajda) - Quran, Prayer Times & Athan for Apple TV
 
-> Sajdah (App Store name "Sajdah: Quran & Athan TV", also spelled Sajda) is a native Quran, prayer times, Athan, and Ramadan app built specifically for Apple TV (tvOS 17 or later — runs directly on Apple TV with no iPhone or AirPlay needed). It is free to download, with 200+ reciters, verse-by-verse and word-by-word tracking, Quran fonts, free daily prayer times, 13 athan voices, Qibla direction, the Prayer Screen (full-screen prayer times in eleven styles with dynamic living-sky Horizon and a Liquid Glass Quick Control Dock, formerly Prayer Room), a Ramadan Living Room Mode (Iftar and Suhoor countdowns, the Iftar dua, a 30-day Khatmah and Live Makkah Taraweeh), Family Hifz (Al-Ikhlas Ayah 1 free preview; full 114 surahs in Premium), Playlists, Quick Tafsir (Al-Muyassar), morning and evening adhkar, the verse and hadith of the day, Quran radio, live Islamic TV including Makkah, and Top Shelf cards on the Apple TV Home Screen.
+> Sajdah (App Store name "Sajdah: Quran & Athan TV", also spelled Sajda) is a native Quran, prayer times, Athan, and Ramadan app built specifically for Apple TV 4K and Apple TV HD (tvOS 17 or later — runs directly on Apple TV with no iPhone or AirPlay needed; not for Samsung Tizen, LG webOS, or Fire TV). Live version 2.2.0 is free to download with zero ads, featuring 200+ reciters, verse-by-verse and word-by-word tracking, day-and-night sky Today screen, Prayers tab (all 5 daily prayer times), free manual prayer-city selection when location access is off, 11 Prayer Screen styles (Horizon free; 30-second previews for locked styles), 13 Athan voices, Qibla direction, Ramadan Living Room Mode, Family Hifz, Playlists, Quick Tafsir (Al-Muyassar), Morning/Evening/Bedtime Adhkar with offline Arabic audio, Radio Favorites & Live Makkah TV with auto-reconnect, 11-language Top Shelf, and Apple Family Sharing for Sajdah Premium.
 
 ## Links
 
@@ -113,8 +113,8 @@
 
 ## Pricing
 
-- Free: Quran recitation with every reciter, verse-by-verse reading with synchronized Arabic text, one translation, surah repeat, sleep timer, the Today screen, all five daily prayer times (default calculation) with the Hijri date adjustment, the dynamic living-sky Horizon Prayer Screen with Quick Control Dock, Ramadan Living Room Mode, Family Hifz preview (Ayah 1 of Surah Al-Ikhlas), playing starter and saved playlists (read-only), Juz 1-30 jump, Quick Tafsir, Khatmah, morning and evening Adhkar with Auto-Pace, and a 60-second daily preview of Quran Radio and Live TV
-- Sajdah Premium (optional in-app subscription or one-time lifetime purchase): full Family Hifz across all 114 surahs, creating, saving and editing custom playlists, unlimited Quran radio and live TV, the Athan in 13 voices, the prayer time settings (city, calculation method, Hanafi Asr, short-night rule, minute adjustments, Iqamah offsets), Qibla direction, the Prayer Screen in all eleven styles with Iqamah countdowns, ambient mode, all translations and transliteration, word-by-word highlighting, memorization tools, playback speed, extra Quran fonts
+- Free: Quran recitation with every reciter, verse-by-verse reading with synchronized Arabic text, one translation, whole-surah repeat, sleep timer, the Today screen (current and next prayer), the Prayers tab (all five daily prayer times with default calculation), Hijri date adjustment, manual prayer-city selection when location access is off (new in 2.2.0), the dynamic living-sky Horizon Prayer Screen with Quick Control Dock (plus 30-second previews of locked styles), Ramadan Living Room Mode, viewing the 114-surah Khatmah map, Family Hifz preview (Ayah 1 of Surah Al-Ikhlas), playing starter and saved playlists (read-only), Juz 1-30 jump, Quick Tafsir, Morning/Evening/Bedtime Adhkar with offline Arabic audio and Auto-Pace, and a 60-second daily preview of Quran Radio and Live TV (with auto-reconnect)
+- Sajdah Premium (optional monthly, yearly, or one-time lifetime purchase; supports Apple Family Sharing): full Family Hifz across all 114 surahs, starting/continuing/changing a Khatmah, creating/saving/editing custom playlists, unlimited Quran radio and live TV, the Athan in 13 voices, prayer time settings (choosing any city anytime, 15 calculation methods, Hanafi Asr, short-night rule, ±30 min adjustments, Iqamah offsets), Qibla direction, all 11 Prayer Screen styles and Auto with Iqamah countdowns, ambient mode, all translations and transliteration, word-by-word highlighting, single-verse and A-B repeat, playback speed, extra Quran fonts, and 5 extra scenic backgrounds
 - No ads
 
 ## Platform
@@ -218,7 +218,7 @@
 
 # Wi-Fi QR - Guest Wi-Fi QR Codes and Printable Signs
 
-> Wi-Fi QR 2.1 is a complete guest Wi-Fi toolkit for iPhone, iPad, iPhone Duo, StandBy, and Apple Watch — built for hosts, Airbnbs, VRBO stays, cafes, offices, and guest rooms. Version 2.1 speeds up everyday flows with 1-tap current Wi-Fi auto-lookup and Precise Location recovery, smart paste and live editor QR preview with undo discard, instant library quick actions, a smarter live camera scanner HUD (lock progress, tap to focus, photo import, `0/O` & `1/l` lookalike highlighting), cached guest print signs, configurable multi-network widgets, app-switcher password redaction, intent-aware Pro previews, and nested Privacy & Diagnostics controls — built on top of 2.0's Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tags, Speed Badge, Apple Watch app & Complication, Hosting Live Activity, StandBy mode, Face ID Guest-Lock, Folders, SVG/PNG export, and Property Pack PDFs. Save 1 network free locally in Keychain (unlimited in Pro) with unlimited QR code generation and 14 printable sign templates (Classic and Code Only free; 12 designer templates in one-time Pro) across 4 paper sizes — zero ads and zero subscriptions.
+> Wi-Fi QR 2.3 is a complete guest Wi-Fi toolkit for iPhone, iPad, iPhone Duo, StandBy, and Apple Watch — built for hosts, Airbnbs, VRBO stays, cafes, offices, and guest rooms. Live version 2.3 highlights your clearest next step on Home, leads the QR screen with 1-tap Show to Guest, handles smart punctuation in network names automatically, calms the Add Network form, adds a refreshed layered icon, polishes iPad and large-text layouts, and clarifies Pro restore messages — built on top of 2.1's live scanner HUD (`0/O` & `1/l` checks), smart paste, cached guest print signs, configurable multi-network widgets, app-switcher password redaction, Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tags, Speed Badge, Apple Watch app & Complication, Hosting Live Activity, StandBy mode, Face ID Guest-Lock, Folders, SVG/PNG export, and Property Pack PDFs. Save 1 network free locally in Keychain (unlimited in Pro) with unlimited QR code generation and 14 printable sign templates (Classic and Code Only free; 12 designer templates in one-time Pro) across 4 paper sizes — zero ads and zero subscriptions.
 
 ## Links
 
@@ -479,9 +479,9 @@
 
 ---
 
-# SwingCoach: Kettlebell Workout - Rep Counter & Form Coach for iPhone, iPad, and Apple Watch (v1.5)
+# SwingCoach: Kettlebell Workout - Rep Counter & Form Coach for iPhone, iPad, and Apple Watch (v1.5.1)
 
-> SwingCoach is a hands-free kettlebell workout app for iPhone, iPad, and Apple Watch. Your camera counts two-hand and one-arm Russian swings, goblet squats, and kettlebell deadlifts while giving on-device form estimates and spoken cues — or train standalone on Apple Watch without the camera. Version 1.5 adds one-arm swings, goblet squats, and kettlebell deadlifts, standalone Watch counting and Watch motion assist (up to 2.5 s drops), Heart-Rate Guided Rest, multi-week programs (10,000-Swing Challenge, Bell-Step Progression, 4-Week Hinge & Volume Builder), a Plan tab scheduler, opt-in local silent video with rep-jump scrubbing, offline Training Partner challenges, 25 badges, optional private iCloud Sync, iPad landscape support, and 26 app languages. No account and no ads.
+> SwingCoach is a hands-free kettlebell workout app for iPhone, iPad, and Apple Watch. Your camera counts two-hand and one-arm Russian swings, goblet squats, and kettlebell deadlifts while giving on-device form estimates and spoken cues — or train standalone on Apple Watch without the camera. Live version 1.5.1 polishes Settings (clear Pro status card and grouped sections), Progress (cleaner header, weekly chart & form-trends gating), Plan cards, and Train above-the-fold layout on top of 1.5's standalone Watch counting and Watch motion assist (up to 2.5 s drops), Heart-Rate Guided Rest, multi-week programs (10,000-Swing Challenge, Bell-Step Progression, 4-Week Hinge & Volume Builder), opt-in local silent video with rep-jump scrubbing, offline Training Partner challenges, 25 badges, optional private iCloud Sync, iPad landscape support, and 26 app languages. No account and no ads.
 
 ## Links
 
@@ -510,7 +510,7 @@
 ## Availability
 
 - App Store: https://apps.apple.com/us/app/swingcoach-kettlebell-workout/id6806616079
-- Existing users and people who find SwingCoach directly in the App Store can count two-hand swings for free with the camera in Open Training and Rep Goal. Some new ad installs require Pro for all training. Pro includes Watch workouts, more movements, programs and video. In the US, Pro costs $2.99 per week (auto-renewing) or $14.99 once for lifetime access.
+- Existing users and people who find SwingCoach directly in the App Store can count two-hand swings for free with the camera in Open Training and Rep Goal. Some new ad installs require Pro for all training. Pro offers auto-renewing subscriptions (weekly, monthly, or annual) plus a one-time Lifetime option, unlocking Watch workouts, more movements, programs, form trends, and optional local video review.
 
 ## Platform
 
@@ -566,7 +566,7 @@
 
 # Baba Abdo (كشري بابا عبده) - Egyptian Koshary Cooking Game for iPhone & iPad
 
-> Baba Abdo (كشري بابا عبده) is a free offline Egyptian koshary cooking game for iPhone and iPad, in Arabic and English (landscape orientation). Run a neighborhood koshary shop across 14 authored days in two full weeks (opening back-to-back with no daily wait in version 1.3, including voiced Days 8–10 and authored shifts for Hany, Ziad, Mahmoud, and Amina through Day 14) followed by endless Open Days from Day 15 onward with 16 neighbors, listen to each customer's exact order (rice, pasta, lentils, chickpeas, tomato sauce, fried onions, garlic vinegar and chili), drag or build the bowl in layers, ring the service bell, spend earned in-game pounds to decorate the shop anytime, and unlock untimed Practice and Best Service. Version 1.3 includes Daily Orders after Day 1 with 10-bowl share strips, Game Center leaderboards and achievements, 17 free Shop Stickers, EN/AR counter subtitles, Siri Shortcuts, iPad Split View & keyboard/pointer support, automatic iCloud Save Sync, and two optional one-time extras with free previews (Christmas Pack and Live Egyptian Radio). Zero ads and zero subscriptions.
+> Baba Abdo (كشري بابا عبده) is a free offline Egyptian koshary cooking game for iPhone and iPad, in Arabic and English (landscape orientation). Live version 1.5 adds takeaway/to-go orders (two bowls in one bag for Sayed and Amina, workshop lunch, family order, and dine-in plus to-go tables), Open Days neighborhood goals with receipt stamps, clearer bowl-fixing and gentle missed-order hints, cheers for 5, 7, and 10 perfect serves in a row, redrawn kitchen art with improved iPad framing, and El-Swaisi joining from Day 25. Story days open back-to-back with no daily wait, followed by endless Open Days, Daily Orders, Practice, coin shop furnishings (earned in game, never sold for money), 17 free Shop Stickers, EN/AR counter subtitles, Siri Shortcuts, iPad Split View & keyboard/pointer support, automatic iCloud Save Sync, and three optional one-time cosmetic/ambient extras with free previews (Christmas Pack, Live Egyptian Radio, and Midday Tea). Zero ads, zero subscriptions, and zero coin purchases.
 
 ## Links
 
@@ -589,11 +589,11 @@
 - **Layered Koshary Bowl Gameplay & Drills** - assemble rice, pasta, lentils, chickpeas, sauce, onions and condiments; hold any ticket to pause the clock; untimed two-bowl, condiment, and usual-recipe drills plus a Day 2 rehearsal
 - **Anytime Shop Decoration, Daily Orders & Best Service** - spend in-game shift earnings on 9 furnishings (no real money), play Daily Orders after Day 1, and continue Best Service or untimed practice
 - **17 Free Stickers, Subtitles, Shortcuts & Game Center** - 17 free Shop Stickers (1-tap copy & WhatsApp pack), EN/AR counter subtitles (on by default in EN), Siri & Shortcuts, optional Game Center scores and achievements
-- **Accessibility & Optional One-Time Packs** - 50% extra-time mode, Light Haptics, reduced motion, zero ads; optional one-time Christmas Pack (with free Hassan tasting) and Live Egyptian Radio (with 30-second live tasting bench and offline 78 RPM fallback)
+- **Accessibility & Optional One-Time Packs** - 50% extra-time mode, Light Haptics, reduced motion, zero ads; three optional one-time cosmetic/ambient extras with free previews: Christmas Pack (free sample order), Live Egyptian Radio (30-second station previews, one-shift loan, and offline 78 RPM fallback), and Midday Tea (first cup free)
 
 ## Pricing
 
-- Free offline gameplay (zero ads, zero subscriptions, zero gameplay paywalls); two optional one-time cosmetic/audio packs (`Christmas Pack` and `Live Egyptian Radio`) with free interactive previews beforehand
+- Free offline gameplay (zero ads, zero subscriptions, zero coin purchases, zero gameplay paywalls); three optional one-time cosmetic/audio packs (`Christmas Pack`, `Live Egyptian Radio`, and `Midday Tea`) with free interactive previews beforehand
 
 ## Platform
 
