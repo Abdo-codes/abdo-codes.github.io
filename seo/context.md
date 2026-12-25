@@ -7,7 +7,7 @@
 
 ## Repository Architecture
 - Static hand-authored HTML/CSS/JS (no Next.js/Astro bundler). GitHub Pages runs Jekyll (no `.nojekyll`), so `_config.yml` excludes `seo/`, `scripts/`, and `.claude/` from the published site.
-- Sitemap: `sitemap.xml` (89 URLs, includes `<xhtml:link>` hreflang sets).
+- Sitemap: `sitemap.xml` (125 URLs, includes `<xhtml:link>` hreflang sets).
 - Robots: `robots.txt` (default-allow + explicit allow for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User, Google-Extended, Applebot-Extended, CCBot).
 - LLM context: `llms.txt` (concise structured catalog for all 11 apps + 2 browser projects) and `llms-full.txt` (extended copy).
 - Feed: `blog/feed.xml` (Atom feed).

@@ -67,7 +67,7 @@ APP_ROUTE_MAP = {
     "Tally": ["/tally/"],
     "Angry Nona": ["/angry-nona/", "/angry-nona/ar/"],
     "Swipe The Capybara": ["/capybara-rush/"],
-    "Autobees Complete": ["/autobees-complete/", "/autobees-complete/en/"],
+    "Autobees Complete": ["/autobees-complete/"],
 }
 
 
@@ -86,6 +86,30 @@ class GscMcpClient:
         self._session = requests.Session()
         self._next_id = 1
 
+    @staticmethod
+    def _parse_response_payload(resp: requests.Response) -> dict[str, Any]:
+        content_type = (resp.headers.get("content-type") or "").lower()
+        if "text/event-stream" in content_type:
+            data_lines: list[str] = []
+            last_obj: dict[str, Any] | None = None
+            for raw_line in resp.text.splitlines():
+                line = raw_line.strip()
+                if line.startswith("data:"):
+                    data_lines.append(line[5:].strip())
+                elif line == "" and data_lines:
+                    payload = "\n".join(data_lines)
+                    data_lines.clear()
+                    if payload and payload != "[DONE]":
+                        last_obj = json.loads(payload)
+            if data_lines:
+                payload = "\n".join(data_lines)
+                if payload and payload != "[DONE]":
+                    last_obj = json.loads(payload)
+            if last_obj is None:
+                raise ValueError("Empty SSE response from GSC MCP endpoint")
+            return last_obj
+        return resp.json()
+
     def call_tool(self, name: str, arguments: dict[str, Any]) -> dict[str, Any]:
         req_id = self._next_id
         self._next_id += 1
@@ -101,7 +125,9 @@ class GscMcpClient:
             timeout=30,
         )
         resp.raise_for_status()
-        body = resp.json()
+        body = self._parse_response_payload(resp)
+        if not isinstance(body, dict):
+            raise RuntimeError(f"Unexpected non-object GSC MCP response: {type(body).__name__}")
         if "error" in body:
             raise RuntimeError(f"GSC MCP error: {body['error']}")
         result = body.get("result", {})
@@ -208,7 +234,7 @@ def classify_verdict(exp: dict[str, Any], cur_metrics: dict[str, Any]) -> str:
     c_ov_c = cur_metrics["ov_clicks"]
     c_asc = cur_metrics["ga_app_store_clicks"]
 
-    if c_ai_c > b_ai_c or c_asc > b_asc or (c_ai_i >= max(b_ai_i + 10, b_ai_i * 1.25)):
+    if c_ov_c >= b_ov_c and (c_ai_c > b_ai_c or c_asc > b_asc or (c_ai_i >= max(b_ai_i + 10, b_ai_i * 1.25))):
         return "trending_win"
     if c_ai_i < b_ai_i * 0.7 and c_ov_c <= b_ov_c and c_asc <= b_asc:
         return "trending_loss"
@@ -410,7 +436,7 @@ def main() -> int:
     )
     if not daily_all:
         raise RuntimeError("No OVERALL daily GSC rows returned")
-    end_d = dt.date.fromisoformat(daily_all[-1]["keys"][0])
+    end_d = dt.date.fromisoformat(max(r["keys"][0] for r in daily_all))
     cur_start = end_d - dt.timedelta(days=27)
     prev_end = cur_start - dt.timedelta(days=1)
     prev_start = prev_end - dt.timedelta(days=27)
@@ -421,7 +447,7 @@ def main() -> int:
         type="WEB",
         scope="GENERATIVE_AI",
         dimensions=["DATE"],
-        rowLimit=300,
+        rowLimit=2000,
     )
     ai_7mo = index_by_page(
         mcp.query_rows(
@@ -714,7 +740,7 @@ def main() -> int:
             "ai_share_clicks": (ai_cur_clicks / ov_cur_clicks) if ov_cur_clicks else 0.0,
             "ai_7mo_impr": sum(int(r["impressions"]) for r in daily_ai),
             "ai_7mo_clicks": sum(int(r["clicks"]) for r in daily_ai),
-            "ai_first_date": daily_ai[0]["keys"][0] if daily_ai else "none",
+            "ai_first_date": min((r["keys"][0] for r in daily_ai), default="none"),
             "mm_7mo_impr": sum(int(r["impressions"]) for r in mm_7mo),
             "mm_7mo_clicks": sum(int(r["clicks"]) for r in mm_7mo),
         },

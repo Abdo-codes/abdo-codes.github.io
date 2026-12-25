@@ -67,7 +67,7 @@
       "baseline": {
         "ai_impr": 155,
         "ai_clicks": 1,
-        "ai_ctr": 0.0065,
+        "ai_ctr": 0.00645,
         "ov_impr": 762,
         "ov_clicks": 19,
         "ov_pos": 8.5,
@@ -264,6 +264,29 @@
       "followups": []
     },
     {
+      "id": "c2-swingcoach-ar",
+      "cohort": "Cohort 2 (AEO Loop PR)",
+      "route": "/swingcoach/ar/",
+      "shipped_date": "2026-12-25",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/187",
+      "change_summary": "Bumped live v1.5.1 and added 3 Arabic buyer FAQs (Lifetime vs subscription, camera distance & lighting, comparison vs Watch/pocket sensors/timers) in HTML + FAQPage JSON-LD.",
+      "hypothesis": "Arabic setup and Lifetime pricing FAQs unlock initial AI impressions on #2 revenue app ($16.00/28d).",
+      "baseline": {
+        "ai_impr": 0,
+        "ai_clicks": 0,
+        "ai_ctr": 0.0,
+        "ov_impr": 0,
+        "ov_clicks": 0,
+        "ov_pos": 0.0,
+        "ga_sessions": 0,
+        "ga_app_store_clicks": 0
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-08",
+      "next_checkin_28d": "2027-01-22",
+      "followups": []
+    },
+    {
       "id": "c2-swingcoach-vs",
       "cohort": "Cohort 2 (AEO Loop PR)",
       "route": "/swingcoach/vs-kettlebell-apps/",
@@ -321,9 +344,9 @@
         "ai_impr": 0,
         "ai_clicks": 0,
         "ai_ctr": 0.0,
-        "ov_impr": 0,
+        "ov_impr": 3,
         "ov_clicks": 0,
-        "ov_pos": 0.0,
+        "ov_pos": 8.0,
         "ga_sessions": 0,
         "ga_app_store_clicks": 0
       },

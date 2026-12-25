@@ -124,7 +124,7 @@
 | Angry Nona | 103 | $0.00 | `/angry-nona/` (1i/0c AI, 20i/0c OV, 0 ASC); `/angry-nona/ar/` (0i/0c AI, 0i/0c OV, 0 ASC) |
 | Tateemi | 54 | $0.00 | `/tateemi/` (5i/1c AI, 17i/1c OV, 1 ASC); `/tateemi/en/` (0i/0c AI, 0i/0c OV, 1 ASC); `/blog/gulf-vaccination-schedules-2026/` (13i/0c AI, 33i/0c OV, 0 ASC) |
 | Tally | 36 | $0.00 | `/tally/` (6i/0c AI, 47i/0c OV, 1 ASC) |
-| Autobees Complete | 35 | $0.00 | `/autobees-complete/` (2i/0c AI, 29i/1c OV, 0 ASC); `/autobees-complete/en/` (0i/0c AI, 0i/0c OV, 0 ASC) |
+| Autobees Complete | 35 | $0.00 | `/autobees-complete/` (2i/0c AI, 29i/1c OV, 0 ASC) |
 | ColorTalk | 28 | $0.00 | `/colortalk/` (14i/2c AI, 78i/2c OV, 1 ASC) |
 | Swipe The Capybara | 21 | $0.00 | `/capybara-rush/` (4i/0c AI, 71i/0c OV, 1 ASC) |
 
@@ -143,6 +143,7 @@
 | `c2-sajda-ar` | `/sajda/ar/` | 0d | 2i/0c | 2i/0c | 28i/0c | 0 | monitoring |
 | `c2-quran-tv-compared` | `/blog/quran-apps-apple-tv-compared/` | 0d | 25i/1c | 25i/1c | 79i/2c | 0 | monitoring |
 | `c2-swingcoach-en` | `/swingcoach/` | 0d | 12i/2c | 12i/2c | 23i/2c | 3 | monitoring |
+| `c2-swingcoach-ar` | `/swingcoach/ar/` | 0d | 0i/0c | 0i/0c | 0i/0c | 0 | monitoring |
 | `c2-swingcoach-vs` | `/swingcoach/vs-kettlebell-apps/` | 0d | 11i/0c | 11i/0c | 36i/0c | 0 | monitoring |
 | `c2-wifi-qr-en` | `/wifi-qr/` | 0d | 2i/0c | 2i/0c | 61i/0c | 0 | monitoring |
 | `c2-wifi-qr-ar` | `/wifi-qr/ar/` | 0d | 0i/0c | 0i/0c | 3i/0c | 0 | monitoring |

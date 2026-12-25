@@ -14,7 +14,7 @@ Source of truth: [aeo-experiments.json](aeo-experiments.json) · Schema v1 · Ba
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `c1-wifi-guide-en` | Cohort 1 (PR #185) | `/blog/share-wifi-qr-code-iphone/` | 2026-12-23 | 510i / 5c (1.0%) | 1369i / 6c @6.2 | 48s / 2 ASC | monitoring | 2027-01-06 | — |
 | `c1-wifi-guide-ar` | Cohort 1 (PR #185) | `/blog/share-wifi-qr-code-iphone/ar/` | 2026-12-23 | 104i / 1c (1.0%) | 326i / 3c @6.0 | 8s / 0 ASC | monitoring | 2027-01-06 | — |
-| `c1-offline-games-ar` | Cohort 1 (PR #179/#185) | `/blog/best-offline-adfree-iphone-games/` | 2026-12-22 | 155i / 1c (0.7%) | 762i / 19c @8.5 | 28s / 3 ASC | monitoring | 2027-01-05 | — |
+| `c1-offline-games-ar` | Cohort 1 (PR #179/#185) | `/blog/best-offline-adfree-iphone-games/` | 2026-12-22 | 155i / 1c (0.6%) | 762i / 19c @8.5 | 28s / 3 ASC | monitoring | 2027-01-05 | — |
 | `c1-100-kb-swings` | Cohort 1 (PR #185) | `/blog/100-kettlebell-swings-a-day/` | 2026-12-23 | 55i / 1c (1.8%) | 464i / 1c @16.6 | 2s / 0 ASC | monitoring | 2027-01-06 | — |
 | `c1-wifi-generator` | Cohort 1 (PR #185) | `/wifi-qr/generator/` | 2026-12-23 | 2i / 0c (0.0%) | 165i / 0c @38.3 | 3s / 0 ASC | monitoring | 2027-01-06 | — |
 | `c1-apps-dir` | Cohort 1 (PR #185) | `/apps/` | 2026-12-23 | 0i / 0c (0.0%) | 26i / 1c @7.5 | 25s / 2 ASC | monitoring | 2027-01-06 | — |
@@ -23,9 +23,10 @@ Source of truth: [aeo-experiments.json](aeo-experiments.json) · Schema v1 · Ba
 | `c2-sajda-ar` | Cohort 2 (AEO Loop PR) | `/sajda/ar/` | 2026-12-25 | 2i / 0c (0.0%) | 28i / 0c @7.0 | 0s / 0 ASC | monitoring | 2027-01-08 | — |
 | `c2-quran-tv-compared` | Cohort 2 (AEO Loop PR) | `/blog/quran-apps-apple-tv-compared/` | 2026-12-25 | 25i / 1c (4.0%) | 79i / 2c @7.7 | 3s / 0 ASC | monitoring | 2027-01-08 | — |
 | `c2-swingcoach-en` | Cohort 2 (AEO Loop PR) | `/swingcoach/` | 2026-12-25 | 12i / 2c (16.7%) | 23i / 2c @9.0 | 8s / 3 ASC | monitoring | 2027-01-08 | — |
+| `c2-swingcoach-ar` | Cohort 2 (AEO Loop PR) | `/swingcoach/ar/` | 2026-12-25 | 0i / 0c (0.0%) | 0i / 0c  | 0s / 0 ASC | monitoring | 2027-01-08 | — |
 | `c2-swingcoach-vs` | Cohort 2 (AEO Loop PR) | `/swingcoach/vs-kettlebell-apps/` | 2026-12-25 | 11i / 0c (0.0%) | 36i / 0c @10.7 | 5s / 0 ASC | monitoring | 2027-01-08 | — |
 | `c2-wifi-qr-en` | Cohort 2 (AEO Loop PR) | `/wifi-qr/` | 2026-12-25 | 2i / 0c (0.0%) | 61i / 0c @32.8 | 5s / 0 ASC | monitoring | 2027-01-08 | — |
-| `c2-wifi-qr-ar` | Cohort 2 (AEO Loop PR) | `/wifi-qr/ar/` | 2026-12-25 | 0i / 0c (0.0%) | 0i / 0c  | 0s / 0 ASC | monitoring | 2027-01-08 | — |
+| `c2-wifi-qr-ar` | Cohort 2 (AEO Loop PR) | `/wifi-qr/ar/` | 2026-12-25 | 0i / 0c (0.0%) | 3i / 0c @8.0 | 0s / 0 ASC | monitoring | 2027-01-08 | — |
 | `c2-airbnb-wifi-sign` | Cohort 2 (AEO Loop PR) | `/wifi-qr/airbnb-wifi-sign/` | 2026-12-25 | 31i / 0c (0.0%) | 187i / 0c @13.0 | 3s / 0 ASC | monitoring | 2027-01-08 | — |
 | `c2-baba-abdo-ar` | Cohort 2 (AEO Loop PR) | `/baba-abdo/` | 2026-12-25 | 1i / 0c (0.0%) | 6i / 0c @4.0 | 11s / 5 ASC | monitoring | 2027-01-08 | — |
 | `c2-baba-abdo-en` | Cohort 2 (AEO Loop PR) | `/baba-abdo/en/` | 2026-12-25 | 11i / 1c (9.1%) | 42i / 1c @9.6 | 11s / 2 ASC | monitoring | 2027-01-08 | — |
