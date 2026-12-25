@@ -19,7 +19,7 @@
     <link rel="preload" as="image" href="/wifi-qr/screenshot-print-templates.webp" imagesrcset="/wifi-qr/screenshot-print-templates-330.webp 330w, /wifi-qr/screenshot-print-templates.webp 660w" imagesizes="260px" fetchpriority="high">
     <meta property="og:site_name" content="Abdelrahman Eita">
     <meta property="og:title" content="Wi-Fi QR: Guest Wi-Fi QR Code Generator, Widgets &amp; Signs (iPhone)">
-    <meta property="og:description" content="Create guest Wi-Fi QR codes, Home &amp; Lock Screen widgets, and 10 printable Wi-Fi sign styles on iPhone and iPad. Scan router stickers, save networks offline, and print right from the app.">
+    <meta property="og:description" content="Create guest Wi-Fi QR codes, Home &amp; Lock Screen widgets, and 14 printable Wi-Fi sign styles on iPhone and iPad. Scan router stickers, save networks offline, and print right from the app.">
     <meta property="og:image" content="https://yoloabdo.com/wifi-qr/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -57,7 +57,7 @@
                 "https://yoloabdo.com/wifi-qr/screenshot-editor-security.webp",
                 "https://yoloabdo.com/wifi-qr/screenshot-saved-networks.webp"
             ],
-            "softwareVersion": "2.1",
+            "softwareVersion": "2.3",
             "releaseNotes": "https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/",
             "keywords": "Airbnb WiFi QR code, Airbnb WiFi sign, Airbnb WiFi password sign, guest Wi-Fi QR code, WiFi QR code generator, printable guest Wi-Fi sign, NFC Wi-Fi tag, Apple Watch Wi-Fi QR, iPhone Wi-Fi QR widget, editable WiFi template, VRBO WiFi sign, vacation rental WiFi, house manual WiFi, router sticker scanner, hidden network QR code, WEP QR code",
             "featureList": [
@@ -81,7 +81,7 @@
             "url": "https://yoloabdo.com/wifi-qr/",
             "name": "Wi-Fi QR: guest Wi-Fi QR codes, widgets and printable signs",
             "inLanguage": "en",
-            "dateModified": "2026-12-08T12:00:00Z",
+            "dateModified": "2026-12-25T12:00:00Z",
             "about": {"@id": "https://yoloabdo.com/wifi-qr/#app"},
             "primaryImageOfPage": "https://yoloabdo.com/wifi-qr/og-image.jpg",
             "breadcrumb": {"@id": "https://yoloabdo.com/wifi-qr/#breadcrumb"}
@@ -108,7 +108,9 @@
                 {"@type": "Question", "name": "Can I add a sign to a welcome binder or house manual?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Share the printable sign PDF or QR image and drop it into a house manual, digital guest guide, check-in message or printed welcome book."}},
                 {"@type": "Question", "name": "Does it recover saved Wi-Fi passwords?", "acceptedAnswer": {"@type": "Answer", "text": "No. iOS does not let third-party apps read saved system Wi-Fi passwords. You enter or paste the password, scan a router sticker or printed note, or follow the built-in quick steps to find it in iOS Settings and Passwords."}},
                 {"@type": "Question", "name": "Why does the app ask for location permission?", "acceptedAnswer": {"@type": "Answer", "text": "iOS requires location permission before an app can read the current Wi-Fi network name. Wi-Fi QR uses it only for that optional network-name shortcut and works without it."}},
-                {"@type": "Question", "name": "How do Home & Lock Screen widgets work?", "acceptedAnswer": {"@type": "Answer", "text": "With Wi-Fi QR Pro, tap Pin to Widget on any saved network to display a scannable QR code in a small or medium Home Screen widget, or add a Lock Screen widget that opens your QR pass in one tap."}}
+                {"@type": "Question", "name": "How do Home & Lock Screen widgets work?", "acceptedAnswer": {"@type": "Answer", "text": "With Wi-Fi QR Pro, tap Pin to Widget on any saved network to display a scannable QR code in a small or medium Home Screen widget, or add a Lock Screen widget that opens your QR pass in one tap."}},
+                {"@type": "Question", "name": "Why use Wi-Fi QR instead of the built-in iOS 18 Passwords app QR code?", "acceptedAnswer": {"@type": "Answer", "text": "The iOS 18 Passwords app is great for flashing a quick QR code for a network your iPhone already joined. Wi-Fi QR adds printable guest signs in 14 styles (including 8 cut-out room cards) across 4×6, 5×7, A4 and US Letter, router-sticker scanning, WEP/hidden/unjoined guest networks, Home & Lock Screen widgets, Apple Watch passes, and NFC tag writing. See our iPhone Wi-Fi QR guide at https://yoloabdo.com/blog/share-wifi-qr-code-iphone/ or try the free browser generator at https://yoloabdo.com/wifi-qr/generator/."}},
+                {"@type": "Question", "name": "Can I write an NFC Wi-Fi tag or print a hybrid NFC + QR sign?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Reading existing NFC Wi-Fi tags is free in Wi-Fi QR. With the one-time Wi-Fi QR Pro unlock on NFC-capable iPhones, you can write NDEF Wi-Fi tags and print the hybrid NFC + QR hospitality sign template so guests can either tap or scan."}}
             ]
         }
     ] }
@@ -117,6 +119,15 @@
     <link rel="stylesheet" href="/wifi-qr/assets/wifi-qr.css">
     <link rel="stylesheet" href="/wifi-qr/assets/wifi-qr-2.css?v=20261123">
     <link rel="stylesheet" href="/wifi-qr/assets/wifi-qr-landing.css?v=20261123">
+    <style>
+        .compare-band { padding: 72px 0; border-bottom: 1px solid var(--line); }
+        .cmp-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; background: var(--paper); border: 1px solid var(--line); border-radius: 16px; box-shadow: 0 12px 32px rgba(16, 32, 51, 0.06); }
+        .cmp-table { width: 100%; border-collapse: collapse; min-width: 680px; font-size: 0.94rem; }
+        .cmp-table th, .cmp-table td { padding: 13px 15px; text-align: left; border-bottom: 1px solid var(--line); vertical-align: top; }
+        .cmp-table thead th { background: var(--wash); color: var(--blue-ink); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; }
+        .cmp-table tbody tr:last-child th, .cmp-table tbody tr:last-child td { border-bottom: 0; }
+        .cmp-table tbody th { color: var(--ink); font-weight: 700; width: 22%; }
+    </style>
 </head>
 <body class="landing-v2">
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -145,7 +156,7 @@
             <div>
                 <a class="eyebrow" href="#whats-new">
                     <span class="eyebrow-dot" aria-hidden="true"></span>
-                    New in 2.1 &middot; Live Scanner HUD, Smart Paste &amp; Cached Signs
+                    New in 2.3 &middot; Show to Guest, Smart Punctuation &amp; Calmer Form
                 </a>
                 <h1>Wi-Fi QR <span class="h1-sub">Guest Wi-Fi QR codes, widgets &amp; printable signs for iPhone</span></h1>
                 <p class="lead">Turn any Wi-Fi password into a scannable QR code, Apple Watch pass, NFC tag, Home Screen widget, or ready-to-print guest sign in seconds. Pick from 14 print styles and print right from iPhone or iPad. Hosting a rental? Read the <a href="/wifi-qr/airbnb-wifi-sign/">Airbnb WiFi card &amp; sign guide</a>.</p>
@@ -166,7 +177,7 @@
                 </ul>
             </div>
 
-            <div class="hero-stage" aria-label="Wi-Fi QR 2.1 screenshots on iPhone">
+            <div class="hero-stage" aria-label="Wi-Fi QR 2.3 screenshots on iPhone">
                 <div class="stage-glow" aria-hidden="true"></div>
                 <div class="device-frame stage-phone-back">
                     <img src="/wifi-qr/screenshot-guest-qr.webp" srcset="/wifi-qr/screenshot-guest-qr-330.webp 330w, /wifi-qr/screenshot-guest-qr.webp 660w" sizes="236px" alt="Wi-Fi QR home pass with squircle QR code, Print Guest Sign, Copy Password, Send as Text and Pin to Widget" width="660" height="1429" decoding="async">
@@ -203,9 +214,9 @@
         <section id="whats-new" class="bento-band">
             <div class="section-inner">
                 <div class="section-heading">
-                    <span class="section-kicker">New in version 2.1</span>
-                    <h2>Live scanner HUD, smart paste, cached print signs &amp; configurable widgets.</h2>
-                    <p>Version 2.1 speeds up 1-tap Wi-Fi lookup, live editor previews, <code>0/O</code> &amp; <code>1/l</code> lookalike checks, cached guest print signs, configurable multi-network widgets, and app-switcher redaction across iPhone, iPad, iPhone Duo, StandBy &amp; Apple Watch.</p>
+                    <span class="section-kicker">New in version 2.3</span>
+                    <h2>One-tap Show to Guest, smart punctuation &amp; smoother iPad layouts.</h2>
+                    <p>Version 2.3 highlights your clearest next step on Home, leads the QR screen with Show to Guest for instant sharing, handles smart punctuation in network names automatically, calms the Add Network form, adds a refreshed layered icon, polishes iPad and large-text layouts, and clarifies Pro restore messages — building on 2.1&rsquo;s live scanner HUD, smart paste, cached print signs, and multi-network widgets.</p>
                 </div>
 
                 <div class="bento-grid">
@@ -542,6 +553,73 @@
             </div>
         </section>
 
+        <section id="compare" class="compare-band">
+            <div class="section-inner">
+                <div class="section-heading">
+                    <span class="section-kicker">Compare options</span>
+                    <h2>Wi-Fi QR vs iOS 18 Passwords, Browser Tools &amp; Canva/Etsy.</h2>
+                    <p>Choose the simplest tool for your space — from quick screen sharing to framed hospitality signs and NFC tap cards.</p>
+                </div>
+                <div class="cmp-wrap" role="region" aria-label="Wi-Fi QR comparison table" tabindex="0">
+                    <table class="cmp-table">
+                        <thead>
+                            <tr>
+                                <th scope="col">Feature</th>
+                                <th scope="col">Wi-Fi QR App (iOS)</th>
+                                <th scope="col">iOS 18 Passwords App</th>
+                                <th scope="col">Free Browser Generator</th>
+                                <th scope="col">Canva / Etsy Templates</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Print-ready signs &amp; 8 cut-out cards</th>
+                                <td>Yes — 14 templates (2 free, 12 Pro) across 4&times;6, 5&times;7, A4 &amp; US Letter</td>
+                                <td>No (screen QR only)</td>
+                                <td>Yes — 2 instant printable cards (PNG/SVG/Print)</td>
+                                <td>Manual edit; paste external QR image separately</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Home / Lock Screen widgets &amp; Watch</th>
+                                <td>Yes (Pro: small/medium widgets, Watch, StandBy &amp; Live Activity)</td>
+                                <td>No</td>
+                                <td>No</td>
+                                <td>No</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">NFC tag writing &amp; hybrid signs</th>
+                                <td>Free tag reader; Pro NDEF writer + NFC + QR sign (NFC-capable iPhones)</td>
+                                <td>No</td>
+                                <td>No</td>
+                                <td>No</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Guest, hidden &amp; WEP networks</th>
+                                <td>Yes, without joining first</td>
+                                <td>Only networks already joined on iPhone</td>
+                                <td>Yes (WPA/WEP/Open/Hidden)</td>
+                                <td>Depends on external QR generator</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Password privacy</th>
+                                <td>On-device iOS Keychain, no account</td>
+                                <td>On-device / iCloud Keychain</td>
+                                <td>100% browser-side, zero upload</td>
+                                <td>Varies by third-party QR tool</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Subscription cost</th>
+                                <td>Free tier; optional one-time Pro (no subscription)</td>
+                                <td>Built into iOS</td>
+                                <td>Free, no signup</td>
+                                <td>Free tier, Pro plan, or paid template download</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
         <section id="pricing" class="pricing-band">
             <div class="section-inner">
                 <div class="section-heading">
@@ -687,6 +765,14 @@
                     <details class="faq-item">
                         <summary>How do Home &amp; Lock Screen widgets work?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
                         <div class="faq-answer"><p>With Wi-Fi QR Pro, tap Pin to Widget on any saved network to display a scannable QR code in a small or medium Home Screen widget, or add a Lock Screen widget that opens your QR pass in one tap.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Why use Wi-Fi QR instead of the built-in iOS 18 Passwords app QR code?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
+                        <div class="faq-answer"><p>The built-in iOS 18 Passwords app is ideal for showing a quick QR code for a network your iPhone already joined. Wi-Fi QR adds 14 printable guest sign styles (including 8 cut-out room cards) across 4&times;6, 5&times;7, A4 and US Letter, router-sticker scanning, WEP/hidden/unjoined guest networks, Home &amp; Lock Screen widgets, Apple Watch passes, and NFC tag writing. Read our <a href="/blog/share-wifi-qr-code-iphone/">iPhone Wi-Fi QR guide</a> or try the <a href="/wifi-qr/generator/">free browser generator</a>.</p></div>
+                    </details>
+                    <details class="faq-item">
+                        <summary>Can I write an NFC Wi-Fi tag or print a hybrid NFC + QR sign?<span class="faq-chevron" aria-hidden="true"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"/></svg></span></summary>
+                        <div class="faq-answer"><p>Yes. Reading existing NFC Wi-Fi tags is free in Wi-Fi QR. With the one-time Wi-Fi QR Pro unlock on NFC-capable iPhones, you can write NDEF Wi-Fi tags and print the hybrid <em>NFC + QR</em> hospitality sign template so guests can tap or scan.</p></div>
                     </details>
                 </div>
             </div>

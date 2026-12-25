@@ -7,7 +7,7 @@
 
 ## Repository Architecture
 - Static hand-authored HTML/CSS/JS (no Next.js/Astro bundler). GitHub Pages runs Jekyll (no `.nojekyll`), so `_config.yml` excludes `seo/`, `scripts/`, and `.claude/` from the published site.
-- Sitemap: `sitemap.xml` (89 URLs, includes `<xhtml:link>` hreflang sets).
+- Sitemap: `sitemap.xml` (125 URLs, includes `<xhtml:link>` hreflang sets).
 - Robots: `robots.txt` (default-allow + explicit allow for GPTBot, OAI-SearchBot, ChatGPT-User, ClaudeBot, Claude-SearchBot, Claude-User, PerplexityBot, Perplexity-User, Google-Extended, Applebot-Extended, CCBot).
 - LLM context: `llms.txt` (concise structured catalog for all 11 apps + 2 browser projects) and `llms-full.txt` (extended copy).
 - Feed: `blog/feed.xml` (Atom feed).
@@ -23,8 +23,7 @@
 7. **Drive Town (`/drive-town/`, `/drive-town/guide/`)**: Free 3D Dutch CBR car theory exam practice in English. Competitors: TheorieExamen.nl, iTheorie, Theorie-leren.nl, CBR practice apps.
 
 ## Connected Data Sources & Gaps
-- **Connected locally:** All 30 `Illyism/seo-skills` + `genppt` skill installed globally; 4 MCP servers (`aiseotracker`, `scribiz`, `awesome-tools`, `genppt`) configured across Claude Code, Codex, and Cursor; `ga4-sajda` MCP present in Claude Code.
-- **Not yet connected (unlocks higher precision):**
-  - Google Search Console export / API (needed for Page 2 -> Page 1 pushes and `/sajda/<locale>/` traffic pruning)
+- **Connected locally:** Google Search Console official MCP (`https://searchconsole.googleapis.com/mcp`) via T3 Code server `google-search-console` (`/Users/abdoelrhman/.local/bin/gsc-mcp-bridge`, read-only service account `~/.config/gcloud/sajda-ga4.json`, `siteFullUser` on `sc-domain:yoloabdo.com`, supports `scope: "GENERATIVE_AI"` for AI Overviews & AI Mode); dev-filtered GA4 (`properties/529384107` + portfolio apps); weekly AEO runner `scripts/aeo-report.py` + versioned log `seo/aeo-experiments.json`; all 30 `Illyism/seo-skills` + `genppt` skill.
+- **Not yet connected (optional upgrades):**
   - Ahrefs or DataForSEO credentials (needed for live SERP keyword volume, difficulty, and referring-domain gap analysis)
-  - Browser OAuth completion for `aiseotracker` MCP (needed for live ChatGPT / Perplexity / Gemini / AI Overview citation scans)
+  - Browser OAuth completion for `aiseotracker` MCP (needed for non-Google ChatGPT / Perplexity / Gemini citation scans)

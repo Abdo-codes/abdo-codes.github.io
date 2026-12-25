@@ -91,6 +91,15 @@ h2{font:400 clamp(2.6rem,5vw,4.4rem)/1.16 Lalezar,sans-serif;color:var(--teal)}
 .blog-date{font-size:.9rem;font-weight:650;color:#38524a}
 .blog-card p{font-weight:600;color:#3a5048}
 .blog-all{display:inline-block;margin-top:1.4rem;font-weight:800;color:var(--teal)}
+.faq-section{padding-block:clamp(3.3rem,6vw,5.4rem);border-top:2px solid var(--teal);background:var(--cream)}
+.faq-grid{margin-top:1.6rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:1.1rem}
+.faq-item{padding:1.05rem 1.25rem;background:var(--paper);border:2px solid var(--teal);border-radius:4px;box-shadow:3px 4px 0 #caba8c}
+.faq-item summary{font:700 1.05rem/1.45 Cairo,system-ui,sans-serif;color:var(--teal);cursor:pointer;list-style:none;display:flex;align-items:center;justify-content:space-between;gap:.75rem}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-size:1.3rem;line-height:1;color:var(--red);flex:none}
+.faq-item[open] summary::after{content:"\2212"}
+.faq-item p{margin-top:.65rem;font-weight:600;color:#3a5048;line-height:1.7}
+.faq-more{margin-top:1.25rem;font-weight:700;color:var(--teal)}
 footer{background:var(--teal);color:var(--paper);padding-block:1.4rem}
 .foot nav{flex-wrap:wrap;max-width:100%}
 .foot{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
