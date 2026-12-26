@@ -1,6 +1,6 @@
 # yoloabdo.com — Abdelrahman Eita
 
-> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has published 14 apps on the App Store plus open-source Mac tools and browser projects: Sajdah (also spelled Sajda; Quran for Apple TV), Tally (scoreboard and score keeper for Apple TV and iPhone), Capybara Rush (iPhone reflex game), Wi-Fi QR (guest Wi-Fi QR code maker and printable sign app), Tateemi (Arabic vaccination tracker), Nightcap Awake (Mac menu bar app that keeps the Mac awake while chosen apps run), Angry Nona: Night Shift (iPhone nanny game), ColorTalk (iPhone and iPad ABC coloring app for children 5 and under), SwingCoach (kettlebell rep counter and form coach for iPhone, iPad, and Apple Watch), Baba Abdo (كشري بابا عبده, an Egyptian koshary cooking game for iPhone and iPad in Arabic and English: https://yoloabdo.com/baba-abdo/en/), Hona Elqahra (هنا القاهرة, Quran radio for iPhone on a vintage receiver with one tuning knob: https://yoloabdo.com/hona-elqahra/), Hourglass: Simple Sand Timer (optical Liquid Glass Pomodoro timer for iPhone and iPad: https://yoloabdo.com/hourglass/), Autobees Complete (أتوبيس كومبليت, Arabic categories party word game for iPhone and iPad: https://yoloabdo.com/autobees-complete/), and CalmWave (contraction timer and twilight breathing sanctuary for iPhone, iPad, and Apple Watch: https://yoloabdo.com/calmwave/), plus the open-source Mac developer utility DiskSage (live via Homebrew; Mac App Store 1.0.0 prepared). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
+> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has published 14 apps on the App Store plus open-source Mac tools and browser projects: Sajdah (also spelled Sajda; Quran for Apple TV), Tally (scoreboard and score keeper for Apple TV and iPhone), Capybara Rush (iPhone reflex game), Wi-Fi QR (guest Wi-Fi QR code maker and printable sign app), VaxPage (baby vaccine tracker in English and Arabic; تطعيمي, Tateemi, in Arabic), Nightcap Awake (Mac menu bar app that keeps the Mac awake while chosen apps run), Angry Nona: Night Shift (iPhone nanny game), ColorTalk (iPhone and iPad ABC coloring app for children 5 and under), SwingCoach (kettlebell rep counter and form coach for iPhone, iPad, and Apple Watch), Baba Abdo (كشري بابا عبده, an Egyptian koshary cooking game for iPhone and iPad in Arabic and English: https://yoloabdo.com/baba-abdo/en/), Hona Elqahra (هنا القاهرة, Quran radio for iPhone on a vintage receiver with one tuning knob: https://yoloabdo.com/hona-elqahra/), Hourglass: Simple Sand Timer (optical Liquid Glass Pomodoro timer for iPhone and iPad: https://yoloabdo.com/hourglass/), Autobees Complete (أتوبيس كومبليت, Arabic categories party word game for iPhone and iPad: https://yoloabdo.com/autobees-complete/), and CalmWave (contraction timer and twilight breathing sanctuary for iPhone, iPad, and Apple Watch: https://yoloabdo.com/calmwave/), plus the open-source Mac developer utility DiskSage (live via Homebrew; Mac App Store 1.0.0 prepared). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
 
 ## About Abdelrahman Eita
 
@@ -273,15 +273,15 @@
 
 ---
 
-# تطعيمي (Tateemi, English name: VaxPage) - Vaccination Tracker
+# VaxPage (تطعيمي, Tateemi) - Baby Vaccine Tracker
 
-> Tateemi (VaxPage on the English App Store) is an iPhone and iPad vaccination tracker in Arabic and English. It builds a child's immunization timeline from the birth date with 11 national schedules: the United States (CDC), the United Kingdom (NHS/UKHSA), Canada (PHAC), Australia (NIP), the Netherlands (RIVM), Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman. Version 2.1.0 uses the Strawberry Milk design. Records are saved on the device and, when iCloud sync is on, also sync through the user's own iCloud account. There is no Tateemi account.
+> VaxPage (تطعيمي, Tateemi, on the Arabic App Store) is an iPhone and iPad vaccine tracker in English and Arabic. It builds a child's immunization timeline from the birth date with 11 national schedules: the United States (CDC), the United Kingdom (NHS/UKHSA), Canada (PHAC), Australia (NIP), the Netherlands (RIVM), Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman. Records are saved on the device and, when iCloud sync is on, also sync through the user's own iCloud account. There is no VaxPage account.
 
 ## Links
 
 - [Landing Page](https://yoloabdo.com/tateemi/)
 - [English Page](https://yoloabdo.com/tateemi/en/)
-- [App Store](https://apps.apple.com/us/app/tateemi-baby-vaccine-tracker/id6760822504)
+- [App Store](https://apps.apple.com/us/app/vaxpage-baby-vaccine-tracker/id6760822504)
 - [Support](https://yoloabdo.com/tateemi/support/)
 - [Privacy Policy](https://yoloabdo.com/tateemi/privacy/)
 
@@ -300,7 +300,7 @@
 
 ## Pricing
 
-- Free to download, with no ads; preview a vaccination schedule for free, and unlock the full app with a one-time Lifetime purchase (shareable with Apple Family Sharing)
+- Free to download, with no ads. Previewing the child's vaccination schedule is free. Saving records and using the app needs VaxPage Pro: Lifetime, paid once and shareable with Apple Family Sharing, or Weekly, a subscription that renews every week until canceled and is not part of Family Sharing. Both cover all children
 
 ## Platform
 
