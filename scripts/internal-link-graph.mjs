@@ -3,46 +3,17 @@
 // Usage: SITE=https://yoloabdo.com node scripts/internal-link-graph.mjs > seo/internal-link-graph.json
 import { readFileSync, readdirSync, statSync } from 'node:fs'
 import { join, relative, sep } from 'node:path'
+import { clusterOf, deferredLimit, directories, isToolLink, tierOf } from './link-tiers.mjs'
 
 const ROOT = process.cwd()
 const SITE = (process.env.SITE ?? 'https://yoloabdo.com').replace(/\/+$/, '')
 const SKIP_DIRS = new Set(['.git', '.claude', 'node_modules', 'seo', 'scripts', 'vendor', 'assets', 'images', 'media'])
 
-const MONEY_ROUTES = new Set([
-  '/apps/',
-  '/sajda/',
-  '/sajda/ar/',
-  '/tally/',
-  '/capybara-rush/',
-  '/wifi-qr/',
-  '/wifi-qr/ar/',
-  '/wifi-qr/generator/',
-  '/wifi-qr/airbnb-wifi-sign/',
-  '/wifi-qr/vs-canva-etsy/',
-  '/tateemi/',
-  '/tateemi/en/',
-  '/baba-abdo/',
-  '/baba-abdo/en/',
-  '/hona-elqahra/',
-  '/hona-elqahra/ar/',
-  '/hona-elqahra/stations/',
-  '/hona-elqahra/ar/stations/',
-  '/angry-nona/',
-  '/angry-nona/ar/',
-  '/colortalk/',
-  '/colortalk/ar/',
-  '/swingcoach/',
-  '/swingcoach/ar/',
-  '/swingcoach/vs-kettlebell-apps/',
-  '/nightcap-awake/',
-  '/nightcap-awake/vs-amphetamine/',
-  '/disksage/',
-  '/calmwave/',
-  '/autobees-complete/',
-  '/hourglass/',
-  '/surfing/',
-  '/drive-town/',
-  '/drive-town/guide/',
+// Keep the existing upper-40% funnel targets alongside the stricter primary destination check.
+const conversionHubs = new Set([
+  '/apps/', '/wifi-qr/generator/', '/wifi-qr/airbnb-wifi-sign/', '/wifi-qr/vs-canva-etsy/',
+  '/hona-elqahra/stations/', '/hona-elqahra/ar/stations/', '/swingcoach/vs-kettlebell-apps/',
+  '/nightcap-awake/vs-amphetamine/', '/drive-town/guide/',
 ])
 
 function walk(dir, out = []) {
@@ -65,29 +36,19 @@ function routeOf(file) {
 }
 
 function normalizeHref(href, currentRoute) {
-  let clean = href.trim()
-  if (!clean || clean.startsWith('#') || clean.startsWith('mailto:') || clean.startsWith('tel:') || clean.startsWith('javascript:')) return null
-  if (clean.startsWith(SITE)) clean = clean.slice(SITE.length) || '/'
-  if (/^https?:\/\//i.test(clean) || clean.startsWith('//')) return null
-  clean = clean.split('#')[0].split('?')[0]
-  if (!clean) return null
-  if (!clean.startsWith('/')) {
-    const baseDir = currentRoute.endsWith('/') ? currentRoute : currentRoute.replace(/[^/]+$/, '')
-    const parts = (baseDir + clean).split('/')
-    const stack = []
-    for (const p of parts) {
-      if (!p || p === '.') continue
-      if (p === '..') stack.pop()
-      else stack.push(p)
-    }
-    clean = '/' + stack.join('/')
-    if (href.split('#')[0].split('?')[0].endsWith('/') && !clean.endsWith('/')) clean += '/'
+  if (!href.trim() || href.trim().startsWith('#')) return null
+  try {
+    const url = new URL(href, SITE + currentRoute)
+    if (url.origin !== new URL(SITE).origin) return null
+    return url.pathname.replace(/\/index\.html$/, '/')
+  } catch {
+    return null
   }
-  return clean
 }
 
 function stripChrome(html) {
   return html
+    .replace(/<!--[\s\S]*?-->/g, '')
     .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, '')
     .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, '')
     .replace(/<nav\b[^>]*>[\s\S]*?<\/nav>/gi, '')
@@ -96,13 +57,14 @@ function stripChrome(html) {
 
 function extractLinks(html, currentRoute) {
   const links = []
-  const re = /<a\b[^>]*\bhref=["']([^"']+)["'][^>]*>([\s\S]*?)<\/a>/gi
+  const re = /<a\b([^>]*?\shref\s*=\s*["']([^"']+)["'][^>]*)>([\s\S]*?)<\/a>/gi
   let m
   while ((m = re.exec(html)) !== null) {
-    const target = normalizeHref(m[1], currentRoute)
+    const target = normalizeHref(m[2], currentRoute)
     if (!target) continue
-    const anchor = m[2].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
-    links.push({ target, anchor, offset: m.index })
+    const classes = (m[1].match(/\sclass=["']([^"']+)["']/i)?.[1] ?? '').split(/\s+/)
+    const anchor = m[3].replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
+    links.push({ target, anchor, classes, offset: m.index })
   }
   return links
 }
@@ -114,6 +76,8 @@ for (const file of files) {
   if (route) routeToFile.set(route, relative(ROOT, file).split(sep).join('/'))
 }
 
+const outbound = new Map()
+const downwardLinks = []
 const inbound = new Map()
 const anchorsByTarget = new Map()
 const blogUpper40 = []
@@ -125,14 +89,26 @@ for (const file of files) {
   const bodyOnly = stripChrome(raw)
   const links = extractLinks(bodyOnly, route)
 
-  for (const { target, anchor } of links) {
+  const counts = new Map()
+  for (const { target, anchor, classes } of links) {
     let resolved = target
     if (!routeToFile.has(resolved) && routeToFile.has(resolved + '/')) resolved += '/'
     if (resolved === route || !routeToFile.has(resolved)) continue
+    const tier = tierOf(route)
+    const targetTier = tierOf(resolved)
+    const kind = directories.has(route) || directories.has(resolved) ? 'listing' : isToolLink(route, resolved, classes) ? 'tool' : 'body'
+    if (!outbound.has(route)) outbound.set(route, [])
+    outbound.get(route).push({ target: resolved, anchor, kind })
+    if (tier && targetTier > tier && kind === 'body') {
+      const count = (counts.get(resolved) ?? 0) + 1
+      counts.set(resolved, count)
+      const deferred = count <= deferredLimit(route, resolved)
+      downwardLinks.push({ from: route, target: resolved, tier, targetTier, anchor, deferred })
+    }
     if (!inbound.has(resolved)) inbound.set(resolved, new Set())
     inbound.get(resolved).add(route)
-    if (!anchorsByTarget.has(resolved)) anchorsByTarget.set(resolved, [])
-    anchorsByTarget.get(resolved).push({ from: route, anchor })
+    if (!anchorsByTarget.has(resolved)) anchorsByTarget.set(resolved, new Set())
+    if (anchor) anchorsByTarget.get(resolved).add(anchor.toLowerCase())
   }
 
   if (route.startsWith('/blog/') && route !== '/blog/') {
@@ -140,18 +116,27 @@ for (const file of files) {
     const artBody = stripChrome(artMatch ? artMatch[1] : raw)
     const artLinks = extractLinks(artBody, route)
     let firstMoney = null
+    let primary = null
     for (const l of artLinks) {
       let resolved = l.target
       if (!routeToFile.has(resolved) && routeToFile.has(resolved + '/')) resolved += '/'
-      if (MONEY_ROUTES.has(resolved)) {
-        firstMoney = { target: resolved, pct: Math.round((l.offset / Math.max(1, artBody.length)) * 100) }
-        break
+      if (!routeToFile.has(resolved)) continue
+      if (tierOf(resolved) === 1 || conversionHubs.has(resolved)) {
+        const hit = { target: resolved, pct: 100 * l.offset / artBody.length }
+        firstMoney ??= hit
+        if (tierOf(resolved) === 1) {
+          primary = hit
+          break
+        }
       }
     }
     blogUpper40.push({
       route,
       firstMoneyTarget: firstMoney?.target ?? null,
-      firstMoneyPct: firstMoney?.pct ?? null,
+      firstMoneyPct: firstMoney ? Math.round(firstMoney.pct) : null,
+      primaryTarget: primary?.target ?? null,
+      primaryPct: primary ? Math.round(primary.pct) : null,
+      passPrimaryUpper40: primary !== null && primary.pct <= 40,
       passUpper40: firstMoney !== null && firstMoney.pct <= 40,
     })
   }
@@ -160,14 +145,16 @@ for (const file of files) {
 const rows = [...routeToFile.entries()].map(([route, file]) => {
   const from = [...(inbound.get(route) ?? [])].sort()
   const blogFrom = from.filter((r) => r.startsWith('/blog/') && r !== '/blog/')
-  const distinctAnchors = new Set((anchorsByTarget.get(route) ?? []).map((x) => x.anchor.toLowerCase()).filter(Boolean))
   return {
     route,
     file,
-    money: MONEY_ROUTES.has(route),
+    tier: tierOf(route),
+    cluster: clusterOf(route),
+    money: tierOf(route) === 1,
+    outbound: outbound.get(route) ?? [],
     contextualInbound: from.length,
     blogInbound: blogFrom.length,
-    distinctAnchors: distinctAnchors.size,
+    distinctAnchors: anchorsByTarget.get(route)?.size ?? 0,
     linkedFrom: from,
   }
 }).sort((a, b) => a.contextualInbound - b.contextualInbound || a.route.localeCompare(b.route))
@@ -178,10 +165,25 @@ const lateOrMissingBlogLinks = blogUpper40.filter((b) => !b.passUpper40)
 console.log(JSON.stringify({
   generatedAt: new Date().toISOString(),
   totalPages: rows.length,
-  moneyPagesCount: MONEY_ROUTES.size,
+  moneyPagesCount: rows.filter(r => r.money).length,
+  tierCounts: [1, 2, 3].map(t => rows.filter(r => r.tier === t).length),
+  orphanPages: rows.filter(r => !r.contextualInbound).map(r => r.route),
+  downwardLinks,
+  blogUpper40,
+  unclassified: rows.filter(r => r.tier && !r.cluster).map(r => r.route),
+  missingHubLinks: rows.filter(r => r.tier === 3 && !r.outbound.some(
+    l => tierOf(l.target) === 2 && clusterOf(l.target) === r.cluster
+  )).map(r => r.route),
+  missingProductLinks: rows.filter(r => r.tier === 2 && !r.outbound.some(
+    l => tierOf(l.target) === 1 && (directories.has(r.route) || clusterOf(l.target) === r.cluster)
+  )).map(r => r.route),
+  // Portfolio sibling selectors on product pages are separate from guide/article recommendations.
+  unrelatedLateralLinks: rows.filter(r => r.tier >= 2).flatMap(r => r.outbound
+    .filter(l => l.kind === 'body' && tierOf(l.target) === r.tier && clusterOf(l.target) !== r.cluster)
+    .map(l => ({ from: r.route, target: l.target }))),
   orphanMoneyPages,
   lateOrMissingBlogLinksCount: lateOrMissingBlogLinks.length,
   lateOrMissingBlogLinks,
-  moneyPages: rows.filter((r) => r.money),
+  moneyPages: rows.filter((r) => r.money).map(({ outbound, ...row }) => row),
   pages: rows,
 }, null, 2))
