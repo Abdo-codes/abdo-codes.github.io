@@ -1,0 +1,23 @@
+* { box-sizing: border-box }
+:root { color-scheme: dark; font: 112.5%/1.58 system-ui, sans-serif }
+body { margin: 0; background: radial-gradient(ellipse at 30% 0, #105044, transparent 34rem), #041817; color: #fcf9e4 }
+nav, main { width: min(100% - 2rem, 42rem); margin: 0 auto }
+nav, footer, nav strong, nav div { display: flex; flex-wrap: wrap; align-items: center; gap: .75rem }
+nav { justify-content: space-between; padding: 1.1rem 0; border-bottom: 1px solid #37635a }
+nav img { border-radius: .6rem }
+nav strong { font-family: ui-rounded, system-ui, sans-serif; font-size: 1.15rem }
+nav div, footer { font-size: .9rem }
+article { padding: clamp(2rem, 7vw, 4rem) 0 }
+article + article { border-top: 2px dashed #598776 }
+.overline { color: #b7d2c5; font-weight: 600; font-size: .86rem; letter-spacing: .03em }
+.title, h3 { font-family: ui-rounded, system-ui, sans-serif; line-height: 1.14; text-wrap: balance; overflow-wrap: anywhere }
+.title { font-size: clamp(2.4rem, 7vw, 3.8rem); margin: .55rem 0 .65rem; letter-spacing: -.035em; font-weight: 850 }
+h3 { margin: 0; font-size: 1.32rem }
+p { margin: .65rem 0 .35rem; color: #d3e6dc; text-wrap: pretty }
+a { color: #ffd47f; text-underline-offset: .2em; font-weight: 600; overflow-wrap: anywhere }
+a:focus-visible { outline: 3px solid white; outline-offset: .25rem }
+a:hover { color: #fff }
+nav a, footer a, .contact { display: inline-block; padding-block: .55rem; min-height: 44px }
+section { margin-top: 1.8rem }
+footer { margin-top: 2.3rem; padding: .8rem 0; border-top: 1px solid #37635a; justify-content: space-between }
+@media (max-width: 24rem) { :root { font-size: 100% } }
