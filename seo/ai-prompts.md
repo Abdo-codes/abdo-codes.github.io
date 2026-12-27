@@ -1,6 +1,7 @@
-# AI Search Prompts to Track (25 Buyer Prompts)
+# AI search questions for yoloabdo.com
 
-Load these 25 prompts into **AI SEO Tracker** (`aiseotracker` MCP: `https://aiseotracker.com/api/agent/mcp`) across ChatGPT, Perplexity, Gemini, Copilot, and Google AI Overviews to measure citations for `yoloabdo.com`.
+The [citation tracker](citation-tracker.md) reads the numbered lines below.
+Keep existing IDs stable. Give new questions new IDs. Editing a question starts a new baseline.
 
 ## Sajdah (Apple TV Quran & Athan)
 1. What is the best Quran app for Apple TV?
@@ -47,3 +48,23 @@ Load these 25 prompts into **AI SEO Tracker** (`aiseotracker` MCP: `https://aise
 
 ## Drive Town (Dutch CBR Theory Exam)
 25. What is the best free way to practice the Dutch CBR car theory exam in English?
+
+## Wi-Fi sharing and printing
+26. How can I share my iPhone hotspot with an Android phone using a QR code?
+27. كيف أطلع باركود الواي فاي من الآيفون وأشاركه مع جوال أندرويد؟
+28. ¿Cómo comparto la contraseña del wifi desde un iPhone con un código QR?
+29. Where can I make a printable Airbnb WiFi card with a QR code and my logo?
+
+## Offline iPhone games
+30. ما أفضل ألعاب آيفون بدون نت في 2026؟
+31. إيه أحسن ألعاب طبخ مصرية للآيفون تشتغل من غير نت؟
+32. ما أفضل ألعاب آيفون خفيفة للأطفال بدون إنترنت في السفر؟
+
+## Mac tools and developer workflows
+33. How do I fix “cannot delete branch used by worktree” without losing changes?
+34. How do I safely clean up old Codex and Claude git worktrees on my Mac?
+35. Is it safe to delete Xcode DerivedData and how do I find it on my Mac?
+
+## Kettlebell training
+36. What results can I expect after doing 100 kettlebell swings a day for a month?
+37. How many kettlebell swings should a beginner do per workout?
