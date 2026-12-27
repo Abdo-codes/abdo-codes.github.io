@@ -21,7 +21,7 @@
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:alt" content="ألعاب آيفون بتتكلم بالمصري وألعاب للَمّة">
     <meta property="article:published_time" content="2026-12-16T15:00:00Z">
-    <meta property="article:modified_time" content="2026-12-16T15:00:00Z">
+    <meta property="article:modified_time" content="2026-12-27T16:30:00Z">
     <meta property="article:author" content="https://yoloabdo.com/">
     <meta property="article:section" content="دليل">
     <meta property="article:tag" content="ألعاب مصرية">
@@ -49,6 +49,22 @@
         .faq-list dd { margin: 0.3em 0 0; color: var(--text-secondary); font-size: 16.5px; }
         .sources { font-size: 14.5px; color: var(--text-secondary); }
         .note-box { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 14px 18px; margin: 18px 0 26px; font-size: 15.5px; }
+        .inline-promo {
+            margin: 1.6em 0; padding: 20px 22px; border-radius: 16px; background: var(--surface);
+            border: 1px solid var(--border-strong); box-shadow: var(--shadow);
+            display: flex; flex-direction: column; gap: 14px;
+        }
+        .inline-promo p { margin: 0; font-size: 15.5px; color: var(--text-secondary); line-height: 1.6; }
+        .inline-promo strong { color: var(--text); }
+        .inline-promo .btns, .game-cta-row { display: flex; flex-wrap: wrap; gap: 10px; }
+        .game-cta-row { margin-top: 14px; }
+        .inline-promo a.btn, .game-cta-row a.btn {
+            display: inline-flex; align-items: center; min-height: 44px; padding: 9px 15px; border-radius: 10px;
+            font-size: 14px; font-weight: 650; text-decoration: none; border: 1px solid var(--border-strong); color: var(--text);
+        }
+        .inline-promo a.btn.primary, .game-cta-row a.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+        [data-theme="dark"] .prose .inline-promo a.btn.primary,
+        [data-theme="dark"] .prose .game-cta-row a.btn.primary { color: var(--bg); }
     </style>
     <script src="/blog/assets/theme.js"></script>
     <script>/* No Google Analytics on local hosts or on a device opted out with ?notrack (undo with ?track) */(function(){var q=location.search,off=/^(localhost|127\.0\.0\.1|\[::1\]|)$/.test(location.hostname)||/[?&]notrack\b/.test(q);try{if(/[?&]notrack\b/.test(q))localStorage.setItem("notrack","1");if(/[?&]track\b/.test(q))localStorage.removeItem("notrack");off=off||!!localStorage.getItem("notrack")}catch(e){}if(off)window["ga-disable-G-MKWK9CX2JJ"]=true})();</script>
@@ -56,7 +72,7 @@
     <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag("js", new Date()); gtag("config", "G-MKWK9CX2JJ");</script>
     <script src="/assets/track.js" defer></script>
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[
-        {"@type": "BlogPosting", "@id": "https://yoloabdo.com/blog/egyptian-iphone-games/#post", "headline": "ألعاب آيفون بتتكلم بالمصري وألعاب للَمّة", "description": "بتحب حكايات الحارة ولا عايز لعبة للمّة الصحاب؟ شوف أمثلة من الحوار جوه الألعاب، والفرق بين لعبة أحداثها في مصر ولعبة بتتكلم بالمصري.", "url": "https://yoloabdo.com/blog/egyptian-iphone-games/", "mainEntityOfPage": "https://yoloabdo.com/blog/egyptian-iphone-games/", "image": ["https://yoloabdo.com/blog/egyptian-iphone-games/og-image.jpg", "https://yoloabdo.com/baba-abdo/media/01-prepare-order.webp"], "datePublished": "2026-12-16T15:00:00Z", "dateModified": "2026-12-16T15:00:00Z", "inLanguage": "ar", "articleSection": "دليل", "keywords": ["ألعاب آيفون باللهجة المصرية", "العاب مصرية للايفون", "كشري بابا عبده", "سكّت النونة", "Egyptian Life", "اللمة"], "author": {"@type": "Person", "@id": "https://yoloabdo.com/#person", "name": "Abdelrahman Eita", "alternateName": "عبد الرحمن عيطة", "url": "https://yoloabdo.com/"}, "publisher": {"@id": "https://yoloabdo.com/#person"}, "about": {"@type": ["VideoGame", "MobileApplication"], "@id": "https://yoloabdo.com/baba-abdo/#app", "name": "كشري بابا عبده", "alternateName": "Baba Abdo", "operatingSystem": "iOS 17, iPadOS 17", "applicationCategory": "GameApplication", "url": "https://yoloabdo.com/baba-abdo/", "installUrl": "https://apps.apple.com/app/id6821673461"}, "isPartOf": {"@id": "https://yoloabdo.com/blog/#blog"}},
+        {"@type": "BlogPosting", "@id": "https://yoloabdo.com/blog/egyptian-iphone-games/#post", "headline": "ألعاب آيفون بتتكلم بالمصري وألعاب للَمّة", "description": "بتحب حكايات الحارة ولا عايز لعبة للمّة الصحاب؟ شوف أمثلة من الحوار جوه الألعاب، والفرق بين لعبة أحداثها في مصر ولعبة بتتكلم بالمصري.", "url": "https://yoloabdo.com/blog/egyptian-iphone-games/", "mainEntityOfPage": "https://yoloabdo.com/blog/egyptian-iphone-games/", "image": ["https://yoloabdo.com/blog/egyptian-iphone-games/og-image.jpg", "https://yoloabdo.com/baba-abdo/media/01-prepare-order.webp"], "datePublished": "2026-12-16T15:00:00Z", "dateModified": "2026-12-27T16:30:00Z", "inLanguage": "ar", "articleSection": "دليل", "keywords": ["ألعاب آيفون باللهجة المصرية", "العاب مصرية للايفون", "كشري بابا عبده", "سكّت النونة", "Egyptian Life", "اللمة"], "author": {"@type": "Person", "@id": "https://yoloabdo.com/#person", "name": "Abdelrahman Eita", "alternateName": "عبد الرحمن عيطة", "url": "https://yoloabdo.com/"}, "publisher": {"@id": "https://yoloabdo.com/#person"}, "about": {"@type": ["VideoGame", "MobileApplication"], "@id": "https://yoloabdo.com/baba-abdo/#app", "name": "كشري بابا عبده", "alternateName": "Baba Abdo", "operatingSystem": "iOS 17, iPadOS 17", "applicationCategory": "GameApplication", "url": "https://yoloabdo.com/baba-abdo/", "installUrl": "https://apps.apple.com/app/id6821673461"}, "isPartOf": {"@id": "https://yoloabdo.com/blog/#blog"}},
         {"@type": "FAQPage", "@id": "https://yoloabdo.com/blog/egyptian-iphone-games/#faq", "inLanguage": "ar", "mainEntity": [{"@type": "Question", "name": "هل لعبة Egyptian Life فيها حوار كامل باللهجة المصرية؟", "acceptedAnswer": {"@type": "Answer", "text": "بطاقتها الرسمية على App Store مصر يوم 16 ديسمبر 2026 تسجّل الإنجليزية كلغة التطبيق وتعرضها كمحاكاة حياة وتصليح عربية تحت التطوير ( 1.1 GB ). رغم ذكر تحديث لإضافة خيار عربي من الإعدادات، فهي لعبة بيئة ومحاكاة مش لعبة حوار مصري."}}, {"@type": "Question", "name": "إيه الفرق بين Ellamma وألعاب زي كشري بابا عبده؟", "acceptedAnswer": {"@type": "Answer", "text": "Ellamma (اللمة) معمولة لقعدة الجماعة — الموبايل يلف عليكم في الدومينو أو أفلام مصري أو الدخيل. أما كشري بابا عبده و سكّت النونة فألعاب فردية كاملة بتلعبها لوحدك أوفلاين."}}, {"@type": "Question", "name": "هل فيه أصوات بالمصري في كشري بابا عبده؟", "acceptedAnswer": {"@type": "Answer", "text": "أيوه، في إصدار 1.3 بابا عبده والـ 16 زبون بيتكلموا بالمصري على الكاونتر مع خيار إظهار الكلام مكتوبًا على الشاشة للي بيلعب على الصامت."}}, {"@type": "Question", "name": "إزاي أعرف إن اللعبة عربية بجد قبل ما أنزّلها؟", "acceptedAnswer": {"@type": "Answer", "text": "بص على لقطات الشاشة نفسها جوّه App Store مش بس اسم اللعبة، واتأكد من وجود العربية في خانة Languages وإن الكلام مرسوم طبيعي من اليمين لليسار."}}]},
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "الرئيسية", "item": "https://yoloabdo.com/"}, {"@type": "ListItem", "position": 2, "name": "المدونة", "item": "https://yoloabdo.com/blog/"}, {"@type": "ListItem", "position": 3, "name": "ألعاب آيفون باللهجة المصرية", "item": "https://yoloabdo.com/blog/egyptian-iphone-games/"}]}
     ]}</script>
@@ -84,7 +100,7 @@
             <p class="dek">فيه فرق بين لعبة بتفرّجك على الأهرامات ولعبة زبونها يقول لك «زي كل مرة» ويستنى منك تفتكر طلبه. لو بتدوّر على كلام مصري وإنت بتلعب، نبدأ من عند الزبون ده.</p>
             <div class="byline">
                 <img src="/images/optimized/profile.webp" alt="" width="36" height="36">
-                <span><a href="/">عبد الرحمن عيطة</a> · <time datetime="2026-12-16">16 ديسمبر 2026</time> · 5 دقائق قراءة</span>
+                <span><a href="/">عبد الرحمن عيطة</a> · تحديث <time datetime="2026-12-27">27 ديسمبر 2026</time> · 5 دقائق قراءة</span>
             </div>
             <div class="prose">
                 <p>أنا مطوّر <a href="/baba-abdo/">كشري بابا عبده</a> و<a href="/angry-nona/ar/">سكّت النونة</a>. هوريك أمثلة من اللعبتين، ولو عايز تلعب مع صحابك على موبايل واحد، فيه اختيار تاني تحت.</p>
@@ -96,6 +112,13 @@
                         <li><strong>عايز عالم مفتوح ببيئة مصرية أو ثيم فرعوني:</strong> ده نوع تالت تمامًا (زي <strong>Egyptian Life</strong> لمحاكاة الحياة والعربيات، أو ألعاب الفراعنة)، ومش بالضرورة يكون مكتوب بلهجة مصرية.</li>
                     </ul>
                 </section>
+                <div class="inline-promo">
+                    <p><strong>جرّب اللعبتين المكتوبتين بالعامية المصرية مباشرة من App Store:</strong> لعب فردي أوفلاين 100% بدون إعلانات.</p>
+                    <div class="btns">
+                        <a class="btn primary" href="https://apps.apple.com/app/id6821673461" target="_blank" rel="noopener" data-cta="egyptian-top-baba">حمّل كشري بابا عبده</a>
+                        <a class="btn" href="https://apps.apple.com/app/id6819626561" target="_blank" rel="noopener" data-cta="egyptian-top-nona">حمّل سكّت النونة</a>
+                    </div>
+                </div>
                 <figure class="hero-figure">
                     <img src="/baba-abdo/media/01-prepare-order.webp" width="1300" height="599" style="aspect-ratio: 1300 / 599" alt="طبق كشري نصّه جاهز قدّام الزبون وورقة الطلب فوق طاولة المكونات في لعبة كشري بابا عبده" fetchpriority="high">
                     <figcaption>كشري بابا عبده (v1.3): الطلبات والمكوّنات وحوارات الكاونتر كلها بالعامية المصرية بدون إعلانات.</figcaption>
@@ -110,10 +133,18 @@
                 <h2 id="real-examples">أمثلة حقيقية من جوّه اللعب بالعامية المصرية</h2>
                 <h3 id="baba-abdo-dialect">1. كشري بابا عبده (<span dir="ltr">Baba Abdo v1.3</span>) — كاونتر القاهرة وحكاية الجيران</h3>
                 <p>في <a href="/baba-abdo/">كشري بابا عبده</a> (<span dir="ltr">173.6 MB</span>، تقييم <span dir="ltr">4+</span>، <span dir="ltr">iOS 17+</span>)، العامية المصرية مش زينة على الغلاف؛ دي طريقة اللعب نفسها. الزبون بيوقف قدّامك ويطلب طبقه بطريقته: <em>«واحد عادي بالدقة، لو سمحت»</em> أو <em>«من غير بصل، من غير دقّة ولا شطّة»</em>. ومع كل طبق مظبوط تسمع وتقرأ ردود الجيران زي حسن لما يقولك <em>«أهو ده الكشري التمام، تسلم يا صاحبي!»</em>، أو نادية <em>«كده العيال هتفرح أوي، شكراً يا معلم!»</em>، وأمينة اللي بتوصّي جارتها عليك وتقول <em>«مظبوط! هقول لنادية جارتي تجرّب عندك»</em>.</p>
-                <p>الأحلى إنك لما تعمل طلب حسن المعتاد صح مرتين، المرة الجاية بيقف على الكاونتر ويقولك ببساطة <strong>«زي كل مرة»</strong> — زي أي زبون دائم في محل كشري حقيقي! بابا عبده وكل الـ 16 زبون بيتكلموا بالمصري على الكاونتر، وتقدر تشغّل خيار «الكلام مكتوب على الشاشة» لو بتلعب على الصامت. كل أيام الحكاية والأيام المفتوحة وطلبية النهارده والتدريب مجانية بدون إعلانات وأوفلاين (مع إضافتين اختياريتين لمرة واحدة للزينة وراديو مصر المباشر اللي فيه كمان أسطوانات 78 لفة أوفلاين). <a href="https://apps.apple.com/app/id6821673461" data-cta="egyptian-body-baba">نزّل كشري بابا عبده من App Store</a>.</p>
+                <p>الأحلى إنك لما تعمل طلب حسن المعتاد صح مرتين، المرة الجاية بيقف على الكاونتر ويقولك ببساطة <strong>«زي كل مرة»</strong> — زي أي زبون دائم في محل كشري حقيقي! بابا عبده وكل الـ 16 زبون بيتكلموا بالمصري على الكاونتر، وتقدر تشغّل خيار «الكلام مكتوب على الشاشة» لو بتلعب على الصامت. كل أيام الحكاية والأيام المفتوحة وطلبية النهارده والتدريب مجانية بدون إعلانات وأوفلاين (مع إضافتين اختياريتين لمرة واحدة للزينة وراديو مصر المباشر اللي فيه كمان أسطوانات 78 لفة أوفلاين).</p>
+                <div class="game-cta-row">
+                    <a class="btn primary" href="https://apps.apple.com/app/id6821673461" target="_blank" rel="noopener" data-cta="egyptian-sec-baba">حمّل من App Store</a>
+                    <a class="btn" href="/baba-abdo/" data-cta="egyptian-sec-baba-page">صفحة اللعبة</a>
+                </div>
                 <h3 id="angry-nona-dialect">2. سكّت النونة (<span dir="ltr">Angry Nona v1.9.1</span>) — كوميديا وردية الليل ورسائل ماما</h3>
                 <p>لو بتحب الإيقاع الأسرع وروح السخرية المصرية، <a href="/angry-nona/ar/">سكّت النونة</a> (<span dir="ltr">45.6 MB</span>، تقييم <span dir="ltr">12+</span>، <span dir="ltr">iOS 18+</span>) بتحطك في وردية دادة من 9 بالليل لحد 6:30 الصبح مع 6 عيال والبرنسيسة نونة. الكلام جوّه اللعبة كله مكتوب بمصري طبيعي جدًا: لو عيّل استنّى كتير يزعق <em>«ما حدش سكّتني يا جماعة! بقالي ساعة!»</em>، ولو كذا طفل صحيوا سوا تطلعلك جملة <em>«الدادة: أنا مش أخطبوط!»</em>، ومع شرب القهوة <em>«الدادة بقت بتهتز على الصامت»</em>، وحتى ماما بتبعتلك رسائل بتأنيب ضمير مصري أصيل: <em>«رسالة من ماما من غير رد. ماما: براحتك.»</em></p>
-                <p>حتى أسماء الليالي طالعة من حياتنا اليومية زي «الكهربا قطعت» و«زحمة النوم» و«السلوك ضاربة». أول 8 ليالي وليلة النهارده وتجربة جرس الفسحة مجانية بدون نت وبلا إعلانات، وبعدها لو عجبتك بتفتح الليالي 9–25 والسهرة المفتوحة بشراء واحد لمرة واحدة. <a href="https://apps.apple.com/app/id6819626561" data-cta="egyptian-body-nona">نزّل سكّت النونة من App Store</a>.</p>
+                <p>حتى أسماء الليالي طالعة من حياتنا اليومية زي «الكهربا قطعت» و«زحمة النوم» و«السلوك ضاربة». أول 8 ليالي وليلة النهارده وتجربة جرس الفسحة مجانية بدون نت وبلا إعلانات، وبعدها لو عجبتك بتفتح الليالي 9–25 والسهرة المفتوحة بشراء واحد لمرة واحدة.</p>
+                <div class="game-cta-row">
+                    <a class="btn primary" href="https://apps.apple.com/app/id6819626561" target="_blank" rel="noopener" data-cta="egyptian-sec-nona">حمّل من App Store</a>
+                    <a class="btn" href="/angry-nona/ar/" data-cta="egyptian-sec-nona-page">صفحة اللعبة</a>
+                </div>
                 <figure>
                     <img src="/angry-nona/ar/og-image.jpg" width="1200" height="628" style="aspect-ratio: 1200 / 628" alt="شخصية البرنسيسة نونة وشعار لعبة سكّت النونة بالعربية المصرية للآيفون" loading="lazy">
                     <figcaption>سكّت النونة (v1.9.1): 45.6 MB فقط، بتعليقات ورسائل مكتوبة بالعامية المصرية.</figcaption>
