@@ -201,7 +201,7 @@
 
             <div class="prose">
                 <p><strong>Yes, Xcode DerivedData is safe to delete.</strong> It holds build products, indexes and caches. Xcode makes them again when you build. You lose only time, because the next build is slower (if you step away during long clean builds, <a href="/nightcap-awake/">Nightcap Awake keeps your Mac awake while Xcode builds</a>, or compare <a href="/nightcap-awake/vs-amphetamine/">Nightcap Awake vs Amphetamine and KeepingYouAwake</a>). Quit Xcode first.</p>
-                <p>Developers say the same in the accepted answer on the <a href="https://developer.apple.com/forums/thread/812408" target="_blank" rel="noopener">Apple Developer Forums</a>. Some other folders are different. Archives hold crash symbols. Simulator runtimes can come back after you delete them. This guide covers each one. It also has one tool that does the review for you: <a href="/disksage/">DiskSage</a>, my open source Mac app.</p>
+                <p>Developers say the same in the accepted answer on the <a href="https://developer.apple.com/forums/thread/812408" target="_blank" rel="noopener">Apple Developer Forums</a>. Some other folders are different. Archives hold crash symbols. Simulator runtimes can come back after you delete them. For a visual review, open <a href="/disksage/">DiskSage for Mac</a>. If old agent checkouts are taking up space too, <a href="/blog/clean-up-codex-claude-worktrees/">audit your Codex and Claude Code worktrees</a> separately.</p>
                 <section class="summary" aria-labelledby="quick-cmd-title">
                     <h2 id="quick-cmd-title">Copy-paste safe cleanup commands</h2>
                     <ul>
@@ -316,7 +316,7 @@
 cd DiskSage
 ./Scripts/build-app.sh release
 open .build/release/DiskSage.app</code></pre>
-                <p>Click the menu-bar drive icon, scan, and choose <strong>Review items</strong>. DiskSage can also review <a href="/blog/git-worktree-remove-keep-branch/">Git worktrees</a> and has an MCP server for Claude Code and Codex.</p>
+                <p>Click the menu-bar drive icon, scan, and choose <strong>Review items</strong>. The Homebrew edition of DiskSage can also review <a href="/blog/git-worktree-remove-keep-branch/">Git worktrees</a> and has an MCP server for Claude Code and Codex.</p>
 
                 <h2 id="compare">Terminal, Xcode, DevCleaner or DiskSage</h2>
                 <p>Each way fits a different person. The table shows what each one does well.</p>

@@ -142,11 +142,21 @@ for (const [route, hlMap] of htmlHreflangs.entries()) {
 // 2. Run internal link graph checks
 const graphOut = execFileSync(process.execPath, [join(ROOT, 'scripts/internal-link-graph.mjs')], {
   env: { ...process.env, SITE },
+  maxBuffer: 8 * 1024 * 1024,
   encoding: 'utf8',
 })
 const graph = JSON.parse(graphOut)
-if (graph.lateOrMissingBlogLinksCount > 0) {
-  errors.push(`${graph.lateOrMissingBlogLinksCount} blog posts fail upper-40% money-link rule`)
+for (const article of graph.blogUpper40) {
+  if (!article.passPrimaryUpper40) errors.push(`Missing Tier 1 link in upper 40%: ${article.route}`)
+}
+for (const route of graph.missingHubLinks) errors.push(`Missing Tier 2 link: ${route}`)
+for (const route of graph.unclassified) errors.push(`Missing topic in link-tiers.mjs: ${route}`)
+for (const route of graph.missingProductLinks) errors.push(`Missing Tier 1 product link: ${route}`)
+for (const link of graph.unrelatedLateralLinks) {
+  errors.push(`Unrelated lateral link: ${link.from} → ${link.target}`)
+}
+for (const link of graph.downwardLinks) {
+  if (!link.deferred) errors.push(`Downward editorial link: ${link.from} → ${link.target}`)
 }
 if (graph.orphanMoneyPages.length > 0) {
   warnings.push(`Remaining orphan money pages (<3 contextual body links): ${graph.orphanMoneyPages.join(', ')}`)
