@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Citation tracker · yoloabdo.com · $run</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f5;color:#182a2d;font:15px/1.45 system-ui,sans-serif}
+main{width:min(1120px,94%);margin:32px auto}
+header,nav,.stats,.grid{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{justify-content:space-between;font-size:14px;color:#425657}
+header b{letter-spacing:.04em;color:#075e61}
+mark{color:#714600;background:#fff0c8;padding:5px 12px;border-radius:6px;font-weight:600}
+h1{font-size:clamp(30px,5vw,44px);margin:24px 0 0;letter-spacing:-.045em}
+p,small,section,article,.labels,footer{color:#4b6061}
+p{margin:4px 0 22px}
+article,.table,select,input{background:white;border:1px solid #d8e1de;border-radius:12px}
+article{flex:1 1 124px;padding:15px 20px;font-size:14px;font-weight:550}
+strong{display:block;color:#182a2d;font-size:32px;letter-spacing:-.04em;margin-top:3px}
+.gained,a{color:#006d56}
+.lost{color:#ae3c29}
+.unavailable{color:#865805}
+aside{margin:18px 0 30px;overflow-wrap:anywhere}
+nav{margin:0 0 12px}
+h2{font-size:22px;letter-spacing:-.025em;margin:0 auto 0 0}
+input,select{font:inherit;color:inherit;padding:8px 12px;border-radius:8px;max-width:100%}
+.grid{display:grid;grid-template-columns: minmax(0,2.5fr) 120px minmax(0,1fr) minmax(0,1.1fr);padding:16px 20px;overflow-wrap:anywhere}
+.labels{font-size:13px;font-weight:600;padding-block:12px}
+details{border-top:1px solid #e1e6e5}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:hover,details[open]{background:#f1f8f6}
+summary b{background:#edf1f0;font-size:13px;padding:4px 10px;border-radius:20px}
+summary .lost{background:#fcece6}
+summary .gained{background:#dff5e9}
+summary .unavailable{background:#fff0c8}
+small,.hosts span{display:block;font-size:13px}
+summary div:first-child small{font-weight:600;margin-bottom:4px}
+summary div:first-child small:before{content:'＋ ';color:#006d56}
+details[open] summary div:first-child small:before{content:'− '}
+section,footer{font-size:14px;padding:0 20px 16px;overflow-wrap:anywhere}
+h3{font-size:14px;margin:12px 0 3px}
+ul{margin:0;padding-left:20px}
+footer{padding:16px 0}
+@media(max-width:740px){
+main{margin:16px auto;width:92%}
+article{padding:12px}strong{font-size:25px}
+.labels{display:none}
+.grid{grid-template-columns:1fr 1fr;padding:14px}
+summary>div:first-child,.hosts{grid-column:1/-1}
+.hosts:not(.error):before{content:'Other sources · ';color:#4b6061;font-size:13px}
+.hosts span{display:inline-block;margin-right:8px}
+input,h2{width:100%}
+nav{gap:6px}select{flex:1;min-width:0;padding:8px}
+}
+</style>
+<main>
+<header><b>yoloabdo.com &nbsp; / &nbsp; Search visibility</b><mark>$run</mark><time>$date</time></header>
+<h1>Citation tracker</h1>
+<p>How often did web search APIs cite our site? Only completed, usable answers count toward each total.</p>
+<div class="stats">$stats</div>
+<aside><b>Other cited hosts</b> &nbsp; $leaders</aside>
+<nav aria-label="Filter answers">
+<h2>Questions</h2>
+<input type="search" aria-label="Find a question or URL" placeholder="Find a question or URL">
+<select aria-label="API"><option value="">All APIs</option><option>OpenAI</option><option>Perplexity</option></select>
+<select aria-label="Change"><option value="">All changes</option><option>Lost</option><option>Gained</option><option>Same</option><option>Baseline</option><option>Unavailable</option></select>
+</nav>
+<div class="table">
+<div class="grid labels"><div>API &amp; question</div><div>Change</div><div>Site citation</div><div>Other cited hosts</div></div>
+$rows
+<p hidden style="padding:16px">No matching questions</p>
+</div>
+<footer>Open a question to compare exact URLs with the last usable answer. A plus sign marks a newly cited host.
+Text matches can be ambiguous. Totals cover the whole run. API samples may differ from consumer apps.</footer>
+</main>
+<script>
+const [api,change]=document.querySelectorAll('select')
+const search=document.querySelector('input')
+function filter(){
+  let visible=0
+  for(const row of document.querySelectorAll('details')){
+    row.hidden=(api.value && row.dataset.engine!==api.value) ||
+      (change.value && row.dataset.change!==change.value.toLowerCase()) ||
+      !row.textContent.toLowerCase().includes(search.value.trim().toLowerCase())
+    if(!row.hidden) visible++
+  }
+  document.querySelector('.table p').hidden=visible>0
+}
+document.querySelector('nav').addEventListener('input',filter)
+</script>
+</html>
