@@ -31,7 +31,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-06",
       "next_checkin_28d": "2027-01-20",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 5,
+          "ai_impr": 645,
+          "ai_clicks": 5,
+          "ai_ctr": 0.0078,
+          "ov_impr": 1720,
+          "ov_clicks": 5,
+          "ov_pos": 5.99,
+          "ga_sessions": 49,
+          "ga_app_store_clicks": 2,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c1-wifi-guide-ar",
@@ -54,7 +69,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-06",
       "next_checkin_28d": "2027-01-20",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 5,
+          "ai_impr": 110,
+          "ai_clicks": 1,
+          "ai_ctr": 0.0091,
+          "ov_impr": 349,
+          "ov_clicks": 4,
+          "ov_pos": 6.03,
+          "ga_sessions": 8,
+          "ga_app_store_clicks": 0,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c1-offline-games-ar",
@@ -77,7 +107,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-05",
       "next_checkin_28d": "2027-01-19",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 6,
+          "ai_impr": 177,
+          "ai_clicks": 1,
+          "ai_ctr": 0.0056,
+          "ov_impr": 891,
+          "ov_clicks": 20,
+          "ov_pos": 8.52,
+          "ga_sessions": 28,
+          "ga_app_store_clicks": 3,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c1-100-kb-swings",
@@ -100,7 +145,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-06",
       "next_checkin_28d": "2027-01-20",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 5,
+          "ai_impr": 98,
+          "ai_clicks": 2,
+          "ai_ctr": 0.0204,
+          "ov_impr": 589,
+          "ov_clicks": 2,
+          "ov_pos": 14.05,
+          "ga_sessions": 3,
+          "ga_app_store_clicks": 0,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c1-wifi-generator",
@@ -123,7 +183,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-06",
       "next_checkin_28d": "2027-01-20",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 5,
+          "ai_impr": 2,
+          "ai_clicks": 0,
+          "ai_ctr": 0.0,
+          "ov_impr": 132,
+          "ov_clicks": 0,
+          "ov_pos": 40.17,
+          "ga_sessions": 3,
+          "ga_app_store_clicks": 0,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c1-apps-dir",
@@ -146,7 +221,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-06",
       "next_checkin_28d": "2027-01-20",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 5,
+          "ai_impr": 0,
+          "ai_clicks": 0,
+          "ai_ctr": 0.0,
+          "ov_impr": 26,
+          "ov_clicks": 1,
+          "ov_pos": 7.5,
+          "ga_sessions": 22,
+          "ga_app_store_clicks": 2,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c1-hourglass",
@@ -169,7 +259,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-05",
       "next_checkin_28d": "2027-01-19",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 6,
+          "ai_impr": 7,
+          "ai_clicks": 2,
+          "ai_ctr": 0.2857,
+          "ov_impr": 35,
+          "ov_clicks": 2,
+          "ov_pos": 9.03,
+          "ga_sessions": 16,
+          "ga_app_store_clicks": 0,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c2-sajda-en",
@@ -192,7 +297,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-08",
       "next_checkin_28d": "2027-01-22",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 3,
+          "ai_impr": 9,
+          "ai_clicks": 0,
+          "ai_ctr": 0.0,
+          "ov_impr": 54,
+          "ov_clicks": 0,
+          "ov_pos": 9.19,
+          "ga_sessions": 10,
+          "ga_app_store_clicks": 1,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c2-sajda-ar",
@@ -215,7 +335,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-08",
       "next_checkin_28d": "2027-01-22",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 3,
+          "ai_impr": 2,
+          "ai_clicks": 0,
+          "ai_ctr": 0.0,
+          "ov_impr": 33,
+          "ov_clicks": 0,
+          "ov_pos": 7.21,
+          "ga_sessions": 0,
+          "ga_app_store_clicks": 0,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c2-quran-tv-compared",
@@ -238,7 +373,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-08",
       "next_checkin_28d": "2027-01-22",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 3,
+          "ai_impr": 26,
+          "ai_clicks": 1,
+          "ai_ctr": 0.0385,
+          "ov_impr": 78,
+          "ov_clicks": 2,
+          "ov_pos": 7.23,
+          "ga_sessions": 5,
+          "ga_app_store_clicks": 0,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c2-swingcoach-en",
@@ -261,7 +411,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-08",
       "next_checkin_28d": "2027-01-22",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 3,
+          "ai_impr": 13,
+          "ai_clicks": 2,
+          "ai_ctr": 0.1538,
+          "ov_impr": 24,
+          "ov_clicks": 2,
+          "ov_pos": 8.46,
+          "ga_sessions": 8,
+          "ga_app_store_clicks": 3,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c2-swingcoach-ar",
@@ -284,7 +449,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-08",
       "next_checkin_28d": "2027-01-22",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 3,
+          "ai_impr": 0,
+          "ai_clicks": 0,
+          "ai_ctr": 0.0,
+          "ov_impr": 0,
+          "ov_clicks": 0,
+          "ov_pos": 0.0,
+          "ga_sessions": 0,
+          "ga_app_store_clicks": 0,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c2-swingcoach-vs",
@@ -307,7 +487,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-08",
       "next_checkin_28d": "2027-01-22",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 3,
+          "ai_impr": 16,
+          "ai_clicks": 0,
+          "ai_ctr": 0.0,
+          "ov_impr": 46,
+          "ov_clicks": 0,
+          "ov_pos": 9.52,
+          "ga_sessions": 5,
+          "ga_app_store_clicks": 0,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c2-wifi-qr-en",
@@ -330,7 +525,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-08",
       "next_checkin_28d": "2027-01-22",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 3,
+          "ai_impr": 2,
+          "ai_clicks": 0,
+          "ai_ctr": 0.0,
+          "ov_impr": 57,
+          "ov_clicks": 0,
+          "ov_pos": 31.16,
+          "ga_sessions": 5,
+          "ga_app_store_clicks": 0,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c2-wifi-qr-ar",
@@ -353,7 +563,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-08",
       "next_checkin_28d": "2027-01-22",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 3,
+          "ai_impr": 0,
+          "ai_clicks": 0,
+          "ai_ctr": 0.0,
+          "ov_impr": 3,
+          "ov_clicks": 0,
+          "ov_pos": 8.0,
+          "ga_sessions": 0,
+          "ga_app_store_clicks": 0,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c2-airbnb-wifi-sign",
@@ -376,7 +601,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-08",
       "next_checkin_28d": "2027-01-22",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 3,
+          "ai_impr": 36,
+          "ai_clicks": 0,
+          "ai_ctr": 0.0,
+          "ov_impr": 203,
+          "ov_clicks": 1,
+          "ov_pos": 11.8,
+          "ga_sessions": 4,
+          "ga_app_store_clicks": 0,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c2-baba-abdo-ar",
@@ -399,7 +639,22 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-08",
       "next_checkin_28d": "2027-01-22",
-      "followups": []
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 3,
+          "ai_impr": 1,
+          "ai_clicks": 0,
+          "ai_ctr": 0.0,
+          "ov_impr": 4,
+          "ov_clicks": 0,
+          "ov_pos": 3.0,
+          "ga_sessions": 11,
+          "ga_app_store_clicks": 5,
+          "verdict": "monitoring"
+        }
+      ]
     },
     {
       "id": "c2-baba-abdo-en",
@@ -422,6 +677,67 @@
       "status": "monitoring",
       "next_checkin_14d": "2027-01-08",
       "next_checkin_28d": "2027-01-22",
+      "followups": [
+        {
+          "date": "2026-12-28",
+          "window": "2026-11-29..2026-12-26",
+          "days_elapsed": 3,
+          "ai_impr": 16,
+          "ai_clicks": 1,
+          "ai_ctr": 0.0625,
+          "ov_impr": 49,
+          "ov_clicks": 1,
+          "ov_pos": 8.65,
+          "ga_sessions": 12,
+          "ga_app_store_clicks": 2,
+          "verdict": "monitoring"
+        }
+      ]
+    },
+    {
+      "id": "c3-pomodoro-guide",
+      "cohort": "Cohort 3 (Weekly AEO PR)",
+      "route": "/blog/why-pomodoro-technique-works/",
+      "shipped_date": "2026-12-28",
+      "pr": "",
+      "change_summary": "Synced Hourglass live v1.3 (6-second undo flip, 7-day Sand Collection, widgets, Live Activities), removed unshipped/forever-free drift, added upper-fold 44px CTA + timer-type comparison table, and added 2 AEO FAQs (9/9 HTML+JSON-LD parity).",
+      "hypothesis": "Upper-fold CTA, timer-type comparison table, and accurate v1.3 facts turn 48 AI impressions / 172 OV impressions (@9.0, 0 clicks) into clicks and first App Store clicks for #4 revenue app ($5.38/28d).",
+      "baseline": {
+        "ai_impr": 48,
+        "ai_clicks": 0,
+        "ai_ctr": 0.0,
+        "ov_impr": 172,
+        "ov_clicks": 0,
+        "ov_pos": 8.97,
+        "ga_sessions": 4,
+        "ga_app_store_clicks": 0
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-11",
+      "next_checkin_28d": "2027-01-25",
+      "followups": []
+    },
+    {
+      "id": "c3-quran-tv-compared-ar",
+      "cohort": "Cohort 3 (Weekly AEO PR)",
+      "route": "/blog/quran-apps-apple-tv-compared/ar/",
+      "shipped_date": "2026-12-28",
+      "pr": "",
+      "change_summary": "Synced Sajdah live v2.2.0 (free manual prayer city when location off, Bedtime Adhkar offline Arabic audio, 30s Prayer Screen previews, Khatmah Free vs Premium fix, Apple Family Sharing), added RTL mid-article 44px CTA, and aligned 6/6 Arabic FAQs (HTML+JSON-LD parity).",
+      "hypothesis": "Matching EN v2.2.0 truth, fixing Khatmah/FAQ drift, and adding an RTL CTA grow Arabic AI visibility past 7i/1c and drive first ASC clicks on #2 revenue app ($45.53/28d).",
+      "baseline": {
+        "ai_impr": 7,
+        "ai_clicks": 1,
+        "ai_ctr": 0.1429,
+        "ov_impr": 14,
+        "ov_clicks": 1,
+        "ov_pos": 5.71,
+        "ga_sessions": 2,
+        "ga_app_store_clicks": 0
+      },
+      "status": "monitoring",
+      "next_checkin_14d": "2027-01-11",
+      "next_checkin_28d": "2027-01-25",
       "followups": []
     }
   ],
