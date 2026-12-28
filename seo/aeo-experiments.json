@@ -699,7 +699,7 @@
       "cohort": "Cohort 3 (Weekly AEO PR)",
       "route": "/blog/why-pomodoro-technique-works/",
       "shipped_date": "2026-12-28",
-      "pr": "",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/198",
       "change_summary": "Synced Hourglass live v1.3 (6-second undo flip, 7-day Sand Collection, widgets, Live Activities), removed unshipped/forever-free drift, added upper-fold 44px CTA + timer-type comparison table, and added 2 AEO FAQs (9/9 HTML+JSON-LD parity).",
       "hypothesis": "Upper-fold CTA, timer-type comparison table, and accurate v1.3 facts turn 48 AI impressions / 172 OV impressions (@9.0, 0 clicks) into clicks and first App Store clicks for #4 revenue app ($5.38/28d).",
       "baseline": {
@@ -722,7 +722,7 @@
       "cohort": "Cohort 3 (Weekly AEO PR)",
       "route": "/blog/quran-apps-apple-tv-compared/ar/",
       "shipped_date": "2026-12-28",
-      "pr": "",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/198",
       "change_summary": "Synced Sajdah live v2.2.0 (free manual prayer city when location off, Bedtime Adhkar offline Arabic audio, 30s Prayer Screen previews, Khatmah Free vs Premium fix, Apple Family Sharing), added RTL mid-article 44px CTA, and aligned 6/6 Arabic FAQs (HTML+JSON-LD parity).",
       "hypothesis": "Matching EN v2.2.0 truth, fixing Khatmah/FAQ drift, and adding an RTL CTA grow Arabic AI visibility past 7i/1c and drive first ASC clicks on #2 revenue app ($45.53/28d).",
       "baseline": {
