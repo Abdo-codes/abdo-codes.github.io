@@ -86,26 +86,6 @@
       "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/7b/51/b2/7b51b28a-4b1c-d5a8-b358-172c639d8e6a/AppIcon-0-0-1x_U007emarketing-0-6-0-85-220.png/512x512bb.jpg"
     },
     {
-      "id": 6766263673,
-      "bundleID": "com.abdoelrhman.SwipeTheCapybara",
-      "name": {
-        "en": "Capybara Rush"
-      },
-      "subtitle": {
-        "en": "Swipe-fast arcade game",
-        "ar": "لعبة أركيد سريعة بالسحب"
-      },
-      "category": {
-        "en": "Games",
-        "ar": "الألعاب"
-      },
-      "platforms": [
-        "iPhone",
-        "iPad"
-      ],
-      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/06/ed/ba06eda7-5788-51b4-c506-c6d273541c31/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg"
-    },
-    {
       "id": 6819626561,
       "bundleID": "com.abdoelrhman.AngryNona",
       "name": {

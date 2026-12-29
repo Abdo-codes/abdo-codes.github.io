@@ -1,6 +1,6 @@
 # yoloabdo.com — Abdelrahman Eita
 
-> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has published 14 apps on the App Store plus open-source Mac tools and browser projects: Sajdah (also spelled Sajda; Quran for Apple TV), Tally (scoreboard and score keeper for Apple TV and iPhone), Capybara Rush (iPhone reflex game), Wi-Fi QR (guest Wi-Fi QR code maker and printable sign app), Tateemi (Arabic vaccination tracker), Nightcap Awake (Mac menu bar app that keeps the Mac awake while chosen apps run), Angry Nona: Night Shift (iPhone nanny game), ColorTalk (iPhone and iPad ABC coloring app for children 5 and under), SwingCoach (kettlebell rep counter and form coach for iPhone, iPad, and Apple Watch), Baba Abdo (كشري بابا عبده, an Egyptian koshary cooking game for iPhone and iPad in Arabic and English: https://yoloabdo.com/baba-abdo/en/), Hona Elqahra (هنا القاهرة, Quran radio for iPhone on a vintage receiver with one tuning knob: https://yoloabdo.com/hona-elqahra/), Hourglass: Simple Sand Timer (optical Liquid Glass Pomodoro timer for iPhone and iPad: https://yoloabdo.com/hourglass/), Autobees Complete (أتوبيس كومبليت, Arabic categories party word game for iPhone and iPad: https://yoloabdo.com/autobees-complete/), and CalmWave (contraction timer and twilight breathing sanctuary for iPhone, iPad, and Apple Watch: https://yoloabdo.com/calmwave/), plus the open-source Mac developer utility DiskSage (live via Homebrew; Mac App Store 1.0.0 prepared). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
+> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has published 13 apps on the App Store plus open-source Mac tools and browser projects: Sajdah (also spelled Sajda; Quran for Apple TV), Tally (scoreboard and score keeper for Apple TV and iPhone), Wi-Fi QR (guest Wi-Fi QR code maker and printable sign app), Tateemi (Arabic vaccination tracker), Nightcap Awake (Mac menu bar app that keeps the Mac awake while chosen apps run), Angry Nona: Night Shift (iPhone nanny game), ColorTalk (iPhone and iPad ABC coloring app for children 5 and under), SwingCoach (kettlebell rep counter and form coach for iPhone, iPad, and Apple Watch), Baba Abdo (كشري بابا عبده, an Egyptian koshary cooking game for iPhone and iPad in Arabic and English: https://yoloabdo.com/baba-abdo/en/), Hona Elqahra (هنا القاهرة, Quran radio for iPhone on a vintage receiver with one tuning knob: https://yoloabdo.com/hona-elqahra/), Hourglass: Simple Sand Timer (optical Liquid Glass Pomodoro timer for iPhone and iPad: https://yoloabdo.com/hourglass/), Autobees Complete (أتوبيس كومبليت, Arabic categories party word game for iPhone and iPad: https://yoloabdo.com/autobees-complete/), and CalmWave (contraction timer and twilight breathing sanctuary for iPhone, iPad, and Apple Watch: https://yoloabdo.com/calmwave/), plus the open-source Mac developer utility DiskSage (live via Homebrew; Mac App Store 1.0.0 prepared). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
 
 ## About Abdelrahman Eita
 
@@ -19,7 +19,7 @@
 - [Baba Abdo 1.3: Two Full Weeks of Story, Subtitles and Live Cairo Radio](https://yoloabdo.com/blog/baba-abdo-1-3-release-notes/) (10 Dec 2026)
 - [Why the Pomodoro Technique Works (Science, 25/5 vs 50/10)](https://yoloabdo.com/blog/why-pomodoro-technique-works/) (10 Dec 2026)
 - [Hourglass 1.0: A Calm Sand Timer for iPhone and iPad](https://yoloabdo.com/blog/hourglass-1-0-release-notes/) (10 Dec 2026)
-- [أفضل ألعاب بدون إعلانات وبدون نت للآيفون (2026) — مقارنة 8 ألعاب حقيقية](https://yoloabdo.com/blog/best-offline-adfree-iphone-games/) (8 Dec 2026) كيف أتأكد أن اللعبة ستعمل في الطائرة؟ نزّل اللعبة وافتحها قبل السفر. فعّل وضع الطيران وأوقف الواي فاي، ثم ابدأ جولة وأغلق اللعبة وافتحها من جديد للتأكد من حفظ التقدّم. أعد تشغيل الاتصال إذا احتجت إلى تنزيل محتوى إضافي.
+- [أفضل ألعاب بدون إعلانات وبدون نت للآيفون (2026) — مقارنة 7 ألعاب حقيقية](https://yoloabdo.com/blog/best-offline-adfree-iphone-games/) (8 Dec 2026) كيف أتأكد أن اللعبة ستعمل في الطائرة؟ نزّل اللعبة وافتحها قبل السفر. فعّل وضع الطيران وأوقف الواي فاي، ثم ابدأ جولة وأغلق اللعبة وافتحها من جديد للتأكد من حفظ التقدّم. أعد تشغيل الاتصال إذا احتجت إلى تنزيل محتوى إضافي.
 - [Building a Christmas theme and live Cairo radio inside Baba Abdo](https://yoloabdo.com/blog/baba-abdo-christmas-theme-live-cairo-radio/) (8 Dec 2026)
 - [أفضل ألعاب الطبخ للآيفون بدون نت وبالعربي (2026) — مقارنة 7 ألعاب](https://yoloabdo.com/blog/best-cooking-games-iphone-offline-arabic/) (8 Dec 2026) هل أحتاج إلى شراء الراديو لإكمال أيام كشري بابا عبده؟ لا. يمكنك لعب أيام القصة الأربعة عشر ومتابعة الأيام المفتوحة مجانًا وبدون نت. راديو مصر إضافة اختيارية، والاستماع إلى البث المباشر يحتاج إلى اتصال بالإنترنت.
 - [Wi-Fi QR 2.1: Faster Scanning, Instant Guest Signs and Multi-Network Widgets](https://yoloabdo.com/blog/wifi-qr-2-1-release-notes/) (8 Dec 2026)
@@ -27,7 +27,6 @@
 - [Sajdah 2.1 for Apple TV: One-Click Playlists, Calmer Prayer Screen and Family Sharing](https://yoloabdo.com/blog/sajdah-2-1-release-notes/) (3 Dec 2026)
 - [ColorTalk 1.3.1: Now on iPhone, Scratch-to-Reveal Cards and Arabic Polish](https://yoloabdo.com/blog/colortalk-1-3-1-release-notes/) (2 Dec 2026)
 - [Wi-Fi QR 2.0: Scan to Join, NFC Tags, Apple Watch and 14 Sign Styles](https://yoloabdo.com/blog/wifi-qr-2-0-release-notes/) (2 Dec 2026)
-- [Capybara Rush 1.6.0: One-Tap Retry, Skin Progress and Landscape Play](https://yoloabdo.com/blog/capybara-rush-1-6-0-release-notes/) (2 Dec 2026)
 - [Tally 1.7.0: 11 New Game Night Presets, Quick Rematch and 5 Languages](https://yoloabdo.com/blog/tally-1-7-0-release-notes/) (28 Nov 2026)
 - [Angry Nona 1.8: Nights 5 to 8 Free, Quick Mute and iPad Layouts](https://yoloabdo.com/blog/angry-nona-1-8-release-notes/) (2 Dec 2026)
 - [Keep Your Mac Awake While Claude Code or Codex Runs Overnight](https://yoloabdo.com/blog/keep-mac-awake-ai-agents-overnight/) (27 Nov 2026)
@@ -167,47 +166,6 @@
 
 - iPhone (iOS 17+) and Apple TV 4K / Apple TV HD (tvOS 17+)
 - Saved players and finished games sync between devices with iCloud; core scoring works offline
-
-## Developer
-
-- Built by Abdelrahman Eita
-- Contact: abdulrhman.eaita@gmail.com
-
----
-
-# Capybara Rush: Swipe Fast - Cozy iPhone Reflex Game
-
-> Capybara Rush: Swipe Fast (v1.6.0) is a cozy iPhone reflex game built for quick 30-second rounds with 1-tap instant retry, next-skin progress and Daily Challenge jump on the Results screen, adaptive iPhone Duo and landscape layouts, VoiceOver polish, and Game Center leaderboards. It works offline and includes no ads, no tracking, and no account requirement.
-
-## Links
-
-- [Landing Page](https://yoloabdo.com/capybara-rush/)
-- [App Store](https://apps.apple.com/us/app/capybara-rush-swipe-fast/id6766263673)
-- [Capybara Rush 1.6.0 release notes](https://yoloabdo.com/blog/capybara-rush-1-6-0-release-notes/): one-tap retry, next-skin progress and Daily Challenge jump on Results, landscape and foldable iPhone Duo play with auto-pause, and VoiceOver polish
-- [Capybara Rush 1.5 release notes](https://yoloabdo.com/blog/capybara-rush-1-5-release-notes/): daily Game Center run from 21 October 2026, the Capybara Cup from 11 November to 8 December 2026, share poster, six achievements
-- [Support](https://yoloabdo.com/capybara-rush/support/)
-- [Privacy Policy](https://yoloabdo.com/capybara-rush/privacy/)
-
-## Key Features
-
-- **30-Second Swipe Rounds** — quick one-thumb arcade sessions
-- **Prompt Twists** — normal prompts, fake prompts, and opposite prompts
-- **Fever Rush** — strong runs fill a meter and shift into faster scoring
-- **Golden Bonuses** — special moments worth more score and coins
-- **Unlockable Skins** — Sleepy, Strawberry, Sunglasses, Wizard, Space, and Golden capybara styles
-- **Game Center** — leaderboard support for high scores
-- **Offline Friendly** — progress, coins, best score, skins, tutorial state, and settings are stored locally
-- **Privacy-First** — no ads, no tracking, no account, and no personal data collection
-
-## Pricing
-
-- Free
-- No ads
-
-## Platform
-
-- iOS (iPhone), requires iOS 17+
-- Works fully offline; Game Center leaderboard features use Apple's Game Center services
 
 ## Developer
 
@@ -398,7 +356,7 @@
 - [1.6 release notes](https://yoloabdo.com/blog/angry-nona-1-6-release-notes/): streak rewards for the Daily Night, friends today, a new text from Mom each day and Arabic Game Center achievements
 - [1.7 release notes](https://yoloabdo.com/blog/angry-nona-1-7-release-notes/): 60-second shh-only Night 1, 75-second Nights 2 and 3, Nanny shop hints on the title screen, and sound, VoiceOver, and large-text polish
 - [1.8 release notes](https://yoloabdo.com/blog/angry-nona-1-8-release-notes/): Nights 5 to 8 free, one-tap mute beside Pause, 1.5 seconds of breathing room after switching apps, easier intro skip, and iPhone Duo and iPad layouts
-- [Best offline ad-free iPhone games (2026, Arabic)](https://yoloabdo.com/blog/best-offline-adfree-iphone-games/): verified comparison of 8 offline iPhone games with zero third-party ads (including Angry Nona, Baba Abdo, Capybara Rush, ColorTalk, DATA WING, Polytopia, Alto's Odyssey, and Stardew Valley)
+- [Best offline ad-free iPhone games (2026, Arabic)](https://yoloabdo.com/blog/best-offline-adfree-iphone-games/): verified comparison of 7 offline iPhone games with zero third-party ads (including Angry Nona, Baba Abdo, ColorTalk, DATA WING, Polytopia, Alto's Odyssey, and Stardew Valley)
 
 ## Key Features
 

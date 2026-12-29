@@ -35,7 +35,6 @@ Rule: each post makes only claims that the app or its page supports. Check a fea
 | App | Idea | Evidence |
 | --- | --- | --- |
 | Angry Nona | Babysitting games on iPhone in 2026 (nostalgia for DS-era games) | autocomplete "babysitting game ds", "babysitting game 2000s", "nanny simulator game" |
-| Capybara Rush | Cozy capybara games on iPhone (free, offline) | autocomplete "capybara games free", "for kids", "capybara game app" |
 | Baba Abdo | لعبة طبخ بدون نت للآيفون | autocomplete "لعبة طبخ بدون نت". Check offline play in the game first. |
 | ColorTalk | Arabic alphabet coloring for kids | autocomplete "تطبيق تلوين للاطفال". ColorTalk has an Arabic Letters book. |
 | Dev (DiskSage, SiblingApps) | Git worktrees with Claude Code: create, clean up, fix "branch used by worktree" | autocomplete "git worktrees claude code", "git worktree prune"; GSC "git cannot delete branch used by worktree" |
