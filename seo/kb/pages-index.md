@@ -25,7 +25,6 @@ Last verified: 2026-11-24
 | `blog/hona-elqahra-1-2-release-notes/index.html` | `/blog/hona-elqahra-1-2-release-notes/` | `quran radio live activity dynamic island` | `brand-ssot`, Lock Screen & Dynamic Island Live Activities, stream failover, upper-40% internal links | 4/5 |
 | `angry-nona/index.html` | `/angry-nona/` | `nanny game for iphone` | `brand-ssot`, 25 nights + Endless, real gameplay screens | 3/5 |
 | `baba-abdo/index.html` | `/baba-abdo/` | `لعبة طبخ كشري للايفون` | `brand-ssot`, 7-day story, 16 neighbors, SpriteKit screenshots | 3/5 |
-| `capybara-rush/index.html` | `/capybara-rush/` | `capybara reflex game iphone` | `brand-ssot`, 30-second rounds, Game Center screenshots | 3/5 |
 | `drive-town/index.html` | `/drive-town/` | `dutch car theory exam practice english` | `brand-ssot`, 24 lessons, 193 questions, 61 hazard clips, 115 Dutch terms | 4/5 |
 | `drive-town/guide/index.html` | `/drive-town/guide/` | `dutch car theory exam guide english` | `brand-ssot`, RVV 1990 citations, 115 Dutch exam terms | 4/5 |
 | `surfing/index.html` | `/surfing/` | `how surfing works interactive 3d` | `brand-ssot`, live interactive WebGL wave simulation | 3/5 |

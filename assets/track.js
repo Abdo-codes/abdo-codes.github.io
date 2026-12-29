@@ -7,7 +7,6 @@
         '6759179587': 'Sajdah',
         '6760623633': 'Tally',
         '6760822504': 'Tateemi',
-        '6766263673': 'Capybara Rush',
         '6776169783': 'Wi-Fi QR',
         '6819626561': 'Angry Nona',
         '6768992579': 'ColorTalk',
@@ -63,7 +62,7 @@
     // Only product landing pages, excluding support, privacy, and browser tools.
     var productNames = {
         'sajda': APPS['6759179587'], 'tally': APPS['6760623633'], 'tateemi': APPS['6760822504'],
-        'capybara-rush': APPS['6766263673'], 'wifi-qr': APPS['6776169783'],
+        'wifi-qr': APPS['6776169783'],
         'angry-nona': APPS['6819626561'], 'colortalk': APPS['6768992579'],
         'swingcoach': APPS['6806616079'], 'nightcap-awake': APPS['6769450957'],
         'baba-abdo': APPS['6821673461'], 'hona-elqahra': APPS['6831580861'],

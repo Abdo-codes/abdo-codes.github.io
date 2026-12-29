@@ -21,7 +21,7 @@ BRANDS = {
     "Tally": r"tally(?: app| scoreboard| score keeper|: score)",
     "Hourglass": r"hourglass: simple sand timer",
     **{name: name for name in ("Nightcap Awake", "SwingCoach", "ColorTalk", "Drive Town",
-                                "DiskSage", "Capybara Rush", "CalmWave", "LugTune", "Kashfna")},
+                                "DiskSage", "CalmWave", "LugTune", "Kashfna")},
 }
 
 

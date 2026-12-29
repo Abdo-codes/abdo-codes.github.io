@@ -66,7 +66,6 @@ APP_ROUTE_MAP = {
     "ColorTalk": ["/colortalk/"],
     "Tally": ["/tally/"],
     "Angry Nona": ["/angry-nona/", "/angry-nona/ar/"],
-    "Swipe The Capybara": ["/capybara-rush/"],
     "Autobees Complete": ["/autobees-complete/"],
 }
 

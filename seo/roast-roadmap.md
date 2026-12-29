@@ -19,4 +19,4 @@ Verdict: Strong technical foundation, but contradictory app facts in `llms.txt` 
 - `images/og-home.jpg` and `images/og-apps.jpg` still depict 5 app icons (regenerate when convenient with current 11-app lineup).
 - 11 pages lack a `<main>` landmark wrapper (`colortalk/`, `tally/`, `tateemi/`, `surfing/`, legal/support subpages).
 - `sajda/fr/` and `sajda/sv/` use the loanword "Support" in footer links and English text in the "More Apps" cards at the bottom.
-- Some older release-note blog posts have 61-67 char titles or 162-175 char descriptions (`blog/sajdah-ayah-word-tracking/`, `blog/capybara-rush-1-5-release-notes/`, `blog/wifi-qr-story/`).
+- Some older release-note blog posts have 61-67 char titles or 162-175 char descriptions (`blog/sajdah-ayah-word-tracking/`, `blog/wifi-qr-story/`).
