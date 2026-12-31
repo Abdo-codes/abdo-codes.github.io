@@ -68,7 +68,7 @@ export function deferredLimit(from, target) {
 // Assign by reader task, including translated slugs. Reassess new families in the fortnightly audit.
 const topics = [
   ['wifi', /wifi|wlan|hotspot/],
-  ['games', /nona|baba-abdo|koshary|iphone-games|games-iphone|colortalk|autobees/],
+  ['games', /nona|baba-abdo|koshary|iphone-games|games-iphone|colortalk|autobees|tide-toss|bingo-caller/],
   ['developer', /worktree|xcode|mac-awake|swiftui|nightcap|disksage/],
   ['kettlebell', /swing|kettlebell/],
   ['quran', /sajda|quran|hona-elqahra/],
