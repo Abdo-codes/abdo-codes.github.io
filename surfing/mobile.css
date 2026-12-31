@@ -59,9 +59,29 @@
 
 /* narrow phones: brand on its own row, the four actions underneath */
 @media (max-width: 440px) and (min-height: 521px) {
-  .brand { top: 12px; left: 14px; }
+  .brand { top: 9px; left: 14px; }
   .top-actions { top: 42px; left: 10px; right: auto; }
   .tilt-chip { top: 96px; }
+}
+
+/* Allow the title and maker link to share the top line on the smallest phones. */
+@media (max-width: 349px) and (min-height: 521px) {
+  .brand { left: 10px; gap: 5px; font-size: 15px; }
+  .brand svg { width: 18px; height: 14px; }
+}
+
+/* A short window keeps all four buttons on the title row. */
+@media (max-width: 414px) and (max-height: 520px) {
+  .brand { top: 8px; left: 10px; right: 216px; height: 44px; font-size: 15px; line-height: 1.12; }
+  .brand svg { display: none; }
+}
+
+/* Keep the Surf and Film labels when the full toolbar would cover the byline. */
+@media (760px < width <= 940px) and (height > 520px) {
+  .top-actions { gap: 6px; }
+  .top-actions .btn { padding: 0 11px; height: 44px; }
+  .top-actions :is(#btn-record, #btn-sound) { width: 44px; padding: 0; justify-content: center; font-size: 17px; }
+  .top-actions :is(#btn-record, #btn-sound) .txt { display: none; }
 }
 
 /* landscape phone: caption panel on the left, scene on the right */
