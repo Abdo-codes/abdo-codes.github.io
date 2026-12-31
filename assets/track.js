@@ -19,7 +19,9 @@
         '6763900018': 'Stampt',
         '6844323353': 'LugTune',
         '6844788638': 'Hourglass',
-        '6848814672': 'CalmWave'
+        '6848814672': 'CalmWave',
+        '6852874428': 'Tide Toss',
+        '6850424957': 'Bingo Caller'
     };
     // Mac App Store apps use media type 12; the iPhone, iPad and Apple TV apps use 8
     var MAC_APPS = { '6769450957': true };
@@ -68,7 +70,7 @@
         'baba-abdo': APPS['6821673461'], 'hona-elqahra': APPS['6831580861'],
         'autotheorie-nl': APPS['6804648233'], 'autobees-complete': APPS['6844300502'],
         'stampt': APPS['6763900018'], 'lugtune': APPS['6844323353'], 'hourglass': APPS['6844788638'],
-        'calmwave': APPS['6848814672'],
+        'calmwave': APPS['6848814672'], 'tide-toss': APPS['6852874428'], 'bingo-caller': APPS['6850424957'],
         'disksage': 'DiskSage', 'drive-town': 'Drive Town', 'kashfna': 'Kashfna'
     };
 

@@ -5,7 +5,7 @@
     <id>https://yoloabdo.com/blog/</id>
     <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/"/>
     <link rel="self" type="application/atom+xml" href="https://yoloabdo.com/blog/feed.xml"/>
-    <updated>2026-12-23T12:00:00Z</updated>
+    <updated>2026-12-31T00:00:00Z</updated>
     <author>
         <name>Abdelrahman Eita</name>
         <uri>https://yoloabdo.com/</uri>
@@ -14,11 +14,41 @@
     <logo>https://yoloabdo.com/apple-touch-icon.png</logo>
 
     <entry xml:lang="en">
+        <title>VaxPage 2.3.0 groups vaccine reminders by visit</title>
+        <id>https://yoloabdo.com/blog/tateemi-2-3-0-release-notes/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/tateemi-2-3-0-release-notes/"/>
+        <published>2026-12-31T00:00:00Z</published>
+        <updated>2026-12-31T00:00:00Z</updated>
+        <category term="Release notes"/>
+        <summary>Tateemi now groups doses due on the same day. See what stays free for existing families and when new families need Lifetime or Weekly.</summary>
+    </entry>
+
+    <entry xml:lang="en">
+        <title>Tally 1.9.0 brings game night to iPad and adds a final undo</title>
+        <id>https://yoloabdo.com/blog/tally-1-9-0-release-notes/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/tally-1-9-0-release-notes/"/>
+        <published>2026-12-31T00:00:00Z</published>
+        <updated>2026-12-31T00:00:00Z</updated>
+        <category term="Release notes"/>
+        <summary>Undo the winning point, find finished two-team games and keep score with an iPad keyboard. Players who had Tally before 1.9 keep full access.</summary>
+    </entry>
+
+    <entry xml:lang="en">
+        <title>CalmWave 1.0.2 checks long contractions before averaging</title>
+        <id>https://yoloabdo.com/blog/calmwave-1-0-2-release-notes/</id>
+        <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/calmwave-1-0-2-release-notes/"/>
+        <published>2026-12-31T00:00:00Z</published>
+        <updated>2026-12-31T00:00:00Z</updated>
+        <category term="Release notes"/>
+        <summary>Forgot to stop the timer? Review a long entry before it affects average duration. Setup includes one contraction and ongoing timing requires full access.</summary>
+    </entry>
+
+    <entry xml:lang="en">
         <title>The 5-1-1 Contraction Rule: How to Time Waves &amp; When to Call</title>
         <id>https://yoloabdo.com/blog/5-1-1-contraction-rule-when-to-call-midwife/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/5-1-1-contraction-rule-when-to-call-midwife/"/>
         <published>2026-12-23T12:00:00Z</published>
-        <updated>2026-12-23T12:00:00Z</updated>
+        <updated>2026-12-31T00:00:00Z</updated>
         <category term="Guide"/>
         <summary>Learn how the 5-1-1 contraction rule works, how to measure start-to-start intervals, when midwives use 4-1-1 or 3-1-1 instead, and what to log before calling.</summary>
     </entry>
@@ -37,27 +67,27 @@
         <id>https://yoloabdo.com/blog/small-offline-iphone-games/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/small-offline-iphone-games/"/>
         <published>2026-12-16T15:00:00Z</published>
-        <updated>2026-12-16T15:00:00Z</updated>
+        <updated>2026-12-31T00:00:00Z</updated>
         <category term="Guide"/>
-        <summary>مساحة الموبايل ضيّقة؟ قارن بين ٣ ألعاب خفيفة وبديل مدفوع، وشوف حجم كل لعبة في متجر آبل المصري وإزاي تراجع مساحتها بعد التنزيل.</summary>
+        <summary>مساحة الموبايل ضيّقة؟ قارن بين ٣ ألعاب خفيفة تحت ١٠٠ ميجا (مجانية ومدفوعة لمرة واحدة)، وشوف حجم كل لعبة في متجر آبل المصري وإزاي تراجع مساحتها بعد التنزيل.</summary>
     </entry>
     <entry xml:lang="en">
-        <title>iPhone Personal Hotspot QR Code for Android (Free Generator)</title>
+        <title>iPhone hotspot QR code for Android | Free generator</title>
         <id>https://yoloabdo.com/blog/iphone-personal-hotspot-qr-code/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/iphone-personal-hotspot-qr-code/"/>
         <published>2026-12-16T15:00:00Z</published>
-        <updated>2026-12-23T12:00:00Z</updated>
+        <updated>2026-12-31T00:00:00Z</updated>
         <category term="Guide"/>
-        <summary>Make a free iPhone Personal Hotspot QR code for Android in seconds—runs locally with no app. Includes exact iPhone Name &amp; Settings tips plus manual steps.</summary>
+        <summary>Make a Personal Hotspot QR code with your iPhone name and hotspot password. Scan it on Android, or use the manual connection steps if the camera can’t join.</summary>
     </entry>
     <entry xml:lang="ar">
-        <title>ألعاب آيفون بتتكلم بالمصري وألعاب للَمّة</title>
+        <title>ألعاب مصرية للموبايل بدون نت وألعاب للّمة على الآيفون</title>
         <id>https://yoloabdo.com/blog/egyptian-iphone-games/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/egyptian-iphone-games/"/>
         <published>2026-12-16T15:00:00Z</published>
-        <updated>2026-12-16T15:00:00Z</updated>
+        <updated>2026-12-31T00:00:00Z</updated>
         <category term="Guide"/>
-        <summary>بتحب حكايات الحارة ولا عايز لعبة للمّة الصحاب؟ شوف أمثلة من الحوار جوه الألعاب، والفرق بين لعبة أحداثها في مصر ولعبة بتتكلم بالمصري.</summary>
+        <summary>اختار لعبة آيفون بتتكلم بالمصري. حضّر طلبات كشري بابا عبده أو جرّب ٢٥ ليلة مجانية في سكّت النونة، وشوف الفرق بين اللعب الفردي وألعاب اللمّة.</summary>
     </entry>
     <entry xml:lang="en">
         <title>How to clean up Codex and Claude Code worktrees safely</title>
@@ -73,7 +103,7 @@
         <id>https://yoloabdo.com/blog/offline-iphone-games-for-travel/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/offline-iphone-games-for-travel/"/>
         <published>2026-12-16T15:00:00Z</published>
-        <updated>2026-12-16T15:00:00Z</updated>
+        <updated>2026-12-31T00:00:00Z</updated>
         <category term="Guide"/>
         <summary>اختار لعبة للطابور، ولعبة تقدر تكمّلها على الصامت. جرّب وضع الطيران في البيت عشان تعرف إيه اللي هيشتغل وإيه اللي هيحتاج نت.</summary>
     </entry>
@@ -96,13 +126,13 @@
         <summary>جرّب أول دور مع طفلك، وراجع الإعلانات والمشتريات واللعب من غير نت في أربع تطبيقات. ومعاهم لعبة حروف تلعبوها سوا وخطوات الوصول الموجّه.</summary>
     </entry>
     <entry xml:lang="en">
-        <title>Fix "cannot delete branch used by worktree" in Git (3 Steps)</title>
+        <title>Git “cannot delete branch used by worktree” error | Fix</title>
         <id>https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/git-cannot-delete-branch-used-by-worktree/"/>
         <published>2026-12-16T15:00:00Z</published>
-        <updated>2026-12-23T12:00:00Z</updated>
+        <updated>2026-12-31T00:00:00Z</updated>
         <category term="Guide"/>
-        <summary>Fix Git's "cannot delete branch used by worktree" error safely: inspect git worktree list, detach or remove the checkout, prune missing paths, and delete.</summary>
+        <summary>Find the checkout holding a Git branch, switch or detach there, then retry deletion. See what to do if the path in the error no longer exists.</summary>
     </entry>
     <entry>
         <title>Baba Abdo 1.3: Two Full Weeks of Story, Subtitles and Live Cairo Radio</title>
@@ -145,13 +175,13 @@
     </entry>
 
     <entry>
-        <title>أفضل ألعاب بدون إعلانات وبدون نت للآيفون (2026) — مقارنة 7 ألعاب حقيقية</title>
+        <title>٧ ألعاب بدون نت وبدون إعلانات للآيفون في ٢٠٢٦</title>
         <id>https://yoloabdo.com/blog/best-offline-adfree-iphone-games/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/best-offline-adfree-iphone-games/"/>
         <published>2026-12-08T13:30:00Z</published>
-        <updated>2026-12-13T08:45:00Z</updated>
+        <updated>2026-12-31T00:00:00Z</updated>
         <category term="Comparison"/>
-        <summary>مقارنة موثقة لـ 7 ألعاب للآيفون والآيباد بدون إعلانات وبدون إنترنت في 8 ديسمبر 2026 (كشري بابا عبده، DATA WING، ColorTalk للأطفال، سكّت النونة، Polytopia، Alto's Odyssey، Stardew Valley) مع كشف مثال موثق لفخ Remove Ads وتتبع الإعلانات.</summary>
+        <summary>قارن ٧ ألعاب آيفون بدون نت أو إعلانات حسب الحجم واللغة والسعر. منها كشري بابا عبده وسكّت النونة مجانًا، وتلوين الحروف العربية للأطفال في ColorTalk.</summary>
     </entry>
 
     <entry>
@@ -365,33 +395,33 @@
     </entry>
 
     <entry>
-        <title>git worktree remove: Delete the Folder, Keep the Branch</title>
+        <title>How to remove a Git worktree and keep the branch</title>
         <id>https://yoloabdo.com/blog/git-worktree-remove-keep-branch/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/git-worktree-remove-keep-branch/"/>
         <published>2026-11-21T14:00:00Z</published>
-        <updated>2026-12-23T12:00:00Z</updated>
+        <updated>2026-12-31T00:00:00Z</updated>
         <category term="Developer"/>
-        <summary>Copy-paste git worktree remove commands to delete a checkout and keep its branch, avoid silent .env loss, handle locked worktrees, and batch-clean.</summary>
+        <summary>Use git worktree remove to delete a checkout and keep its branch. Check ignored files like .env first, then learn when to use prune for a missing folder.</summary>
     </entry>
 
     <entry>
-        <title>Delete Xcode DerivedData Safely: Path, Command &amp; What to Keep</title>
+        <title>Is Xcode DerivedData safe to delete? Path and steps</title>
         <id>https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/"/>
         <published>2026-11-21T13:00:00Z</published>
-        <updated>2026-12-23T12:00:00Z</updated>
+        <updated>2026-12-31T00:00:00Z</updated>
         <category term="Developer"/>
-        <summary>Yes, Xcode DerivedData is safe to delete. Copy the exact path and rm command, see what Xcode rebuilds, and check which ~/Library/Developer folders to keep.</summary>
+        <summary>Find Xcode’s DerivedData folder, clear one project’s build cache and see what Xcode recreates. Keep your archives, simulator data and local work safe.</summary>
     </entry>
 
     <entry>
-        <title>100 Kettlebell Swings a Day for a Month: Results &amp; Plan</title>
+        <title>100 kettlebell swings a day for a month | 30-day results</title>
         <id>https://yoloabdo.com/blog/100-kettlebell-swings-a-day/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/100-kettlebell-swings-a-day/"/>
         <published>2026-11-21T12:00:00Z</published>
-        <updated>2026-12-10T12:00:00Z</updated>
+        <updated>2026-12-31T00:00:00Z</updated>
         <category term="Guide"/>
-        <summary>What happens after 100 kettlebell swings a day for a month: honest tester results, how to pick your bell weight, 30-day &amp; 100-day plans, and back safety.</summary>
+        <summary>What changed after a month of 100 swings a day? Compare testers’ reports on stamina and soreness, then see how to split 100 reps and choose a weight.</summary>
     </entry>
 
     <entry>
@@ -595,13 +625,13 @@
     </entry>
 
     <entry>
-        <title>How to Show a Wi-Fi QR Code on iPhone (iOS 18+ &amp; Android)</title>
+        <title>How to share Wi-Fi by QR code on iPhone and Android</title>
         <id>https://yoloabdo.com/blog/share-wifi-qr-code-iphone/</id>
         <link rel="alternate" type="text/html" href="https://yoloabdo.com/blog/share-wifi-qr-code-iphone/"/>
         <published>2026-11-01T12:00:00Z</published>
-        <updated>2026-12-23T12:00:00Z</updated>
+        <updated>2026-12-31T00:00:00Z</updated>
         <category term="Guide"/>
-        <summary>Show a Wi-Fi QR code on iPhone in 4 taps with Passwords (iOS 18+)—no app needed. Scan from Android, fix missing QR buttons, or print a free guest card.</summary>
+        <summary>On iOS 18 or later, open Passwords, tap Wi-Fi, choose your network and show its QR code. See how Android guests scan it and what to do for a hotspot.</summary>
     </entry>
 
     <entry>
