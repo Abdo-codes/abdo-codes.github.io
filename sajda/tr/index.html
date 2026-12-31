@@ -68,346 +68,153 @@
     <script src="/assets/track.js" defer></script>
     <script src="/sajda/assets/sajda.js" defer></script>
 </head>
-<body class="theme-ramadan">
-    <a class="skip-link" href="#main" data-i18n="skipToContent">İçeriğe geç</a>
-    <div class="orb orb-1"></div>
-    <div class="orb orb-2"></div>
-    <div class="orb orb-3"></div>
-
-    <div class="page-content">
-        <nav class="lang-bar" aria-label="Site">
-            <div class="top-links">
-                <a href="/">yoloabdo.com</a>
-                <a href="/blog/sajdah-1-7-4-release-notes/" data-i18n="footerNotes">Sürüm notları</a>
-                <a href="/blog/" data-i18n="footerBlog">Blog</a>
-            </div>
-            <div class="nav-actions">
-                <a class="nav-cta" href="https://apps.apple.com/app/id6759179587" target="_blank" rel="noopener" data-cta="nav" data-i18n="navGetApp">Apple TV'ye İndir</a>
-                <button class="lang-btn" id="lang-toggle" aria-label="Change language" aria-haspopup="true" aria-expanded="false">
+<body class="theme-ramadan"> <a class="skip-link" href="#main" data-i18n="skipToContent">İçeriğe geç</a> <div class="orb orb-1"></div> <div class="orb orb-2"></div> <div class="orb orb-3"></div> <div class="page-content"> <nav class="lang-bar" aria-label="Site"> <div class="top-links">
+                <a href="/">yoloabdo.com</a> <a href="/blog/sajdah-1-7-4-release-notes/" data-i18n="footerNotes">Sürüm notları</a> <a href="/blog/" data-i18n="footerBlog">Blog</a> </div> <div class="nav-actions">
+                <a class="nav-cta" href="https://apps.apple.com/app/id6759179587" target="_blank" rel="noopener" data-cta="nav" data-i18n="navGetApp">Apple TV'ye İndir</a> <button class="lang-btn" id="lang-toggle" aria-label="Change language" aria-haspopup="true" aria-expanded="false">
                     <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 17.93c-3.95-.49-7-3.85-7-7.93 0-.62.08-1.21.21-1.79L9 15v1c0 1.1.9 2 2 2v1.93zm6.9-2.54c-.26-.81-1-1.39-1.9-1.39h-1v-3c0-.55-.45-1-1-1H8v-2h2c.55 0 1-.45 1-1V7h2c1.1 0 2-.9 2-2v-.41c2.93 1.19 5 4.06 5 7.41 0 2.08-.8 3.97-2.1 5.39z"/></svg>
-                    <span id="current-lang-label">Türkçe</span>
-                </button>
-            </div>
-            <div class="lang-dropdown" id="lang-dropdown">
-                <a class="lang-option" href="/sajda/" hreflang="en" lang="en">English</a>
-                <a class="lang-option" href="/sajda/ar/" hreflang="ar" lang="ar">العربية</a>
-                <a class="lang-option active" href="/sajda/tr/" aria-current="true" hreflang="tr" lang="tr">Türkçe</a>
-                <a class="lang-option" href="/sajda/fr/" hreflang="fr" lang="fr">Français</a>
-                <a class="lang-option" href="/sajda/es/" hreflang="es" lang="es">Español</a>
-                <a class="lang-option" href="/sajda/ur/" hreflang="ur" lang="ur">اردو</a>
-                <a class="lang-option" href="/sajda/bn/" hreflang="bn" lang="bn">বাংলা</a>
-                <a class="lang-option" href="/sajda/id/" hreflang="id" lang="id">Bahasa Indonesia</a>
-                <a class="lang-option" href="/sajda/ru/" hreflang="ru" lang="ru">Русский</a>
-                <a class="lang-option" href="/sajda/sv/" hreflang="sv" lang="sv">Svenska</a>
-                <a class="lang-option" href="/sajda/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a>
-            </div>
-        </nav>
-
+                    <span id="current-lang-label">Türkçe</span> </button> </div> <div class="lang-dropdown" id="lang-dropdown"> <a class="lang-option" href="/sajda/" hreflang="en" lang="en">English</a> <a class="lang-option" href="/sajda/ar/" hreflang="ar" lang="ar">العربية</a>
+                <a class="lang-option active" href="/sajda/tr/" aria-current="true" hreflang="tr" lang="tr">Türkçe</a> <a class="lang-option" href="/sajda/fr/" hreflang="fr" lang="fr">Français</a> <a class="lang-option" href="/sajda/es/" hreflang="es" lang="es">Español</a>
+                <a class="lang-option" href="/sajda/ur/" hreflang="ur" lang="ur">اردو</a> <a class="lang-option" href="/sajda/bn/" hreflang="bn" lang="bn">বাংলা</a> <a class="lang-option" href="/sajda/id/" hreflang="id" lang="id">Bahasa Indonesia</a>
+                <a class="lang-option" href="/sajda/ru/" hreflang="ru" lang="ru">Русский</a> <a class="lang-option" href="/sajda/sv/" hreflang="sv" lang="sv">Svenska</a> <a class="lang-option" href="/sajda/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a> </div> </nav>
         <main id="main">
-        <header class="hero hero-ramadan" id="top">
-            <div class="sky" aria-hidden="true">
-                <div class="moon"></div>
-                <div class="lanterns">
+        <header class="hero hero-ramadan" id="top"> <div class="sky" aria-hidden="true"> <div class="moon"></div> <div class="lanterns">
                     <div class="lantern"><i style="height:26px"></i><svg width="26" height="42" viewBox="0 0 30 48"><path d="M15 0 L22 8 H8 Z" fill="#e8c374"/><rect x="6" y="8" width="18" height="30" rx="7" fill="#f2b84b" opacity=".92"/><rect x="10" y="12" width="10" height="22" rx="4" fill="#fff1c6"/><path d="M8 38 H22 L15 48 Z" fill="#e8c374"/></svg></div>
                     <div class="lantern"><i style="height:56px"></i><svg width="22" height="35" viewBox="0 0 30 48"><path d="M15 0 L22 8 H8 Z" fill="#e8c374"/><rect x="6" y="8" width="18" height="30" rx="7" fill="#e9925a" opacity=".92"/><rect x="10" y="12" width="10" height="22" rx="4" fill="#ffe3c4"/><path d="M8 38 H22 L15 48 Z" fill="#e8c374"/></svg></div>
                     <div class="lantern"><i style="height:18px"></i><svg width="24" height="38" viewBox="0 0 30 48"><path d="M15 0 L22 8 H8 Z" fill="#e8c374"/><rect x="6" y="8" width="18" height="30" rx="7" fill="#f2b84b" opacity=".92"/><rect x="10" y="12" width="10" height="22" rx="4" fill="#fff1c6"/><path d="M8 38 H22 L15 48 Z" fill="#e8c374"/></svg></div>
-                </div>
-            </div>
-            <div class="hero-grid">
-                <div class="hero-copy">
+                </div> </div> <div class="hero-grid"> <div class="hero-copy">
                     <a class="news-pill hero-anim hero-anim-1" id="ramadan-pill" href="#whats-new"><b id="ramadan-count">2.1</b> <span id="ramadan-label" data-i18n="heroRamadanPill">Ramazan 1448 için hazır</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
-                    <span hidden id="tpl-days" data-i18n="heroDaysTpl">{n} gün</span>
-                    <span hidden id="tpl-until" data-i18n="heroUntilTpl">Ramazan {y}'e kalan</span>
-                    <span hidden id="tpl-night" data-i18n="heroNightTpl">{n}. Gece</span>
-                    <span hidden id="tpl-mubarak" data-i18n="heroMubarak">Ramazan Mübarek</span>
-                    <span hidden id="tpl-copied" data-i18n="copiedBtn">Kopyalandı!</span>
-                    <h1 class="hero-anim hero-anim-2">
+                    <span hidden id="tpl-days" data-i18n="heroDaysTpl">{n} gün</span> <span hidden id="tpl-until" data-i18n="heroUntilTpl">Ramazan {y}'e kalan</span> <span hidden id="tpl-night" data-i18n="heroNightTpl">{n}. Gece</span>
+                    <span hidden id="tpl-mubarak" data-i18n="heroMubarak">Ramazan Mübarek</span> <span hidden id="tpl-copied" data-i18n="copiedBtn">Kopyalandı!</span> <h1 class="hero-anim hero-anim-2">
                         <span class="eyebrow"><img src="/sajda/app-icon.webp" alt="" width="34" height="34"><span><span class="brand">Sajdah</span> — <span data-i18n="heroEyebrow">Yerel Apple TV Uygulaması · AirPlay Gerekmez</span></span></span>
-                        <span class="h1-main" data-i18n="heroRamadanTitle">Apple TV'de Kur'an, Namaz Vakitleri ve Ramazan</span>
-                    </h1>
-                    <p class="tagline hero-anim hero-anim-3" data-i18n="heroRamadanSub">200+ kari, ücretsiz beş vakit namaz, canlı İftar ve Sahur geri sayımı, Ailece Hıfz, Hızlı Tefsir ve 13 ezan sesi — oturma odanızdaki TV için yerel olarak tasarlandı.</p>
-                    <div class="hero-anim hero-anim-4">
+                        <span class="h1-main" data-i18n="heroRamadanTitle">Apple TV'de Kur'an, Namaz Vakitleri ve Ramazan</span> </h1>
+                    <p class="tagline hero-anim hero-anim-3" data-i18n="heroRamadanSub">200+ kari, ücretsiz beş vakit namaz, canlı İftar ve Sahur geri sayımı, Ailece Hıfz, Hızlı Tefsir ve 13 ezan sesi — oturma odanızdaki TV için yerel olarak tasarlandı.</p> <div class="hero-anim hero-anim-4">
                         <div class="cta-row">
                             <a href="https://apps.apple.com/app/id6759179587" target="_blank" rel="noopener" class="appstore-link" data-cta="hero" aria-label="Sajdah — App Store&#x27;dan edinin"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/tr-tr" alt="App Store&#x27;dan edinin" width="162" height="54"></a>
-                            <a class="hero-secondary-btn" href="#prayer"><span data-i18n="heroSeePrayer">Namaz Ekranını Gör</span> <span class="arrow" aria-hidden="true">&rarr;</span></a>
-                        </div>
-                        <div class="tv-install-bar">
+                            <a class="hero-secondary-btn" href="#prayer"><span data-i18n="heroSeePrayer">Namaz Ekranını Gör</span> <span class="arrow" aria-hidden="true">&rarr;</span></a> </div> <div class="tv-install-bar">
                             <span class="tv-install-text"><span data-i18n="installHintPre">iPhone veya Mac'te misiniz? Apple TV'de App Store'u açıp şunu arayın:</span> <strong>Sajdah</strong> <span data-i18n="installHintPost">— ücretsiz, reklamsız, hesap gerekmez.</span></span>
-                            <button type="button" class="copy-name-btn" data-copy-text="Sajdah">
-                                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
-                                <span class="copy-label" data-i18n="copyBtn">"Sajdah" Kopyala</span>
-                            </button>
-                        </div>
-                        <p class="hero-trust" data-i18n="heroNote">Ücretsiz indir · Apple TV (tvOS 17+) · Reklamsız · 11 dil</p>
-                    </div>
-                </div>
-                <div class="tv-showcase hero-anim hero-anim-3">
-                    <div class="tv-ambilight" aria-hidden="true"></div>
-                    <div class="tv-frame">
+                            <button type="button" class="copy-name-btn" data-copy-text="Sajdah"> <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                                <span class="copy-label" data-i18n="copyBtn">"Sajdah" Kopyala</span> </button> </div> <p class="hero-trust" data-i18n="heroNote">Ücretsiz indir · Apple TV (tvOS 17+) · Reklamsız · 11 dil</p> </div> </div> <div class="tv-showcase hero-anim hero-anim-3">
+                    <div class="tv-ambilight" aria-hidden="true"></div> <div class="tv-frame">
                         <img id="hero-tv-img" src="/sajda/screenshots/sajdah-prayer-screen-horizon-apple-tv-1280.webp" srcset="/sajda/screenshots/sajdah-prayer-screen-horizon-apple-tv-640.webp 640w, /sajda/screenshots/sajdah-prayer-screen-horizon-apple-tv-1280.webp 1280w" sizes="(max-width: 960px) 92vw, 560px" width="1280" height="720" fetchpriority="high" data-i18n-alt="altHorizon" alt="Apple TV&#x27;de Sajdah Ufuk Namaz Ekranı: gün boyunca değişen canlı gökyüzü ve güneş yayı üzerinde altı vakit">
-                    </div>
-                    <div class="tv-tabs" role="tablist" aria-label="Sajdah 2.1 Apple TV screens" data-tv-switcher="hero-tv-img">
+                    </div> <div class="tv-tabs" role="tablist" aria-label="Sajdah 2.1 Apple TV screens" data-tv-switcher="hero-tv-img">
                         <button type="button" class="tv-tab" role="tab" aria-selected="true" tabindex="0" data-img-1280="/sajda/screenshots/sajdah-prayer-screen-horizon-apple-tv-1280.webp" data-img-640="/sajda/screenshots/sajdah-prayer-screen-horizon-apple-tv-640.webp" data-i18n-alt="altHorizon" data-alt="Apple TV&#x27;de Sajdah Ufuk Namaz Ekranı: gün boyunca değişen canlı gökyüzü ve güneş yayı üzerinde altı vakit" data-i18n="tabPrayerScreen">Namaz Ekranı</button>
                         <button type="button" class="tv-tab" role="tab" aria-selected="false" tabindex="-1" data-img-1280="/sajda/screenshots/sajdah-ramadan-iftar-countdown-apple-tv-1280.webp" data-img-640="/sajda/screenshots/sajdah-ramadan-iftar-countdown-apple-tv-640.webp" data-i18n-alt="altIftar" data-alt="Apple TV&#x27;de Sajdah 2.1 Ramazan Modu: canlı İftar geri sayımı, beş vakit namaz ve günün ayeti" data-i18n="tabIftar">Ramazan İftarı</button>
                         <button type="button" class="tv-tab" role="tab" aria-selected="false" tabindex="-1" data-img-1280="/sajda/screenshots/sajdah-ramadan-suhoor-countdown-apple-tv-1280.webp" data-img-640="/sajda/screenshots/sajdah-ramadan-suhoor-countdown-apple-tv-640.webp" data-i18n-alt="altSuhoor" data-alt="Apple TV&#x27;de Sajdah 2.1 Sahur geri sayımı, İmsak vakti ve günün ayeti" data-i18n="tabSuhoor">Sahur</button>
                         <button type="button" class="tv-tab" role="tab" aria-selected="false" tabindex="-1" data-img-1280="/sajda/screenshots/sajdah-playlists-friday-alkahf-apple-tv-1280.webp" data-img-640="/sajda/screenshots/sajdah-playlists-friday-alkahf-apple-tv-640.webp" data-i18n-alt="altPlaylists" data-alt="Apple TV&#x27;de Sajdah Çalma Listeleri: Cuma Kehf ve uyku tilavetleri" data-i18n="tabPlaylists">Çalma Listeleri</button>
                         <button type="button" class="tv-tab" role="tab" aria-selected="false" tabindex="-1" data-img-1280="/sajda/screenshots/sajdah-morning-adhkar-apple-tv-1280.webp" data-img-640="/sajda/screenshots/sajdah-morning-adhkar-apple-tv-640.webp" data-i18n-alt="altAdhkar" data-alt="Apple TV&#x27;de Sajdah tam ekran Sabah Ezkarı, sayaç ve otomatik ilerleme" data-i18n="tabAdhkar">Ezkar</button>
-                    </div>
-                </div>
-            </div>
-        </header>
-
-        <section class="section whats-new" id="whats-new" aria-labelledby="new-title">
-            <span class="version-tag fade-in" data-i18n="versionTag">Sürüm 2.1</span>
-            <h2 class="section-heading section-heading-decorated fade-in" id="new-title" data-i18n="newTitle">Sajdah 2.1 Yenilikleri</h2>
-            <p class="section-intro fade-in" data-i18n="newIntro">Oturma odanızda Ramazan 1448 için hazır: Ailece Hıfz, Çalma Listeleri, Hızlı Tefsir ve artık herkes için ücretsiz namaz vakitleri.</p>
-
-            <div class="bento-media-grid">
-                <article class="card media-card fade-in">
-                    <div class="media-card-shot">
+                    </div> </div> </div> </header>
+        <section class="section whats-new" id="whats-new" aria-labelledby="new-title"> <span class="version-tag fade-in" data-i18n="versionTag">Sürüm 2.1</span> <h2 class="section-heading section-heading-decorated fade-in" id="new-title" data-i18n="newTitle">Sajdah 2.1 Yenilikleri</h2>
+            <p class="section-intro fade-in" data-i18n="newIntro">Oturma odanızda Ramazan 1448 için hazır: Ailece Hıfz, Çalma Listeleri, Hızlı Tefsir ve artık herkes için ücretsiz namaz vakitleri.</p> <div class="bento-media-grid">
+                <article class="card media-card fade-in"> <div class="media-card-shot">
                         <img src="/sajda/screenshots/sajdah-ramadan-suhoor-countdown-apple-tv-1280.webp" srcset="/sajda/screenshots/sajdah-ramadan-suhoor-countdown-apple-tv-640.webp 640w, /sajda/screenshots/sajdah-ramadan-suhoor-countdown-apple-tv-1280.webp 1280w" sizes="(max-width: 768px) 92vw, 480px" width="1280" height="720" loading="lazy" data-i18n-alt="altSuhoor" alt="Apple TV&#x27;de Sajdah 2.1 Sahur geri sayımı, İmsak vakti ve günün ayeti">
-                    </div>
-                    <div class="media-card-body">
-                        <span class="kicker" data-i18n="kickerRamadan">2.1'de Ücretsiz · Ramazan 1448</span>
-                        <h3 data-i18n="newRamadanTitle">Ramazan Oturma Odası Modu</h3>
-                        <p data-i18n="newRamadanDesc">Bugün, Top Shelf ve ücretsiz Horizon Namaz Ekranında canlı İftar ve Sahur geri sayımı, Akşam ezanına 10 dakika kala otomatik İftar Duası, tek tuşla 30 günlük Hatim ve Mekke'den canlı Teravih.</p>
-                    </div>
+                    </div> <div class="media-card-body"> <span class="kicker" data-i18n="kickerRamadan">2.1'de Ücretsiz · Ramazan 1448</span> <h3 data-i18n="newRamadanTitle">Ramazan Oturma Odası Modu</h3>
+                        <p data-i18n="newRamadanDesc">Bugün, Top Shelf ve ücretsiz Horizon Namaz Ekranında canlı İftar ve Sahur geri sayımı, Akşam ezanına 10 dakika kala otomatik İftar Duası, tek tuşla 30 günlük Hatim ve Mekke'den canlı Teravih.</p> </div>
                 </article>
-                <article class="card media-card fade-in">
-                    <div class="media-card-shot">
+                <article class="card media-card fade-in"> <div class="media-card-shot">
                         <img src="/sajda/screenshots/sajdah-playlists-friday-alkahf-apple-tv-1280.webp" srcset="/sajda/screenshots/sajdah-playlists-friday-alkahf-apple-tv-640.webp 640w, /sajda/screenshots/sajdah-playlists-friday-alkahf-apple-tv-1280.webp 1280w" sizes="(max-width: 768px) 92vw, 480px" width="1280" height="720" loading="lazy" data-i18n-alt="altPlaylists" alt="Apple TV&#x27;de Sajdah Çalma Listeleri: Cuma Kehf ve uyku tilavetleri">
-                    </div>
-                    <div class="media-card-body">
-                        <span class="kicker gold" data-i18n="kickerPlaylists">2.1'de Güncellendi · Kişisel Kitaplık</span>
-                        <h3 data-i18n="newPlaylistsTitle">Çalma Listeleri, 1–30 Cüz ve Hızlı Tefsir</h3>
-                        <p data-i18n="newPlaylistsDesc">Hazır başlangıç listelerini (Cuma Kehf, Uyumadan Önce, Rukye) ücretsiz dinleyin, 1–30 Cüzlere atlayın ve Tefsirü'l-Müyesser okuyun; özel çalma listelerini Premium ile oluşturup düzenleyin.</p>
-                    </div>
+                    </div> <div class="media-card-body"> <span class="kicker gold" data-i18n="kickerPlaylists">2.1'de Güncellendi · Kişisel Kitaplık</span> <h3 data-i18n="newPlaylistsTitle">Çalma Listeleri, 1–30 Cüz ve Hızlı Tefsir</h3>
+                        <p data-i18n="newPlaylistsDesc">Hazır başlangıç listelerini (Cuma Kehf, Uyumadan Önce, Rukye) ücretsiz dinleyin, 1–30 Cüzlere atlayın ve Tefsirü'l-Müyesser okuyun; özel çalma listelerini Premium ile oluşturup düzenleyin.</p> </div>
+                </article> </div> <div class="grid-2">
+                <article class="card feature fade-in"> <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
+                    <h3 data-i18n="newHifzTitle">114 surenin tamamında Ailece Hıfz</h3> <p data-i18n="newHifzDesc">Bugün ekranından dinle ve tekrarla yöntemiyle birlikte ezberleyin. İhlas Suresi 1. ayeti ücretsiz deneyin; tüm 114 sureyi Premium ile açın.</p>
                 </article>
-            </div>
-
-            <div class="grid-2">
-                <article class="card feature fade-in">
-                    <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div>
-                    <h3 data-i18n="newHifzTitle">114 surenin tamamında Ailece Hıfz</h3>
-                    <p data-i18n="newHifzDesc">Bugün ekranından dinle ve tekrarla yöntemiyle birlikte ezberleyin. İhlas Suresi 1. ayeti ücretsiz deneyin; tüm 114 sureyi Premium ile açın.</p>
-                </article>
-                <article class="card feature fade-in">
-                    <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-                    <h3 data-i18n="newFreePrayersTitle">Ücretsiz namaz vakitleri ve Horizon</h3>
+                <article class="card feature fade-in"> <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div> <h3 data-i18n="newFreePrayersTitle">Ücretsiz namaz vakitleri ve Horizon</h3>
                     <p data-i18n="newFreePrayersDesc">Beş vakit namaz ve Horizon Namaz Ekranı artık ücretsiz; yerel hilal gözlemine göre Hicri tarihi iki güne kadar ayarlayabilirsiniz.</p>
                 </article>
                 <article class="card feature fade-in">
                     <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.2 19.1 19.1"/></svg></div>
-                    <h3 data-i18n="newLiveTitle">Günlük 60 sn ücretsiz Canlı önizleme</h3>
-                    <p data-i18n="newLiveDesc">Tüm Kur'an Radyo istasyonlarına ve Mekke dahil canlı İslami TV kanallarına göz atın, her gün 60 saniye ücretsiz deneyin.</p>
+                    <h3 data-i18n="newLiveTitle">Günlük 60 sn ücretsiz Canlı önizleme</h3> <p data-i18n="newLiveDesc">Tüm Kur'an Radyo istasyonlarına ve Mekke dahil canlı İslami TV kanallarına göz atın, her gün 60 saniye ücretsiz deneyin.</p>
                 </article>
-                <article class="card feature fade-in">
-                    <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="18" x2="12" y2="21"/></svg></div>
-                    <h3 data-i18n="coreNativeTitle">Yerel tvOS ve Ana Ekran Top Shelf</h3>
-                    <p data-i18n="coreNativeDesc">Apple TV Ana Ekranında dinlemeye devam, günün ayeti ve canlı İftar/namaz geri sayımı — 11 dilde.</p>
-                </article>
-            </div>
-            <p class="center fade-in"><a class="text-link" href="/blog/sajdah-2-1-release-notes/"><span data-i18n="newNotesCta">Sajdah 2.1 sürüm notlarını okuyun</span> <span class="arrow" aria-hidden="true">&rarr;</span></a></p>
+                <article class="card feature fade-in"> <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="18" x2="12" y2="21"/></svg></div>
+                    <h3 data-i18n="coreNativeTitle">Yerel tvOS ve Ana Ekran Top Shelf</h3> <p data-i18n="coreNativeDesc">Apple TV Ana Ekranında dinlemeye devam, günün ayeti ve canlı İftar/namaz geri sayımı — 11 dilde.</p>
+                </article> </div> <p class="center fade-in"><a class="text-link" href="/blog/sajdah-2-1-release-notes/"><span data-i18n="newNotesCta">Sajdah 2.1 sürüm notlarını okuyun</span> <span class="arrow" aria-hidden="true">&rarr;</span></a></p>
         </section>
-
-        <section class="section" id="features" aria-labelledby="features-title">
-            <h2 class="section-heading section-heading-decorated fade-in" id="features-title" data-i18n="featuresTitle">Oturma Odanız İçin Tasarlandı</h2>
-            <p class="section-intro fade-in" data-i18n="featuresIntro">Apple TV ve Siri Remote için sıfırdan tasarlandı — telefon yansıtma veya AirPlay gerekmez.</p>
-
-            <div class="bento-media-grid">
-                <article class="card media-card fade-in">
-                    <div class="media-card-shot">
+        <section class="section" id="features" aria-labelledby="features-title"> <h2 class="section-heading section-heading-decorated fade-in" id="features-title" data-i18n="featuresTitle">Oturma Odanız İçin Tasarlandı</h2>
+            <p class="section-intro fade-in" data-i18n="featuresIntro">Apple TV ve Siri Remote için sıfırdan tasarlandı — telefon yansıtma veya AirPlay gerekmez.</p> <div class="bento-media-grid">
+                <article class="card media-card fade-in"> <div class="media-card-shot">
                         <img src="/sajda/screenshots/sajdah-jumuah-alkahf-today-apple-tv-1280.webp" srcset="/sajda/screenshots/sajdah-jumuah-alkahf-today-apple-tv-640.webp 640w, /sajda/screenshots/sajdah-jumuah-alkahf-today-apple-tv-1280.webp 1280w" sizes="(max-width: 768px) 92vw, 480px" width="1280" height="720" loading="lazy" data-i18n-alt="altToday" alt="Apple TV&#x27;de Sajdah 2.1 Bugün ekranı: Cuma geri sayımı, günün ayeti, Kehf, Hadis ve Namaz Ekranı">
-                    </div>
-                    <div class="media-card-body">
-                        <span class="kicker" data-i18n="kickerToday">Ücretsiz · Günlük Rehber</span>
-                        <h3 data-i18n="coreTodayTitle">Bugün Paneli ve Hatim Takibi</h3>
-                        <p data-i18n="coreTodayDesc">Sıradaki namaz geri sayımı, 114 surelik Hatim takibi, günün ayeti ve hadisi, tek tuşla kaldığınız yerden devam.</p>
-                    </div>
+                    </div> <div class="media-card-body"> <span class="kicker" data-i18n="kickerToday">Ücretsiz · Günlük Rehber</span> <h3 data-i18n="coreTodayTitle">Bugün Paneli ve Hatim Takibi</h3>
+                        <p data-i18n="coreTodayDesc">Sıradaki namaz geri sayımı, 114 surelik Hatim takibi, günün ayeti ve hadisi, tek tuşla kaldığınız yerden devam.</p> </div>
                 </article>
-                <article class="card media-card fade-in">
-                    <div class="media-card-shot">
+                <article class="card media-card fade-in"> <div class="media-card-shot">
                         <img src="/sajda/screenshots/sajdah-morning-adhkar-apple-tv-1280.webp" srcset="/sajda/screenshots/sajdah-morning-adhkar-apple-tv-640.webp 640w, /sajda/screenshots/sajdah-morning-adhkar-apple-tv-1280.webp 1280w" sizes="(max-width: 768px) 92vw, 480px" width="1280" height="720" loading="lazy" data-i18n-alt="altAdhkar" alt="Apple TV&#x27;de Sajdah tam ekran Sabah Ezkarı, sayaç ve otomatik ilerleme">
-                    </div>
-                    <div class="media-card-body">
-                        <span class="kicker" data-i18n="styleFreeBadge">Ücretsiz</span>
-                        <h3 data-i18n="newAutoPaceTitle">Eller serbest Otomatik Ezkar</h3>
-                        <p data-i18n="newAutoPaceDesc">Sabah ve akşam ezkarı sakin bir okuma temposunda kendiliğinden ilerler ya da Siri Remote ile tek tek sayabilirsiniz.</p>
-                    </div>
-                </article>
-            </div>
-
-            <div class="grid-2">
-                <article class="card feature fade-in">
-                    <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
-                    <h3 data-i18n="coreQuranTitle">200+ Kari, Ayet ve Kelime Senkronu</h3>
-                    <p data-i18n="coreQuranDesc">Hafs, Verş ve diğer kıraatler, senkronize Arapça metin, mealler ve kelime kelime vurgulama.</p>
+                    </div> <div class="media-card-body"> <span class="kicker" data-i18n="styleFreeBadge">Ücretsiz</span> <h3 data-i18n="newAutoPaceTitle">Eller serbest Otomatik Ezkar</h3>
+                        <p data-i18n="newAutoPaceDesc">Sabah ve akşam ezkarı sakin bir okuma temposunda kendiliğinden ilerler ya da Siri Remote ile tek tek sayabilirsiniz.</p> </div>
+                </article> </div> <div class="grid-2">
+                <article class="card feature fade-in"> <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg></div>
+                    <h3 data-i18n="coreQuranTitle">200+ Kari, Ayet ve Kelime Senkronu</h3> <p data-i18n="coreQuranDesc">Hafs, Verş ve diğer kıraatler, senkronize Arapça metin, mealler ve kelime kelime vurgulama.</p>
                 </article>
                 <article class="card feature fade-in">
                     <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"/><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"/><circle cx="12" cy="12" r="2"/><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"/><path d="M19.1 4.9C23 8.8 23 15.2 19.1 19.1"/></svg></div>
-                    <h3 data-i18n="coreLiveTitle">Mekke Canlı TV ve Kur'an Radyo</h3>
-                    <p data-i18n="coreLiveDesc">Mekke, Medine ve İslami TV kanallarını izleyin veya canlı ekolayzerli Kur'an radyolarını dinleyin.</p>
+                    <h3 data-i18n="coreLiveTitle">Mekke Canlı TV ve Kur'an Radyo</h3> <p data-i18n="coreLiveDesc">Mekke, Medine ve İslami TV kanallarını izleyin veya canlı ekolayzerli Kur'an radyolarını dinleyin.</p>
                 </article>
-                <article class="card feature fade-in">
-                    <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
-                    <h3 data-i18n="coreHifzTitle">Ezber, Hız ve Uyku Zamanlayıcısı</h3>
-                    <p data-i18n="coreHifzDesc">Tek ayet döngüsü, A-B tekrarı, 0.5x–2x oynatma hızı ve 15–60 dakika veya sure sonu uyku zamanlayıcısı.</p>
+                <article class="card feature fade-in"> <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
+                    <h3 data-i18n="coreHifzTitle">Ezber, Hız ve Uyku Zamanlayıcısı</h3> <p data-i18n="coreHifzDesc">Tek ayet döngüsü, A-B tekrarı, 0.5x–2x oynatma hızı ve 15–60 dakika veya sure sonu uyku zamanlayıcısı.</p>
                 </article>
-                <article class="card feature fade-in">
-                    <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></div>
-                    <h3 data-i18n="coreFontsTitle">6 Kur'an Yazı Tipi ve Manzara Modları</h3>
+                <article class="card feature fade-in"> <div class="feature-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/></svg></div> <h3 data-i18n="coreFontsTitle">6 Kur'an Yazı Tipi ve Manzara Modları</h3>
                     <p data-i18n="coreFontsDesc">Osmanlı, Amiri, Scheherazade, Noto Naskh, Nastaleeq ve Lateef yazı tipleri, Odak/Ambiyans modları ve 6 sakin video sahnesi.</p>
-                </article>
-            </div>
+                </article> </div>
         </section>
-
-        <section class="section" id="prayer" aria-labelledby="prayer-title">
-            <h2 class="prayer-heading fade-in" id="prayer-title" data-i18n="prayerTitle">Namaz Vakitleri, Ezan ve Namaz Ekranı</h2>
-            <p class="section-intro fade-in" data-i18n="prayerIntro">Apple TV'de yerel olarak çalışır — iPhone veya AirPlay gerekmez. Beş vakit namaz ve Horizon Namaz Ekranı ücretsizdir.</p>
-            <div class="grid-2">
-                <article class="card prayer-card fade-in">
-                    <div class="prayer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-                    <h3 data-i18n="prayerAccurate">Ücretsiz Beş Vakit Namaz</h3>
+        <section class="section" id="prayer" aria-labelledby="prayer-title"> <h2 class="prayer-heading fade-in" id="prayer-title" data-i18n="prayerTitle">Namaz Vakitleri, Ezan ve Namaz Ekranı</h2>
+            <p class="section-intro fade-in" data-i18n="prayerIntro">Apple TV'de yerel olarak çalışır — iPhone veya AirPlay gerekmez. Beş vakit namaz ve Horizon Namaz Ekranı ücretsizdir.</p> <div class="grid-2">
+                <article class="card prayer-card fade-in"> <div class="prayer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div> <h3 data-i18n="prayerAccurate">Ücretsiz Beş Vakit Namaz</h3>
                     <p data-i18n="prayerAccurateDesc">Konumunuza göre beş vakit namaz, canlı geri sayım ve yerel hilal gözlemine uyarlanabilen Hicri tarih ücretsiz.</p>
                 </article>
                 <article class="card prayer-card fade-in">
                     <div class="prayer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><line x1="4" y1="21" x2="4" y2="14"/><line x1="4" y1="10" x2="4" y2="3"/><line x1="12" y1="21" x2="12" y2="12"/><line x1="12" y1="8" x2="12" y2="3"/><line x1="20" y1="21" x2="20" y2="16"/><line x1="20" y1="12" x2="20" y2="3"/><line x1="1" y1="14" x2="7" y2="14"/><line x1="9" y1="8" x2="15" y2="8"/><line x1="17" y1="16" x2="23" y2="16"/></svg></div>
-                    <h3 data-i18n="prayerMethodsTitle">15 Cami Hesaplama Yöntemi</h3>
-                    <p data-i18n="prayerMethodsDesc">Diyanet, ISNA, MWL, Ümmü'l-Kura, Mısır ve daha fazlası; Standart/Hanefi İkindi, 48° üstü kısa gece kuralı ve ±30 dk ayarı.</p>
+                    <h3 data-i18n="prayerMethodsTitle">15 Cami Hesaplama Yöntemi</h3> <p data-i18n="prayerMethodsDesc">Diyanet, ISNA, MWL, Ümmü'l-Kura, Mısır ve daha fazlası; Standart/Hanefi İkindi, 48° üstü kısa gece kuralı ve ±30 dk ayarı.</p>
                 </article>
-                <article class="card prayer-card fade-in">
-                    <div class="prayer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
-                    <h3 data-i18n="prayerAthanQiblaTitle">13 Ezan Sesi, Kıble ve İkamet</h3>
-                    <p data-i18n="prayerAthanQiblaDesc">13 güzel sesle ezan ve özel Sabah ezanı, büyük ekranda Kıble yönü ve isteğe bağlı ikamet geri sayımı.</p>
+                <article class="card prayer-card fade-in"> <div class="prayer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg></div>
+                    <h3 data-i18n="prayerAthanQiblaTitle">13 Ezan Sesi, Kıble ve İkamet</h3> <p data-i18n="prayerAthanQiblaDesc">13 güzel sesle ezan ve özel Sabah ezanı, büyük ekranda Kıble yönü ve isteğe bağlı ikamet geri sayımı.</p>
                 </article>
-                <article class="card prayer-card fade-in">
-                    <div class="prayer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div>
-                    <h3 data-i18n="prayerRoomTitle">Namaz Ekranı</h3>
+                <article class="card prayer-card fade-in"> <div class="prayer-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg></div> <h3 data-i18n="prayerRoomTitle">Namaz Ekranı</h3>
                     <p data-i18n="prayerRoomDesc">TV'nizi 11 tam ekran stili ve Liquid Glass Hızlı Kontrol Çubuğu ile OLED korumalı bir namaz saatine dönüştürün. Canlı gökyüzlü Ufuk ücretsiz; Premium tüm 11 stili ve ikamet geri sayımlarını açar.</p>
-                </article>
-            </div>
-
-            <div class="prayer-stage fade-in">
-                <div class="tv-showcase">
-                    <div class="tv-ambilight" aria-hidden="true"></div>
-                    <div class="tv-frame">
+                </article> </div> <div class="prayer-stage fade-in"> <div class="tv-showcase"> <div class="tv-ambilight" aria-hidden="true"></div> <div class="tv-frame">
                         <img id="prayer-tv-img" src="/sajda/screenshots/sajdah-prayer-screen-horizon-apple-tv-1280.webp" srcset="/sajda/screenshots/sajdah-prayer-screen-horizon-apple-tv-640.webp 640w, /sajda/screenshots/sajdah-prayer-screen-horizon-apple-tv-1280.webp 1280w" sizes="(max-width: 768px) 92vw, 800px" width="1280" height="720" loading="lazy" data-i18n-alt="altHorizon" alt="Apple TV&#x27;de Sajdah Ufuk Namaz Ekranı: gün boyunca değişen canlı gökyüzü ve güneş yayı üzerinde altı vakit">
-                    </div>
-                </div>
-                <div class="prayer-style-grid" role="tablist" aria-label="Prayer Screen full-screen styles" data-tv-switcher="prayer-tv-img">
+                    </div> </div> <div class="prayer-style-grid" role="tablist" aria-label="Prayer Screen full-screen styles" data-tv-switcher="prayer-tv-img">
                     <button type="button" class="prayer-style-btn" role="tab" aria-selected="true" tabindex="0" data-img-1280="/sajda/screenshots/sajdah-prayer-screen-horizon-apple-tv-1280.webp" data-img-640="/sajda/screenshots/sajdah-prayer-screen-horizon-apple-tv-640.webp" data-i18n-alt="altHorizon" data-alt="Apple TV&#x27;de Sajdah Ufuk Namaz Ekranı: gün boyunca değişen canlı gökyüzü ve güneş yayı üzerinde altı vakit">
                         <span class="style-head"><strong data-i18n="shotHorizonName">Ufuk</strong><span class="style-badge" data-i18n="styleFreeBadge">Ücretsiz</span></span>
-                        <span class="style-desc" data-i18n="shotHorizonDesc">Günün saatine göre değişen canlı gökyüzü ve güneş yayı üzerinde canlı geri sayım. Herkese ücretsiz.</span>
-                    </button>
+                        <span class="style-desc" data-i18n="shotHorizonDesc">Günün saatine göre değişen canlı gökyüzü ve güneş yayı üzerinde canlı geri sayım. Herkese ücretsiz.</span> </button>
                     <button type="button" class="prayer-style-btn" role="tab" aria-selected="false" tabindex="-1" data-img-1280="/sajda/screenshots/sajdah-prayer-screen-masjid-apple-tv-1280.webp" data-img-640="/sajda/screenshots/sajdah-prayer-screen-masjid-apple-tv-640.webp" data-i18n-alt="altMasjid" data-alt="Apple TV&#x27;de Sajdah Mescid Namaz Ekranı: zümrüt cami panosunda yan yana Ezan ve İkamet vakitleri">
-                        <span class="style-head"><strong data-i18n="shotMasjidName">Mescid</strong></span>
-                        <span class="style-desc" data-i18n="shotMasjidDesc">Canlı saniyeli saat ile yan yana Ezan ve İkamet sütunlarını gösteren zümrüt cami panosu.</span>
-                    </button>
+                        <span class="style-head"><strong data-i18n="shotMasjidName">Mescid</strong></span> <span class="style-desc" data-i18n="shotMasjidDesc">Canlı saniyeli saat ile yan yana Ezan ve İkamet sütunlarını gösteren zümrüt cami panosu.</span> </button>
                     <button type="button" class="prayer-style-btn" role="tab" aria-selected="false" tabindex="-1" data-img-1280="/sajda/screenshots/sajdah-prayer-screen-mihrab-apple-tv-1280.webp" data-img-640="/sajda/screenshots/sajdah-prayer-screen-mihrab-apple-tv-640.webp" data-i18n-alt="altMihrab" data-alt="Apple TV&#x27;de Sajdah Mihrap Namaz Ekranı: altın mihrap kemeri içinde Arapça namaz adı ve geri sayım">
-                        <span class="style-head"><strong data-i18n="shotMihrabName">Mihrap</strong></span>
-                        <span class="style-desc" data-i18n="shotMihrabDesc">Arapça namaz hattını ve canlı geri sayımı çevreleyen altın mimari mihrap kemeri.</span>
-                    </button>
+                        <span class="style-head"><strong data-i18n="shotMihrabName">Mihrap</strong></span> <span class="style-desc" data-i18n="shotMihrabDesc">Arapça namaz hattını ve canlı geri sayımı çevreleyen altın mimari mihrap kemeri.</span> </button>
                     <button type="button" class="prayer-style-btn" role="tab" aria-selected="false" tabindex="-1" data-img-1280="/sajda/screenshots/sajdah-prayer-screen-sanctuary-apple-tv-1280.webp" data-img-640="/sajda/screenshots/sajdah-prayer-screen-sanctuary-apple-tv-640.webp" data-i18n-alt="altSanctuary" data-alt="Apple TV&#x27;de Sajdah Sekinet Namaz Ekranı: sakin alacakaranlık manzarası ve modern saat">
-                        <span class="style-head"><strong data-i18n="shotSanctuaryName">Sekinet</strong></span>
-                        <span class="style-desc" data-i18n="shotSanctuaryDesc">Sakin alacakaranlık ufku, yalın modern saat ve yüzen altı vakit çubuğu.</span>
-                    </button>
+                        <span class="style-head"><strong data-i18n="shotSanctuaryName">Sekinet</strong></span> <span class="style-desc" data-i18n="shotSanctuaryDesc">Sakin alacakaranlık ufku, yalın modern saat ve yüzen altı vakit çubuğu.</span> </button>
                     <button type="button" class="prayer-style-btn" role="tab" aria-selected="false" tabindex="-1" data-img-1280="/sajda/screenshots/sajdah-prayer-screen-ayat-apple-tv-1280.webp" data-img-640="/sajda/screenshots/sajdah-prayer-screen-ayat-apple-tv-640.webp" data-i18n-alt="altAyat" data-alt="Apple TV&#x27;de Sajdah Ayet Namaz Ekranı: altı namaz vaktinin üzerinde günün Kur&#x27;an ayeti">
-                        <span class="style-head"><strong data-i18n="shotAyatName">Ayet</strong></span>
-                        <span class="style-desc" data-i18n="shotAyatDesc">Günün Kur'an ayetini altı günlük vaktin üzerinde merkeze alan derin zümrüt ekran.</span>
-                    </button>
+                        <span class="style-head"><strong data-i18n="shotAyatName">Ayet</strong></span> <span class="style-desc" data-i18n="shotAyatDesc">Günün Kur'an ayetini altı günlük vaktin üzerinde merkeze alan derin zümrüt ekran.</span> </button>
                     <button type="button" class="prayer-style-btn" role="tab" aria-selected="false" tabindex="-1" data-img-1280="/sajda/screenshots/sajdah-prayer-screen-chronograph-apple-tv-1280.webp" data-img-640="/sajda/screenshots/sajdah-prayer-screen-chronograph-apple-tv-640.webp" data-i18n-alt="altChronograph" data-alt="Apple TV&#x27;de Sajdah Saat Namaz Ekranı: minimalist OLED siyah saat ve kehribar geri sayım kapsülü">
-                        <span class="style-head"><strong data-i18n="shotChronographName">Saat</strong></span>
-                        <span class="style-desc" data-i18n="shotChronographDesc">Karanlık odalar için kehribar geri sayım kapsüllü minimalist OLED siyah saat.</span>
-                    </button>
+                        <span class="style-head"><strong data-i18n="shotChronographName">Saat</strong></span> <span class="style-desc" data-i18n="shotChronographDesc">Karanlık odalar için kehribar geri sayım kapsüllü minimalist OLED siyah saat.</span> </button>
                     <button type="button" class="prayer-style-btn" role="tab" aria-selected="false" tabindex="-1" data-img-1280="/sajda/screenshots/sajdah-prayer-screen-rosette-apple-tv-1280.webp" data-img-640="/sajda/screenshots/sajdah-prayer-screen-rosette-apple-tv-640.webp" data-i18n-alt="altRosette" data-alt="Apple TV&#x27;de Sajdah Rosette dairesel namaz kadranı ve OLED koruması">
-                        <span class="style-head"><strong data-i18n="shotRosetteName">Rosette</strong></span>
-                        <span class="style-desc" data-i18n="shotRosetteDesc">Gün boyu OLED ekran yanmasına karşı korumalı dairesel namaz kadranı.</span>
-                    </button>
+                        <span class="style-head"><strong data-i18n="shotRosetteName">Rosette</strong></span> <span class="style-desc" data-i18n="shotRosetteDesc">Gün boyu OLED ekran yanmasına karşı korumalı dairesel namaz kadranı.</span> </button>
                     <button type="button" class="prayer-style-btn" role="tab" aria-selected="false" tabindex="-1" data-img-1280="/sajda/screenshots/sajdah-prayer-screen-dock-apple-tv-1280.webp" data-img-640="/sajda/screenshots/sajdah-prayer-screen-dock-apple-tv-640.webp" data-i18n-alt="altDock" data-alt="Apple TV&#x27;de Sajdah Namaz Ekranı Liquid Glass Hızlı Kontrol Çubuğu: 11 stil, Kur&#x27;an sesi, saat biçimi ve ayet ayarı">
-                        <span class="style-head"><strong data-i18n="shotDockName">Hızlı Kontrol Çubuğu</strong></span>
-                        <span class="style-desc" data-i18n="shotDockDesc">Anında stil seçimi, arka plan Kur'an sesi, 12s/24s saat ve ayet şeridi için Seç'e basın.</span>
-                    </button>
-                </div>
-            </div>
+                        <span class="style-head"><strong data-i18n="shotDockName">Hızlı Kontrol Çubuğu</strong></span> <span class="style-desc" data-i18n="shotDockDesc">Anında stil seçimi, arka plan Kur'an sesi, 12s/24s saat ve ayet şeridi için Seç'e basın.</span> </button> </div> </div>
             <p class="center fade-in"><a class="text-link" href="/blog/sajdah-prayer-screen-apple-tv/"><span data-i18n="prayerScreenTourCta">11 Namaz Ekranı stilinin tamamını inceleyin</span> <span class="arrow" aria-hidden="true">&rarr;</span></a></p>
         </section>
-
-        <section class="section" id="compare" aria-labelledby="compare-title">
-            <h2 class="section-heading section-heading-decorated fade-in" id="compare-title" data-i18n="compareTitle">Ücretsiz ve Sajdah Premium</h2>
-            <p class="section-intro fade-in" data-i18n="compareIntro">Kur'an dinlemek, namaz vakitleri ve Ramazan modu reklamsız ve ücretsizdir. İstediğiniz zaman aylık, yıllık veya tek seferlik Ömür Boyu plana geçin.</p>
-            <div class="compare-wrap fade-in">
-                <table class="compare-table">
-                    <thead>
-                        <tr>
-                            <th scope="col" data-i18n="cmpFeatureCol">Özellik</th>
-                            <th scope="col" class="col-free" data-i18n="cmpFreeCol">Ücretsiz (Reklamsız)</th>
-                            <th scope="col" class="col-pro" data-i18n="cmpProCol">Sajdah Premium</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        <tr>
-                            <th scope="row" data-i18n="cmpRecitersRow">200+ Kur'an karisi ve ayet senkronizasyonu</th>
-                            <td class="yes" data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpIncluded">Dahil</td>
-                            <td class="yes" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpRecitersPro">Dahil + kelime kelime vurgulama</td>
-                        </tr>
-                        <tr>
-                            <th scope="row" data-i18n="cmpTodayRow">Bugün, Hatim, Otomatik Ezkar ve uyku zamanlayıcısı</th>
-                            <td class="yes" data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpIncluded">Dahil</td>
-                            <td class="yes" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpTodayPro">Dahil + A-B tekrarı ve 0.5x–2x hız</td>
-                        </tr>
-                        <tr>
-                            <th scope="row" data-i18n="cmpRamadanRow">Ramazan modu, Cüz 1–30 atlama &amp; Hızlı Tefsir</th>
-                            <td class="yes" data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpIncluded">Dahil</td>
-                            <td class="yes" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpIncluded">Dahil</td>
-                        </tr>
-                        <tr>
-                            <th scope="row" data-i18n="cmpHifzRow">Ailece Hıfz (dinle ve tekrarla)</th>
-                            <td data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpHifzFree">İhlas 1. ayet önizlemesi</td>
-                            <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpHifzPro">Tüm 114 sure</td>
-                        </tr>
-                        <tr>
-                            <th scope="row" data-i18n="cmpPlaylistsRow">Çalma Listeleri</th>
-                            <td class="yes" data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpPlaylistsFree">Hazır ve kayıtlı listeleri oynatma</td>
-                            <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpPlaylistsPro">Özel liste oluşturma, kaydetme ve düzenleme</td>
-                        </tr>
-                        <tr>
-                            <th scope="row" data-i18n="cmpPrayerRow">Namaz vakitleri ve Hicri tarih ayarı</th>
+        <section class="section" id="compare" aria-labelledby="compare-title"> <h2 class="section-heading section-heading-decorated fade-in" id="compare-title" data-i18n="compareTitle">Ücretsiz ve Sajdah Premium</h2>
+            <p class="section-intro fade-in" data-i18n="compareIntro">Kur'an dinlemek, namaz vakitleri ve Ramazan modu reklamsız ve ücretsizdir. İstediğiniz zaman aylık, yıllık veya tek seferlik Ömür Boyu plana geçin.</p> <div class="compare-wrap fade-in"> <table class="compare-table"> <thead>
+                        <tr> <th scope="col" data-i18n="cmpFeatureCol">Özellik</th> <th scope="col" class="col-free" data-i18n="cmpFreeCol">Ücretsiz (Reklamsız)</th> <th scope="col" class="col-pro" data-i18n="cmpProCol">Sajdah Premium</th> </tr> </thead> <tbody> <tr>
+                            <th scope="row" data-i18n="cmpRecitersRow">200+ Kur'an karisi ve ayet senkronizasyonu</th> <td class="yes" data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpIncluded">Dahil</td>
+                            <td class="yes" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpRecitersPro">Dahil + kelime kelime vurgulama</td> </tr> <tr> <th scope="row" data-i18n="cmpTodayRow">Bugün, Hatim, Otomatik Ezkar ve uyku zamanlayıcısı</th>
+                            <td class="yes" data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpIncluded">Dahil</td> <td class="yes" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpTodayPro">Dahil + A-B tekrarı ve 0.5x–2x hız</td> </tr> <tr>
+                            <th scope="row" data-i18n="cmpRamadanRow">Ramazan modu, Cüz 1–30 atlama &amp; Hızlı Tefsir</th> <td class="yes" data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpIncluded">Dahil</td>
+                            <td class="yes" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpIncluded">Dahil</td> </tr> <tr> <th scope="row" data-i18n="cmpHifzRow">Ailece Hıfz (dinle ve tekrarla)</th>
+                            <td data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpHifzFree">İhlas 1. ayet önizlemesi</td> <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpHifzPro">Tüm 114 sure</td> </tr> <tr>
+                            <th scope="row" data-i18n="cmpPlaylistsRow">Çalma Listeleri</th> <td class="yes" data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpPlaylistsFree">Hazır ve kayıtlı listeleri oynatma</td>
+                            <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpPlaylistsPro">Özel liste oluşturma, kaydetme ve düzenleme</td> </tr> <tr> <th scope="row" data-i18n="cmpPrayerRow">Namaz vakitleri ve Hicri tarih ayarı</th>
                             <td class="yes" data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpPrayerFree">Beş vakit namaz ve canlı geri sayım</td>
-                            <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpPrayerPro">+ 13 ezan sesi, Kıble, 15 yöntem ve ikamet ofsetleri</td>
-                        </tr>
-                        <tr>
-                            <th scope="row" data-i18n="cmpScreenRow">Namaz Ekranı (11 tam ekran stili + Hızlı Kontrol)</th>
+                            <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpPrayerPro">+ 13 ezan sesi, Kıble, 15 yöntem ve ikamet ofsetleri</td> </tr> <tr> <th scope="row" data-i18n="cmpScreenRow">Namaz Ekranı (11 tam ekran stili + Hızlı Kontrol)</th>
                             <td class="yes" data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpScreenFree">Canlı gökyüzlü Ufuk + Hızlı Kontrol</td>
-                            <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpScreenPro">Tüm 11 stil + ikamet geri sayımları</td>
-                        </tr>
-                        <tr>
-                            <th scope="row" data-i18n="cmpLiveRow">Mekke Canlı TV ve Kur'an Radyo</th>
-                            <td data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpLiveFree">Günlük 60 saniye önizleme</td>
-                            <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpLivePro">Sınırsız, yeniden deneme ve istasyon geçişiyle</td>
-                        </tr>
-                        <tr>
-                            <th scope="row" data-i18n="cmpFontsRow">Kur'an yazı tipleri, mealler ve manzara arka planları</th>
-                            <td data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpFontsFree">Osmanlı hattı, 1 meal, Doğa sahnesi</td>
-                            <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpFontsPro">6 yazı tipi, tüm mealler, 6 manzara videosu ve Ambiyans modu</td>
-                        </tr>
-                        <tr>
-                            <th scope="row" data-i18n="cmpPriceRow">Fiyat</th>
-                            <td class="yes" data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpPriceFree">Sonsuza dek $0 · Reklamsız</td>
-                            <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpPricePro">Aylık, yıllık veya tek seferlik Ömür Boyu</td>
-                        </tr>
-                    </tbody>
-                </table>
-            </div>
-            <div class="compare-cta fade-in">
-                <div class="cta-stack">
+                            <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpScreenPro">Tüm 11 stil + ikamet geri sayımları</td> </tr> <tr> <th scope="row" data-i18n="cmpLiveRow">Mekke Canlı TV ve Kur'an Radyo</th>
+                            <td data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpLiveFree">Günlük 60 saniye önizleme</td> <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpLivePro">Sınırsız, yeniden deneme ve istasyon geçişiyle</td> </tr> <tr>
+                            <th scope="row" data-i18n="cmpFontsRow">Kur'an yazı tipleri, mealler ve manzara arka planları</th> <td data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpFontsFree">Osmanlı hattı, 1 meal, Doğa sahnesi</td>
+                            <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpFontsPro">6 yazı tipi, tüm mealler, 6 manzara videosu ve Ambiyans modu</td> </tr> <tr> <th scope="row" data-i18n="cmpPriceRow">Fiyat</th>
+                            <td class="yes" data-i18n-label="cmpFreeLabel" data-label="Ücretsiz" data-i18n="cmpPriceFree">Sonsuza dek $0 · Reklamsız</td> <td class="pro" data-i18n-label="cmpProLabel" data-label="Premium" data-i18n="cmpPricePro">Aylık, yıllık veya tek seferlik Ömür Boyu</td>
+                        </tr> </tbody> </table> </div> <div class="compare-cta fade-in"> <div class="cta-stack">
                     <a href="https://apps.apple.com/app/id6759179587" target="_blank" rel="noopener" class="appstore-link" data-cta="compare" aria-label="Sajdah — App Store&#x27;dan edinin"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/tr-tr" alt="App Store&#x27;dan edinin" width="162" height="54" loading="lazy"></a>
-                    <span class="cta-note" data-i18n="compareNote">Sonsuza dek reklamsız ücretsiz · İsteğe bağlı Premium: aylık, yıllık veya tek seferlik Ömür Boyu</span>
-                </div>
-            </div>
+                    <span class="cta-note" data-i18n="compareNote">Sonsuza dek reklamsız ücretsiz · İsteğe bağlı Premium: aylık, yıllık veya tek seferlik Ömür Boyu</span> </div> </div>
         </section>
-
-        <section class="section narrow" id="faq" aria-labelledby="faq-title">
-            <h2 class="section-heading section-heading-decorated fade-in" id="faq-title" data-i18n="faqTitle">Sıkça Sorulan Sorular</h2>
+        <section class="section narrow" id="faq" aria-labelledby="faq-title"> <h2 class="section-heading section-heading-decorated fade-in" id="faq-title" data-i18n="faqTitle">Sıkça Sorulan Sorular</h2>
             <div class="faq-item fade-in"><button class="faq-q" type="button" aria-expanded="false" data-i18n="faqQ1">Sajdah nedir?</button><div class="faq-a"><p data-i18n="faqA1">Sajdah, Apple TV (tvOS 17+) için özel geliştirilmiş yerel bir Kur'an, namaz vakitleri, ezan ve Ramazan uygulamasıdır. 200+ kari, ücretsiz beş vakit namaz ve Horizon Namaz Ekranı, Ramazan İftar/Sahur geri sayımları, Ailece Hıfz, Çalma Listeleri, Hızlı Tefsir, ezkar, 13 ezan sesi, Kıble, Kur'an radyosu ve canlı Mekke TV'yi reklamsız ve AirPlay gerekmeden evinize getirir.</p></div></div>
             <div class="faq-item fade-in"><button class="faq-q" type="button" aria-expanded="false" data-i18n="faqQ9">Apple TV'de Ramazan geri sayımı ve namaz vakitleri için iPhone veya AirPlay gerekir mi?</button><div class="faq-a"><p data-i18n="faqA9">Hayır. Sajdah doğrudan Apple TV'de (tvOS 17+) Siri Remote ile yerel çalışır — AirPlay veya ekran yansıtma gerekmez. Beş vakit namaz, canlı İftar ve Sahur geri sayımları, Horizon Namaz Ekranı ve ±2 gün Hicri tarih ayarı ücretsizdir. Sajdah Premium; Diyanet, ISNA, MWL, Ümmü'l-Kura, Mısır dahil 15 yöntem, Hanefi İkindi, ±30 dk ayarı, 13 ezan sesi, Kıble ve ikamet geri sayımlarını ekler.</p></div></div>
             <div class="faq-item fade-in"><button class="faq-q" type="button" aria-expanded="false" data-i18n="faqQ14">Sajdah 2.1'de neler yeni?</button><div class="faq-a"><p data-i18n="faqA14">Sajdah 2.1; Bugün ekranından tek tıkla çalma listesi başlatma, oynatıcı içinde kâri değiştirme, OLED dostu oturma odası karartması ve beklemede Otomatik stil seçimi, önbellek öncelikli hızlı namaz vakitleri, Apple Aile Paylaşımı desteği, daha akıcı Radyo ve Canlı TV günlük önizlemeleri, Yasir ed-Devseri, Mahir el-Muaykili, Mansur es-Salimi ve Hezza el-Beluşi için kelime kelime vurgulama, 2 dakikalık hızlı ezkar ile tam sete devam etme ve çevrimdışı Kur'an metni ile QR değerlendirme kartı ekler.</p></div></div>
@@ -425,22 +232,12 @@
             <div class="faq-item fade-in"><button class="faq-q" type="button" aria-expanded="false" data-i18n="faqQ11">Sajdah çevrimdışı çalışır mı?</button><div class="faq-a"><p data-i18n="faqA11">Sajdah en iyi kalite için Kur'an tilavetlerini internet üzerinden yayınlar. İnternet bağlantısı gereklidir.</p></div></div>
             <div class="faq-item fade-in"><button class="faq-q" type="button" aria-expanded="false" data-i18n="faqQ10">TV'de Kur'an nasıl çalınır?</button><div class="faq-a"><p data-i18n="faqA10">TV'nizde Kur'an çalmanın en kolay yolu Apple TV'de Sajdah'tır. 200+ kariden güzel arka planlarla Kur'an dinleyin.</p></div></div>
         </section>
-
-        <section class="section fade-in" aria-labelledby="transform-title">
-            <div class="card highlight-card">
-                <h2 id="transform-title" data-i18n="transformTitle">Oturma Odanız Dönüştü</h2>
-                <div class="separator"><div class="diamond"></div></div>
-                <p data-i18n="transformDesc">Apple TV'nizi bir huzur kaynağına dönüştürün. İster okuyun ister dinleyin, Sajdah Kur'an deneyimini evinize taşır.</p>
-                <div class="cta-stack">
+        <section class="section fade-in" aria-labelledby="transform-title"> <div class="card highlight-card"> <h2 id="transform-title" data-i18n="transformTitle">Oturma Odanız Dönüştü</h2> <div class="separator"><div class="diamond"></div></div>
+                <p data-i18n="transformDesc">Apple TV'nizi bir huzur kaynağına dönüştürün. İster okuyun ister dinleyin, Sajdah Kur'an deneyimini evinize taşır.</p> <div class="cta-stack">
                     <a href="https://apps.apple.com/app/id6759179587" target="_blank" rel="noopener" class="appstore-link" data-cta="mid" aria-label="Sajdah — App Store&#x27;dan edinin"><img src="https://toolbox.marketingtools.apple.com/api/v2/badges/download-on-the-app-store/black/tr-tr" alt="App Store&#x27;dan edinin" width="162" height="54" loading="lazy"></a>
-                    <span class="cta-note" data-i18n="heroNote">Ücretsiz indir · Apple TV (tvOS 17+) · Reklamsız · 11 dil</span>
-                </div>
-            </div>
+                    <span class="cta-note" data-i18n="heroNote">Ücretsiz indir · Apple TV (tvOS 17+) · Reklamsız · 11 dil</span> </div> </div>
         </section>
-
-        <section class="section" id="blog" aria-labelledby="blog-title">
-            <h2 class="section-heading section-heading-decorated fade-in" id="blog-title" data-i18n="blogTitle">Blogdan</h2>
-            <div class="grid-2">
+        <section class="section" id="blog" aria-labelledby="blog-title"> <h2 class="section-heading section-heading-decorated fade-in" id="blog-title" data-i18n="blogTitle">Blogdan</h2> <div class="grid-2">
                 <a class="card post-card fade-in" href="/blog/sajdah-prayer-screen-apple-tv/"><span class="kicker" data-i18n="blogPrayerKicker">Ürün</span><h3 data-i18n="blogPrayerTitle">Apple TV'de Namaz Ekranı</h3><p data-i18n="blogPrayerDesc">Koltuktan rahat okunacak şekilde tasarlanmış on bir tam ekran namaz vakti stili ve Hızlı Kontrol Çubuğu (İngilizce).</p></a>
                 <a class="card post-card fade-in" href="/blog/sajdah-2-1-release-notes/"><span class="kicker" data-i18n="blogNotesKicker">Sürüm notları</span><h3 data-i18n="blogNotesTitle">Sajdah 2.1'de neler yeni</h3><p data-i18n="blogNotesDesc">Bugün ekranından tek tıkla listeler, oynatıcıda kâri değişimi, OLED Namaz Ekranı karartması, Aile Paylaşımı ve kelime kelime okuma (İngilizce).</p></a>
                 <a class="card post-card fade-in" href="/blog/sajdah-ayah-word-tracking/"><span class="kicker" data-i18n="blogEngKicker">Mühendislik</span><h3 data-i18n="blogEngTitle">Her ayet ve kelime nasıl izlenir</h3><p data-i18n="blogEngDesc">Sajdah'ın Apple TV'de her ayeti ve kelimeyi okunurken nasıl vurguladığı (İngilizce).</p></a>
@@ -448,68 +245,31 @@
             </div>
             <p class="center fade-in"><a class="text-link" href="/blog/quran-apps-apple-tv-compared/"><span data-i18n="blogCompareCta">Apple TV için Kuran uygulamalarını karşılaştırın</span> <span class="arrow" aria-hidden="true">&rarr;</span></a> &nbsp;·&nbsp; <a class="text-link" href="/blog/sajdah-1-7-4-release-notes/"><span>Sajdah 1.7.4 release notes</span> <span class="arrow" aria-hidden="true">&rarr;</span></a> &nbsp;·&nbsp; <a class="text-link" href="/blog/sajdah-1-6-0-release-notes/"><span>Sajdah 1.6.0 release notes</span> <span class="arrow" aria-hidden="true">&rarr;</span></a></p>
         </section>
-
-        <section class="section narrow" id="roadmap" aria-labelledby="roadmap-title">
-            <h2 class="section-heading section-heading-decorated fade-in" id="roadmap-title" data-i18n="roadmapTitle">Sırada Ne Var</h2>
-            <p class="section-intro fade-in" data-i18n="roadmapIntro">Günlük rutinler, ailece ezber ve Ramazan Modu bu listedeydi ve üçü de 2.0'da yayınlandı. Sırada incelediklerim bunlar — söz değil, yön.</p>
-            <div class="roadmap">
-                <div class="roadmap-item fade-in">
+        <section class="section narrow" id="roadmap" aria-labelledby="roadmap-title"> <h2 class="section-heading section-heading-decorated fade-in" id="roadmap-title" data-i18n="roadmapTitle">Sırada Ne Var</h2>
+            <p class="section-intro fade-in" data-i18n="roadmapIntro">Günlük rutinler, ailece ezber ve Ramazan Modu bu listedeydi ve üçü de 2.0'da yayınlandı. Sırada incelediklerim bunlar — söz değil, yön.</p> <div class="roadmap"> <div class="roadmap-item fade-in">
                     <div class="roadmap-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg></div>
-                    <div><h3 data-i18n="roadmapMobile">iPhone ve iPad'de Sajdah</h3><p data-i18n="roadmapMobileDesc">Hareket halindeyken dinlemeye devam edin ve TV'de kaldığınız yerden telefonunuzda sürdürün.</p></div>
-                </div>
-                <div class="roadmap-item fade-in">
+                    <div><h3 data-i18n="roadmapMobile">iPhone ve iPad'de Sajdah</h3><p data-i18n="roadmapMobileDesc">Hareket halindeyken dinlemeye devam edin ve TV'de kaldığınız yerden telefonunuzda sürdürün.</p></div> </div> <div class="roadmap-item fade-in">
                     <div class="roadmap-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><polyline points="4 7 4 4 20 4 20 7"/><line x1="9" y1="20" x2="15" y2="20"/><line x1="12" y1="4" x2="12" y2="20"/></svg></div>
-                    <div><h3 data-i18n="roadmapWords">Daha fazla kari için kelime kelime takip</h3><p data-i18n="roadmapWordsDesc">Okunurken her kelimeyi vurgulama desteği çok daha fazla kayıt için.</p></div>
-                </div>
-                <div class="roadmap-item fade-in">
+                    <div><h3 data-i18n="roadmapWords">Daha fazla kari için kelime kelime takip</h3><p data-i18n="roadmapWordsDesc">Okunurken her kelimeyi vurgulama desteği çok daha fazla kayıt için.</p></div> </div> <div class="roadmap-item fade-in">
                     <div class="roadmap-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l1.9 5.8L20 10.7l-5 3.6 1.9 5.7L12 16.4 7.1 20 9 14.3l-5-3.6 6.1-1.9z"/></svg></div>
-                    <div><h3 data-i18n="roadmapYourIdea">Senin fikrin burada</h3><p data-i18n="roadmapYourIdeaDesc">Sajdah topluluğuyla şekilleniyor. Görmek istediğin şeyi bana söyle.</p></div>
-                </div>
-            </div>
-            <div class="center fade-in" style="margin-top:32px">
-                <a href="/sajda/support/" class="cta-btn-outline" data-i18n="roadmapSuggest">Özellik Öner</a>
-                <p class="small-note" data-i18n="roadmapNote">Her öneri okunur. Birçoğu hayata geçer.</p>
-            </div>
+                    <div><h3 data-i18n="roadmapYourIdea">Senin fikrin burada</h3><p data-i18n="roadmapYourIdeaDesc">Sajdah topluluğuyla şekilleniyor. Görmek istediğin şeyi bana söyle.</p></div> </div> </div> <div class="center fade-in" style="margin-top:32px">
+                <a href="/sajda/support/" class="cta-btn-outline" data-i18n="roadmapSuggest">Özellik Öner</a> <p class="small-note" data-i18n="roadmapNote">Her öneri okunur. Birçoğu hayata geçer.</p> </div>
         </section>
-
-        <section class="section fade-in" aria-labelledby="support-title">
-            <div class="card highlight-card gold-accent">
+        <section class="section fade-in" aria-labelledby="support-title"> <div class="card highlight-card gold-accent">
                 <div class="support-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 1 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z"/><line x1="6" y1="2" x2="6" y2="4"/><line x1="10" y1="2" x2="10" y2="4"/><line x1="14" y1="2" x2="14" y2="4"/></svg></div>
-                <h2 id="support-title" data-i18n="supportTitle">Sajdah'ı Destekle</h2>
-                <p style="margin-bottom:26px" data-i18n="supportDesc">Sajdah ücretsiz ve sevgiyle yapıldı. Uygulamayı beğendiyseniz, geliştirilmesini desteklemeyi düşünün.</p>
-                <a href="https://buymeacoffee.com/yoloabdo" target="_blank" rel="noopener" class="cta-btn-outline" data-i18n="supportCta">Bana Bir Kahve Al</a>
-            </div>
+                <h2 id="support-title" data-i18n="supportTitle">Sajdah'ı Destekle</h2> <p style="margin-bottom:26px" data-i18n="supportDesc">Sajdah ücretsiz ve sevgiyle yapıldı. Uygulamayı beğendiyseniz, geliştirilmesini desteklemeyi düşünün.</p>
+                <a href="https://buymeacoffee.com/yoloabdo" target="_blank" rel="noopener" class="cta-btn-outline" data-i18n="supportCta">Bana Bir Kahve Al</a> </div>
         </section>
-
-        <section class="section" aria-labelledby="apps-title">
-            <h2 class="section-heading section-heading-decorated fade-in" id="apps-title" data-i18n="moreAppsTitle">Diğer Uygulamalar</h2>
-            <div class="grid-2">
-                <a href="/tally/" class="card app-card fade-in" lang="en" dir="ltr"><img src="/images/optimized/tally-icon.webp" alt="Tally app icon" width="56" height="56" loading="lazy"><h3>Tally</h3><p class="platform">iPhone &amp; Apple TV</p><p>The scoreboard app your living room deserves. 6 sports + Game Night mode, iCloud sync &amp; chess clock. Completely free.</p></a>
-                <a href="/tateemi/" class="card app-card fade-in" lang="en" dir="ltr"><img src="/images/optimized/tateemi-icon.webp" alt="Tateemi app icon" width="56" height="56" loading="lazy"><h3>Tateemi</h3><p class="platform">iPhone</p><p>Track your children's vaccinations with country-based schedules. Arabic-first, free, no account required.</p></a>
-            </div>
-            <p class="center"><a class="text-link" href="/apps/"><span data-i18n="allApps">Tüm uygulamalar</span> <span class="arrow" aria-hidden="true">&rarr;</span></a></p>
+        <section class="section" aria-labelledby="apps-title"> <h2 class="section-heading section-heading-decorated fade-in" id="apps-title" data-i18n="moreAppsTitle">Diğer Uygulamalar</h2> <div class="grid-2">
+                <a href="/tally/" class="card app-card fade-in"><img src="/images/optimized/tally-icon.webp" alt="" width="56" height="56" loading="lazy"><h3>Tally</h3><p class="platform" dir="ltr">iPhone · iPad · Apple TV</p><p>Kısa bir maçı ücretsiz deneyin. Skor tutmaya devam etmek için ömür boyu erişim satın alın veya haftalık abone olun.</p></a>
+                <a href="/tateemi/en/" class="card app-card fade-in"><img src="/images/optimized/tateemi-icon.webp" alt="" width="56" height="56" loading="lazy"><h3>VaxPage (Tateemi)</h3><p class="platform" dir="ltr">iPhone · iPad</p><p>Çocuğunuzun aşı takvimini ücretsiz görüntüleyin. Kayıtları saklamak için ömür boyu erişim satın alın veya haftalık abone olun.</p></a>
+            </div> <p class="center"><a class="text-link" href="/apps/"><span data-i18n="allApps">Tüm uygulamalar</span> <span class="arrow" aria-hidden="true">&rarr;</span></a></p>
         </section>
         </main>
-
         <footer class="footer">
             <div class="lang-strip" role="region" aria-label="Languages"><a href="/sajda/" hreflang="en" lang="en">English</a><a href="/sajda/ar/" hreflang="ar" lang="ar">العربية</a><a href="/sajda/tr/" hreflang="tr" lang="tr" aria-current="page">Türkçe</a><a href="/sajda/fr/" hreflang="fr" lang="fr">Français</a><a href="/sajda/es/" hreflang="es" lang="es">Español</a><a href="/sajda/ur/" hreflang="ur" lang="ur">اردو</a><a href="/sajda/bn/" hreflang="bn" lang="bn">বাংলা</a><a href="/sajda/id/" hreflang="id" lang="id">Bahasa Indonesia</a><a href="/sajda/ru/" hreflang="ru" lang="ru">Русский</a><a href="/sajda/sv/" hreflang="sv" lang="sv">Svenska</a><a href="/sajda/zh/" hreflang="zh-Hans" lang="zh-Hans">中文</a></div>
-            <nav class="footer-links" aria-label="Sajdah">
-                <a href="/sajda/support/" data-i18n="footerSupport">Destek</a>
-                <a href="/sajda/privacy/" data-i18n="footerPrivacy">Gizlilik</a>
-                <a href="/blog/sajdah-2-1-release-notes/" data-i18n="footerNotes">Sürüm notları</a>
-                <a href="/blog/" data-i18n="footerBlog">Blog</a>
-                <a href="https://apps.apple.com/app/id6759179587" target="_blank" rel="noopener">App Store</a>
-                <a href="https://buymeacoffee.com/yoloabdo" target="_blank" rel="noopener">Buy Me a Coffee</a>
-                <a href="mailto:abdulrhman.eaita@gmail.com" data-i18n="footerContact">İletişim</a>
-            </nav>
-            <p class="copy">&copy; 2026 Sajdah · <a href="/">Abdelrahman Eita</a>. <span data-i18n="rights">Tüm hakları saklıdır.</span></p>
-        </footer>
-    </div>
-
-    <div class="sticky-cta" id="sticky-cta" aria-hidden="true">
-        <img src="/sajda/app-icon.webp" alt="" width="40" height="40">
-        <div><strong>Sajdah</strong><small data-i18n="stickyNote">Apple TV için Kur'an ve Ezan</small></div>
-        <a class="get" href="https://apps.apple.com/app/id6759179587" target="_blank" rel="noopener" data-cta="sticky" tabindex="-1" data-i18n="stickyCta">App Store'dan edinin</a>
-    </div>
-</body>
-</html>
+            <nav class="footer-links" aria-label="Sajdah"> <a href="/sajda/support/" data-i18n="footerSupport">Destek</a> <a href="/sajda/privacy/" data-i18n="footerPrivacy">Gizlilik</a> <a href="/blog/sajdah-2-1-release-notes/" data-i18n="footerNotes">Sürüm notları</a>
+                <a href="/blog/" data-i18n="footerBlog">Blog</a> <a href="https://apps.apple.com/app/id6759179587" target="_blank" rel="noopener">App Store</a> <a href="https://buymeacoffee.com/yoloabdo" target="_blank" rel="noopener">Buy Me a Coffee</a>
+                <a href="mailto:abdulrhman.eaita@gmail.com" data-i18n="footerContact">İletişim</a> </nav> <p class="copy">&copy; 2026 Sajdah · <a href="/">Abdelrahman Eita</a>. <span data-i18n="rights">Tüm hakları saklıdır.</span></p> </footer> </div>
+    <div class="sticky-cta" id="sticky-cta" aria-hidden="true"> <img src="/sajda/app-icon.webp" alt="" width="40" height="40"> <div><strong>Sajdah</strong><small data-i18n="stickyNote">Apple TV için Kur'an ve Ezan</small></div>
+        <a class="get" href="https://apps.apple.com/app/id6759179587" target="_blank" rel="noopener" data-cta="sticky" tabindex="-1" data-i18n="stickyCta">App Store'dan edinin</a> </div> </body> </html>
