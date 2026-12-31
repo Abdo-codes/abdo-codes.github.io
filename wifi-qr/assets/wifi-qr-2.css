@@ -194,7 +194,11 @@ footer {
     }
 }
 
-@media (max-width: 780px) {
+@media (max-width: 960px) {
+    .site-nav {
+        position: static;
+    }
+
     .nav-inner {
         flex-direction: column;
         align-items: stretch;
@@ -203,32 +207,26 @@ footer {
         padding: 10px 0 4px;
     }
 
-    .nav-links {
+    .site-nav .nav-inner .nav-links {
         display: flex;
-        flex-wrap: nowrap;
-        overflow-x: auto;
-        -webkit-overflow-scrolling: touch;
-        scrollbar-width: none;
-        gap: 16px;
+        flex-wrap: wrap;
+        gap: 0 14px;
         margin-top: 8px;
-        padding: 4px 24px 6px 2px;
+        padding-block: 4px;
         border-top: 1px solid rgba(220, 229, 238, 0.7);
-        white-space: nowrap;
         font-size: 0.88rem;
-        -webkit-mask-image: linear-gradient(to right, #000 86%, transparent 100%);
-        mask-image: linear-gradient(to right, #000 86%, transparent 100%);
     }
 
-    .nav-links::-webkit-scrollbar {
-        display: none;
-    }
-
-    .nav-links a {
-        flex: 0 0 auto;
+    .site-nav .nav-inner .nav-links a {
         display: inline-flex;
         align-items: center;
-        min-height: 40px;
+        padding-inline: 0;
+        min-height: 38px;
     }
+}
+
+@media (min-width: 961px) {
+    #pricing, #whats-new { scroll-margin-top: 80px; }
 }
 
 @media (max-width: 620px) {
