@@ -1,28 +1,11 @@
 (function () {
-    const els = {
-        ssid: document.getElementById('ssid'),
-        password: document.getElementById('password'),
-        pwField: document.getElementById('pwField'),
-        pwToggle: document.getElementById('pwToggle'),
-        security: document.getElementById('security'),
-        cardTitle: document.getElementById('cardTitle'),
-        cardFooter: document.getElementById('cardFooter'),
-        hiddenNet: document.getElementById('hiddenNet'),
-        showCreds: document.getElementById('showCreds'),
-        signCard: document.getElementById('signCard'),
-        previewTitle: document.getElementById('previewTitle'),
-        previewSsid: document.getElementById('previewSsid'),
-        previewPw: document.getElementById('previewPw'),
-        previewPwRow: document.getElementById('previewPwRow'),
-        previewFooter: document.getElementById('previewFooter'),
-        credBox: document.getElementById('credBox'),
-        qrMount: document.getElementById('qrMount'),
-        status: document.getElementById('genStatus'),
-        btnPrint: document.getElementById('btnPrint'),
-        btnPng: document.getElementById('btnPng'),
-        btnSvg: document.getElementById('btnSvg'),
-        btnCopy: document.getElementById('btnCopy')
-    };
+    const ids = [
+        'ssid', 'ssidHint', 'passwordHint', 'password', 'pwField', 'pwToggle', 'security', 'cardTitle', 'cardFooter',
+        'hiddenNet', 'showCreds', 'signCard', 'previewTitle', 'previewSsid', 'previewPw', 'previewPwRow',
+        'previewFooter', 'credBox', 'qrMount', 'btnPrint', 'btnPng', 'btnSvg', 'btnCopy'
+    ];
+    const els = Object.fromEntries(ids.map(id => [id, document.getElementById(id)]));
+    els.status = document.getElementById('genStatus');
     // Non-sensitive URL presets (never read passwords from query strings)
     const params = new URLSearchParams(location.search);
     if (params.get('title')) els.cardTitle.value = params.get('title').slice(0, 48);
@@ -32,8 +15,6 @@
     let currentSvg = '';
     let currentPayload = '';
     let currentQr = null;
-    let currentSsid = '';
-    let currentPassword = '';
     let currentSecurity = 'WPA';
     let currentStyle = 'classic';
     let generateTrackTimer = null;
@@ -57,6 +38,7 @@
     }
 
     function setExportEnabled(enabled) {
+        els.signCard.classList.toggle('incomplete', !enabled);
         [els.btnPrint, els.btnPng, els.btnSvg, els.btnCopy].forEach(function (btn) {
             btn.disabled = !enabled;
         });
@@ -106,46 +88,51 @@
     }
 
     function render() {
-        const ssid = els.ssid.value.length > 0 ? els.ssid.value : 'Guest Wi-Fi';
+        const ssid = els.ssid.value;
+        const name = window.WifiSignNetwork.nameHint(ssid);
+        els.ssidHint.textContent = name.error || name.hint;
+        els.ssid.setCustomValidity(name.error || '');
+        els.ssid.setAttribute('aria-invalid', String(Boolean(name.error) && (ssid !== '' || nameEdited)));
         const sec = els.security.value;
+        currentSecurity = sec;
         const pw = sec === 'nopass' ? '' : els.password.value;
         els.pwField.style.display = sec === 'nopass' ? 'none' : '';
+        const passwordError = window.WifiSignNetwork.passwordError(sec, pw);
+        els.passwordHint.textContent = pw || (!name.error && passwordEdited) ? passwordError : '';
+        els.password.setCustomValidity(passwordError);
+        els.password.setAttribute('aria-invalid', String(Boolean(els.passwordHint.textContent)));
+        let problem = name.error || passwordError;
         els.previewTitle.textContent = els.cardTitle.value.trim() || 'Guest Wi-Fi';
         els.previewSsid.textContent = ssid;
-        els.previewPw.textContent = pw || '(no password)';
+        els.previewPw.textContent = pw;
         els.previewPwRow.style.display = sec === 'nopass' ? 'none' : '';
-        els.credBox.style.display = els.showCreds.checked ? '' : 'none';
         els.previewFooter.textContent = els.cardFooter.value.trim();
-        const payload = window.WifiQR.buildWifiPayload({
-            ssid,
-            password: pw,
-            security: sec,
-            hidden: els.hiddenNet.checked
-        });
-        try {
-            const qr = window.WifiQR.encodeQR(payload);
-            const svg = window.WifiQR.toSVG(qr, { quiet: 4, dark: '#102033', light: '#ffffff' });
-            currentQr = qr;
-            currentSvg = svg;
-            currentPayload = payload;
-            currentSsid = ssid;
-            currentPassword = pw;
-            currentSecurity = sec;
-            els.qrMount.innerHTML = currentSvg;
-            els.status.textContent = '';
-            setExportEnabled(true);
-        } catch (err) {
-            currentQr = null;
-            currentSvg = '';
-            currentPayload = '';
-            currentSsid = '';
-            currentPassword = '';
-            currentSecurity = sec;
-            els.qrMount.textContent = 'Network name or password is too long for a scannable QR code.';
-            els.status.textContent = err.message;
-            setExportEnabled(false);
+        els.status.textContent = '';
+        if (!problem) {
+            try {
+                currentPayload = window.WifiQR.buildWifiPayload({ ssid, password: pw, security: sec, hidden: els.hiddenNet.checked });
+                currentQr = window.WifiQR.encodeQR(currentPayload);
+                currentSvg = window.WifiQR.toSVG(currentQr, { quiet: 4, dark: '#102033', light: '#ffffff' });
+            } catch {
+                problem = 'Network name or password is too long for a scannable QR code.';
+            }
         }
+        if (problem) {
+            currentQr = null;
+            currentSvg = currentPayload = '';
+            els.qrMount.textContent = problem;
+        } else {
+            els.qrMount.innerHTML = currentSvg;
+        }
+        els.credBox.style.display = els.showCreds.checked && !problem ? '' : 'none';
+        setExportEnabled(!problem);
     }
+
+    let nameEdited = false, passwordEdited = false;
+    els.password.addEventListener('input', () => { passwordEdited = true; });
+    els.ssid.addEventListener('input', () => { nameEdited = true; });
+    window.addEventListener('beforeprint', render);
+    window.addEventListener('pageshow', render);
 
     els.pwToggle.addEventListener('click', function () {
         const isPw = els.password.type === 'password';
@@ -173,12 +160,14 @@
     });
 
     els.btnPrint.addEventListener('click', function () {
+        render();
         if (!currentQr) return;
         trackGeneratorEvent('wifi_qr_print');
         window.print();
     });
 
     els.btnSvg.addEventListener('click', function () {
+        render();
         if (!currentSvg) return;
         trackGeneratorEvent('wifi_qr_download_svg');
         const blob = new Blob([currentSvg], { type: 'image/svg+xml;charset=utf-8' });
@@ -191,15 +180,21 @@
     });
 
     els.btnCopy.addEventListener('click', function () {
+        render();
         if (!currentPayload) return;
-        navigator.clipboard.writeText(currentPayload).then(function () {
+        const copied = currentPayload;
+        const denied = 'Allow clipboard access and try again.';
+        if (!navigator.clipboard) { els.status.textContent = denied; return; }
+        navigator.clipboard.writeText(copied).then(function () {
+            if (copied !== currentPayload) return;
             els.status.textContent = 'Copied standard WIFI: payload to clipboard.';
         }, function () {
-            els.status.textContent = currentPayload;
+            if (copied === currentPayload) els.status.textContent = denied;
         });
     });
 
     els.btnPng.addEventListener('click', function () {
+        render();
         if (!currentQr) return;
         trackGeneratorEvent('wifi_qr_download_png');
         const canvas = document.createElement('canvas');
@@ -234,9 +229,9 @@
         const credRows = [];
         let boxH = 0;
         if (els.showCreds.checked) {
-            const rawRows = [{ label: 'Network', value: currentSsid }];
+            const rawRows = [{ label: 'Network', value: els.ssid.value }];
             if (currentSecurity !== 'nopass') {
-                rawRows.push({ label: 'Password', value: currentPassword || '(no password)' });
+                rawRows.push({ label: 'Password', value: els.password.value });
             }
             ctx.font = valueFont;
             rawRows.forEach(function (row) {

@@ -109,7 +109,8 @@
     const syncSafe = () => {
       const tall = innerHeight > 520;
       if (innerWidth > 760 && tall) { SURF.safe = null; return; }
-      const pr = panel.getBoundingClientRect(), t = $('top-actions').getBoundingClientRect().bottom + 8;
+      const pr = panel.getBoundingClientRect();
+      const t = Math.max($('top-actions').getBoundingClientRect().bottom, $('btn-tilt').getBoundingClientRect().bottom) + 8;
       SURF.safe = tall
         ? { l: 8, r: innerWidth - 8, t, b: pr.top - 8 }
         : { l: pr.right + 8, r: innerWidth - 8, t, b: $('chapters').getBoundingClientRect().top - 8 };
@@ -163,7 +164,7 @@
         setTimeout(() => tiltLabel(I.tilt.on), 3000);
       });
     };
-    const syncTilt = () => { tiltBtn.hidden = !(SURF.gameInput && SURF.gameInput.canTilt && D.mode === 'explore' && D.def.id === 'play'); };
+    const syncTilt = () => { tiltBtn.hidden = !(SURF.gameInput && SURF.gameInput.canTilt && D.mode === 'explore' && D.def.id === 'play'); syncSafe(); };
     D.listeners.push(syncTilt);
 
     $('btn-sound').onclick = (e) => {
