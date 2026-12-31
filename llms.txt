@@ -1,6 +1,6 @@
 # yoloabdo.com — Abdelrahman Eita
 
-> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has published 13 apps on the App Store plus open-source Mac tools and browser projects: Sajdah (also spelled Sajda; Quran for Apple TV), Tally (scoreboard and score keeper for Apple TV and iPhone), Wi-Fi QR (guest Wi-Fi QR code maker and printable sign app), Tateemi (Arabic vaccination tracker), Nightcap Awake (Mac menu bar app that keeps the Mac awake while chosen apps run), Angry Nona: Night Shift (iPhone nanny game), ColorTalk (iPhone and iPad ABC coloring app for children 5 and under), SwingCoach (kettlebell rep counter and form coach for iPhone, iPad, and Apple Watch), Baba Abdo (كشري بابا عبده, an Egyptian koshary cooking game for iPhone and iPad in Arabic and English: https://yoloabdo.com/baba-abdo/en/), Hona Elqahra (هنا القاهرة, Quran radio for iPhone on a vintage receiver with one tuning knob: https://yoloabdo.com/hona-elqahra/), Hourglass: Simple Sand Timer (optical Liquid Glass Pomodoro timer for iPhone and iPad: https://yoloabdo.com/hourglass/), Autobees Complete (أتوبيس كومبليت, Arabic categories party word game for iPhone and iPad: https://yoloabdo.com/autobees-complete/), and CalmWave (contraction timer and twilight breathing sanctuary for iPhone, iPad, and Apple Watch: https://yoloabdo.com/calmwave/), plus the open-source Mac developer utility DiskSage (live via Homebrew; Mac App Store 1.0.0 prepared). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
+> Abdelrahman Eita (also known as "yoloabdo") is a Staff Software Engineer based in Amsterdam, Netherlands, with 10+ years of iOS and Apple-platform development experience. He has 15 apps on the App Store. The collection includes Sajdah: Quran & Athan TV, Tally: Game Night Scoreboard, VaxPage: Baby Vaccine Tracker (Tateemi), Arabic & ABC Coloring Book (ColorTalk), Nightcap Awake, Wi-Fi QR: Code Generator, SwingCoach: Kettlebell Workout, Angry Nona: Nanny Night Shift, Baba Abdo: Cozy Cooking Game, Hona Elqahra: Quran Radio, Autobees Complete: Word Party, Hourglass: Simple Sand Timer, Contraction Timer: CalmWave, Bingo Caller – 75 & 90 Ball, and Tide Toss. He also makes the open-source Mac developer utility DiskSage (live via Homebrew; Mac App Store 1.0.0 prepared). This file describes him and each app for AI search citation. He also makes free browser projects: How Surfing Works (an interactive 3D surfing explainer) and Drive Town (a 3D driving game to practise the Dutch car theory exam).
 
 ## About Abdelrahman Eita
 
@@ -128,9 +128,9 @@
 
 ---
 
-# Tally - iPhone Score Keeper and Apple TV Scoreboard
+# Tally: Game Night Scoreboard 1.9.0
 
-> Tally is a free score keeper app for iPhone and scoreboard app for Apple TV built for game nights and sports. On Apple TV it supports 6 sports plus Game Night mode for 2-8 players, with giant room-readable scores, timers, live score tracking, turn markers, undo, and a big-screen winner reveal. On iPhone, Tally 1.7.0 offers 18 Game Night presets (including 11 new presets plus Most Played on Home), a two-team Scoreboard, a chess clock, quick undo, instant rematch, iCloud house leaderboard sync, and 5 languages including full RTL Arabic. Sports on Apple TV include basketball, soccer, tennis, ping pong, volleyball, and a generic custom mode. Game Night mode supports Running Total, Rounds Won, and Lives. Since version 1.3.2 (28 August 2026), every feature is free, with no subscriptions, in-app purchases, or ads. Version 1.3.2 sends no analytics. From version 1.3.3, the app sends usage analytics and crash reports to Google Firebase.
+> Keep score for 2–8 players on iPhone, iPad and Apple TV. Try a short game for free, then choose a one-time Lifetime purchase or a Weekly subscription. Tally includes Game Night, sports scoring, a chess clock and an iCloud leaderboard. From version 1.3.3, the app sends usage analytics and crash reports to Google Firebase.
 
 ## Links
 
@@ -141,7 +141,7 @@
 - [Privacy Policy](https://yoloabdo.com/tally/privacy/)
 - [Tally 1.7.0 release notes](https://yoloabdo.com/blog/tally-1-7-0-release-notes/): 11 new Game Night presets (18 total), Most Played games on Home, quick undo, one-tap rematch, and 5 languages including Arabic reading right to left
 - [Tally 1.6 release notes](https://yoloabdo.com/blog/score-keeper-app-iphone-apple-tv/): iPhone app with iCloud sync, a house leaderboard, a chess clock, and game types for Rummy 500, Hearts, Darts 501 and Cornhole
-- [Tally 1.3.2 release notes](https://yoloabdo.com/blog/tally-1-3-2-release-notes/): Tally is now fully free; every sport and Game Night unlocked; no analytics
+- [Tally 1.3.2 release notes](https://yoloabdo.com/blog/tally-1-3-2-release-notes/) (historical access terms)
 
 ## Key Features
 
@@ -158,13 +158,13 @@
 
 ## Pricing
 
-- Completely free since version 1.3.2 (28 August 2026)
-- No subscriptions, in-app purchases, paywalls, or ads
+- New users can play a short sample game for free. Full scoring requires a one-time Lifetime purchase or a Weekly subscription.
+- Earlier free access is preserved for eligible returning players. There are no ads.
 - From version 1.3.3, the app sends usage analytics and crash reports to Google Firebase
 
 ## Platform
 
-- iPhone (iOS 17+) and Apple TV 4K / Apple TV HD (tvOS 17+)
+- iPhone, iPad and Apple TV (iOS, iPadOS or tvOS 17 and later)
 - Saved players and finished games sync between devices with iCloud; core scoring works offline
 
 ## Developer
@@ -174,9 +174,9 @@
 
 ---
 
-# Wi-Fi QR - Guest Wi-Fi QR Codes and Printable Signs
+# Wi-Fi QR: Code Generator 2.4
 
-> Wi-Fi QR 2.3 is a complete guest Wi-Fi toolkit for iPhone, iPad, iPhone Duo, StandBy, and Apple Watch — built for hosts, Airbnbs, VRBO stays, cafes, offices, and guest rooms. Live version 2.3 highlights your clearest next step on Home, leads the QR screen with 1-tap Show to Guest, handles smart punctuation in network names automatically, calms the Add Network form, adds a refreshed layered icon, polishes iPad and large-text layouts, and clarifies Pro restore messages — built on top of 2.1's live scanner HUD (`0/O` & `1/l` checks), smart paste, cached guest print signs, configurable multi-network widgets, app-switcher password redaction, Scan-to-Join Hub, Venue QR Studio, NFC Wi-Fi tags, Speed Badge, Apple Watch app & Complication, Hosting Live Activity, StandBy mode, Face ID Guest-Lock, Folders, SVG/PNG export, and Property Pack PDFs. Save 1 network free locally in Keychain (unlimited in Pro) with unlimited QR code generation and 14 printable sign templates (Classic and Code Only free; 12 designer templates in one-time Pro) across 4 paper sizes — zero ads and zero subscriptions.
+> Scan a router label and print guest Wi-Fi QR signs on iPhone or iPad. New users need Pro. Pay once or weekly, or make a free QR code in your browser. The app supports printable guest signs, hidden networks, manual entry and a companion app for Apple Watch.
 
 ## Links
 
@@ -202,22 +202,22 @@
 - **Home & Lock Screen Widgets (Pro)** - pin a scannable QR code in small or medium size to the Home Screen or open a pinned pass from the Lock Screen
 - **Full-Screen Bright QR Mode** - expand any QR pass to 100% display brightness and keep the screen awake while guests scan
 - **Copy Password & Send as Text** - local-only password copy with 2-minute auto-expiry, plus plain-text Wi-Fi details for laptops and TVs
-- **Custom QR Branding (Pro)** - choose from Squircle (free), Dots, Connected, and Classic Square patterns, pick an auto-contrasted (>= 6.5:1) brand color, and embed a custom venue logo
-- **Printable Guest Wi-Fi Signs & Exports** - 14 sign templates (Classic and Code Only free; 12 designer styles including Cut-out Cards in Pro) across 4 x 6 in, 5 x 7 in, A4, and US Letter, plus Venue QR Studio, SVG/PNG export, Property Pack PDFs, and Speed Badge
+- **Custom QR Branding (Pro)** - choose from Squircle, Dots, Connected, and Classic Square patterns, pick an auto-contrasted (>= 6.5:1) brand color, and embed a custom venue logo
+- **Printable Guest Wi-Fi Signs & Exports** – 14 sign templates with four paper sizes, plus SVG, PNG and PDF exports.
 - **Airbnb and VRBO Host Use Cases** - create WiFi password signs for welcome binders, house manuals, check-in instructions, fridges, TV stands, desks, and router shelves
 - **Template Search Replacement** - useful for people searching Etsy, Canva, or Pinterest for WiFi QR code templates and printable Airbnb WiFi signs
 - **Router Sticker & Photo Scanning** - scan router-sticker text or read Wi-Fi QR codes from sticker photos and saved screenshots, including English, German, French and Arabic labels, and review before saving
 - **Use Current Network Name** - with permission, reads the current Wi-Fi SSID to reduce typing
 - **Manual and Hidden Networks** - supports manual SSID entry, open guest networks, and hidden-network QR codes
-- **Saved Networks, Folders, NFC & Apple Watch** - save 1 network free locally in Keychain (unlimited with Pro), organize networks into Folders, read NFC Wi-Fi tags free (write NDEF tags in Pro), show QR codes on Apple Watch & Watch Complication, lock details behind Face ID Guest-Lock, and run a Hosting Live Activity / StandBy pass
+- **Saved Networks, Folders, NFC & Apple Watch** – organize saved networks, read NFC tags and show a pass on Apple Watch.
 - **Share QR Images and Sign PDFs** - exports QR images and printable guest signs through the iOS share sheet
 - **Privacy** - no accounts, ads or cross-app tracking; saved networks stay on the device; anonymous usage events (Firebase Analytics) never include Wi-Fi names, passwords, QR contents, scanned text or sign text
 
 ## Pricing
 
-- Free: 1 saved network, unlimited QR generation, Classic & Code Only templates, bright full-screen mode, Copy Password, Send as Text, NFC reading, and direct printing
-- No ads and no subscription
-- Wi-Fi QR Pro: optional one-time unlock for unlimited saved networks & Folders, all 12 extra templates (14 total), widgets, custom QR dot patterns/brand color/logo, NFC NDEF writing, Apple Watch sync, Hosting Live Activity, Face ID Guest-Lock, SVG/Property Pack PDFs, and removing the app link from Classic signs
+- The [browser generator](https://yoloabdo.com/wifi-qr/generator/) is free.
+- New app users need Pro. Choose a one-time Lifetime purchase or a Weekly subscription.
+- Eligible returning customers keep their earlier access.
 
 ## Platform
 
@@ -231,9 +231,9 @@
 
 ---
 
-# تطعيمي (Tateemi, English name: VaxPage) - Vaccination Tracker
+# VaxPage: Baby Vaccine Tracker 2.3.0 (تطعيمي, Tateemi)
 
-> Tateemi (VaxPage on the English App Store) is an iPhone and iPad vaccination tracker in Arabic and English. It builds a child's immunization timeline from the birth date with 11 national schedules: the United States (CDC), the United Kingdom (NHS/UKHSA), Canada (PHAC), Australia (NIP), the Netherlands (RIVM), Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman. Version 2.1.0 uses the Strawberry Milk design. Records are saved on the device and, when iCloud sync is on, also sync through the user's own iCloud account. There is no Tateemi account.
+> Tateemi (VaxPage on the English App Store) is an iPhone and iPad vaccination tracker in Arabic and English. It builds a child's immunization timeline from the birth date with 11 national schedules: the United States (CDC), the United Kingdom (NHS/UKHSA), Canada (PHAC), Australia (NIP), the Netherlands (RIVM), Saudi Arabia, the UAE, Kuwait, Qatar, Bahrain and Oman. Records are saved on the device and, when iCloud sync is on, also sync through the user's own iCloud account. There is no Tateemi account.
 
 ## Links
 
@@ -258,7 +258,7 @@
 
 ## Pricing
 
-- Free to download, with no ads; preview a vaccination schedule for free, and unlock the full app with a one-time Lifetime purchase (shareable with Apple Family Sharing)
+- Preview your child’s vaccine schedule on iPhone or iPad for free. Choose Lifetime or Weekly to save records, use reminders and track growth. Only the one-time Lifetime purchase supports Apple Family Sharing. Weekly is an auto-renewing subscription.
 
 ## Platform
 
@@ -340,9 +340,9 @@
 
 ---
 
-# Angry Nona: Night Shift - Cozy iPhone Nanny Game
+# Angry Nona: Nanny Night Shift 1.10
 
-> Angry Nona: Night Shift is a cozy iPhone game (version 1.8, December 2026). Six toddlers. One nanny. The player keeps a nursery asleep from 9 PM until dawn: shh kids who stir, fetch the bottle, teddy, or story they ask for, queue several taps in a row, do chores in quiet moments, and keep Princess Nona from waking the room. Version 1.8 makes Nights 5 to 8 free (doubling the free campaign to 8 nights), adds one-tap HUD quick-mute, a 1.5-second background resume grace hold, jitter-tolerant instant intro skip, balanced first three item needs, four new App Store storefronts (UK, Australia, Canada, Spain), and safe-area-aware 3D framing, centered HUD controls, and a 3-column Nanny shop for iPhone Duo, iPad, and wide screens. It has 25 nights plus Endless (Nights 1-8, Daily Night after Night 2, and the unscored Bell Tower trial are free; one Full Shift purchase unlocks Nights 9-25, Endless, and the Dawn medal), a Nanny shop that runs on points earned in play, and nanny outfits. No ads and no tracking. It is free on the App Store.
+> Keep six toddlers asleep until dawn in Angry Nona for iPhone and iPad. Play all 25 nights and Endless for free, offline and without ads. Tend to the nursery, fetch requested items and keep the room quiet until morning.
 
 ## Links
 
@@ -367,7 +367,7 @@
 - **Coffee** - keeps the nanny going on long nights
 - **Mom's Calls** - decline fast, or the phone rings in the nursery
 - **Princess Nona** - the ringleader with a crown; if she wakes, the room can follow
-- **25 Nights + Endless** - nights add kids and twists, then Endless for high scores. Nights 1-8 and Daily Night free; Full Shift unlocks Nights 9-25 and Endless
+- **25 Nights + Endless** – Daily Night opens after Night 2. Endless opens after Night 8.
 - **Nanny Shop** - spend points earned in play on helps and new looks
 - **Outfits** - dress the nanny in new looks
 - **Accessibility** - VoiceOver and Reduce Motion support
@@ -376,11 +376,11 @@
 ## Availability
 
 - App Store: https://apps.apple.com/us/app/angry-nona-night-shift/id6819626561
-- Free download; Nights 1-8, Daily Night (after Night 2), and the Bell Tower trial are free, and one Full Shift in-app purchase unlocks Nights 9-25 and Endless
+- The campaign, Daily Night and Endless are free. They do not require a Full Shift purchase.
 
 ## Platform
 
-- iOS (iPhone), requires iOS 18+
+- iPhone and iPad (iOS and iPadOS 18 and later)
 - Plays fully offline; progress, settings, and points are stored on the device
 
 ## Developer
@@ -390,9 +390,9 @@
 
 ---
 
-# ColorTalk: ABC & 123 Coloring - Letters and Numbers for Kids on iPhone and iPad
+# Arabic & ABC Coloring Book 1.5 (ColorTalk)
 
-> ColorTalk is an ABC and 123 coloring app for iPhone and iPad that teaches children 5 and under the English alphabet, numbers 1 to 10, Arabic letters, and 20 dinosaurs. Home is a bookshelf with four tactile open picture books: Letters, Numbers, Arabic Letters and Dinosaurs. In version 1.3.1 (November 2026), ColorTalk runs natively on iPhone and iPad, all four books open as real two-page spreads showing the child's own colored artwork, every finished dinosaur comes alive in its prehistoric habitat with a discovery fact and gentle storybook adventure, and parents can print colored or blank pages from all four books via AirPrint. It works offline. No ads, no accounts, no tracking. ColorTalk sends only anonymous usage counts (since version 1.1) and no crash reports. It has no in-app purchases and no external links in the child flow. It is free on the App Store.
+> Five free offline coloring books on iPhone and iPad. Explore ABC, 123, Arabic letters, 20 dinosaurs and 8 planets. For ages 2–5. No ads, no accounts, no tracking. ColorTalk sends only anonymous usage counts (since version 1.1) and no crash reports. It has no in-app purchases and no external links in the child flow. It is free on the App Store.
 
 ## Links
 
@@ -409,13 +409,13 @@
 
 ## Key Features
 
-- **Four Open Picture Books** - Letters (A to Z), Numbers (1 to 10), Arabic Letters (28 letters, right-to-left), and Dinosaurs (20 dinosaurs) all flip as two-page spreads showing the child's colored pages
-- **20 Living Dinosaurs** - finished dinosaurs come alive in prehistoric habitats with walking gaits, wildlife calls, discovery facts in all 6 UI languages, and gentle storybook adventures with felt keepsakes
+- **Five books** – ABC, Numbers 1–10, all 28 Arabic letters, 20 dinosaurs and the 8 planets. The shelf scrolls on both iPhone and iPad.
+- **Dinosaurs and planets** – dinosaur adventures and a solar system display for completed planets. Names and facts appear in Arabic in the Arabic interface and English elsewhere. The planet pages have no narration.
 - **Numbers 1 to 10** - each number page has that many things to color ("3. Three ducks!"); the child traces the number, counts along, then finds it
 - **One Letter, One Word** - each page teaches one letter and one word, such as "C is for cow"
 - **Coloring First** - coloring is the main activity; Glow, Sparkle, undoable clear, and Lumo cheering beside the canvas support the art
 - **Lumo the Firefly** - says the letters, words, and prompts in recorded English voice clips; spoken prompts are off by default, and a parent can preview and turn them on in Settings
-- **Parents Area** - behind a grown-up math gate; holds progress across all 4 books, today's play time, 4-book AirPrint printing, and Settings
+- **Parents Area** – a grown-up gate protects progress, play time, printing and settings.
 - **Works Offline** - all pages, words, and prompts are bundled in the app
 - **Privacy** - No ads, no accounts, no tracking. ColorTalk sends only anonymous usage counts (since version 1.1) and no crash reports. Optional voice answers (off by default) use on-device speech recognition and save no audio
 
@@ -428,7 +428,7 @@
 ## Platform
 
 - iOS / iPadOS (iPhone portrait and landscape; iPad landscape)
-- App screens in English, Dutch, Arabic, German and French; the ABC book and Lumo's voice are in English; includes an Arabic letters book (28 letters) and Dinosaurs book (20 dinosaurs) since version 1.2
+- The interface supports US and UK English, Dutch, German, French and Arabic. The ABC book and the recorded English prompts keep their teaching language.
 
 ## Developer
 
@@ -437,9 +437,9 @@
 
 ---
 
-# SwingCoach: Kettlebell Workout - Rep Counter & Form Coach for iPhone, iPad, and Apple Watch (v1.5.1)
+# SwingCoach: Kettlebell Workout 1.6.0
 
-> SwingCoach is a hands-free kettlebell workout app for iPhone, iPad, and Apple Watch. Your camera counts two-hand and one-arm Russian swings, goblet squats, and kettlebell deadlifts while giving on-device form estimates and spoken cues — or train standalone on Apple Watch without the camera. Live version 1.5.1 polishes Settings (clear Pro status card and grouped sections), Progress (cleaner header, weekly chart & form-trends gating), Plan cards, and Train above-the-fold layout on top of 1.5's standalone Watch counting and Watch motion assist (up to 2.5 s drops), Heart-Rate Guided Rest, multi-week programs (10,000-Swing Challenge, Bell-Step Progression, 4-Week Hinge & Volume Builder), opt-in local silent video with rep-jump scrubbing, offline Training Partner challenges, 25 badges, optional private iCloud Sync, iPad landscape support, and 26 app languages. No account and no ads.
+> Count kettlebell swings by camera or Apple Watch. SwingCoach 1.6.0 suggests your usual workout and weight for the day. New users need Pro to train. SwingCoach supports kettlebell swings, goblet squats and deadlifts. It can count with the camera or Apple Watch.
 
 ## Links
 
@@ -468,7 +468,7 @@
 ## Availability
 
 - App Store: https://apps.apple.com/us/app/swingcoach-kettlebell-workout/id6806616079
-- Existing users and people who find SwingCoach directly in the App Store can count two-hand swings for free with the camera in Open Training and Rep Goal. Some new ad installs require Pro for all training. Pro offers auto-renewing subscriptions (weekly, monthly, or annual) plus a one-time Lifetime option, unlocking Watch workouts, more movements, programs, form trends, and optional local video review.
+- New users need Pro for all training. Choose a weekly subscription or buy Lifetime access once. Eligible returning users keep their previous entitlements.
 
 ## Platform
 
@@ -481,9 +481,9 @@
 
 ---
 
-# Hona Elqahra (هنا القاهرة) - Quran Radio App for iPhone & iPad (v1.5)
+# Hona Elqahra: Quran Radio 1.6 (هنا القاهرة)
 
-> Hona Elqahra (هنا القاهرة, meaning "This is Cairo") is a free, ad-free Quran radio app for iPhone and iPad (iOS 18+) designed as a warm walnut and champagne-brass receiver with one tuning knob. Tap the knob to play or pause, and turn it across six saved station presets: Cairo Quran Radio (إذاعة القرآن الكريم من القاهرة), Saudi Quran Radio, Mishary Alafasy, Mahmoud Al-Husary, Abdulbasit Abdulsamad, and Mohamed Al-Minshawi. The bundled catalog contains 176 verified live stations (2 national broadcasts, 135 reciter and Surah Al-Baqarah streams, 4 tafsir streams, 3 adhkar and Sharia ruqyah streams, 10 Islamic programs, and 22 Quran translation streams across 18 languages) with diacritic-insensitive Arabic and phonetic English search across 10 recitation styles (Warsh, Mujawwad, Qalun, Khalaf, As-Susi, Ad-Duri, etc.). Version 1.5 adds an interactive walnut dial welcome guide, instant primary/backup stream failover and network recovery, Control Center playback toggle, Spotlight station search, Handoff between devices, Siri sleep timers, VoiceOver station and failover announcements, and proportional iPad and foldable iPhone Duo layouts with keyboard shortcuts (removing Live Activities in favor of system Lock Screen Now Playing). Free with no ads, no subscriptions, and no account.
+> Hona Elqahra is a free Quran radio app for iPhone and iPad. Browse over 170 stations, including Cairo and Saudi Quran radio. Set six presets and choose a station to listen. The app includes Arabic and English search, a sleep timer, Home Screen widgets, Control Center and system playback controls.
 
 ## Links
 
@@ -499,8 +499,8 @@
 
 ## Key Features
 
-- **Vintage One-Knob Dial & Welcome Guide (1.5)** - interactive walnut dial onboarding, tap to play or pause, turn across six customizable presets with haptic detents and soft tuning hiss
-- **176 Verified Live Quran Stations** - Cairo Quran Radio, Saudi Quran Radio, 135 reciter streams, 10 searchable riwayat, 4 tafsir, 3 adhkar/ruqyah, 10 Islamic programs, and 22 translations in 18 languages, with primary/backup failover and automatic network recovery
+- **Saved stations** – tap a preset to listen, or turn the tuning knob and tap it to play or pause.
+- **Station directory** - Cairo Quran Radio, Saudi Quran Radio, 135 reciter streams, 10 searchable riwayat, 4 tafsir, 3 adhkar/ruqyah, 10 Islamic programs, and 22 translations in 18 languages, with primary/backup failover and automatic network recovery
 - **Control Center, Spotlight, Handoff & System Now Playing (1.5)** - Lock Screen Now Playing controls, Control Center toggle, Spotlight search across all 176 stations, Handoff across Apple devices, and VoiceOver failover announcements
 - **Home Screen Widgets, Siri & Shortcuts (1.1)** - small pinned-station widget and wide 6-preset receiver widget plus Siri voice commands and Shortcuts actions
 - **Sleep Timer, AirPlay & Stream Failover** - 15, 30, 45, 60, and 90 minute sleep timer, AirPlay, lock-screen controls, and primary/backup stream failover
@@ -620,7 +620,7 @@
 
 # Hourglass: Simple Sand Timer - Optical Liquid Glass Pomodoro Timer
 
-> Hourglass: Simple Sand Timer (v1.0) turns iPhone and iPad into an optical borosilicate Liquid Glass hourglass with custom Metal refraction, 60Hz gravity sand physics, physical 180-degree flip detection, free 25m Focus / 5m Short Break / 15m Long Break presets with a 4-block Pomodoro rhythm, iOS Focus Filters, Siri Shortcuts, sand haptics that go quiet when flat on a desk, and optional one-time Hourglass Pro (with Apple Family Sharing, zero subscriptions, 7 curated mineral palettes, native iOS ColorPicker, and 1–180 minute custom timers).
+> Hourglass: Simple Sand Timer 1.3 — Start a 25-minute focus session, flip to take a break and see seven days of sand on iPhone or iPad. Custom durations and palettes are a one-time Pro purchase.
 
 ## Links
 
@@ -638,9 +638,9 @@
 
 ---
 
-# Autobees Complete (أتوبيس كومبليت) — Arabic Party Word Game
+# Autobees Complete: Word Party 1.0.1 (أتوبيس كومبليت)
 
-> Autobees Complete (v1.1) is a free Arabic categories party word game (Boy, Girl, Animal, Plant, Object, Country) for iPhone and iPad. Race two computer players offline for free, play on paper (2–8 players), join a friend's Nearby room for free when the host has the one-time Pro Pack, play 2-player online Game Center duels (both players need Pro), or play the 60s Daily Letter with an offline Arabic dictionary of over 7,500 words and zero ads.
+> Play Autobees Complete on paper with 2–8 players or try the Daily Letter for free. Each player needs Pro Pack for Nearby rooms and online duels. The six classic categories are Boy, Girl, Animal, Plant, Object and Country.
 
 ## Links
 
@@ -652,8 +652,8 @@
 ## Platform & Pricing
 
 - iOS 17 or later, iPadOS 17 or later; Arabic and English with full RTL support
-- Free: word race against two computer players offline, 2–8 player Table Companion (6 classic categories), joining Nearby rooms hosted by a Pro player, 60s solo practice, Daily Letter, 7,500+ offline dictionary, My Dictionary overrides, and latest 3 matches; zero ads
-- Optional one-time Pro Pack (with Family Sharing): host Nearby rooms, online Game Center duels (both players need Pro), 5 extra categories + 4 themed category packs for paper games, custom categories, 3 extra paper styles, and full match history
+- Solo practice, the Daily Letter and the six classic categories on paper for 2–8 players are free.
+- Each host and guest needs the one-time Pro Pack for Nearby. Both players need it for Game Center duels.
 
 ---
 
@@ -674,3 +674,21 @@
 - iOS 17+, iPadOS 17+, watchOS 10+ across 13 languages including Arabic RTL
 - Free basic contraction timer (accessible directly from the welcome screen or full-access screen): recent contractions, edit/delete last wave with Undo, breathing sanctuary, Eyes-Closed Mode, 1-Tap Partner Coach, Lock Screen Live Activity, and Siri Start/Stop
 - Full access (one-time lifetime purchase or weekly auto-renewing subscription; no free trial): full multi-row timeline, 5-1-1 / 4-1-1 / 3-1-1 / custom rhythm alerts, Labor Trend Check, Midwife Triage Card & PDF export, Water Broke milestone, offline rain and ocean soundscapes, 15-second Partner Voice Notes, 13-language picker, and standalone offline Apple Watch app
+
+---
+
+# Bingo Caller – 75 & 90 Ball 1.0
+
+> Hear a sample call for free. Hosting 75-ball or 90-ball bingo, making cards and checking wins require a weekly or annual subscription.
+
+- [Product page](https://yoloabdo.com/bingo-caller/)
+- [App Store](https://apps.apple.com/app/id6850424957)
+
+---
+
+# Tide Toss 1.0
+
+> Pump water, tilt your phone or steer with a finger to land rings on hooks across 15 levels.
+
+- [Product page](https://yoloabdo.com/tide-toss/)
+- [App Store](https://apps.apple.com/app/id6852874428)
