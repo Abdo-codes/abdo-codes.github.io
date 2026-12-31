@@ -75,5 +75,8 @@
   @keyframes maker-in { from { opacity: 0; transform: translate(-50%, 12px); } }
   .maker-card h2 { font-size: 26px; }
 }
+@media (max-width: 349px) and (min-height: 521px) {
+  .brand a.byline { padding-inline: 5px; letter-spacing: 0; }
+}
 @media (min-width: 441px) and (max-width: 760px) and (min-height: 521px) { .brand a.byline { display: none; } }
 @media (max-height: 520px) { .brand a.byline { display: none; } }
