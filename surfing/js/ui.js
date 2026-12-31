@@ -124,12 +124,15 @@
     // free area between the header buttons, caption panel and chapter nav in CSS pixels
     const syncSafe = () => {
       const edge = getComputedStyle(panel).getPropertyValue('--panel-edge').trim();
-      if (!edge) { SURF.safe = null; return; }
       const pr = panel.getBoundingClientRect();
       const t = Math.max($('top-actions').getBoundingClientRect().bottom, $('btn-tilt').getBoundingClientRect().bottom) + 8;
-      SURF.safe = edge === 'bottom'
+      const area = edge === 'bottom'
         ? { l: 8, r: innerWidth - 8, t, b: pr.top - 8 }
         : { l: pr.right + 8, r: innerWidth - 8, t, b: $('chapters').getBoundingClientRect().top - 8 };
+      // Desktop captions occupy the left column. Keep their labels to the right,
+      // while the desktop game HUD continues to use the full canvas.
+      SURF.labelArea = area.r - area.l >= 32 && area.b - area.t >= 32 ? area : null;
+      SURF.safe = edge ? SURF.labelArea : null;
     };
     if (window.ResizeObserver) { const ro = new ResizeObserver(syncSafe); ro.observe(panel); ro.observe($('top-actions')); }
     addEventListener('resize', () => { syncSafe(); showChapter('auto'); });

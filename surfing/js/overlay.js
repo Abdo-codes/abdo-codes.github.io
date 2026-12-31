@@ -31,7 +31,71 @@
     }
     function spacing(px) { if ('letterSpacing' in ctx) ctx.letterSpacing = px + 'px'; }
 
+    // Reflow the labels only when two preferred positions collide. Keep rows close to their
+    // anchors and reserve enough space for every remaining label in the row.
+    function separate(pills, bounds, u) {
+      const left = bounds.l * u, right = bounds.r * u;
+      const top = bounds.t * u, bottom = bounds.b * u;
+      const gap = Math.min(4 * u, (bottom - top) / (5 * pills.length));
+      const collides = (a, b) => a.px < b.px + b.pw + gap && b.px < a.px + a.pw + gap
+        && a.py < b.py + b.ph + gap && b.py < a.py + a.ph + gap;
+      if (!pills.some((a, i) => pills.some((b, j) => i < j && collides(a, b)))) return;
+
+      const rows = [];
+      for (const p of pills.slice().sort((a, b) => a.py - b.py)) {
+        let row = rows[rows.length - 1];
+        if (!row || p.py >= row.y + p.ph + gap || row.width + gap + p.pw > right - left) {
+          row = { y: p.py, width: 0, items: [] };
+          rows.push(row);
+        }
+        row.width += (row.items.length ? gap : 0) + p.pw;
+        row.items.push(p);
+      }
+
+      const height = Math.min(32 * u, (bottom - top + gap) / rows.length - gap);
+      let nextY = top;
+      for (const [i, row] of rows.entries()) {
+        const lastY = bottom + gap - (rows.length - i) * (height + gap);
+        const y = Math.max(nextY, Math.min(row.y, lastY));
+        let nextX = left, remaining = row.width;
+        for (const p of row.items.sort((a, b) => a.x - b.x)) {
+          p.px = Math.max(nextX, Math.min(p.px, right - remaining));
+          p.py = y;
+          p.ph = height;
+          nextX = p.px + p.pw + gap;
+          remaining -= p.pw + gap;
+        }
+        nextY = y + height + gap;
+      }
+    }
+
+    function leader({ x, y, px, py, pw, ph, alpha }, u) {
+      const sx = Math.max(px + ph / 2, Math.min(px + pw - ph / 2, x));
+      const sy = py + ph / 2 < y ? py + ph : py;
+      ctx.globalAlpha = alpha;
+      ctx.strokeStyle = 'rgba(255,255,255,0.8)';
+      ctx.lineWidth = 1.5 * u;
+      ctx.beginPath(); ctx.moveTo(x, y - 5 * u * (sy < y ? 1 : -1)); ctx.lineTo(sx, sy); ctx.stroke();
+      ctx.fillStyle = '#fff';
+      ctx.beginPath(); ctx.arc(x, y, 4 * u, 0, 7); ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,0.35)';
+      ctx.beginPath(); ctx.arc(x, y, 9 * u, 0, 7); ctx.stroke();
+    }
+
+    function labelText({ text, px, py, pw, ph, alpha, narrow }, u) {
+      ctx.globalAlpha = alpha;
+      ctx.fillStyle = 'rgba(6,18,26,0.74)';
+      rr(px, py, pw, ph, ph / 2); ctx.fill();
+      ctx.strokeStyle = 'rgba(255,255,255,0.22)'; ctx.lineWidth = u; ctx.stroke();
+      ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+      const x = px + pw / 2, y = py + ph / 2 + u;
+      if (narrow) ctx.fillText(text, x, y, pw - 16 * u);
+      else ctx.fillText(text, x, y);
+    }
+
     function labels(S, u, W, H) {
+      const area = S.film.active ? null : SURF.labelArea || SURF.safe;
+      const pills = [];
       for (const L of S.labels) {
         const show = S.captionIndex >= L.from;
         L.a += ((show ? 1 : 0) - L.a) * 0.07;
@@ -39,34 +103,28 @@
         v.copy(L.p).project(camera);
         if (v.z > 1 || Math.abs(v.x) > 1.3 || Math.abs(v.y) > 1.3) continue;
         const x = (v.x * 0.5 + 0.5) * W, y = (-v.y * 0.5 + 0.5) * H;
-        let lift = (L.lift || 46) * u, dir = Math.sign(lift);
+        const lift = (L.lift || 46) * u;
         ctx.font = `700 ${15 * u}px ${SANS}`;
         spacing(0.2 * u);
-        const tw = ctx.measureText(L.text).width, pw = tw + 26 * u, ph = 32 * u;
-        // phones: SURF.safe is the free band between header, caption panel and chapter nav (CSS px).
-        // Flip a pill that would leave it, then slide it back inside; the stem still reaches the point.
-        const sf = S.film.active ? null : SURF.safe;
-        let px = x - pw / 2, py = dir > 0 ? y - lift - ph : y - lift;
-        if (sf) {
-          if (py < sf.t * u && dir > 0) { lift = -lift; dir = -1; py = y - lift; }
-          else if (py + ph > sf.b * u && dir < 0) { lift = -lift; dir = 1; py = y - lift - ph; }
-          px = Math.max(sf.l * u, Math.min(sf.r * u - pw, px));
-          py = Math.max(sf.t * u, Math.min(sf.b * u - ph, py));
+        const width = ctx.measureText(L.text).width + 26 * u;
+        const pw = area ? Math.min(width, (area.r - area.l) * u) : width;
+        const ph = 32 * u;
+        let px = x - pw / 2, py = lift > 0 ? y - lift - ph : y - lift;
+        if (area) {
+          if (py < area.t * u && lift > 0) py = y + lift;
+          else if (py + ph > area.b * u && lift < 0) py = y + lift - ph;
+          px = Math.max(area.l * u, Math.min(area.r * u - pw, px));
+          py = Math.max(area.t * u, Math.min(area.b * u - ph, py));
         } else px = Math.max(8 * u, Math.min(W - pw - 8 * u, px));
-        const sx = Math.max(px + ph / 2, Math.min(px + pw - ph / 2, x)), sy = py + ph / 2 < y ? py + ph : py;
-        ctx.globalAlpha = L.a * (1 - S.fade);
-        ctx.strokeStyle = 'rgba(255,255,255,0.8)';
-        ctx.lineWidth = 1.5 * u;
-        ctx.beginPath(); ctx.moveTo(x, y - 5 * u * (sy < y ? 1 : -1)); ctx.lineTo(sx, sy); ctx.stroke();
-        ctx.fillStyle = '#fff';
-        ctx.beginPath(); ctx.arc(x, y, 4 * u, 0, 7); ctx.fill();
-        ctx.strokeStyle = 'rgba(255,255,255,0.35)';
-        ctx.beginPath(); ctx.arc(x, y, 9 * u, 0, 7); ctx.stroke();
-        ctx.fillStyle = 'rgba(6,18,26,0.74)';
-        rr(px, py, pw, ph, ph / 2); ctx.fill();
-        ctx.strokeStyle = 'rgba(255,255,255,0.22)'; ctx.lineWidth = u; ctx.stroke();
-        ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        ctx.fillText(L.text, px + pw / 2, py + ph / 2 + u);
+        const pill = { text: L.text, x, y, px, py, pw, ph, alpha: L.a * (1 - S.fade), narrow: pw < width };
+        if (area) pills.push(pill);
+        else { leader(pill, u); labelText(pill, u); }
+      }
+      if (pills.length) {
+        separate(pills, area, u);
+        // Draw every stem first so that a later one cannot cross earlier text.
+        for (const p of pills) leader(p, u);
+        for (const p of pills) labelText(p, u);
       }
       ctx.globalAlpha = 1;
       spacing(0);
