@@ -63,6 +63,20 @@
       return wrap;
     }
 
+    const nav = $('chapters');
+    function showChapter(behavior) {
+      const currentButton = navButtons[D.index];
+      if (!currentButton || nav.scrollWidth <= nav.clientWidth) return;
+      const left = currentButton.offsetLeft - (nav.clientWidth - currentButton.offsetWidth) / 2;
+      nav.scrollTo({ left, behavior });
+    }
+
+    function setCollapsed(value) {
+      panel.classList.toggle('collapsed', value);
+      $('btn-collapse').setAttribute('aria-expanded', String(!value));
+      $('btn-collapse').setAttribute('aria-label', value ? 'Expand panel' : 'Collapse panel');
+    }
+
     function render(def) {
       current = def;
       panel.classList.add('swap');
@@ -78,15 +92,17 @@
         panel.querySelector('.panel-body').scrollTop = 0;
         panel.classList.remove('swap');
       }, 180);
-      navButtons.forEach((b, i) => b.classList.toggle('on', i === D.index));
-      // keep the active chapter visible when the nav scrolls (phones)
-      const nav = $('chapters'), on = navButtons[D.index];
-      if (on && nav.scrollWidth > nav.clientWidth) nav.scrollTo({ left: on.offsetLeft - (nav.clientWidth - on.offsetWidth) / 2, behavior: 'smooth' });
+      navButtons.forEach((b, i) => {
+        b.classList.toggle('on', i === D.index);
+        if (i === D.index) b.setAttribute('aria-current', 'step');
+        else b.removeAttribute('aria-current');
+      });
+      showChapter('smooth');
       try { history.replaceState(null, '', '#' + def.id); } catch (e) { /* file:// may refuse */ }
       $('btn-prev').style.visibility = D.index === 0 ? 'hidden' : 'visible';
       $('btn-next').textContent = D.index === D.EXPLORE.length - 1 ? '▶ Watch the film' : 'Next →';
-      if (def.id === 'play' || (def.id === 'timing' && innerWidth < 760)) { panel.classList.add('collapsed'); autoCollapsed = true; }
-      else if (autoCollapsed) { panel.classList.remove('collapsed'); autoCollapsed = false; }
+      if (def.id === 'play' || (def.id === 'timing' && innerWidth < 760)) { setCollapsed(true); autoCollapsed = true; }
+      else if (autoCollapsed) { setCollapsed(false); autoCollapsed = false; }
       lastHud = '';
     }
     D.listeners.push(() => { if (D.mode === 'explore') render(D.def); });
@@ -103,20 +119,20 @@
 
     $('btn-prev').onclick = () => D.goTo(D.index - 1);
     $('btn-next').onclick = () => (D.index === D.EXPLORE.length - 1 ? startFilm(false) : D.goTo(D.index + 1));
-    $('btn-collapse').onclick = () => panel.classList.toggle('collapsed');
+    $('btn-collapse').onclick = () => setCollapsed(!panel.classList.contains('collapsed'));
 
-    // free area between the header buttons, caption panel and chapter nav, in CSS px (phones only)
+    // free area between the header buttons, caption panel and chapter nav in CSS pixels
     const syncSafe = () => {
-      const tall = innerHeight > 520;
-      if (innerWidth > 760 && tall) { SURF.safe = null; return; }
+      const edge = getComputedStyle(panel).getPropertyValue('--panel-edge').trim();
+      if (!edge) { SURF.safe = null; return; }
       const pr = panel.getBoundingClientRect();
       const t = Math.max($('top-actions').getBoundingClientRect().bottom, $('btn-tilt').getBoundingClientRect().bottom) + 8;
-      SURF.safe = tall
+      SURF.safe = edge === 'bottom'
         ? { l: 8, r: innerWidth - 8, t, b: pr.top - 8 }
         : { l: pr.right + 8, r: innerWidth - 8, t, b: $('chapters').getBoundingClientRect().top - 8 };
     };
     if (window.ResizeObserver) { const ro = new ResizeObserver(syncSafe); ro.observe(panel); ro.observe($('top-actions')); }
-    addEventListener('resize', syncSafe);
+    addEventListener('resize', () => { syncSafe(); showChapter('auto'); });
     syncSafe();
 
     // film + recording

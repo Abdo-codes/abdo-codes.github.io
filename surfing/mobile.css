@@ -1,6 +1,6 @@
-/* Phones and short landscape screens. Desktop rules live in style.css and are not changed here. */
+/* Adapt the controls and reading panel independently to the space each needs. */
 
-/* shared: icon-only 44px actions, compact scrolling panel, scrolling chapter nav */
+/* Icon-only 44px actions for phones and short windows. */
 @media (max-width: 760px), (max-height: 520px) {
   .brand { top: 12px; left: 16px; font-size: 16px; gap: 8px; }
   .brand svg { width: 24px; height: 16px; }
@@ -8,7 +8,10 @@
   .top-actions .btn { width: 44px; height: 44px; padding: 0; justify-content: center; font-size: 17px; }
   .top-actions .txt { display: none; }
   .top-actions .btn .dot { width: 12px; height: 12px; }
+}
 
+/* Keep navigation in the viewport when the numbered chapter row no longer fits. */
+@media (max-width: 1024px), (max-height: 520px) {
   .panel {
     display: flex; flex-direction: column; overflow: hidden;
     padding: 14px 14px 10px; border-radius: 18px;
@@ -47,14 +50,20 @@
   .rec-badge { top: 14px; right: 12px; }
 }
 
-/* portrait phone: caption panel sits above the chapter nav, at most 40% of the screen */
-@media (max-width: 760px) and (min-height: 521px) {
+/* The canvas reads --panel-edge to keep labels and prompts out of this panel. */
+@media (max-width: 1024px) and (height > 520px), (width < 520px) {
   .panel {
+    --panel-edge: bottom;
     left: 10px; right: 10px; top: auto; width: auto;
     bottom: calc(72px + env(safe-area-inset-bottom));
     max-height: 40vh; max-height: 40dvh;
   }
   .tilt-chip { top: 62px; }
+}
+
+@media (760px < width <= 1024px) and (height > 520px) {
+  .chapters { left: 50%; right: auto; width: max-content; max-width: calc(100vw - 24px); transform: translateX(-50%); }
+  .tilt-chip { top: 68px; }
 }
 
 /* narrow phones: brand on its own row, the four actions underneath */
@@ -85,12 +94,17 @@
 }
 
 /* landscape phone: caption panel on the left, scene on the right */
-@media (max-height: 520px) {
+@media (min-width: 520px) and (max-height: 520px) {
   .panel {
+    --panel-edge: left;
     left: 12px; top: auto; width: min(320px, 44vw);
     bottom: calc(68px + env(safe-area-inset-bottom));
     max-height: min(calc(100vh - 128px), 62vh);
   }
   .chapters { left: 50%; right: auto; transform: translateX(-50%); max-width: calc(100vw - 24px); }
   .tilt-chip { top: 58px; }
+}
+
+@media (min-width: 520px) and (max-width: 620px) and (max-height: 520px) {
+  .panel-nav .btn { padding-inline: 10px; }
 }
