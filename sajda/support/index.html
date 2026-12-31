@@ -149,9 +149,10 @@
             font-size: 14.5px;
         }
         .contact-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 8px;
+            display: inline-block;
+            max-width: 100%;
+            text-align: center;
+            overflow-wrap: anywhere;
             color: #f2d58e;
             text-decoration: none;
             font-weight: 600;
@@ -160,6 +161,12 @@
             border: 1px solid rgba(242, 213, 142, 0.28);
             border-radius: 10px;
             transition: background 0.2s;
+        }
+        @media (max-width: 374px) {
+            .contact-link {
+                padding-inline: 8px;
+                font-size: 0.875rem;
+            }
         }
         .contact-link:hover {
             background: rgba(242, 213, 142, 0.18);
@@ -194,7 +201,7 @@
                 <p>Have a question, found a bug, or want to request a feature? Send an email and I will get back to you as soon as possible.</p>
                 <br>
                 <a href="mailto:abdulrhman.eaita@gmail.com?subject=Sajdah%20Support" class="contact-link">
-                    abdulrhman.eaita@gmail.com
+                    abdulrhman.<wbr>eaita<wbr>@gmail.com
                 </a>
             </div>
         </section>
