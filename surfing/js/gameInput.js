@@ -5,9 +5,12 @@
   const KEYS = { ArrowUp: 'up', KeyW: 'up', ArrowDown: 'down', KeyS: 'down', ArrowLeft: 'left', KeyA: 'left', ArrowRight: 'right', KeyD: 'right' };
 
   SURF.createGameInput = function (dom) {
-    const I = { active: false, up: false, down: false, left: false, right: false, pump: false, touch: null, touchUsed: false };
+    const I = { active: false, up: false, down: false, left: false, right: false, pump: false, touch: null, touchUsed: matchMedia('(pointer: coarse)').matches };
 
+    // The chapter button sits outside the water. Use that first interaction for the ready prompt.
+    addEventListener('pointerdown', (e) => { I.touchUsed = e.pointerType !== 'mouse'; }, { capture: true });
     addEventListener('keydown', (e) => {
+      if (KEYS[e.code] || e.code === 'Space' || e.code === 'Enter') I.touchUsed = false;
       if (!I.active || e.target.tagName === 'INPUT') return;
       if (KEYS[e.code]) { I[KEYS[e.code]] = true; e.preventDefault(); }
       if (e.code === 'Space' || e.code === 'Enter') {
@@ -22,7 +25,6 @@
     dom.addEventListener('pointerdown', (e) => {
       if (!I.active) return;
       I.touch = { id: e.pointerId, x0: e.clientX, y0: e.clientY, x: e.clientX, y: e.clientY, t: performance.now() };
-      I.touchUsed = e.pointerType !== 'mouse';
     });
     dom.addEventListener('pointermove', (e) => {
       if (I.touch && I.touch.id === e.pointerId) { I.touch.x = e.clientX; I.touch.y = e.clientY; }

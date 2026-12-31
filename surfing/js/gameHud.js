@@ -62,15 +62,23 @@
     ctx.textAlign = 'center';
     if (g.state === 'ready') {
       ctx.fillStyle = '#fff';
+      const area = SURF.safe;
+      const x = area ? (area.l + area.r) * u / 2 : W / 2;
+      const width = area ? (area.r - area.l - 24) * u : W - 40 * u;
+      const title = 'Here comes a set.';
       ctx.font = `italic 400 ${54 * u}px ${SERIF}`;
-      ctx.fillText('Here comes a set.', W / 2, H * 0.3);
+      const scale = Math.min(1, width / ctx.measureText(title).width);
+      const y = area ? (area.t + (area.b - area.t) * 0.35) * u : H * 0.3;
+      ctx.font = `italic 400 ${54 * u * scale}px ${SERIF}`;
+      ctx.fillText(title, x, y, width);
       ctx.font = `600 ${22 * u}px ${SANS}`;
-      ctx.fillText(touch ? 'Tap to paddle in' : 'Press Space to paddle in', W / 2, H * 0.3 + 50 * u);
+      const promptY = y + (20 + 30 * scale) * u;
+      ctx.fillText(touch ? 'Tap to paddle in' : 'Press Space to paddle in', x, promptY, width);
       if (g.best) {
         ctx.fillStyle = 'rgba(255,255,255,0.75)';
         ctx.font = `700 ${15 * u}px ${SANS}`;
         const last = g.last != null ? `Last ${g.last.toLocaleString()}   ·   ` : '';
-        ctx.fillText(`${last}Best ${g.best.toLocaleString()}${g.newBest ? '  — new best!' : ''}`, W / 2, H * 0.3 + 90 * u);
+        ctx.fillText(`${last}Best ${g.best.toLocaleString()}${g.newBest ? '  — new best!' : ''}`, x, promptY + 32 * u, width);
       }
     }
     if (g.msgT > 0 && g.msg) {
