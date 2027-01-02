@@ -745,7 +745,7 @@
       "cohort": "Cohort 4 (CTR & Wi-Fi 2.4 PR)",
       "route": "/blog/iphone-personal-hotspot-qr-code/",
       "shipped_date": "2027-01-02",
-      "pr": "",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/215",
       "change_summary": "Sharpened direct-answer meta/OG/JSON-LD description, added inline 44px CTA card (#make-code + Wi-Fi QR Pro), and added 3-row comparison table (iOS 18 Passwords vs free browser generator vs Wi-Fi QR 2.4 Pro).",
       "hypothesis": "Direct-answer snippet, comparison table, and inline CTA lift AI CTR above 0.9% (222i/2c) and overall CTR above 0.3% (994i/3c @6.8) and trigger first App Store clicks.",
       "baseline": {
@@ -768,7 +768,7 @@
       "cohort": "Cohort 4 (CTR & Wi-Fi 2.4 PR)",
       "route": "/blog/xcode-deriveddata-safe-to-delete/",
       "shipped_date": "2027-01-02",
-      "pr": "",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/215",
       "change_summary": "Sharpened meta/OG/JSON-LD description for DerivedData + 'Project Build Data and Indexes', added matching FAQ in HTML + FAQPage JSON-LD, and added emerald 44px DiskSage inline CTA card.",
       "hypothesis": "Addressing 'Project Build Data and Indexes' queries and adding an inline DiskSage CTA turn 100 AI impr / 828 OV impr (0 AI clicks, 1 OV click) into higher CTR and GitHub clicks.",
       "baseline": {
@@ -791,7 +791,7 @@
       "cohort": "Cohort 4 (CTR & Wi-Fi 2.4 PR)",
       "route": "/blog/git-worktree-remove-keep-branch/",
       "shipped_date": "2027-01-02",
-      "pr": "",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/215",
       "change_summary": "Updated title/headline/meta for 'cannot delete branch used by worktree', aligned FAQ HTML + JSON-LD with link to 3-step fix, and added emerald 44px DiskSage (Homebrew edition) inline CTA card.",
       "hypothesis": "Matching top query 'cannot delete branch used by worktree' in title/FAQ and surfacing DiskSage inline turn 45 AI impr (0c) / 626 OV impr (3c @17.4) into clicks.",
       "baseline": {
@@ -814,7 +814,7 @@
       "cohort": "Cohort 4 (CTR & Wi-Fi 2.4 PR)",
       "route": "/blog/compartir-wifi-qr-iphone/",
       "shipped_date": "2027-01-02",
-      "pr": "",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/215",
       "change_summary": "Synced Spanish guide to live Wi-Fi QR v2.4 Pro pricing (Lifetime or weekly, free browser generator, 14 templates), tightened meta description, and enforced 44px inline promo buttons.",
       "hypothesis": "Accurate v2.4 pricing, tightened Spanish snippet, and 44px CTA lift 17 AI impr (0c) / 130 OV impr (1c @7.8) and keep store expectations truthful.",
       "baseline": {
@@ -837,7 +837,7 @@
       "cohort": "Cohort 4 (CTR & Wi-Fi 2.4 PR)",
       "route": "/blog/share-wifi-password-iphone-to-android/",
       "shipped_date": "2027-01-02",
-      "pr": "",
+      "pr": "https://github.com/Abdo-codes/abdo-codes.github.io/pull/215",
       "change_summary": "Synced guide to live Wi-Fi QR v2.4 Pro pricing (Lifetime or weekly, 14 templates, free browser generator) across inline promos, body, comparison table, and CTA.",
       "hypothesis": "Removing stale free-app pricing aligns conversion expectations on 15 GA4 sessions/28d while keeping browser generator free for quick shares.",
       "baseline": {
