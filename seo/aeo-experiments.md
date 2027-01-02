@@ -30,8 +30,8 @@ Source of truth: [aeo-experiments.json](aeo-experiments.json) · Schema v1 · Ba
 | `c2-airbnb-wifi-sign` | Cohort 2 (AEO Loop PR) | `/wifi-qr/airbnb-wifi-sign/` | 2026-12-25 | 31i / 0c (0.0%) | 187i / 0c @13.0 | 3s / 0 ASC | monitoring | 2027-01-08 | 2026-12-28: AI 36i/0c, OV 203i/1c, ASC 0 (monitoring) |
 | `c2-baba-abdo-ar` | Cohort 2 (AEO Loop PR) | `/baba-abdo/` | 2026-12-25 | 1i / 0c (0.0%) | 6i / 0c @4.0 | 11s / 5 ASC | monitoring | 2027-01-08 | 2026-12-28: AI 1i/0c, OV 4i/0c, ASC 5 (monitoring) |
 | `c2-baba-abdo-en` | Cohort 2 (AEO Loop PR) | `/baba-abdo/en/` | 2026-12-25 | 11i / 1c (9.1%) | 42i / 1c @9.6 | 11s / 2 ASC | monitoring | 2027-01-08 | 2026-12-28: AI 16i/1c, OV 49i/1c, ASC 2 (monitoring) |
-| `c3-pomodoro-guide` | Cohort 3 (Weekly AEO PR) | `/blog/why-pomodoro-technique-works/` | 2026-12-28 | 48i / 0c (0.0%) | 172i / 0c @9.0 | 4s / 0 ASC | monitoring | 2027-01-11 | — |
-| `c3-quran-tv-compared-ar` | Cohort 3 (Weekly AEO PR) | `/blog/quran-apps-apple-tv-compared/ar/` | 2026-12-28 | 7i / 1c (14.3%) | 14i / 1c @5.7 | 2s / 0 ASC | monitoring | 2027-01-11 | — |
+| `c3-pomodoro-guide` | Cohort 3 (Weekly AEO PR) | `/blog/why-pomodoro-technique-works/` | 2027-01-02 | 113i / 1c (0.9%) | 329i / 1c @8.2 | 9s / 0 ASC | monitoring | 2027-01-16 | — |
+| `c3-quran-tv-compared-ar` | Cohort 3 (Weekly AEO PR) | `/blog/quran-apps-apple-tv-compared/ar/` | 2027-01-02 | 7i / 1c (14.3%) | 14i / 1c @5.7 | 2s / 0 ASC | monitoring | 2027-01-16 | — |
 
 ## Accumulated Learnings
 
