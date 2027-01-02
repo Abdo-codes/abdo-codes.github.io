@@ -395,13 +395,26 @@ def build_markdown(report: dict[str, Any]) -> str:
     else:
         lines.append("_No experiments found._")
 
+    exp_list = report["experiments"]
+    monitoring_cnt = sum(1 for e in exp_list if e["signal"] == "monitoring")
+    due_list = [e for e in exp_list if e["signal"] != "monitoring"]
+    wins = [e for e in due_list if e["signal"] in ("win", "trending_win")]
+    losses = [e for e in due_list if e["signal"] in ("loss", "trending_loss")]
+    top_low_ctr = report["high_ai_low_ctr"][:5]
+    top_losers = report["losers"][:5]
     lines.extend([
         "",
         "## 8. Prioritized Action Notes",
         "",
-        "- **Cohort 2 (Immediate AEO PR, Dec 25, 2026):** Sajdah (`/sajda/`, `/sajda/ar/`, `/blog/quran-apps-apple-tv-compared/`), SwingCoach (`/swingcoach/`, `/swingcoach/ar/`, `/swingcoach/vs-kettlebell-apps/`), Wi-Fi QR (`/wifi-qr/`, `/wifi-qr/ar/`, `/wifi-qr/airbnb-wifi-sign/`), Baba Abdo (`/baba-abdo/`, `/baba-abdo/en/`).",
-        "- **Cohort 1 (Already updated Dec 22–23 in PRs #179/#185 — monitor only):** `/blog/share-wifi-qr-code-iphone/`, `/blog/share-wifi-qr-code-iphone/ar/`, `/blog/best-offline-adfree-iphone-games/`, `/blog/100-kettlebell-swings-a-day/`, `/wifi-qr/generator/`, `/apps/`, `/hourglass/`.",
-        "- **Deferred (disjointness with open PR #182):** `/nightcap-awake/` (wait for PR #182 to merge before editing).",
+        f"- **Experiments status ({len(exp_list)} tracked):** {monitoring_cnt} monitoring (<14d), {len(due_list)} evaluated (>=14d: {len(wins)} winning, {len(losses)} losing, {len(due_list) - len(wins) - len(losses)} flat).",
+        "- **Top low-CTR AI opportunities:** " + (
+            ", ".join(f"`{r['page']}` ({r['ai_impr']}i/{r['ai_clicks']}c)" for r in top_low_ctr)
+            if top_low_ctr else "none above threshold."
+        ),
+        "- **Top declining pages (28d vs prev 28d):** " + (
+            ", ".join(f"`{r['page']}` ({r['ov_prev_impr']}i->{r['ov_impr']}i OV, {r['ai_prev_impr']}i->{r['ai_impr']}i AI)" for r in top_losers)
+            if top_losers else "none."
+        ),
         "",
     ])
     return "\n".join(lines)

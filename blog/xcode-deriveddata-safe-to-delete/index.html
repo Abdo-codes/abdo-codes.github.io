@@ -5,21 +5,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Is Xcode DerivedData safe to delete? Path and steps</title>
     <meta name="keywords" content="is xcode deriveddata safe to delete, xcode deriveddata location, xcode clean deriveddata command line, delete old xcode simulators, xcode simulator runtime delete, xcode delete unavailable simulators, clear xcode cache, xcode clear spm cache, xcode device support delete, DiskSage">
-    <meta name="description" content="Find Xcode’s DerivedData folder, clear one project’s build cache and see what Xcode recreates. Keep your archives, simulator data and local work safe.">
+    <meta name="description" content="Yes, Xcode DerivedData and 'Project Build Data and Indexes' are safe to delete. Path: ~/Library/Developer/Xcode/DerivedData. Quit Xcode first and keep archives.">
     <link rel="canonical" href="https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/">
     <meta property="og:type" content="article">
     <meta property="og:url" content="https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/">
     <meta property="og:site_name" content="Abdelrahman Eita">
     <meta property="og:locale" content="en_US">
     <meta property="og:title" content="Is Xcode DerivedData safe to delete? Path and steps">
-    <meta property="og:description" content="Find Xcode’s DerivedData folder, clear one project’s build cache and see what Xcode recreates. Keep your archives, simulator data and local work safe.">
+    <meta property="og:description" content="Yes, Xcode DerivedData and 'Project Build Data and Indexes' are safe to delete. Path: ~/Library/Developer/Xcode/DerivedData. Quit Xcode first and keep archives.">
     <meta property="og:image" content="https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/og-image.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:type" content="image/jpeg">
     <meta property="og:image:alt" content="A traffic-light chart of Xcode folders: DerivedData green, Archives amber, simulator runtimes red.">
     <meta property="article:published_time" content="2026-11-21T13:00:00Z">
-    <meta property="article:modified_time" content="2026-12-31T00:00:00Z">
+    <meta property="article:modified_time" content="2027-01-02T16:00:00Z">
     <meta property="article:author" content="https://yoloabdo.com/">
     <meta property="article:section" content="Developer tools">
     <meta property="article:tag" content="Xcode">
@@ -27,7 +27,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:creator" content="@yoloabdo">
     <meta name="twitter:title" content="Is Xcode DerivedData safe to delete? Path and steps">
-    <meta name="twitter:description" content="Find Xcode’s DerivedData folder, clear one project’s build cache and see what Xcode recreates. Keep your archives, simulator data and local work safe.">
+    <meta name="twitter:description" content="Yes, Xcode DerivedData and 'Project Build Data and Indexes' are safe to delete. Path: ~/Library/Developer/Xcode/DerivedData. Quit Xcode first and keep archives.">
     <meta name="twitter:image" content="https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/og-image.jpg">
     <meta name="twitter:image:alt" content="A traffic-light chart of Xcode folders: DerivedData green, Archives amber, simulator runtimes red.">
     <meta name="author" content="Abdelrahman Eita">
@@ -54,6 +54,19 @@
         .compare td code { font-size: 12px; }
         .app-cta .actions a.gh { display: inline-flex; align-items: center; min-height: 48px; padding: 0 22px; border-radius: 12px; background: var(--sajdah-emerald); color: #06201a; font-weight: 700; text-decoration: none; }
         .app-cta .actions a.gh:hover { filter: brightness(1.08); }
+        .inline-promo {
+            margin: 1.8em 0; padding: 20px 22px; border-radius: 16px; background: var(--surface);
+            border: 1px solid var(--border-strong); box-shadow: var(--shadow);
+            display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px;
+        }
+        .inline-promo p { margin: 0; font-size: 15.5px; color: var(--text-secondary); max-width: 44ch; line-height: 1.5; }
+        .inline-promo strong { color: var(--text); }
+        .inline-promo .btns { display: flex; flex-wrap: wrap; gap: 10px; }
+        .inline-promo a.btn {
+            display: inline-flex; align-items: center; min-height: 44px; padding: 9px 15px; border-radius: 10px;
+            font-size: 14px; font-weight: 650; text-decoration: none; border: 1px solid var(--border-strong); color: var(--text);
+        }
+        .inline-promo a.btn.primary { background: var(--sajdah-emerald); border-color: var(--sajdah-emerald); color: #06201a; }
     </style>
     <script type="application/ld+json">
 {
@@ -63,7 +76,7 @@
       "@type": "BlogPosting",
       "@id": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/#post",
       "headline": "Is Xcode DerivedData safe to delete? Path and steps",
-      "description": "Find Xcode’s DerivedData folder, clear one project’s build cache and see what Xcode recreates. Keep your archives, simulator data and local work safe.",
+      "description": "Yes, Xcode DerivedData and 'Project Build Data and Indexes' are safe to delete. Path: ~/Library/Developer/Xcode/DerivedData. Quit Xcode first and keep archives.",
       "url": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/",
       "mainEntityOfPage": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/",
       "image": [
@@ -75,7 +88,7 @@
         { "@id": "https://yoloabdo.com/blog/xcode-deriveddata-safe-to-delete/#img-disksage" }
       ],
       "datePublished": "2026-11-21T13:00:00Z",
-      "dateModified": "2026-12-31",
+      "dateModified": "2027-01-02T16:00:00Z",
       "inLanguage": "en",
       "articleSection": "Developer tools",
       "keywords": ["is xcode deriveddata safe to delete", "xcode deriveddata location", "delete xcode simulators", "xcode simulator runtime delete", "clear xcode cache", "xcode clear spm cache", "xcode device support delete"],
@@ -106,7 +119,8 @@
         { "@type": "Question", "name": "Where is Xcode DerivedData located?", "acceptedAnswer": { "@type": "Answer", "text": "The default place is ~/Library/Developer/Xcode/DerivedData. Each project has its own folder there. You can change the location in Xcode Settings, in the Locations tab." } },
         { "@type": "Question", "name": "Can I delete iOS DeviceSupport?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for OS versions that you do not use. Xcode copies the debug symbols again when a device with that version connects. Keep the newest version for the devices that you use now." } },
         { "@type": "Question", "name": "Why do simulator runtimes come back after I delete them?", "acceptedAnswer": { "@type": "Answer", "text": "Apple Developer Forums reports show that some runtimes stay in a system folder that SIP protects, and they mount again after a restart. Do not delete these folders by hand. Use Xcode Settings, Components, or xcrun simctl runtime delete, and update Xcode." } },
-        { "@type": "Question", "name": "How do I clear the Swift Package Manager cache?", "acceptedAnswer": { "@type": "Answer", "text": "Run swift package purge-cache. For one project, delete its folder in DerivedData, which holds the package clones in SourcePackages." } }
+        { "@type": "Question", "name": "How do I clear the Swift Package Manager cache?", "acceptedAnswer": { "@type": "Answer", "text": "Run swift package purge-cache. For one project, delete its folder in DerivedData, which holds the package clones in SourcePackages." } },
+        { "@type": "Question", "name": "Is 'Project Build Data and Indexes' in macOS Storage safe to delete?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. That macOS Storage label maps to Xcode DerivedData (~/Library/Developer/Xcode/DerivedData) plus build indexes and caches. Quit Xcode first; Xcode recreates what it needs on your next build, and your source code and archives are not deleted." } }
       ]
     },
     {
@@ -144,7 +158,7 @@
             <p class="dek">Yes, Xcode rebuilds its generated files and indexes. Start with one project under <code>~/Library/<wbr>Developer/<wbr>Xcode/<wbr>DerivedData/</code>. Save anything you put there yourself before deleting it.</p>
             <div class="byline">
                 <img src="/images/optimized/profile.webp" alt="" width="36" height="36">
-                <span><a href="/">Abdelrahman Eita</a> · Updated <time datetime="2026-12-31">31 December 2026</time></span>
+                <span><a href="/">Abdelrahman Eita</a> · Updated <time datetime="2027-01-02">2 January 2027</time></span>
             </div>
             <figure class="hero-figure">
                 <img src="folder-map.webp" width="1400" height="540" style="aspect-ratio: 1400 / 540" alt="A folder map of ~/Library/Developer with a colored dot and a size for DerivedData, Archives, iOS DeviceSupport, simulator devices, SwiftPM cache, CocoaPods cache and simulator runtimes." fetchpriority="high">
@@ -161,6 +175,13 @@
                         <li><strong>Review caches with risk labels in DiskSage (notarized Homebrew cask):</strong> <code>brew install --cask Abdo-codes/tap/disksage</code></li>
                     </ul>
                 </section>
+                <div class="inline-promo">
+                    <p><strong>Want a risk-labeled review before deleting Xcode caches?</strong> DiskSage is a free, open-source (MIT) macOS menu-bar app that explains each item before removal.</p>
+                    <div class="btns">
+                        <a class="btn primary" href="https://github.com/Abdo-codes/DiskSage" target="_blank" rel="noopener" data-cta="disksage-xcode-inline">Get DiskSage Free</a>
+                        <a class="btn" href="/disksage/">See DiskSage Details</a>
+                    </div>
+                </div>
                 <nav class="toc" aria-label="In this guide">
                     <ul>
                         <li><a href="#measure">Measure first</a></li>
@@ -282,6 +303,7 @@ open .build/release/DiskSage.app</code></pre>
                 <p><strong>Can I delete iOS DeviceSupport?</strong> Yes, for old OS versions. Xcode copies the symbols again when a device with that version connects.</p>
                 <p><strong>Why do simulator runtimes come back after I delete them?</strong> Forum reports say some runtimes stay in a SIP-protected folder and mount again at restart. Update Xcode and use Components or <code>simctl runtime delete</code>. Do not use <code>rm</code>.</p>
                 <p><strong>How do I clear the Swift Package Manager cache?</strong> Run <code>swift package purge-cache</code>. For one project, delete its DerivedData folder.</p>
+                <p><strong>Is 'Project Build Data and Indexes' in macOS Storage safe to delete?</strong> Yes. That macOS Storage label maps to Xcode DerivedData (<code>~/Library/Developer/Xcode/DerivedData</code>) plus build indexes and caches. Quit Xcode first; Xcode recreates what it needs on your next build, and your source code and archives are not deleted.</p>
             </div>
             <aside class="app-cta" aria-labelledby="cta-title">
                 <img class="icon" src="disksage-icon.webp" alt="" width="72" height="72">
