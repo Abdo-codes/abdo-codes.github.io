@@ -32,6 +32,11 @@ Source of truth: [aeo-experiments.json](aeo-experiments.json) · Schema v1 · Ba
 | `c2-baba-abdo-en` | Cohort 2 (AEO Loop PR) | `/baba-abdo/en/` | 2026-12-25 | 11i / 1c (9.1%) | 42i / 1c @9.6 | 11s / 2 ASC | monitoring | 2027-01-08 | 2026-12-28: AI 16i/1c, OV 49i/1c, ASC 2 (monitoring) |
 | `c3-pomodoro-guide` | Cohort 3 (Weekly AEO PR) | `/blog/why-pomodoro-technique-works/` | 2027-01-02 | 113i / 1c (0.9%) | 329i / 1c @8.2 | 9s / 0 ASC | monitoring | 2027-01-16 | — |
 | `c3-quran-tv-compared-ar` | Cohort 3 (Weekly AEO PR) | `/blog/quran-apps-apple-tv-compared/ar/` | 2027-01-02 | 7i / 1c (14.3%) | 14i / 1c @5.7 | 2s / 0 ASC | monitoring | 2027-01-16 | — |
+| `c4-hotspot-qr` | Cohort 4 (CTR & Wi-Fi 2.4 PR) | `/blog/iphone-personal-hotspot-qr-code/` | 2027-01-02 | 222i / 2c (0.9%) | 994i / 3c @6.8 | 9s / 0 ASC | monitoring | 2027-01-16 | — |
+| `c4-xcode-deriveddata` | Cohort 4 (CTR & Wi-Fi 2.4 PR) | `/blog/xcode-deriveddata-safe-to-delete/` | 2027-01-02 | 100i / 0c (0.0%) | 828i / 1c @10.8 | 5s / 0 ASC | monitoring | 2027-01-16 | — |
+| `c4-git-worktree-remove` | Cohort 4 (CTR & Wi-Fi 2.4 PR) | `/blog/git-worktree-remove-keep-branch/` | 2027-01-02 | 45i / 0c (0.0%) | 626i / 3c @17.4 | 15s / 0 ASC | monitoring | 2027-01-16 | — |
+| `c4-wifi-es` | Cohort 4 (CTR & Wi-Fi 2.4 PR) | `/blog/compartir-wifi-qr-iphone/` | 2027-01-02 | 17i / 0c (0.0%) | 130i / 1c @7.8 | 2s / 0 ASC | monitoring | 2027-01-16 | — |
+| `c4-wifi-iphone-android` | Cohort 4 (CTR & Wi-Fi 2.4 PR) | `/blog/share-wifi-password-iphone-to-android/` | 2027-01-02 | 1i / 0c (0.0%) | 5i / 0c @5.2 | 15s / 0 ASC | monitoring | 2027-01-16 | — |
 
 ## Accumulated Learnings
 
